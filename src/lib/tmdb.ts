@@ -113,6 +113,8 @@ export interface TmdbMovie {
   backdrop_path: string | null;
   vote_average: number;
   vote_count?: number;
+  /** Película para adultos (TMDB). Solo se guarda si es true: ver lib/indexable.ts. */
+  adult?: boolean;
   genres: { id: number; name: string }[];
   production_countries: { iso_3166_1: string; name: string }[];
   production_companies?: { id: number; name: string }[];
@@ -306,6 +308,7 @@ export function slimMovie(m: TmdbMovie): TmdbMovie {
   if (m.revenue) out.revenue = m.revenue;
   if (m.original_language) out.original_language = m.original_language;
   if (m.vote_count != null) out.vote_count = m.vote_count;
+  if (m.adult === true) out.adult = true;
   if (m.production_companies) out.production_companies = m.production_companies.map((c) => ({ id: c.id, name: c.name }));
   if (m.credits) {
     out.credits = {
@@ -535,6 +538,8 @@ export interface TmdbPerson {
   place_of_birth: string | null;
   profile_path: string | null;
   known_for_department: string | null;
+  /** Actor o actriz de cine para adultos (TMDB): ver lib/indexable.ts. */
+  adult?: boolean;
   movie_credits: { cast: TmdbPersonCredit[]; crew: TmdbPersonCredit[] };
 }
 

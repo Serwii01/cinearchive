@@ -46,8 +46,8 @@ export default defineConfig({
         defaultLocale: 'es',
         locales: { es: 'es-ES', en: 'en-US', gl: 'gl-ES', eu: 'eu-ES', ca: 'ca-ES' },
       },
-      // Páginas SSR públicas que la integración no ve (solo lista las estáticas).
-      customPages: ['', '/en', '/gl', '/eu', '/ca'].flatMap((p) => [`${SITE}${p}/estrenos`, `${SITE}${p}/articles`]),
+      // Las páginas SSR públicas (portada, artículos, estrenos…) no van aquí,
+      // que se genera al compilar: van en src/pages/sitemap-editorial.xml.ts.
       // Fuera del sitemap las páginas privadas/de auth y las que van a `noindex`
       // (la guía de estilo y la página sin conexión llevan noindex: ofrecerlas en
       // el sitemap es mandarle a Google señales contrarias).

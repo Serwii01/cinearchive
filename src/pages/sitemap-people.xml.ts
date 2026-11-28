@@ -3,29 +3,35 @@ import { sql } from 'drizzle-orm';
 import { db } from '../db/client';
 import { localizePath } from '../i18n/ui';
 import { localizedEntries, urlset, xmlResponse, type SitemapUrl } from '../lib/sitemap';
+import { curatedFilmIds, curatedPersonIds } from '../lib/indexable';
 
 export const prerender = false;
 
-// Sitemap de las fichas de persona: quien dirige y los tres primeros del
-// reparto de las películas que más gente tiene en sus listas (las mismas que
-// encabezan sitemap-films.xml). Más abajo del reparto son papeles pequeños que
-// nadie busca en un archivo de cine. Castellano e inglés, como las películas.
+// Sitemap de las fichas de persona: las Figuras, y quien dirige y los tres
+// primeros del reparto de las películas conocidas (más de PERSONAS_VOTOS votos
+// en TMDB) o curadas. Más abajo del reparto, o en películas que nadie conoce,
+// son fichas sin biografía que llevan noindex (lib/indexable.ts) y Google
+// rastreaba para nada. Castellano e inglés: en gl/eu/ca la biografía es la
+// misma y esas fichas llevan noindex.
 
 const FILMS = 1500;
-const MAX = 5000;
+const MAX = 3000;
+const PERSONAS_VOTOS = 500;
 const LANGS = ['es', 'en'] as const;
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://cinearchive.es');
 
   let ids: number[] = [];
+  const curadas = sql.raw(`ARRAY[${[...curatedFilmIds()].join(',') || '0'}]::int[]`);
   try {
     const { rows } = await db.execute(sql`
       with top as (
         select f.tmdb
         from films_cache f
-        left join (select tmdb_id, count(*) as n from user_films group by tmdb_id) u on u.tmdb_id = f.tmdb_id
-        order by coalesce(u.n, 0) desc, f.fetched_at desc
+        where coalesce((f.tmdb->>'adult')::boolean, false) = false
+          and (f.tmdb_id = any(${curadas}) or coalesce((f.tmdb->>'vote_count')::int, 0) >= ${PERSONAS_VOTOS})
+        order by (f.tmdb_id = any(${curadas})) desc, coalesce((f.tmdb->>'vote_count')::int, 0) desc
         limit ${FILMS}
       ), people as (
         select (p->>'id')::int as id
@@ -37,7 +43,7 @@ export const GET: APIRoute = async ({ site }) => {
         where c.i <= 3
       )
       select id from people limit ${MAX}`);
-    ids = (rows as { id: number }[]).map((r) => r.id);
+    ids = [...new Set([...curatedPersonIds(), ...(rows as { id: number }[]).map((r) => r.id)])].slice(0, MAX);
   } catch {
     ids = [];
   }

@@ -258,7 +258,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
             class="btn btn-primary"
           >{state === 'accepted' ? t('profile.followingBtn') : state === 'pending' ? t('profile.requested') : t('profile.follow')}</button>
         ) : (
-          <a href={`${localizePath(lang, 'login')}?next=${encodeURIComponent(Astro.url.pathname)}`} class="btn btn-secondary">{t('profile.loginToFollow')}</a>
+          <a href={`${localizePath(lang, 'login')}?next=${encodeURIComponent(Astro.url.pathname)}`} rel="nofollow" class="btn btn-secondary">{t('profile.loginToFollow')}</a>
         )}
         <button
           id="share-profile"

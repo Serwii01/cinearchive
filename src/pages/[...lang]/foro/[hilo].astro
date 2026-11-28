@@ -147,7 +147,7 @@ const ld = {
       <div class="forum-body px-5 pb-2 pt-4 text-body-lg" data-thread-body set:html={htmlHilo} />
       <div class="forum-actions !m-0 border-t border-ink/20 px-3 py-1">
         {!viewer ? (
-          <a href={loginHref} class="forum-vote" title={t('forum.voteLogin')}><Fragment set:html={VOTE_SVG} /><span>{hilo.score}</span></a>
+          <a href={loginHref} rel="nofollow" class="forum-vote" title={t('forum.voteLogin')}><Fragment set:html={VOTE_SVG} /><span>{hilo.score}</span></a>
         ) : suyo || !puedeEscribir ? (
           <span class="forum-vote" title={suyo ? t('forum.voteOwn') : t('forum.needProfile')}><Fragment set:html={VOTE_SVG} /><span>{hilo.score}</span></span>
         ) : (
@@ -189,7 +189,7 @@ const ld = {
     <section id="responder" class="mt-8 scroll-mt-24 border border-ink bg-film-white p-5">
       {!viewer ? (
         <p class="text-body-md text-charcoal">
-          {t('forum.loginToWrite')} <a href={loginHref} class="text-ink">{t('forum.login')} →</a>
+          {t('forum.loginToWrite')} <a href={loginHref} rel="nofollow" class="text-ink">{t('forum.login')} →</a>
         </p>
       ) : !conPerfil ? (
         <p class="text-body-md text-charcoal">

@@ -5,6 +5,7 @@ import { filmSlug } from '../lib/slug';
 import { backfillTitles } from '../lib/films';
 import { localizePath } from '../i18n/ui';
 import { localizedEntries, urlset, xmlResponse, type SitemapUrl } from '../lib/sitemap';
+import { curatedFilmIds, MIN_VOTOS } from '../lib/indexable';
 
 export const prerender = false;
 
@@ -12,8 +13,11 @@ export const prerender = false;
 // estáticas, así que estas páginas dinámicas (una por película cacheada) se
 // listan aquí. Se referencia desde robots.txt.
 //
-// Van primero las películas que más gente tiene en sus listas: son las que
-// alguien busca, y si hay que cortar por el tope, se corta por las que no.
+// Solo las fichas que se pueden indexar (lib/indexable.ts): las curadas y las
+// que alguien conoce (votos y sinopsis en TMDB), nunca las de adultos. Antes
+// entraban 2.500 cualesquiera de la caché, en el orden en que las visitó un
+// bot, y Google las rastreaba para no indexarlas. Van primero las curadas,
+// luego las que más gente tiene en sus listas y luego las más votadas.
 // Solo castellano e inglés: en gallego, euskera y catalán la ficha sin
 // sinopsis traducida lleva noindex, y un sitemap no debe ofrecer páginas que
 // luego piden no indexarse. Las traducidas las encuentra Google por el
@@ -32,6 +36,8 @@ export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://cinearchive.es');
 
   let rows: { tmdbId: number; es: string | null; en: string | null; fetchedAt: Date }[] = [];
+  // Números de nuestros propios datos: seguros para ir dentro de la consulta.
+  const curadas = sql.raw(`ARRAY[${[...curatedFilmIds()].join(',') || '0'}]::int[]`);
   try {
     const res = await db.execute(sql`
       select f.tmdb_id as "tmdbId",
@@ -41,7 +47,13 @@ export const GET: APIRoute = async ({ site }) => {
       from films_cache f
       left join (select tmdb_id, count(*) as n from user_films group by tmdb_id) u on u.tmdb_id = f.tmdb_id
       where f.titles is not null
-      order by coalesce(u.n, 0) desc, f.fetched_at desc
+        and coalesce((f.tmdb->>'adult')::boolean, false) = false
+        and (
+          f.tmdb_id = any(${curadas})
+          or (coalesce((f.tmdb->>'vote_count')::int, 0) >= ${MIN_VOTOS} and coalesce(f.tmdb->>'overview', '') <> '')
+        )
+      order by (f.tmdb_id = any(${curadas})) desc, coalesce(u.n, 0) desc,
+               coalesce((f.tmdb->>'vote_count')::int, 0) desc
       limit ${MAX}`);
     rows = res.rows as typeof rows;
   } catch {

@@ -110,7 +110,7 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
         <p data-mine="empty" class="text-body-md text-charcoal" hidden>{t('atlas.mineEmpty')}</p>
         <div data-mine="login" class="flex flex-wrap items-center gap-3" hidden>
           <p class="text-body-md text-charcoal">{t('atlas.mineLogin')}</p>
-          <a href={loginHref} class="label border border-ink bg-ochre px-3 py-1.5 text-on-accent no-underline">{t('atlas.mineLoginCta')}</a>
+          <a href={loginHref} rel="nofollow" class="label border border-ink bg-ochre px-3 py-1.5 text-on-accent no-underline">{t('atlas.mineLoginCta')}</a>
         </div>
         <div data-mine="ok" hidden>
           <p id="atlas-mine-summary" class="font-display text-headline-md"></p>

@@ -102,7 +102,7 @@ const i18n = {
           <p class="border-t border-ink px-4 py-3 font-mono text-meta-data text-muted">{t('forum.chatClosed')}</p>
         ) : !viewer ? (
           <p class="border-t border-ink px-4 py-3 text-body-md text-charcoal">
-            {t('forum.loginToWrite')} <a href={`${localizePath(lang, 'login')}?next=${encodeURIComponent(Astro.url.pathname)}`} class="text-ink">{t('forum.login')} →</a>
+            {t('forum.loginToWrite')} <a href={`${localizePath(lang, 'login')}?next=${encodeURIComponent(Astro.url.pathname)}`} rel="nofollow" class="text-ink">{t('forum.login')} →</a>
           </p>
         ) : !conPerfil ? (
           <p class="border-t border-ink px-4 py-3 text-body-md text-charcoal">

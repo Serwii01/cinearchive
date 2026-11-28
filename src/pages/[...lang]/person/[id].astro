@@ -3,6 +3,7 @@ import { posterSet } from '../../../lib/posters';
 import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getPersonCached, directedFilms, actedFilms, type FilmographyEntry } from '../../../lib/people';
+import { personIndexable } from '../../../lib/indexable';
 import { profileUrl } from '../../../lib/tmdb';
 import { resolveBackLink } from '../../../lib/backlink';
 import { normalizeLang, locales, useTranslations, localizePath, type Lang } from '../../../i18n/ui';
@@ -29,6 +30,12 @@ let person;
 try {
   person = await getPersonCached(id, lang);
 } catch {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
+}
+
+if (person.adult === true) {
+  // Cine para adultos: no es parte de un archivo de cine (lib/indexable.ts).
   Astro.locals.notFound = true;
   return Astro.rewrite('/404');
 }
@@ -85,7 +92,13 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title={person.name} description={person.biography?.slice(0, 200)} image={photo ?? undefined} jsonLd={jsonLd}>
+<BaseLayout
+  title={person.name}
+  description={person.biography?.slice(0, 200)}
+  image={photo ?? undefined}
+  jsonLd={jsonLd}
+  noindex={!personIndexable(person, directed.length + acted.length, lang)}
+>
   <article class="frame py-12">
     <a href={back.href} data-back class="label no-underline hover:text-ink">← {back.label}</a>
 

@@ -15,6 +15,7 @@ import { getFilm } from '../../../lib/films';
 import { translateAwards } from '../../../lib/omdb';
 import { movieLd, breadcrumbLd } from '../../../lib/seo';
 import { pdFilmByTmdbId, pdThumbUrl } from '../../../lib/pdfilms';
+import { filmIndexable, isAdult } from '../../../lib/indexable';
 import { threadsCiting } from '../../../lib/forum';
 import ForumAbout from '../../../components/forum/ForumAbout.astro';
 import { conSinopsisPropia } from '../../../lib/sinopsis';
@@ -70,6 +71,11 @@ try {
   return Astro.rewrite('/404');
 }
 const { tmdb: tmdbBase, omdb, omdbPending, providers, locations, locationsPending, titles } = film;
+// Cine para adultos: no es parte de un archivo de cine (lib/indexable.ts).
+if (isAdult(tmdbBase)) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
+}
 // En gl/eu/ca, si TMDB no tiene sinopsis, la nuestra (src/data/sinopsis.json):
 // con ella la ficha deja de ser una copia de la castellana y se puede indexar.
 const tmdb = conSinopsisPropia(tmdbBase, lang);
@@ -263,7 +269,7 @@ const crumbsJsonLd = breadcrumbLd([
   image={socialImg ?? undefined}
   ogType="article"
   jsonLd={[movieJsonLd, crumbsJsonLd]}
-  noindex={untranslated}
+  noindex={untranslated || !filmIndexable(tmdb)}
   alternatePaths={alternatePaths}
 >
   <article class="frame py-12">
@@ -318,7 +324,7 @@ const crumbsJsonLd = breadcrumbLd([
               <ListPicker tmdbId={tmdbId} lang={lang} />
             </div>
           ) : (
-            <a href={`${localizePath(lang, 'login')}?next=${encodeURIComponent(Astro.url.pathname)}`} class="btn btn-primary w-full justify-center no-underline">
+            <a href={`${localizePath(lang, 'login')}?next=${encodeURIComponent(Astro.url.pathname)}`} rel="nofollow" class="btn btn-primary w-full justify-center no-underline">
               {t('film.addToList')}
             </a>
           )}
