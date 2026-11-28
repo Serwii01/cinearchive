@@ -152,8 +152,10 @@ async function main() {
   const deIa = [];
 
   for (const item of items) {
+    // La imagen va por el id de la ficha; el vídeo, por `ia` si lo tiene
+    // (la copia de siempre desapareció de Archive: ver PdFilm.ia).
     const { id } = item;
-    const meta = await metadatos(id);
+    const meta = await metadatos(item.ia ?? id);
     if (!meta) notMovies.push(id);
     else {
       const publicado = String(meta.metadata.publicdate ?? '').slice(0, 10);
@@ -171,7 +173,7 @@ async function main() {
     let done = false;
     for (let attempt = 1; attempt <= 3 && !done; attempt++) {
       try {
-        const origen = (item.image === 'ia' ? null : await fotogramaTmdb(item.tmdbId)) ?? (await fotogramaIa(id, meta));
+        const origen = (item.image === 'ia' ? null : await fotogramaTmdb(item.tmdbId)) ?? (await fotogramaIa(item.ia ?? id, meta));
         if (!origen) throw new Error('ninguna fuente responde');
         const salida = await sharp(origen.buf)
           .resize({ width: ANCHO, withoutEnlargement: true })

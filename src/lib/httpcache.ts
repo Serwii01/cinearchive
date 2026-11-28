@@ -25,6 +25,7 @@ const CACHE_EXACT = new Map<string, number>([
   ['/archive', 600], // incluye biblioteca, glosario, cronología y palmarés
   ['/cines', 1800], // el buscador de salas resuelve en cliente contra /api/cinemas
   ['/estrenos', 1800], // la cartelera cambia una vez por semana
+  ['/articles', 600], // SSR para que los programados salgan en su fecha
 ]);
 
 /** Prefijos públicos SSR cacheables (fichas y dosieres: cambian muy poco). */

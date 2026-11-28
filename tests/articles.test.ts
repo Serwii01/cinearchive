@@ -37,7 +37,8 @@ describe('artículos', () => {
   });
 
   it('se encuentran por slug', () => {
-    expect(articleBySlug(articles[0].slug)).toBe(articles[0]);
+    const viejo = articles[articles.length - 1];
+    expect(articleBySlug(viejo.slug)).toBe(viejo);
     expect(articleBySlug('nada')).toBeUndefined();
   });
 });
@@ -56,5 +57,24 @@ describe('heading', () => {
   it('reconoce «## »', () => {
     expect(heading('## La noche')).toBe('La noche');
     expect(heading('Texto normal')).toBeNull();
+  });
+});
+
+describe('artículos programados', () => {
+  it('no se ven antes de su fecha (hora de Madrid)', async () => {
+    const { publishedArticles } = await import('../src/lib/articles');
+    const a = articles[articles.length - 1];
+    // 23:30 UTC del día anterior ya es su día en Madrid (UTC+1 o +2); 21:00 aún no.
+    const [y, m, d] = a.date.split('-').map(Number);
+    const vispera = Date.UTC(y, m - 1, d) - 3 * 3600_000;
+    const yaEnMadrid = Date.UTC(y, m - 1, d) - 30 * 60_000;
+    expect(publishedArticles(vispera).some((x) => x.slug === a.slug)).toBe(false);
+    expect(publishedArticles(yaEnMadrid).some((x) => x.slug === a.slug)).toBe(true);
+    expect(articleBySlug(a.slug, vispera)).toBeUndefined();
+  });
+
+  it('todos los de fecha futura salen algún día y nunca dos el mismo día', () => {
+    const futuros = articles.filter((a) => a.date > '2026-11-28').map((a) => a.date);
+    expect(new Set(futuros).size).toBe(futuros.length);
   });
 });

@@ -3,6 +3,16 @@
   "items": [
     {
       "month": 1,
+      "day": 1,
+      "year": 2024,
+      "text_es": "«Steamboat Willie», el primer Mickey, pasa al dominio público en Estados Unidos.",
+      "text_en": "“Steamboat Willie”, the first Mickey, enters the public domain in the United States.",
+      "text_gl": "«Steamboat Willie», o primeiro Mickey, pasa ao dominio público en Estados Unidos.",
+      "text_eu": "«Steamboat Willie», lehen Mickey, domeinu publikora igarotzen da Estatu Batuetan.",
+      "text_ca": "«Steamboat Willie», el primer Mickey, passa al domini públic als Estats Units."
+    },
+    {
+      "month": 1,
       "day": 5,
       "year": 1941,
       "text_es": "Nace Hayao Miyazaki, alma del Studio Ghibli.",
@@ -11,6 +21,16 @@
       "text_gl": "Nace Hayao Miyazaki, alma do Studio Ghibli.",
       "text_eu": "Hayao Miyazaki jaio zen, Studio Ghibliren arima.",
       "text_ca": "Neix Hayao Miyazaki, ànima de l'Studio Ghibli."
+    },
+    {
+      "month": 1,
+      "day": 6,
+      "year": 1955,
+      "text_es": "Nace Rowan Atkinson, Mr. Bean, el último gran cómico casi mudo.",
+      "text_en": "Rowan Atkinson is born: Mr Bean, the last great almost-silent comedian.",
+      "text_gl": "Nace Rowan Atkinson, Mr. Bean, o último gran cómico case mudo.",
+      "text_eu": "Rowan Atkinson jaio zen, Mr. Bean, ia mutua den azken komiko handia.",
+      "text_ca": "Neix Rowan Atkinson, Mr. Bean, l’últim gran còmic gairebé mut."
     },
     {
       "month": 1,
@@ -31,6 +51,16 @@
       "text_gl": "Nace Faye Dunaway, a Bonnie de «Bonnie e Clyde».",
       "text_eu": "Faye Dunaway jaio zen, «Bonnie and Clyde» filmeko Bonnie.",
       "text_ca": "Neix Faye Dunaway, la Bonnie de «Bonnie i Clyde»."
+    },
+    {
+      "month": 1,
+      "day": 17,
+      "year": 1931,
+      "text_es": "Nace James Earl Jones, la voz de Darth Vader.",
+      "text_en": "James Earl Jones is born, the voice of Darth Vader.",
+      "text_gl": "Nace James Earl Jones, a voz de Darth Vader.",
+      "text_eu": "James Earl Jones jaio zen, Darth Vaderren ahotsa.",
+      "text_ca": "Neix James Earl Jones, la veu de Darth Vader."
     },
     {
       "month": 1,
@@ -65,6 +95,16 @@
       "text_ca": "Neix Paul Newman, de «La gata damunt la teulada de zinc» a «El cop»."
     },
     {
+      "month": 1,
+      "day": 30,
+      "year": 1937,
+      "text_es": "Nace Vanessa Redgrave, de «Blow-Up» a «Julia».",
+      "text_en": "Vanessa Redgrave is born, from “Blow-Up” to “Julia”.",
+      "text_gl": "Nace Vanessa Redgrave, de «Blow-Up» a «Julia».",
+      "text_eu": "Vanessa Redgrave jaio zen, «Blow-Up»-etik «Julia»-ra.",
+      "text_ca": "Neix Vanessa Redgrave, de «Blow-Up» a «Julia»."
+    },
+    {
       "month": 2,
       "day": 1,
       "year": 1901,
@@ -97,6 +137,26 @@
     },
     {
       "month": 2,
+      "day": 11,
+      "year": 1847,
+      "text_es": "Nace Thomas Edison, cuyo laboratorio creó el kinetoscopio.",
+      "text_en": "Thomas Edison is born, whose laboratory created the Kinetoscope.",
+      "text_gl": "Nace Thomas Edison, cuxo laboratorio creou o kinetoscopio.",
+      "text_eu": "Thomas Edison jaio zen, zeinaren laborategiak kinetoskopioa sortu zuen.",
+      "text_ca": "Neix Thomas Edison, el laboratori del qual va crear el cinetoscopi."
+    },
+    {
+      "month": 2,
+      "day": 13,
+      "year": 1895,
+      "text_es": "Los hermanos Lumière patentan el cinematógrafo, que filma y proyecta a la vez.",
+      "text_en": "The Lumière brothers patent the cinematograph, which both films and projects.",
+      "text_gl": "Os irmáns Lumière patentan o cinematógrafo, que filma e proxecta á vez.",
+      "text_eu": "Lumière anaiek zinematografoa patentatzen dute, filmatu eta proiektatu egiten duena.",
+      "text_ca": "Els germans Lumière patenten el cinematògraf, que filma i projecta alhora."
+    },
+    {
+      "month": 2,
       "day": 15,
       "year": 1882,
       "text_es": "Nace John Barrymore, «el gran perfil», de una saga de actores que llega hasta Drew Barrymore.",
@@ -104,6 +164,16 @@
       "text_gl": "Nace John Barrymore, «o gran perfil», dunha saga de actores que chega ata Drew Barrymore.",
       "text_eu": "John Barrymore jaio zen, «profil handia», Drew Barrymoreraino iristen den aktore-leinukoa.",
       "text_ca": "Neix John Barrymore, «el gran perfil», d'una nissaga d'actors que arriba fins a Drew Barrymore."
+    },
+    {
+      "month": 2,
+      "day": 20,
+      "year": 1927,
+      "text_es": "Nace Sidney Poitier, primer actor negro en ganar el Óscar al mejor actor.",
+      "text_en": "Sidney Poitier is born, the first Black actor to win the Oscar for best actor.",
+      "text_gl": "Nace Sidney Poitier, primeiro actor negro en gañar o Óscar ao mellor actor.",
+      "text_eu": "Sidney Poitier jaio zen, aktore onenaren Oscarra irabazi zuen lehen aktore beltza.",
+      "text_ca": "Neix Sidney Poitier, primer actor negre a guanyar l’Oscar al millor actor."
     },
     {
       "month": 2,
@@ -115,6 +185,16 @@
       "text_gl": "Nace Luis Buñuel, pai do surrealismo no cine.",
       "text_eu": "Luis Buñuel jaio zen, zinemako surrealismoaren aita.",
       "text_ca": "Neix Luis Buñuel, pare del surrealisme al cinema."
+    },
+    {
+      "month": 2,
+      "day": 26,
+      "year": 1920,
+      "text_es": "Se estrena en Berlín «El gabinete del doctor Caligari», de Robert Wiene.",
+      "text_en": "Robert Wiene’s “The Cabinet of Dr. Caligari” opens in Berlin.",
+      "text_gl": "Estréase en Berlín «O gabinete do doutor Caligari», de Robert Wiene.",
+      "text_eu": "Robert Wieneren «Caligari doktorearen kabinetea» estreinatzen da Berlinen.",
+      "text_ca": "S’estrena a Berlín «El gabinet del doctor Caligari», de Robert Wiene."
     },
     {
       "month": 2,
@@ -180,6 +260,26 @@
     },
     {
       "month": 3,
+      "day": 20,
+      "year": 1957,
+      "text_es": "Nace Spike Lee, director de «Haz lo que debas».",
+      "text_en": "Spike Lee is born, director of “Do the Right Thing”.",
+      "text_gl": "Nace Spike Lee, director de «Fai o que debas».",
+      "text_eu": "Spike Lee jaio zen, «Do the Right Thing» filmaren zuzendaria.",
+      "text_ca": "Neix Spike Lee, director de «Fes el que has de fer»."
+    },
+    {
+      "month": 3,
+      "day": 22,
+      "year": 1895,
+      "text_es": "Los Lumière enseñan en París, en una sesión privada, «La salida de la fábrica»: la primera película proyectada.",
+      "text_en": "The Lumières show “Workers Leaving the Factory” at a private session in Paris: the first film ever projected.",
+      "text_gl": "Os Lumière ensinan en París, nunha sesión privada, «A saída da fábrica»: a primeira película proxectada.",
+      "text_eu": "Lumièretarrek «Lantegitik irtetea» erakusten dute Parisen, saio pribatu batean: proiektatutako lehen filma.",
+      "text_ca": "Els Lumière ensenyen a París, en una sessió privada, «La sortida de la fàbrica»: la primera pel·lícula projectada."
+    },
+    {
+      "month": 3,
       "day": 23,
       "year": 1910,
       "text_es": "Nace Akira Kurosawa, el emperador del cine japonés.",
@@ -191,6 +291,16 @@
     },
     {
       "month": 3,
+      "day": 26,
+      "year": 1931,
+      "text_es": "Nace Leonard Nimoy, el señor Spock de «Star Trek».",
+      "text_en": "Leonard Nimoy is born, Mr Spock of “Star Trek”.",
+      "text_gl": "Nace Leonard Nimoy, o señor Spock de «Star Trek».",
+      "text_eu": "Leonard Nimoy jaio zen, «Star Trek»-eko Spock jauna.",
+      "text_ca": "Neix Leonard Nimoy, el senyor Spock de «Star Trek»."
+    },
+    {
+      "month": 3,
       "day": 27,
       "year": 1963,
       "text_es": "Nace Quentin Tarantino, del videoclub a Cannes.",
@@ -198,6 +308,16 @@
       "text_gl": "Nace Quentin Tarantino, do videoclub a Cannes.",
       "text_eu": "Quentin Tarantino jaio zen, bideo-dendatik Cannesera.",
       "text_ca": "Neix Quentin Tarantino, del videoclub a Canes."
+    },
+    {
+      "month": 4,
+      "day": 1,
+      "year": 1932,
+      "text_es": "Nace Debbie Reynolds, la Kathy Selden de «Cantando bajo la lluvia».",
+      "text_en": "Debbie Reynolds is born, Kathy Selden in “Singin’ in the Rain”.",
+      "text_gl": "Nace Debbie Reynolds, a Kathy Selden de «Cantando baixo a choiva».",
+      "text_eu": "Debbie Reynolds jaio zen, «Singin’ in the Rain»-eko Kathy Selden.",
+      "text_ca": "Neix Debbie Reynolds, la Kathy Selden de «Cantant sota la pluja»."
     },
     {
       "month": 4,
@@ -212,6 +332,16 @@
     },
     {
       "month": 4,
+      "day": 3,
+      "year": 1924,
+      "text_es": "Nace Marlon Brando, de «Un tranvía llamado deseo» a «El padrino».",
+      "text_en": "Marlon Brando is born, from “A Streetcar Named Desire” to “The Godfather”.",
+      "text_gl": "Nace Marlon Brando, de «Un tranvía chamado desexo» a «O padriño».",
+      "text_eu": "Marlon Brando jaio zen, «A Streetcar Named Desire»-tik «Aita pontekoa»-ra.",
+      "text_ca": "Neix Marlon Brando, d’«Un tramvia anomenat desig» a «El padrí»."
+    },
+    {
+      "month": 4,
       "day": 4,
       "year": 1932,
       "text_es": "Nace Andrei Tarkovsky, cineasta del tiempo y la fe.",
@@ -220,6 +350,16 @@
       "text_gl": "Nace Andrei Tarkovski, cineasta do tempo e a fe.",
       "text_eu": "Andrei Tarkovski jaio zen, denboraren eta fedearen zinemagilea.",
       "text_ca": "Neix Andrei Tarkovski, cineasta del temps i la fe."
+    },
+    {
+      "month": 4,
+      "day": 5,
+      "year": 1908,
+      "text_es": "Nace Bette Davis, la Margo Channing de «Eva al desnudo».",
+      "text_en": "Bette Davis is born, Margo Channing in “All About Eve”.",
+      "text_gl": "Nace Bette Davis, a Margo Channing de «Eva ao espido».",
+      "text_eu": "Bette Davis jaio zen, «All About Eve»-ko Margo Channing.",
+      "text_ca": "Neix Bette Davis, la Margo Channing d’«Eva al desnú»."
     },
     {
       "month": 4,
@@ -263,6 +403,16 @@
     },
     {
       "month": 4,
+      "day": 25,
+      "year": 1940,
+      "text_es": "Nace Al Pacino, el Michael Corleone de «El padrino».",
+      "text_en": "Al Pacino is born, Michael Corleone in “The Godfather”.",
+      "text_gl": "Nace Al Pacino, o Michael Corleone de «O padriño».",
+      "text_eu": "Al Pacino jaio zen, «Aita pontekoa»-ko Michael Corleone.",
+      "text_ca": "Neix Al Pacino, el Michael Corleone d’«El padrí»."
+    },
+    {
+      "month": 4,
       "day": 26,
       "year": 1954,
       "text_es": "Se estrena en Japón «Los siete samuráis», de Akira Kurosawa.",
@@ -285,6 +435,16 @@
     },
     {
       "month": 5,
+      "day": 4,
+      "year": 1929,
+      "text_es": "Nace Audrey Hepburn, de «Vacaciones en Roma» a «Desayuno con diamantes».",
+      "text_en": "Audrey Hepburn is born, from “Roman Holiday” to “Breakfast at Tiffany’s”.",
+      "text_gl": "Nace Audrey Hepburn, de «Vacacións en Roma» a «Almorzo con diamantes».",
+      "text_eu": "Audrey Hepburn jaio zen, «Roman Holiday»-tik «Breakfast at Tiffany’s»-era.",
+      "text_ca": "Neix Audrey Hepburn, de «Vacances a Roma» a «Esmorzar amb diamants»."
+    },
+    {
+      "month": 5,
       "day": 6,
       "year": 1915,
       "text_es": "Nace Orson Welles, prodigio del cine y la radio.",
@@ -303,6 +463,26 @@
       "text_gl": "Nace Fred Astaire, o baile feito elegancia.",
       "text_eu": "Fred Astaire jaio zen, dotorezia bihurtutako dantza.",
       "text_ca": "Neix Fred Astaire, el ball fet elegància."
+    },
+    {
+      "month": 5,
+      "day": 12,
+      "year": 1907,
+      "text_es": "Nace Katharine Hepburn, la única actriz con cuatro Óscar de interpretación.",
+      "text_en": "Katharine Hepburn is born, the only actor with four acting Oscars.",
+      "text_gl": "Nace Katharine Hepburn, a única actriz con catro Óscar de interpretación.",
+      "text_eu": "Katharine Hepburn jaio zen, interpretazioko lau Oscar dituen aktore bakarra.",
+      "text_ca": "Neix Katharine Hepburn, l’única actriu amb quatre Oscar d’interpretació."
+    },
+    {
+      "month": 5,
+      "day": 14,
+      "year": 1944,
+      "text_es": "Nace George Lucas, creador de «La guerra de las galaxias».",
+      "text_en": "George Lucas is born, creator of “Star Wars”.",
+      "text_gl": "Nace George Lucas, creador de «A guerra das galaxias».",
+      "text_eu": "George Lucas jaio zen, «Izarren gerra»-ren sortzailea.",
+      "text_ca": "Neix George Lucas, creador de «La guerra de les galàxies»."
     },
     {
       "month": 5,
@@ -336,6 +516,16 @@
     },
     {
       "month": 5,
+      "day": 26,
+      "year": 1907,
+      "text_es": "Nace John Wayne, el rostro del wéstern de John Ford.",
+      "text_en": "John Wayne is born, the face of John Ford’s westerns.",
+      "text_gl": "Nace John Wayne, o rostro do western de John Ford.",
+      "text_eu": "John Wayne jaio zen, John Forden westernaren aurpegia.",
+      "text_ca": "Neix John Wayne, el rostre del western de John Ford."
+    },
+    {
+      "month": 5,
       "day": 30,
       "year": 1928,
       "text_es": "Nace Agnès Varda, abuela de la Nouvelle Vague.",
@@ -357,6 +547,16 @@
     },
     {
       "month": 6,
+      "day": 3,
+      "year": 1925,
+      "text_es": "Nace Tony Curtis, de «Con faldas y a lo loco».",
+      "text_en": "Tony Curtis is born, of “Some Like It Hot”.",
+      "text_gl": "Nace Tony Curtis, de «Con saias e á tola».",
+      "text_eu": "Tony Curtis jaio zen, «Some Like It Hot»-ekoa.",
+      "text_ca": "Neix Tony Curtis, d’«Alguns ho prefereixen calent»."
+    },
+    {
+      "month": 6,
       "day": 6,
       "year": 1933,
       "text_es": "Abre en Camden (Nueva Jersey) el primer autocine.",
@@ -364,6 +564,16 @@
       "text_gl": "Abre en Camden (Nova Jersey) o primeiro autocine.",
       "text_eu": "Lehen autozinema irekitzen da Camdenen (New Jersey).",
       "text_ca": "Obre a Camden (Nova Jersey) el primer autocinema."
+    },
+    {
+      "month": 6,
+      "day": 9,
+      "year": 1934,
+      "text_es": "Debuta el pato Donald en el corto «La gallinita sabia», de Disney.",
+      "text_en": "Donald Duck makes his debut in Disney’s short “The Wise Little Hen”.",
+      "text_gl": "Debuta o pato Donald na curta «A galiña sabia», de Disney.",
+      "text_eu": "Donald ahatea debutatzen du Disneyren «The Wise Little Hen» film laburrean.",
+      "text_ca": "Debuta l’ànec Donald al curt «La gallineta sàvia», de Disney."
     },
     {
       "month": 6,
@@ -388,6 +598,16 @@
     },
     {
       "month": 6,
+      "day": 20,
+      "year": 1975,
+      "text_es": "Se estrena «Tiburón», de Steven Spielberg: nace el éxito de verano.",
+      "text_en": "Steven Spielberg’s “Jaws” opens: the summer blockbuster is born.",
+      "text_gl": "Estréase «Tiburón», de Steven Spielberg: nace o éxito de verán.",
+      "text_eu": "Steven Spielbergen «Marrazoa» estreinatzen da: udako arrakasta jaiotzen da.",
+      "text_ca": "S’estrena «Tauró», de Steven Spielberg: neix l’èxit d’estiu."
+    },
+    {
+      "month": 6,
       "day": 22,
       "year": 1906,
       "text_es": "Nace Billy Wilder, orfebre de la comedia y el cine negro.",
@@ -399,6 +619,16 @@
     },
     {
       "month": 6,
+      "day": 25,
+      "year": 1982,
+      "text_es": "Se estrena en Estados Unidos «Blade Runner», de Ridley Scott, que fracasó en taquilla.",
+      "text_en": "Ridley Scott’s “Blade Runner” opens in the United States, and flops at the box office.",
+      "text_gl": "Estréase en Estados Unidos «Blade Runner», de Ridley Scott, que fracasou na billeteira.",
+      "text_eu": "Ridley Scotten «Blade Runner» estreinatzen da Estatu Batuetan, eta porrot egiten du leihatilan.",
+      "text_ca": "S’estrena als Estats Units «Blade Runner», de Ridley Scott, que va fracassar a la taquilla."
+    },
+    {
+      "month": 6,
       "day": 28,
       "year": 1926,
       "text_es": "Nace Mel Brooks, rey de la parodia.",
@@ -406,6 +636,26 @@
       "text_gl": "Nace Mel Brooks, rei da parodia.",
       "text_eu": "Mel Brooks jaio zen, parodiaren erregea.",
       "text_ca": "Neix Mel Brooks, rei de la paròdia."
+    },
+    {
+      "month": 7,
+      "day": 1,
+      "year": 1916,
+      "text_es": "Nace Olivia de Havilland, la Melanie de «Lo que el viento se llevó».",
+      "text_en": "Olivia de Havilland is born, Melanie in “Gone with the Wind”.",
+      "text_gl": "Nace Olivia de Havilland, a Melanie de «O que o vento levou».",
+      "text_eu": "Olivia de Havilland jaio zen, «Haizeak eraman zuen»-eko Melanie.",
+      "text_ca": "Neix Olivia de Havilland, la Melanie d’«Allò que el vent s’endugué»."
+    },
+    {
+      "month": 7,
+      "day": 3,
+      "year": 1962,
+      "text_es": "Nace Tom Cruise, de «Top Gun» a «Misión imposible».",
+      "text_en": "Tom Cruise is born, from “Top Gun” to “Mission: Impossible”.",
+      "text_gl": "Nace Tom Cruise, de «Top Gun» a «Misión imposible».",
+      "text_eu": "Tom Cruise jaio zen, «Top Gun»-etik «Mission: Impossible»-era.",
+      "text_ca": "Neix Tom Cruise, de «Top Gun» a «Missió impossible»."
     },
     {
       "month": 7,
@@ -426,6 +676,16 @@
       "text_gl": "Nace Tom Hanks, de «Big» a «Forrest Gump».",
       "text_eu": "Tom Hanks jaio zen, «Big» filmetik «Forrest Gump» filmera.",
       "text_ca": "Neix Tom Hanks, de «Big» a «Forrest Gump»."
+    },
+    {
+      "month": 7,
+      "day": 13,
+      "year": 1942,
+      "text_es": "Nace Harrison Ford, Han Solo e Indiana Jones.",
+      "text_en": "Harrison Ford is born, Han Solo and Indiana Jones.",
+      "text_gl": "Nace Harrison Ford, Han Solo e Indiana Jones.",
+      "text_eu": "Harrison Ford jaio zen, Han Solo eta Indiana Jones.",
+      "text_ca": "Neix Harrison Ford, Han Solo i Indiana Jones."
     },
     {
       "month": 7,
@@ -481,6 +741,16 @@
       "text_ca": "Moren el mateix dia Ingmar Bergman i Michelangelo Antonioni."
     },
     {
+      "month": 7,
+      "day": 31,
+      "year": 1914,
+      "text_es": "Nace Louis de Funès, el gendarme de Saint-Tropez.",
+      "text_en": "Louis de Funès is born, the gendarme of Saint-Tropez.",
+      "text_gl": "Nace Louis de Funès, o xendarme de Saint-Tropez.",
+      "text_eu": "Louis de Funès jaio zen, Saint-Tropezeko jendarmea.",
+      "text_ca": "Neix Louis de Funès, el gendarme de Saint-Tropez."
+    },
+    {
       "month": 8,
       "day": 5,
       "year": 1906,
@@ -533,6 +803,16 @@
     },
     {
       "month": 8,
+      "day": 25,
+      "year": 1930,
+      "text_es": "Nace Sean Connery, el primer James Bond del cine.",
+      "text_en": "Sean Connery is born, the first screen James Bond.",
+      "text_gl": "Nace Sean Connery, o primeiro James Bond do cine.",
+      "text_eu": "Sean Connery jaio zen, zinemako lehen James Bond.",
+      "text_ca": "Neix Sean Connery, el primer James Bond del cinema."
+    },
+    {
+      "month": 8,
       "day": 29,
       "year": 1915,
       "text_es": "Nace Ingrid Bergman, la Ilsa de «Casablanca».",
@@ -563,6 +843,16 @@
     },
     {
       "month": 9,
+      "day": 11,
+      "year": 1940,
+      "text_es": "Nace Brian De Palma, director de «Carrie» y «Los intocables de Eliot Ness».",
+      "text_en": "Brian De Palma is born, director of “Carrie” and “The Untouchables”.",
+      "text_gl": "Nace Brian De Palma, director de «Carrie» e «Os intocables de Eliot Ness».",
+      "text_eu": "Brian De Palma jaio zen, «Carrie» eta «The Untouchables» filmen zuzendaria.",
+      "text_ca": "Neix Brian De Palma, director de «Carrie» i «Els intocables d’Elliot Ness»."
+    },
+    {
+      "month": 9,
       "day": 15,
       "year": 1946,
       "text_es": "Nace Oliver Stone, director de «Platoon».",
@@ -580,6 +870,16 @@
       "text_gl": "Nace Greta Garbo, «a divina».",
       "text_eu": "Greta Garbo jaio zen, «jainkosa».",
       "text_ca": "Neix Greta Garbo, «la divina»."
+    },
+    {
+      "month": 9,
+      "day": 20,
+      "year": 1934,
+      "text_es": "Nace Sophia Loren, primera en ganar el Óscar a la mejor actriz por un papel no hablado en inglés.",
+      "text_en": "Sophia Loren is born, the first to win the best actress Oscar for a role not spoken in English.",
+      "text_gl": "Nace Sophia Loren, primeira en gañar o Óscar á mellor actriz por un papel non falado en inglés.",
+      "text_eu": "Sophia Loren jaio zen, ingelesez hitz egiten ez zen paper batengatik aktore onenaren Oscarra irabazi zuen lehena.",
+      "text_ca": "Neix Sophia Loren, la primera a guanyar l’Oscar a la millor actriu per un paper no parlat en anglès."
     },
     {
       "month": 9,
@@ -601,6 +901,16 @@
       "text_gl": "Nace Brigitte Bardot, icona do cine francés dos sesenta.",
       "text_eu": "Brigitte Bardot jaio zen, hirurogeiko hamarkadako Frantziako zinemaren ikonoa.",
       "text_ca": "Neix Brigitte Bardot, icona del cinema francès dels seixanta."
+    },
+    {
+      "month": 10,
+      "day": 1,
+      "year": 1920,
+      "text_es": "Nace Walter Matthau, pareja cómica de Jack Lemmon.",
+      "text_en": "Walter Matthau is born, Jack Lemmon’s comic partner.",
+      "text_gl": "Nace Walter Matthau, parella cómica de Jack Lemmon.",
+      "text_eu": "Walter Matthau jaio zen, Jack Lemmonen bikote komikoa.",
+      "text_ca": "Neix Walter Matthau, parella còmica de Jack Lemmon."
     },
     {
       "month": 10,
@@ -654,6 +964,16 @@
     },
     {
       "month": 10,
+      "day": 17,
+      "year": 1918,
+      "text_es": "Nace Rita Hayworth, la «Gilda» que se quitaba un guante.",
+      "text_en": "Rita Hayworth is born, the “Gilda” who took off a glove.",
+      "text_gl": "Nace Rita Hayworth, a «Gilda» que se quitaba unha luva.",
+      "text_eu": "Rita Hayworth jaio zen, eskularru bat kentzen zuen «Gilda».",
+      "text_ca": "Neix Rita Hayworth, la «Gilda» que es treia un guant."
+    },
+    {
+      "month": 10,
       "day": 22,
       "year": 1943,
       "text_es": "Nace Catherine Deneuve, musa de Buñuel en «Belle de jour».",
@@ -683,6 +1003,16 @@
       "text_ca": "Neix Winona Ryder, de «Beetlejuice» a «Eduard Mans d'Estisores»."
     },
     {
+      "month": 10,
+      "day": 30,
+      "year": 1938,
+      "text_es": "Orson Welles emite por radio «La guerra de los mundos» y parte de su público cree que los marcianos han llegado.",
+      "text_en": "Orson Welles broadcasts “The War of the Worlds” on radio, and some listeners believe the Martians have landed.",
+      "text_gl": "Orson Welles emite pola radio «A guerra dos mundos» e parte do seu público cre que chegaron os marcianos.",
+      "text_eu": "Orson Wellesek «Munduen gerra» ematen du irratian, eta entzuleetako batzuek martetarrak iritsi direla sinesten dute.",
+      "text_ca": "Orson Welles emet per ràdio «La guerra dels mons» i part del seu públic creu que han arribat els marcians."
+    },
+    {
       "month": 11,
       "day": 3,
       "year": 1954,
@@ -691,6 +1021,16 @@
       "text_gl": "Estréase en Xapón «Godzilla», de Ishirō Honda.",
       "text_eu": "Ishirō Hondaren «Godzilla» estreinatzen da Japonian.",
       "text_ca": "S'estrena al Japó «Godzilla», d'Ishirō Honda."
+    },
+    {
+      "month": 11,
+      "day": 5,
+      "year": 1913,
+      "text_es": "Nace Vivien Leigh, la Scarlett O’Hara de «Lo que el viento se llevó».",
+      "text_en": "Vivien Leigh is born, Scarlett O’Hara in “Gone with the Wind”.",
+      "text_gl": "Nace Vivien Leigh, a Scarlett O’Hara de «O que o vento levou».",
+      "text_eu": "Vivien Leigh jaio zen, «Haizeak eraman zuen»-eko Scarlett O’Hara.",
+      "text_ca": "Neix Vivien Leigh, la Scarlett O’Hara d’«Allò que el vent s’endugué»."
     },
     {
       "month": 11,
@@ -725,6 +1065,16 @@
     },
     {
       "month": 11,
+      "day": 18,
+      "year": 1928,
+      "text_es": "Se estrena en Nueva York «Steamboat Willie», el primer gran éxito de Mickey.",
+      "text_en": "“Steamboat Willie”, Mickey’s first big hit, opens in New York.",
+      "text_gl": "Estréase en Nova York «Steamboat Willie», o primeiro gran éxito de Mickey.",
+      "text_eu": "«Steamboat Willie», Mickeyren lehen arrakasta handia, estreinatzen da New Yorken.",
+      "text_ca": "S’estrena a Nova York «Steamboat Willie», el primer gran èxit de Mickey."
+    },
+    {
+      "month": 11,
       "day": 22,
       "year": 1995,
       "text_es": "Se estrena «Toy Story», el primer largometraje hecho entero por ordenador.",
@@ -743,6 +1093,16 @@
       "text_gl": "Estréase en Nova York «Casablanca», de Michael Curtiz.",
       "text_eu": "New Yorken «Casablanca» estreinatzen da, Michael Curtizena.",
       "text_ca": "S'estrena a Nova York «Casablanca», de Michael Curtiz."
+    },
+    {
+      "month": 11,
+      "day": 30,
+      "year": 1937,
+      "text_es": "Nace Ridley Scott, director de «Alien» y «Blade Runner».",
+      "text_en": "Ridley Scott is born, director of “Alien” and “Blade Runner”.",
+      "text_gl": "Nace Ridley Scott, director de «Alien» e «Blade Runner».",
+      "text_eu": "Ridley Scott jaio zen, «Alien» eta «Blade Runner» filmen zuzendaria.",
+      "text_ca": "Neix Ridley Scott, director d’«Alien» i «Blade Runner»."
     },
     {
       "month": 12,
@@ -789,6 +1149,16 @@
     },
     {
       "month": 12,
+      "day": 15,
+      "year": 1966,
+      "text_es": "Muere Walt Disney, mientras su estudio preparaba «El libro de la selva».",
+      "text_en": "Walt Disney dies, while his studio was making “The Jungle Book”.",
+      "text_gl": "Morre Walt Disney, mentres o seu estudo preparaba «O libro da selva».",
+      "text_eu": "Walt Disney hil zen, bere estudioa «Oihaneko liburua» prestatzen ari zen bitartean.",
+      "text_ca": "Mor Walt Disney, mentre el seu estudi preparava «El llibre de la selva»."
+    },
+    {
+      "month": 12,
       "day": 18,
       "year": 1946,
       "text_es": "Nace Steven Spielberg, de «Tiburón» a «La lista de Schindler».",
@@ -807,6 +1177,16 @@
       "text_gl": "Estréase «O acoirazado Potemkin», de Sergei Eisenstein.",
       "text_eu": "«Potemkin korazatua» estreinatzen da, Sergei Eisensteinena.",
       "text_ca": "S'estrena «El cuirassat Potemkin», de Serguei Eisenstein."
+    },
+    {
+      "month": 12,
+      "day": 25,
+      "year": 1977,
+      "text_es": "Muere Charlie Chaplin en su casa de Suiza, el día de Navidad.",
+      "text_en": "Charlie Chaplin dies at his home in Switzerland, on Christmas Day.",
+      "text_gl": "Morre Charlie Chaplin na súa casa de Suíza, o día de Nadal.",
+      "text_eu": "Charlie Chaplin hil zen Suitzako bere etxean, Gabon egunean.",
+      "text_ca": "Mor Charlie Chaplin a casa seva de Suïssa, el dia de Nadal."
     },
     {
       "month": 12,

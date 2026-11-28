@@ -47,7 +47,7 @@ if (isMain) {
   for (const f of data.items) {
     if (f.copy && !force) continue;
     try {
-      const res = await fetch(`https://archive.org/metadata/${encodeURIComponent(f.id)}`, { signal: AbortSignal.timeout(30_000) });
+      const res = await fetch(`https://archive.org/metadata/${encodeURIComponent(f.ia ?? f.id)}`, { signal: AbortSignal.timeout(30_000) });
       const m = await res.json();
       const c = copiaPrincipal(m.files ?? []);
       if (c) {

@@ -11,7 +11,8 @@
  * siguiente despliegue. La búsqueda ignora mayúsculas y acentos, exige que
  * estén todas las palabras y puntúa más lo que aparece en el título.
  */
-import { articles, articleCopy } from './articles';
+import { publishedArticles, articleCopy } from './articles';
+import { hoyMadrid } from './hoy';
 import { periodicals } from './periodicals';
 import { books } from './library';
 import { figures } from './figures';
@@ -59,7 +60,7 @@ function build(lang: Lang): Entry[] {
   const push = (kind: SiteKind, title: string, meta: string, href: string, extra = '', ref = '') =>
     out.push({ kind, title, meta, href, ref, score: 0, nt: norm(title), nx: norm(`${meta} ${extra}`) });
 
-  for (const a of articles) {
+  for (const a of publishedArticles()) {
     const c = articleCopy(a, lang);
     push('article', c.title, c.kicker, localizePath(lang, `articles/${a.slug}`), `${c.lead} ${c.body.join(' ')}`, a.slug);
   }
@@ -100,8 +101,17 @@ function build(lang: Lang): Entry[] {
   return out;
 }
 
+// Se rehace al cambiar el día: así entra el artículo programado que sale hoy.
 const indices = new Map<Lang, Entry[]>();
-const index = (lang: Lang) => indices.get(lang) ?? indices.set(lang, build(lang)).get(lang)!;
+let indicesDia = '';
+const index = (lang: Lang) => {
+  const hoy = hoyMadrid();
+  if (hoy !== indicesDia) {
+    indices.clear();
+    indicesDia = hoy;
+  }
+  return indices.get(lang) ?? indices.set(lang, build(lang)).get(lang)!;
+};
 
 /**
  * Puntuación de una entrada para unas palabras: 0 si falta alguna. Pura (tiene

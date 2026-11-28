@@ -53,7 +53,7 @@
       "blurb_ca": "Càmera a la mà, muntatge insolent i amor pel cinema: la generació que va trencar les regles a finals dels cinquanta.",
       "posters": [
         "/1uqxcqhTNXZLyZoNKeqVkMVzuU4.jpg",
-        "/s5Ok06Q4M2cWAZGqtR5Au8o64YJ.jpg",
+        "/5XsFDybQZC4ps4DZapFJXT8DgmV.jpg",
         "/s9Po80JEx6LsvoRK98n9XgeQwBH.jpg",
         "/suOAqdXi7mEiTLEHmAZlwfqYTzM.jpg"
       ]
@@ -559,6 +559,180 @@
         "/t0r1I6Qv2KCAcZHuygCQyQpUuTX.jpg",
         "/7FZPVHG3Llotb1rUzHWouSzevYV.jpg",
         "/cTCZwzbLnrkap7uG3gsZmOc7mNl.jpg"
+      ]
+    },
+    {
+      "slug": "comedia-muda",
+      "title_es": "La comedia muda",
+      "title_en": "Silent Comedy",
+      "blurb_es": "Chaplin, Keaton y Lloyd: el vagabundo, la cara de palo y el hombre colgado de un reloj. Tres maneras de hacer reír sin decir una palabra.",
+      "blurb_en": "Chaplin, Keaton and Lloyd: the Tramp, the stone face and the man hanging from a clock. Three ways of making people laugh without a word.",
+      "tmdbIds": [
+        10098,
+        962,
+        961,
+        992,
+        22596,
+        16661,
+        901,
+        25768
+      ],
+      "title_gl": "A comedia muda",
+      "title_eu": "Komedia mutua",
+      "title_ca": "La comèdia muda",
+      "blurb_gl": "Chaplin, Keaton e Lloyd: o vagabundo, a cara de pau e o home colgado dun reloxo. Tres maneiras de facer rir sen dicir unha palabra.",
+      "blurb_eu": "Chaplin, Keaton eta Lloyd: alderraia, harrizko aurpegia eta erloju batetik zintzilik dagoen gizona. Hitz bat esan gabe barre eragiteko hiru modu.",
+      "blurb_ca": "Chaplin, Keaton i Lloyd: el vagabund, la cara de pal i l’home penjat d’un rellotge. Tres maneres de fer riure sense dir ni una paraula.",
+      "posters": [
+        "/we8AMv9ufyoXgmOlfX0SmubKOrd.jpg",
+        "/jU1KhFlRm7UTURXjW4vQNzQ4GQj.jpg",
+        "/9jcJ6loloQiifZssTtUDkK7j7dG.jpg",
+        "/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg"
+      ]
+    },
+    {
+      "slug": "kubrick",
+      "title_es": "Kubrick",
+      "title_en": "Kubrick",
+      "blurb_es": "Trece películas en casi cincuenta años, y cada una en un género distinto: la guerra, la sátira, el espacio, el terror. Kubrick no repetía.",
+      "blurb_en": "Thirteen films in almost fifty years, each in a different genre: war, satire, space, horror. Kubrick never repeated himself.",
+      "tmdbIds": [
+        975,
+        935,
+        62,
+        185,
+        3175,
+        694,
+        600,
+        345
+      ],
+      "title_gl": "Kubrick",
+      "title_eu": "Kubrick",
+      "title_ca": "Kubrick",
+      "blurb_gl": "Trece películas en case cincuenta anos, e cada unha nun xénero distinto: a guerra, a sátira, o espazo, o terror. Kubrick non repetía.",
+      "blurb_eu": "Hamahiru film ia berrogeita hamar urtean, eta bakoitza genero desberdin batean: gerra, satira, espazioa, beldurra. Kubrickek ez zuen errepikatzen.",
+      "blurb_ca": "Tretze pel·lícules en gairebé cinquanta anys, i cadascuna d’un gènere diferent: la guerra, la sàtira, l’espai, el terror. Kubrick no es repetia.",
+      "posters": [
+        "/vz8J8nTbF5JP7PQK4VNVsO8rzCy.jpg",
+        "/snsOoRb1d4WD6q62PRfBuGLJ8xr.jpg",
+        "/pGabanxaE2YvN4jhZuSN3oXO0mi.jpg",
+        "/p40pYh2EBPoyVyqw6qy2PAZkFVA.jpg"
+      ]
+    },
+    {
+      "slug": "cine-britanico",
+      "title_es": "Cine británico",
+      "title_en": "British Cinema",
+      "blurb_es": "Del Hitchcock inglés a Ken Loach, pasando por los colores imposibles de Powell y Pressburger, la Viena en ruinas de «El tercer hombre» y el desierto de Lean.",
+      "blurb_en": "From Hitchcock’s English years to Ken Loach, by way of Powell and Pressburger’s impossible colours, the ruined Vienna of “The Third Man” and Lean’s desert.",
+      "tmdbIds": [
+        260,
+        851,
+        28162,
+        19542,
+        11898,
+        1092,
+        947,
+        13384
+      ],
+      "title_gl": "Cine británico",
+      "title_eu": "Britainiar zinema",
+      "title_ca": "Cinema britànic",
+      "blurb_gl": "Do Hitchcock inglés a Ken Loach, pasando polas cores imposibles de Powell e Pressburger, a Viena en ruínas de «O terceiro home» e o deserto de Lean.",
+      "blurb_eu": "Hitchcock ingelesetik Ken Loachera, Powell eta Pressburgerren kolore ezinezkoetatik, «Hirugarren gizona»-ren Viena hondatutik eta Leanen basamortutik igaroz.",
+      "blurb_ca": "Del Hitchcock anglès a Ken Loach, passant pels colors impossibles de Powell i Pressburger, la Viena en ruïnes d’«El tercer home» i el desert de Lean.",
+      "posters": [
+        "/o4X8ie4fWFDrt4L3JO8QbqPmvjG.jpg",
+        "/r8zzZF64lmxyIlH2fUgUC50u9Rp.jpg",
+        "/c2Hs2NRkPJtnt7eA2VY6TOSGUyW.jpg",
+        "/5RZH2gXSFTWHvVTe2k5zQF6yKqi.jpg"
+      ]
+    },
+    {
+      "slug": "documental",
+      "title_es": "El documental",
+      "title_en": "Documentary",
+      "blurb_es": "De Nanuk a Kiarostami: un siglo de cine que mira la realidad y se pregunta qué cambia cuando hay una cámara delante.",
+      "blurb_en": "From Nanook to Kiarostami: a century of films that look at reality and ask what changes when there is a camera in front of it.",
+      "tmdbIds": [
+        669,
+        26317,
+        803,
+        84972,
+        17346,
+        42044,
+        14285,
+        30017
+      ],
+      "title_gl": "O documental",
+      "title_eu": "Dokumentala",
+      "title_ca": "El documental",
+      "blurb_gl": "De Nanuk a Kiarostami: un século de cine que mira a realidade e se pregunta que cambia cando hai unha cámara diante.",
+      "blurb_eu": "Nanuketik Kiarostamira: errealitateari begiratzen dion eta aurrean kamera bat dagoenean zer aldatzen den galdetzen duen zinemaren mende bat.",
+      "blurb_ca": "De Nanuk a Kiarostami: un segle de cinema que mira la realitat i es pregunta què canvia quan hi ha una càmera al davant.",
+      "posters": [
+        "/iaeBAKdHq46Xuivl7ENuLasnWFN.jpg",
+        "/t54yc1AU8KszWGPnEv3rHDTIYcH.jpg",
+        "/c0eZtYCYOe4XV55dOZ016XesKg3.jpg",
+        "/hmv7xszKlYqFzjmIlXhOHNrQIBT.jpg"
+      ]
+    },
+    {
+      "slug": "cine-indio",
+      "title_es": "Cine indio",
+      "title_en": "Indian Cinema",
+      "blurb_es": "La trilogía de Apu de Satyajit Ray, el melodrama de Guru Dutt y Ritwik Ghatak, y el Bollywood épico de «Sholay»: las dos caras del país que más películas hace.",
+      "blurb_en": "Satyajit Ray’s Apu trilogy, the melodrama of Guru Dutt and Ritwik Ghatak, and the epic Bollywood of “Sholay”: both faces of the country that makes the most films.",
+      "tmdbIds": [
+        5801,
+        897,
+        41053,
+        917,
+        896,
+        59239,
+        35790,
+        12259
+      ],
+      "title_gl": "Cine indio",
+      "title_eu": "Indiako zinema",
+      "title_ca": "Cinema indi",
+      "blurb_gl": "A triloxía de Apu de Satyajit Ray, o melodrama de Guru Dutt e Ritwik Ghatak, e o Bollywood épico de «Sholay»: as dúas caras do país que máis películas fai.",
+      "blurb_eu": "Satyajit Rayren Apu trilogia, Guru Dutten eta Ritwik Ghataken melodrama, eta «Sholay»-ren Bollywood epikoa: film gehien egiten dituen herrialdearen bi aurpegiak.",
+      "blurb_ca": "La trilogia d’Apu de Satyajit Ray, el melodrama de Guru Dutt i Ritwik Ghatak, i el Bollywood èpic de «Sholay»: les dues cares del país que fa més pel·lícules.",
+      "posters": [
+        "/ashqMIq9OI9ibRsaRNckSOwGG59.jpg",
+        "/f94STIuH4S7tqs7nKFbT9SJojqi.jpg",
+        "/hS3NbehcPfJ5XElqjZXVD9wsDk1.jpg",
+        "/m6zRH8SPypN5jouG5PU2EOMoZXl.jpg"
+      ]
+    },
+    {
+      "slug": "cine-frances-clasico",
+      "title_es": "Cine francés clásico",
+      "title_en": "Classic French Cinema",
+      "blurb_es": "Antes de la Nouvelle Vague: la barcaza de Vigo, las reglas del juego de Renoir, los muelles brumosos de Carné y el carterista de Bresson.",
+      "blurb_en": "Before the New Wave: Vigo’s barge, Renoir’s rules of the game, Carné’s foggy quays and Bresson’s pickpocket.",
+      "tmdbIds": [
+        43904,
+        777,
+        46326,
+        776,
+        2457,
+        648,
+        934,
+        690
+      ],
+      "title_gl": "Cine francés clásico",
+      "title_eu": "Frantziako zinema klasikoa",
+      "title_ca": "Cinema francès clàssic",
+      "blurb_gl": "Antes da Nouvelle Vague: a barcaza de Vigo, as regras do xogo de Renoir, os peiraos brumosos de Carné e o carteirista de Bresson.",
+      "blurb_eu": "Nouvelle Vague baino lehen: Vigoren gabarra, Renoirren jokoaren arauak, Carnéren kai lainotsuak eta Bressonen poltsikilaria.",
+      "blurb_ca": "Abans de la Nouvelle Vague: la barcassa de Vigo, les regles del joc de Renoir, els molls boirosos de Carné i el carterista de Bresson.",
+      "posters": [
+        "/vpaY2ajGa7C7CC8gnsdZltJlVS.jpg",
+        "/oU882MmvJ6ZI03UA8Oz3SFKwDlX.jpg",
+        "/qxElWCGXy5hBWSH53yjIMhV54jN.jpg",
+        "/jQSb3RG1I68GuNNYxVE09FK21kF.jpg"
       ]
     }
   ]

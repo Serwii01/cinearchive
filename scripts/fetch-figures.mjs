@@ -25,6 +25,9 @@ const NAMES = [
   'Pedro Almodóvar', 'Fritz Lang', 'F. W. Murnau', 'Sergei Eisenstein', 'Carl Theodor Dreyer',
   'Wong Kar-wai', 'Hou Hsiao-hsien', 'Edward Yang', 'Abbas Kiarostami', 'Bong Joon-ho',
   'Hayao Miyazaki', 'Satyajit Ray',
+  'Charlie Chaplin', 'Buster Keaton', 'Ernst Lubitsch', 'Howard Hawks', 'Sergio Leone',
+  'Chantal Akerman', 'Werner Herzog', 'Rainer Werner Fassbinder', 'Krzysztof Kieślowski', 'Víctor Erice',
+  'Luis García Berlanga', 'Lucrecia Martel', 'Jia Zhangke', 'Apichatpong Weerasethakul', 'Ousmane Sembène',
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

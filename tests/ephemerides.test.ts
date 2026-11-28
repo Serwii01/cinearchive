@@ -27,9 +27,9 @@ describe('getEphemerides', () => {
   it('detecta las del día y, si no hay, da la siguiente', () => {
     const scorsese = getEphemerides(new Date(Date.UTC(2026, 10, 17)));
     expect(scorsese.onThisDay.map((e) => e.year)).toContain(1942);
-    const despues = getEphemerides(new Date(Date.UTC(2026, 10, 18)));
+    const despues = getEphemerides(new Date(Date.UTC(2026, 10, 19)));
     expect(despues.onThisDay).toHaveLength(0);
-    expect(despues.next.month * 100 + despues.next.day).toBeGreaterThan(1118);
+    expect(despues.next.month * 100 + despues.next.day).toBeGreaterThan(1119);
   });
 });
 

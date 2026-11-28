@@ -14,7 +14,7 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import { normalizeLang, useTranslations, localizePath, locales, localizedField, type Lang } from '../../../../i18n/ui';
 import { sessionByKey, sessionState, AFTER_MIN, BEFORE_MIN } from '../../../../lib/cineclub';
 import { getIaVideo } from '../../../../lib/iavideo';
-import { pdTitle, pdEmbedUrl, pdThumbUrl } from '../../../../lib/pdfilms';
+import { pdTitle, pdEmbedUrl, pdThumbUrl, pdIaId } from '../../../../lib/pdfilms';
 import { getMyProfile } from '../../../../lib/social';
 import { CHAT_MAX } from '../../../../lib/cineclubchat';
 
@@ -31,7 +31,7 @@ if (!sesion) {
 }
 const now = Date.now();
 const estado = sessionState(sesion, now);
-const video = await getIaVideo(sesion.film.id);
+const video = await getIaVideo(pdIaId(sesion.film));
 const duracion = video?.length ?? sesion.film.runtime * 60;
 const titulo = pdTitle(sesion.film, lang);
 const conPerfil = viewer ? !!(await getMyProfile(viewer.id)) : false;
@@ -84,7 +84,7 @@ const i18n = {
               </div>
             </>
           ) : (
-            <iframe src={pdEmbedUrl(sesion.film.id)} title={titulo} loading="lazy" allow="fullscreen" allowfullscreen class="aspect-video w-full" style="border:0"></iframe>
+            <iframe src={pdEmbedUrl(pdIaId(sesion.film))} title={titulo} loading="lazy" allow="fullscreen" allowfullscreen class="aspect-video w-full" style="border:0"></iframe>
           )}
         </div>
         <div class="mt-2 flex flex-wrap items-center justify-between gap-2">

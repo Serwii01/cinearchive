@@ -1,7 +1,7 @@
 ---
 import { posterSet } from '../../../lib/posters';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { articles, articleBySlug, articleCopy, renderParagraph, heading } from '../../../lib/articles';
+import { publishedArticles, articleBySlug, articleCopy, renderParagraph, heading } from '../../../lib/articles';
 import { getFilmsBrief } from '../../../lib/films';
 import { getMovie, getTv, backdropUrl, posterUrl, posterSrcset } from '../../../lib/tmdb';
 import { normalizeLang, useTranslations, localizePath, formatDate } from '../../../i18n/ui';
@@ -66,7 +66,7 @@ const ANCHO_COMPLETO = '(min-width: 1440px) 1344px, (min-width: 768px) calc(100v
 const ANCHO_TERCIO =
   '(min-width: 1440px) 438px, (min-width: 1024px) calc((100vw - 128px) / 3), (min-width: 768px) calc((100vw - 112px) / 2), (min-width: 640px) calc((100vw - 48px) / 2), calc(100vw - 32px)';
 
-const otros = articles.filter((a) => a.slug !== article.slug).map((a) => ({ slug: a.slug, c: articleCopy(a, lang) }));
+const otros = publishedArticles().filter((a) => a.slug !== article.slug).map((a) => ({ slug: a.slug, c: articleCopy(a, lang) }));
 
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const jsonLd = [

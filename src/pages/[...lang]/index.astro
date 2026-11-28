@@ -15,7 +15,7 @@ import { books, bookCoverUrl } from '../../lib/library';
 import { collections, collectionTitle, collectionBlurb } from '../../lib/collections';
 import CollectionMosaic from '../../components/CollectionMosaic.astro';
 import { dossiers, dossierCopy } from '../../lib/dossiers';
-import { articles, articleCopy } from '../../lib/articles';
+import { publishedArticles, articleCopy } from '../../lib/articles';
 import { articleImage } from '../../lib/articleimage';
 import { figures } from '../../lib/figures';
 import { getEphemerides, ephemerisDay, ephemerisText } from '../../lib/ephemerides';
@@ -51,6 +51,7 @@ const collectionPicks = collections.slice(0, 3);
 // Dosieres especiales: son dos y van los dos, no se recorta ninguno.
 const dossierPicks = dossiers.map((d) => ({ slug: d.slug, c: dossierCopy(d, lang) }));
 // Artículos: los cuatro más recientes, en la sección de debajo del héroe.
+const articles = publishedArticles();
 const articlePicks = articles.slice(0, 4).map((a) => ({ slug: a.slug, date: a.date, c: articleCopy(a, lang) }));
 // Carrusel: los tres últimos, uno por diapositiva, y una cuarta con un collage
 // de los cuatro siguientes que lleva a todos los artículos. Las imágenes salen

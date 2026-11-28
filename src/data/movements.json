@@ -1753,6 +1753,146 @@
       ]
     },
     {
+      "id": "nueva-ola-japonesa",
+      "from": 1958,
+      "to": 1972,
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "Nagisa Ōshima",
+        "Shōhei Imamura",
+        "Yoshishige Yoshida",
+        "Hiroshi Teshigahara"
+      ],
+      "name": {
+        "es": "Nueva ola japonesa",
+        "en": "Japanese New Wave",
+        "gl": "Nova onda xaponesa",
+        "eu": "Japoniako olatu berria",
+        "ca": "Nova onada japonesa"
+      },
+      "blurb": {
+        "es": "Jóvenes contra el clasicismo de Ozu y Mizoguchi: sexo, violencia, política y estudiantes en la calle, dentro de los propios estudios que querían renovarse.",
+        "en": "The young against the classicism of Ozu and Mizoguchi: sex, violence, politics and students in the street, inside the very studios that wanted to renew themselves.",
+        "gl": "Mozos contra o clasicismo de Ozu e Mizoguchi: sexo, violencia, política e estudantes na rúa, dentro dos propios estudos que querían renovarse.",
+        "eu": "Gazteak Ozu eta Mizoguchiren klasizismoaren aurka: sexua, indarkeria, politika eta ikasleak kalean, berritu nahi zuten estudioen barruan bertan.",
+        "ca": "Joves contra el classicisme d’Ozu i Mizoguchi: sexe, violència, política i estudiants al carrer, dins dels mateixos estudis que es volien renovar."
+      },
+      "films": [
+        {
+          "title": "Cruel Story of Youth",
+          "year": 1960,
+          "tmdbId": 88527,
+          "poster": "/4BcdlfGQB8DlNzzjyQsPlKBmZXe.jpg",
+          "original_title": "青春残酷物語",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Cruel Story of Youth"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Historias crueles de juventud"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Pigs and Battleships",
+          "year": 1961,
+          "tmdbId": 31104,
+          "poster": "/u7fbMQSE5OMKYKOXbSAp5WOJRBj.jpg",
+          "original_title": "豚と軍艦",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Pigs and Battleships"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Cerdos y acorazados"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Woman in the Dunes",
+          "year": 1964,
+          "tmdbId": 16672,
+          "poster": "/rE6vtXBDXy3cjyFmxfsDese0Eo4.jpg",
+          "original_title": "砂の女",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Woman in the Dunes"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La mujer de la arena"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La Mujer de la Arena"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Death by Hanging",
+          "year": 1968,
+          "tmdbId": 98193,
+          "poster": "/tszrnBe8XACsDxLJjt1rKfFHfHi.jpg",
+          "original_title": "絞死刑",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Death by Hanging"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El ahorcamiento"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El ahorcamiento"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "cinema-novo",
       "from": 1960,
       "to": 1972,
@@ -2470,6 +2610,261 @@
               "iso_3166_1": "US",
               "data": {
                 "title": "The Law"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ola-negra-yugoslava",
+      "from": 1963,
+      "to": 1972,
+      "countries": [
+        "RS",
+        "HR",
+        "SI",
+        "BA"
+      ],
+      "directors": [
+        "Dušan Makavejev",
+        "Aleksandar Petrović",
+        "Želimir Žilnik",
+        "Živojin Pavlović"
+      ],
+      "name": {
+        "es": "Ola negra yugoslava",
+        "en": "Yugoslav Black Wave",
+        "gl": "Onda negra iugoslava",
+        "eu": "Jugoslaviako olatu beltza",
+        "ca": "Onada negra iugoslava"
+      },
+      "blurb": {
+        "es": "Marginados, sexo y sátira del socialismo de Tito. Las autoridades la llamaron «negra» como insulto, y a principios de los setenta la cortaron.",
+        "en": "Outcasts, sex and satire of Tito’s socialism. The authorities called it “black” as an insult, and in the early seventies they shut it down.",
+        "gl": "Marxinados, sexo e sátira do socialismo de Tito. As autoridades chamárona «negra» como insulto, e a comezos dos setenta cortárona.",
+        "eu": "Baztertuak, sexua eta Titoren sozialismoaren satira. Agintariek «beltza» deitu zioten irain gisa, eta hirurogeita hamarreko hamarkadaren hasieran moztu egin zuten.",
+        "ca": "Marginats, sexe i sàtira del socialisme de Tito. Les autoritats en van dir «negra» com a insult, i a principis dels setanta la van tallar."
+      },
+      "films": [
+        {
+          "title": "I Even Met Happy Gypsies",
+          "year": 1967,
+          "tmdbId": 59088,
+          "poster": "/zSegXDenrymOkEnCn5kb40HMtnH.jpg",
+          "original_title": "Skupljaci perja",
+          "original_language": "sr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "I Even Met Happy Gypsies"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "When I Am Dead and Gone",
+          "year": 1967,
+          "tmdbId": 155992,
+          "poster": "/aKTsQd4wAEGnAvCdpQpBgKQLuXC.jpg",
+          "original_title": "Кад будем мртав и бео",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "When I Am Dead and White"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Early Works",
+          "year": 1969,
+          "tmdbId": 162421,
+          "poster": "/hCogNNXuSjwscpoaGlxaRxGnoJn.jpg",
+          "original_title": "Рани радови",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Early Works"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Obras tempranas"
+              }
+            }
+          ]
+        },
+        {
+          "title": "WR: Mysteries of the Organism",
+          "year": 1971,
+          "tmdbId": 42529,
+          "poster": "/k0TNEVnIUgMIQrkcBasprdZh5Bz.jpg",
+          "original_title": "W.R. - Misterije organizma",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "WR: Mysteries of the Organism"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Los misterios del organismo"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escuela-de-barcelona",
+      "from": 1965,
+      "to": 1971,
+      "countries": [
+        "ES"
+      ],
+      "directors": [
+        "Jacinto Esteva",
+        "Joaquim Jordà",
+        "Vicente Aranda",
+        "Pere Portabella"
+      ],
+      "name": {
+        "es": "Escuela de Barcelona",
+        "en": "Barcelona School",
+        "gl": "Escola de Barcelona",
+        "eu": "Bartzelonako eskola",
+        "ca": "Escola de Barcelona"
+      },
+      "blurb": {
+        "es": "Cine experimental y cosmopolita hecho en Barcelona, de espaldas al realismo madrileño y a la censura franquista: modelos, publicistas y vanguardia europea.",
+        "en": "Experimental, cosmopolitan cinema made in Barcelona, turning its back on Madrid realism and Franco’s censors: models, ad-makers and the European avant-garde.",
+        "gl": "Cine experimental e cosmopolita feito en Barcelona, de costas ao realismo madrileño e á censura franquista: modelos, publicistas e vangarda europea.",
+        "eu": "Bartzelonan egindako zinema esperimental eta kosmopolita, Madrilgo errealismoari eta zentsura frankistari bizkar emanda: modeloak, publizistak eta Europako abangoardia.",
+        "ca": "Cinema experimental i cosmopolita fet a Barcelona, d’esquena al realisme madrileny i a la censura franquista: models, publicistes i avantguarda europea."
+      },
+      "films": [
+        {
+          "title": "Fata Morgana",
+          "year": 1965,
+          "tmdbId": 107370,
+          "poster": "/rhxdxI54uT6C9W3EClrUJP7F8MR.jpg",
+          "original_title": "Fata/Morgana",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Left-Handed Fate"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Night of Red Wine",
+          "year": 1966,
+          "tmdbId": 272863,
+          "poster": "/bxtxMaojpDzD3gok7AxS3cK3pQO.jpg",
+          "original_title": "Noche de vino tinto",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Night of Red Wine"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Dante no es únicamente severo",
+          "year": 1967,
+          "tmdbId": 207479,
+          "poster": "/yphODfupuDWYAiqevqRIUKcmW7r.jpg",
+          "original_title": "Dante no es únicamente severo",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Dante Is Not Only Severe"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Dante no es únicamente severo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Nocturno 29",
+          "year": 1968,
+          "tmdbId": 137625,
+          "poster": "/9VymaYQWmA0ttlhX9UJMcbdDIoj.jpg",
+          "original_title": "Nocturno 29",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Nocturne 29"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Nocturno 29"
               }
             }
           ]
@@ -4020,6 +4415,104 @@
               "iso_3166_1": "US",
               "data": {
                 "title": "Police, Adjective"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mumblecore",
+      "from": 2002,
+      "to": 2012,
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Andrew Bujalski",
+        "Joe Swanberg",
+        "Mark Duplass",
+        "Lynn Shelton"
+      ],
+      "name": {
+        "es": "Mumblecore",
+        "en": "Mumblecore",
+        "gl": "Mumblecore",
+        "eu": "Mumblecore",
+        "ca": "Mumblecore"
+      },
+      "blurb": {
+        "es": "Veinteañeros que hablan mucho y no saben qué hacer con su vida, rodados con cámaras digitales baratas, amigos como actores y diálogos medio improvisados.",
+        "en": "Twentysomethings who talk a lot and don’t know what to do with their lives, shot on cheap digital cameras with friends as actors and half-improvised dialogue.",
+        "gl": "Mozos de vinte e tantos que falan moito e non saben que facer coa súa vida, rodados con cámaras dixitais baratas, amigos como actores e diálogos medio improvisados.",
+        "eu": "Asko hitz egiten duten eta beren bizitzarekin zer egin ez dakiten hogeita hamar urtetik beherakoak, kamera digital merkeekin, lagunak aktore eta erdi inprobisatutako elkarrizketekin filmatuak.",
+        "ca": "Joves de vint-i-tants que parlen molt i no saben què fer amb la seva vida, rodats amb càmeres digitals barates, amics com a actors i diàlegs mig improvisats."
+      },
+      "films": [
+        {
+          "title": "Funny Ha Ha",
+          "year": 2002,
+          "tmdbId": 33693,
+          "poster": "/4UsciNkAvuOZiM7ZfgLbfNR0WNJ.jpg",
+          "original_title": "Funny Ha Ha",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Mutual Appreciation",
+          "year": 2005,
+          "tmdbId": 40769,
+          "poster": "/yjKHIcFue6Et3qsBbxcVUrGjGRM.jpg",
+          "original_title": "Mutual Appreciation",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Puffy Chair",
+          "year": 2005,
+          "tmdbId": 24055,
+          "poster": "/fybmkedrXx02p7i6TZMl9sC5NvM.jpg",
+          "original_title": "The Puffy Chair",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Hannah Takes the Stairs",
+          "year": 2007,
+          "tmdbId": 5761,
+          "poster": "/hy0wRpAtjed2yV1WE78gWj4BLrJ.jpg",
+          "original_title": "Hannah Takes the Stairs",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
               }
             }
           ]

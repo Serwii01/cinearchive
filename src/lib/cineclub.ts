@@ -28,7 +28,7 @@ export const AFTER_MIN = 20;
 export const BEFORE_MIN = 30;
 
 /** Largometrajes y mediometrajes: un corto de tres minutos no es una sesión. */
-export const CINECLUB_FILMS: PdFilm[] = pdFilms.filter((f) => f.runtime >= 40).sort((a, b) => a.id.localeCompare(b.id));
+export const CINECLUB_FILMS: PdFilm[] = pdFilms.filter((f) => f.runtime >= 40 && f.cineclub !== false).sort((a, b) => a.id.localeCompare(b.id));
 
 interface Fijada {
   date: string;

@@ -1,10 +1,12 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: los artículos programados aparecen el día
+// de su fecha sin desplegar (lib/articles.ts). La caché de httpcache la sirve.
+export const prerender = false;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { articles, articleCopy } from '../../../lib/articles';
-import { useTranslations, localizePath, langStaticPaths, normalizeLang, formatDate } from '../../../i18n/ui';
+import { publishedArticles, articleCopy } from '../../../lib/articles';
+import { useTranslations, localizePath, normalizeLang, formatDate } from '../../../i18n/ui';
 
-export const getStaticPaths = langStaticPaths;
+const articles = publishedArticles();
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);

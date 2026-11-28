@@ -2,6 +2,30 @@
   "note": "Cine de dominio público y Creative Commons alojado en Internet Archive. Identificadores verificados (mediatype=movies). Miniaturas en public/cinema/<id>.jpg vía scripts/fetch-pd.mjs.",
   "items": [
     {
+      "id": "lumiere-films-1895-1897",
+      "title": "Lumière Films (1895-1897)",
+      "original_title": "Lumière Films (1895-1897)",
+      "director": "Louis Lumière, Auguste Lumière",
+      "year": 1895,
+      "country": "Francia",
+      "runtime": 11,
+      "lang": "en",
+      "blurb_es": "La salida de los obreros de la fábrica, la llegada del tren, el regador regado: las primeras películas que se proyectaron ante un público que pagaba entrada.",
+      "blurb_en": "Workers leaving the factory, the arrival of a train, the sprinkler sprinkled: the first films ever projected for a paying audience.",
+      "blurb_gl": "A saída dos obreiros da fábrica, a chegada do tren, o regador regado: as primeiras películas que se proxectaron ante un público que pagaba entrada.",
+      "blurb_eu": "Langileak lantegitik irteten, trenaren etorrera, ureztatzailea ureztatua: sarrera ordaintzen zuen publiko baten aurrean proiektatu ziren lehen filmak.",
+      "blurb_ca": "La sortida dels obrers de la fàbrica, l’arribada del tren, el regador regat: les primeres pel·lícules que es van projectar davant d’un públic que pagava entrada.",
+      "tags": [
+        "documentary"
+      ],
+      "sound": false,
+      "published": "2025-10-05",
+      "copy": {
+        "minutes": 11,
+        "height": 480
+      }
+    },
+    {
       "id": "le-voyage-dans-la-lune-1902",
       "title": "A Trip to the Moon",
       "original_title": "Le Voyage dans la Lune",
@@ -245,6 +269,7 @@
     },
     {
       "id": "LeVoleurInvisible",
+      "ia": "silent-le-voleur-invisible",
       "title": "The Invisible Thief",
       "original_title": "Le Voleur invisible",
       "year": 1909,
@@ -269,7 +294,7 @@
       "blurb_eu": "Gizon batek H. G. Wellsen «Gizon ikusezina» erosten du, formula probatzen du eta denen sudurraren aurrean lapurtu dezakeela deskubritzen du. Poliziak ikusten ez duen lapur baten atzetik dabil, Chomónen kamera-trikimailuekin.",
       "blurb_ca": "Un home compra «L’home invisible» de H. G. Wells, prova la fórmula i descobreix que pot robar davant del nas de tothom. La policia persegueix un lladre que no veu, amb els trucs de càmera de Chomón.",
       "copy": {
-        "minutes": 7,
+        "minutes": 6,
         "height": 480
       }
     },
@@ -303,6 +328,35 @@
         "height": 480
       },
       "image": "ia"
+    },
+    {
+      "id": "AChristmasCarol1910",
+      "title": "A Christmas Carol",
+      "original_title": "A Christmas Carol",
+      "director": "J. Searle Dawley",
+      "year": 1910,
+      "country": "EE. UU.",
+      "runtime": 10,
+      "lang": "en",
+      "blurb_es": "Scrooge y sus tres fantasmas en diez minutos, de los estudios de Thomas Edison: la versión estadounidense más antigua que se conserva de «Canción de Navidad».",
+      "blurb_en": "Scrooge and his three ghosts in ten minutes, from Thomas Edison’s studios: the oldest surviving American version of “A Christmas Carol”.",
+      "blurb_gl": "Scrooge e as súas tres pantasmas en dez minutos, dos estudos de Thomas Edison: a versión estadounidense máis antiga que se conserva de «Canción de Nadal».",
+      "blurb_eu": "Scrooge eta bere hiru mamuak hamar minututan, Thomas Edisonen estudioetatik: «Gabon kanta»-ren gordetzen den bertsio estatubatuar zaharrena.",
+      "blurb_ca": "Scrooge i els seus tres fantasmes en deu minuts, dels estudis de Thomas Edison: la versió nord-americana més antiga que es conserva de «Cançó de Nadal».",
+      "tags": [
+        "drama",
+        "fantasy"
+      ],
+      "sound": false,
+      "tmdbId": 84270,
+      "published": "2011-12-11",
+      "copy": {
+        "minutes": 10,
+        "height": 266
+      },
+      "titles": {
+        "en": "A Christmas Carol"
+      }
     },
     {
       "id": "falling_leaves_1912",
@@ -678,6 +732,37 @@
       }
     },
     {
+      "id": "way-down-east-1920-by-d.-w.-griffith",
+      "title": "Way Down East",
+      "original_title": "Way Down East",
+      "director": "D. W. Griffith",
+      "year": 1920,
+      "country": "EE. UU.",
+      "runtime": 145,
+      "lang": "en",
+      "blurb_es": "Lillian Gish, engañada y repudiada, acaba sobre un bloque de hielo que baja por el río hacia una catarata, en una escena rodada de verdad en pleno invierno.",
+      "blurb_en": "Lillian Gish, deceived and cast out, ends up on a block of ice drifting down the river towards a waterfall, in a scene genuinely shot in midwinter.",
+      "blurb_gl": "Lillian Gish, enganada e repudiada, acaba sobre un bloque de xeo que baixa polo río cara a unha fervenza, nunha escena rodada de verdade en pleno inverno.",
+      "blurb_eu": "Lillian Gish, engainatua eta baztertua, ibaian behera ur-jauzi baterantz doan izotz-bloke baten gainean amaitzen du, negu betean benetan filmatutako eszena batean.",
+      "blurb_ca": "Lillian Gish, enganyada i repudiada, acaba sobre un bloc de gel que baixa pel riu cap a una cascada, en una escena rodada de veritat en ple hivern.",
+      "tags": [
+        "drama",
+        "romance"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 31509,
+      "published": "2024-11-12",
+      "copy": {
+        "minutes": 150,
+        "height": 1080
+      },
+      "titles": {
+        "es": "Las dos tormentas",
+        "en": "Way Down East"
+      }
+    },
+    {
       "id": "Brzdac1921",
       "title": "The Kid",
       "original_title": "The Kid",
@@ -708,6 +793,101 @@
       "copy": {
         "minutes": 68,
         "height": 576
+      }
+    },
+    {
+      "id": "ThePhantomCarriage_201405",
+      "title": "The Phantom Carriage",
+      "original_title": "Körkarlen",
+      "director": "Victor Sjöström",
+      "year": 1921,
+      "country": "Suecia",
+      "runtime": 107,
+      "lang": "en",
+      "blurb_es": "Según la leyenda, el último muerto del año conduce la carreta que recoge las almas: Sjöström lo cuenta con sobreimpresiones que fascinaron a Bergman.",
+      "blurb_en": "Legend says the last person to die each year must drive the cart that gathers souls: Sjöström tells it with superimpositions that fascinated Bergman.",
+      "blurb_gl": "Segundo a lenda, o último morto do ano conduce a carreta que recolle as almas: Sjöström cóntao con sobreimpresións que fascinaron a Bergman.",
+      "blurb_eu": "Kondairaren arabera, urteko azken hildakoak arimak biltzen dituen gurdia gidatzen du: Sjöströmek Bergman liluratu zuten gainjartzeekin kontatzen du.",
+      "blurb_ca": "Segons la llegenda, l’últim mort de l’any condueix la carreta que recull les ànimes: Sjöström ho explica amb sobreimpressions que van fascinar Bergman.",
+      "tags": [
+        "drama",
+        "fantasy",
+        "horror"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 58129,
+      "published": "2014-05-09",
+      "copy": {
+        "minutes": 106,
+        "height": 480
+      },
+      "titles": {
+        "es": "La carreta fantasma",
+        "en": "The Phantom Carriage",
+        "ca": "La carreta fantasma"
+      }
+    },
+    {
+      "id": "destiny-1921-restored-movie-576p-sd",
+      "title": "Destiny",
+      "original_title": "Der müde Tod",
+      "director": "Fritz Lang",
+      "year": 1921,
+      "country": "Alemania",
+      "runtime": 98,
+      "lang": "en",
+      "blurb_es": "Una mujer desafía a la Muerte para recuperar a su amado, en tres historias de Bagdad, Venecia y China: la película de Lang que, según Buñuel, le hizo querer hacer cine.",
+      "blurb_en": "A woman challenges Death to win back her beloved, in three tales set in Baghdad, Venice and China: the Lang film that, Buñuel said, made him want to make films.",
+      "blurb_gl": "Unha muller desafía a Morte para recuperar o seu amado, en tres historias de Bagdad, Venecia e China: a película de Lang que, segundo Buñuel, lle fixo querer facer cine.",
+      "blurb_eu": "Emakume batek Heriotzari aurre egiten dio maitea berreskuratzeko, Bagdadeko, Veneziako eta Txinako hiru istoriotan: Buñuelen esanetan, zinema egin nahi izatea eragin zion Langen filma.",
+      "blurb_ca": "Una dona desafia la Mort per recuperar el seu estimat, en tres històries de Bagdad, Venècia i la Xina: la pel·lícula de Lang que, segons Buñuel, li va fer voler fer cinema.",
+      "tags": [
+        "fantasy",
+        "drama",
+        "romance"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 29267,
+      "published": "2022-10-03",
+      "copy": {
+        "minutes": 96,
+        "height": 480
+      },
+      "titles": {
+        "es": "La muerte cansada",
+        "en": "Destiny"
+      }
+    },
+    {
+      "id": "OrphansOfTheStorm_201312",
+      "title": "Orphans of the Storm",
+      "original_title": "Orphans of the Storm",
+      "director": "D. W. Griffith",
+      "year": 1921,
+      "country": "EE. UU.",
+      "runtime": 150,
+      "lang": "en",
+      "blurb_es": "Lillian y Dorothy Gish, dos hermanas separadas en el París de la Revolución francesa, en el último gran espectáculo de Griffith.",
+      "blurb_en": "Lillian and Dorothy Gish, two sisters separated in the Paris of the French Revolution, in Griffith’s last great spectacle.",
+      "blurb_gl": "Lillian e Dorothy Gish, dúas irmás separadas no París da Revolución francesa, no último gran espectáculo de Griffith.",
+      "blurb_eu": "Lillian eta Dorothy Gish, Frantziako Iraultzaren garaiko Parisen banandutako bi ahizpa, Griffithen azken ikuskizun handian.",
+      "blurb_ca": "Lillian i Dorothy Gish, dues germanes separades al París de la Revolució francesa, en l’últim gran espectacle de Griffith.",
+      "tags": [
+        "drama"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 42511,
+      "published": "2013-12-21",
+      "copy": {
+        "minutes": 150,
+        "height": 480
+      },
+      "titles": {
+        "es": "Las dos huérfanas",
+        "en": "Orphans of the Storm"
       }
     },
     {
@@ -804,6 +984,65 @@
       "copy": {
         "minutes": 93,
         "height": 240
+      }
+    },
+    {
+      "id": "RobinHood1922_201406",
+      "title": "Robin Hood",
+      "original_title": "Robin Hood",
+      "director": "Allan Dwan",
+      "year": 1922,
+      "country": "EE. UU.",
+      "runtime": 143,
+      "lang": "en",
+      "blurb_es": "Douglas Fairbanks como Robin Hood, saltando por un castillo de decorado gigantesco: una de las superproducciones más caras de su tiempo.",
+      "blurb_en": "Douglas Fairbanks as Robin Hood, leaping around a gigantic castle set: one of the most expensive productions of its day.",
+      "blurb_gl": "Douglas Fairbanks como Robin Hood, saltando por un castelo de decorado xigantesco: unha das superproducións máis caras do seu tempo.",
+      "blurb_eu": "Douglas Fairbanks Robin Hood gisa, gaztelu-dekoratu erraldoi batean jauzika: bere garaiko superprodukziorik garestienetako bat.",
+      "blurb_ca": "Douglas Fairbanks com a Robin Hood, saltant per un castell de decorat gegantí: una de les superproduccions més cares del seu temps.",
+      "tags": [
+        "adventure"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 71066,
+      "published": "2014-06-01",
+      "copy": {
+        "minutes": 133,
+        "height": 480
+      },
+      "titles": {
+        "es": "Robin de los bosques",
+        "en": "Robin Hood"
+      }
+    },
+    {
+      "id": "Cops1922BusterKeatonFullFilmHDPelculaCompleta",
+      "title": "Cops",
+      "original_title": "Cops",
+      "director": "Buster Keaton, Edward F. Cline",
+      "year": 1922,
+      "country": "EE. UU.",
+      "runtime": 18,
+      "lang": "en",
+      "blurb_es": "Keaton tira sin querer una bomba en mitad del desfile de la policía y acaba perseguido por todos los agentes de la ciudad a la vez.",
+      "blurb_en": "Keaton accidentally throws a bomb into the middle of a police parade and ends up chased by every officer in the city at once.",
+      "blurb_gl": "Keaton tira sen querer unha bomba no medio do desfile da policía e acaba perseguido por todos os axentes da cidade á vez.",
+      "blurb_eu": "Keatonek nahi gabe bonba bat botatzen du poliziaren desfilearen erdian eta hiriko agente guztiek aldi berean jazartzen dute.",
+      "blurb_ca": "Keaton llança sense voler una bomba enmig de la desfilada de la policia i acaba perseguit per tots els agents de la ciutat alhora.",
+      "tags": [
+        "comedy"
+      ],
+      "sound": false,
+      "tmdbId": 38742,
+      "published": "2018-04-11",
+      "copy": {
+        "minutes": 18,
+        "height": 1080
+      },
+      "titles": {
+        "es": "La mudanza",
+        "en": "Cops"
       }
     },
     {
@@ -959,6 +1198,7 @@
     },
     {
       "id": "BillSpragueCollection-THELASTLAUGH-F.W.MURNAU-1924PUBLICDOMAIN",
+      "ia": "the-last-laugh-restored-720p-hd",
       "title": "The Last Laugh",
       "original_title": "Der letzte Mann",
       "director": "F. W. Murnau",
@@ -983,7 +1223,7 @@
       },
       "copy": {
         "minutes": 88,
-        "height": 360
+        "height": 480
       }
     },
     {
@@ -1047,6 +1287,127 @@
       "copy": {
         "minutes": 60,
         "height": 1072
+      }
+    },
+    {
+      "id": "das-wachsfigurenkabinett-waxworks-1924-by-paul-leni-and-leo-birinski",
+      "title": "Waxworks",
+      "original_title": "Das Wachsfigurenkabinett",
+      "director": "Paul Leni",
+      "year": 1924,
+      "country": "Alemania",
+      "runtime": 83,
+      "lang": "en",
+      "blurb_es": "Un poeta inventa historias para tres figuras de cera de una feria: Harún al-Rashid, Iván el Terrible y Jack el Destripador, con decorados expresionistas.",
+      "blurb_en": "A poet invents stories for three waxworks at a fairground: Harun al-Rashid, Ivan the Terrible and Jack the Ripper, among Expressionist sets.",
+      "blurb_gl": "Un poeta inventa historias para tres figuras de cera dunha feira: Harún al-Rashid, Iván o Terrible e Jack o Destripador, con decorados expresionistas.",
+      "blurb_eu": "Poeta batek azoka bateko hiru argizarizko irudirentzat istorioak asmatzen ditu: Harun al-Rashid, Ivan Ikaragarria eta Jack Destripatzailea, dekoratu espresionistekin.",
+      "blurb_ca": "Un poeta inventa històries per a tres figures de cera d’una fira: Harun al-Rashid, Ivan el Terrible i Jack l’Esbudellador, amb decorats expressionistes.",
+      "tags": [
+        "horror",
+        "fantasy"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 27522,
+      "published": "2024-08-18",
+      "copy": {
+        "minutes": 82,
+        "height": 1072
+      },
+      "titles": {
+        "es": "El hombre de las figuras de cera",
+        "en": "Waxworks"
+      }
+    },
+    {
+      "id": "TheHandsOfOrlac1924",
+      "title": "The Hands of Orlac",
+      "original_title": "Orlacs Hände",
+      "director": "Robert Wiene",
+      "year": 1924,
+      "country": "Austria",
+      "runtime": 113,
+      "lang": "en",
+      "blurb_es": "Un pianista pierde las manos en un accidente de tren y le injertan las de un asesino: Conrad Veidt, a las órdenes del director de «Caligari».",
+      "blurb_en": "A pianist loses his hands in a train crash and is given those of a murderer: Conrad Veidt, directed by the maker of “Caligari”.",
+      "blurb_gl": "Un pianista perde as mans nun accidente de tren e enxértanlle as dun asasino: Conrad Veidt, ás ordes do director de «Caligari».",
+      "blurb_eu": "Pianista batek eskuak galtzen ditu tren-istripu batean eta hiltzaile batenak txertatzen dizkiote: Conrad Veidt, «Caligari»-ren zuzendariaren aginduetara.",
+      "blurb_ca": "Un pianista perd les mans en un accident de tren i li empelten les d’un assassí: Conrad Veidt, a les ordres del director de «Caligari».",
+      "tags": [
+        "horror",
+        "thriller"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 2974,
+      "published": "2011-10-17",
+      "copy": {
+        "minutes": 113,
+        "height": 480
+      },
+      "titles": {
+        "es": "Las manos de Orlac",
+        "en": "The Hands of Orlac"
+      }
+    },
+    {
+      "id": "AelitaQueenOfMarsoriginalVersion",
+      "title": "Aelita: Queen of Mars",
+      "original_title": "Аэлита",
+      "director": "Yakov Protazanov",
+      "year": 1924,
+      "country": "URSS",
+      "runtime": 111,
+      "lang": "en",
+      "blurb_es": "Un ingeniero soviético viaja a Marte y lleva la revolución a sus esclavos: vestuario constructivista en la primera gran película de ciencia ficción soviética.",
+      "blurb_en": "A Soviet engineer travels to Mars and brings revolution to its slaves: Constructivist costumes in the first great Soviet science-fiction film.",
+      "blurb_gl": "Un enxeñeiro soviético viaxa a Marte e leva a revolución aos seus escravos: vestiario construtivista na primeira gran película de ciencia ficción soviética.",
+      "blurb_eu": "Ingeniari sobietar bat Martera bidaiatzen da eta iraultza eramaten die bertako esklaboei: jantzi konstruktibistak zientzia-fikzio sobietarraren lehen film handian.",
+      "blurb_ca": "Un enginyer soviètic viatja a Mart i porta la revolució als seus esclaus: vestuari constructivista a la primera gran pel·lícula de ciència-ficció soviètica.",
+      "tags": [
+        "scifi"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 2973,
+      "published": "2014-02-06",
+      "copy": {
+        "minutes": 112,
+        "height": 576
+      },
+      "titles": {
+        "es": "Aelita: Reina de Marte",
+        "en": "Aelita: Queen of Mars"
+      }
+    },
+    {
+      "id": "entr-acte-1924-rene-clair",
+      "title": "Entr’acte",
+      "original_title": "Entr’acte",
+      "director": "René Clair",
+      "year": 1924,
+      "country": "Francia",
+      "runtime": 22,
+      "lang": "en",
+      "blurb_es": "El intermedio de un ballet dadaísta: Picabia, Man Ray, Duchamp y un coche fúnebre tirado por un camello, con música de Erik Satie.",
+      "blurb_en": "The interval film for a Dada ballet: Picabia, Man Ray, Duchamp and a hearse pulled by a camel, with music by Erik Satie.",
+      "blurb_gl": "O intermedio dun ballet dadaísta: Picabia, Man Ray, Duchamp e un coche fúnebre tirado por un camelo, con música de Erik Satie.",
+      "blurb_eu": "Ballet dadaista baten atsedenaldia: Picabia, Man Ray, Duchamp eta gamelu batek tiratutako hileta-auto bat, Erik Satieren musikarekin.",
+      "blurb_ca": "L’entreacte d’un ballet dadaista: Picabia, Man Ray, Duchamp i un cotxe fúnebre tirat per un camell, amb música d’Erik Satie.",
+      "tags": [
+        "avantgarde",
+        "comedy"
+      ],
+      "sound": false,
+      "tmdbId": 44473,
+      "published": "2021-03-09",
+      "copy": {
+        "minutes": 16,
+        "height": 720
+      },
+      "titles": {
+        "es": "Entreacto"
       }
     },
     {
@@ -1243,6 +1604,7 @@
     },
     {
       "id": "silent-seven-chances",
+      "ia": "seven-chances-1925-by-buster-keaton",
       "title": "Seven Chances",
       "original_title": "Seven Chances",
       "director": "Buster Keaton",
@@ -1269,7 +1631,36 @@
       "published": "2020-12-02",
       "copy": {
         "minutes": 57,
+        "height": 1078
+      }
+    },
+    {
+      "id": "variety-1925-restored-720p-hd",
+      "title": "Variety",
+      "original_title": "Varieté",
+      "director": "E. A. Dupont",
+      "year": 1925,
+      "country": "Alemania",
+      "runtime": 95,
+      "lang": "en",
+      "blurb_es": "Celos entre trapecistas en el Wintergarten de Berlín, con una cámara que vuela por el aire con ellos: Emil Jannings en uno de los grandes éxitos alemanes en América.",
+      "blurb_en": "Jealousy among trapeze artists at Berlin’s Wintergarten, with a camera that flies through the air with them: Emil Jannings in one of Germany’s great American hits.",
+      "blurb_gl": "Celos entre trapecistas no Wintergarten de Berlín, cunha cámara que voa polo aire con eles: Emil Jannings nun dos grandes éxitos alemáns en América.",
+      "blurb_eu": "Trapezistaren arteko jelosia Berlingo Wintergartenen, haiekin batera airean hegan doan kamera batekin: Emil Jannings Alemaniak Amerikan izan zituen arrakasta handietako batean.",
+      "blurb_ca": "Gelosia entre trapezistes al Wintergarten de Berlín, amb una càmera que vola per l’aire amb ells: Emil Jannings en un dels grans èxits alemanys a Amèrica.",
+      "tags": [
+        "drama"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 94803,
+      "published": "2021-07-30",
+      "copy": {
+        "minutes": 94,
         "height": 480
+      },
+      "titles": {
+        "en": "Variety"
       }
     },
     {
@@ -1369,6 +1760,69 @@
       }
     },
     {
+      "id": "APageOfMadness",
+      "title": "A Page of Madness",
+      "original_title": "Kurutta ippēji",
+      "director": "Teinosuke Kinugasa",
+      "year": 1926,
+      "country": "Japón",
+      "runtime": 70,
+      "lang": "en",
+      "blurb_es": "Un hombre se hace conserje del manicomio donde está encerrada su mujer: vanguardia japonesa sin rótulos que estuvo perdida casi medio siglo.",
+      "blurb_en": "A man takes a job as caretaker at the asylum where his wife is locked up: Japanese avant-garde without intertitles, lost for nearly half a century.",
+      "blurb_gl": "Un home faise conserxe do manicomio onde está encerrada a súa muller: vangarda xaponesa sen rótulos que estivo perdida case medio século.",
+      "blurb_eu": "Gizon bat emaztea itxita dagoen eroetxeko atezain egiten da: errotulurik gabeko abangoardia japoniarra, ia mende erdiz galduta egon zena.",
+      "blurb_ca": "Un home es fa conserge del manicomi on està tancada la seva dona: avantguarda japonesa sense rètols que va estar perduda gairebé mig segle.",
+      "tags": [
+        "avantgarde",
+        "drama",
+        "horror"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 94525,
+      "published": "2013-03-20",
+      "copy": {
+        "minutes": 59,
+        "height": 480
+      },
+      "titles": {
+        "es": "Una página de locura",
+        "en": "A Page of Madness"
+      }
+    },
+    {
+      "id": "TheBlackPirate1926DouglasFairbanksSRAndy",
+      "title": "The Black Pirate",
+      "original_title": "The Black Pirate",
+      "director": "Albert Parker",
+      "year": 1926,
+      "country": "EE. UU.",
+      "runtime": 88,
+      "lang": "en",
+      "blurb_es": "Douglas Fairbanks baja de lo alto de un barco rajando las velas con un cuchillo, en una de las primeras películas rodadas enteras en Technicolor.",
+      "blurb_en": "Douglas Fairbanks slides down a ship’s sails slashing them with a knife, in one of the first films shot entirely in Technicolor.",
+      "blurb_gl": "Douglas Fairbanks baixa do alto dun barco rachando as velas cun coitelo, nunha das primeiras películas rodadas enteiras en Technicolor.",
+      "blurb_eu": "Douglas Fairbanks itsasontzi baten goialdetik jaisten da belak labana batekin urratuz, osorik Technicolorrean filmatutako lehen filmetako batean.",
+      "blurb_ca": "Douglas Fairbanks baixa de dalt d’un vaixell esquinçant les veles amb un ganivet, en una de les primeres pel·lícules rodades senceres en Technicolor.",
+      "tags": [
+        "adventure"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 50075,
+      "published": "2007-09-17",
+      "copy": {
+        "minutes": 83,
+        "height": 480
+      },
+      "titles": {
+        "es": "El pirata negro",
+        "en": "The Black Pirate",
+        "ca": "El pirata negre"
+      }
+    },
+    {
       "id": "berlin-symphony-of-a-metropolis-1927-by-walter-ruttmann",
       "title": "Berlin: Symphony of a Metropolis",
       "original_title": "Berlin: Die Sinfonie der Großstadt",
@@ -1432,6 +1886,7 @@
     },
     {
       "id": "sunrise-a-song-of-two-humans-f.-w.-murnau-1927",
+      "ia": "youtube-tnho0OY1k6Y",
       "title": "Sunrise: A Song of Two Humans",
       "original_title": "Sunrise: A Song of Two Humans",
       "director": "F. W. Murnau",
@@ -1458,18 +1913,19 @@
         "en": "Sunrise: A Song of Two Humans",
         "ca": "Aurora"
       },
-      "copy": {
-        "minutes": 94,
-        "height": 720
-      },
       "context_es": "Después de «El último», William Fox se trajo a Murnau de Alemania con todo pagado y libertad completa. El guion es de Carl Mayer, el mismo de «Caligari», sobre un relato de Hermann Sudermann, y se rodó en decorados enormes construidos en perspectiva forzada para que la ciudad pareciera infinita.\n\nSe estrenó con la música y los efectos de sonido grabados en la propia película, el sistema Movietone, y en la primera gala de los Óscar ganó tres premios, entre ellos el de mejor actriz para Janet Gaynor. En taquilla, en cambio, decepcionó.",
       "context_en": "After “The Last Laugh”, William Fox brought Murnau over from Germany with everything paid and a completely free hand. The script is by Carl Mayer, who also wrote “Caligari”, from a story by Hermann Sudermann, and it was shot on huge forced-perspective sets so that the city would seem endless.\n\nIt opened with its music and sound effects recorded on the film itself, the Movietone system, and at the first Academy Awards it won three prizes, including Best Actress for Janet Gaynor. At the box office, however, it disappointed.",
       "context_gl": "Despois de «O último», William Fox trouxo a Murnau de Alemaña con todo pagado e liberdade completa. O guión é de Carl Mayer, o mesmo de «Caligari», sobre un relato de Hermann Sudermann, e rodouse en decorados enormes construídos en perspectiva forzada para que a cidade parecese infinita.\n\nEstreouse coa música e os efectos de son gravados na propia película, o sistema Movietone, e na primeira gala dos Óscar gañou tres premios, entre eles o de mellor actriz para Janet Gaynor. Na billeteira, en cambio, decepcionou.",
       "context_eu": "«Der letzte Mann»-en ondoren, William Foxek Alemaniatik ekarri zuen Murnau, dena ordainduta eta erabateko askatasunarekin. Gidoia Carl Mayerrena da, «Caligari»-rena idatzi zuen berarena, Hermann Sudermannen kontakizun batean oinarrituta, eta perspektiba behartuan eraikitako dekoratu erraldoietan filmatu zen, hiria amaigabea irudi zedin.\n\nMusika eta soinu-efektuak filmean bertan grabatuta estreinatu zen, Movietone sistemarekin, eta Oscarren lehen galan hiru sari irabazi zituen, horien artean aktore onenarena Janet Gaynorrentzat. Leihatilan, ordea, etsipena izan zen.",
-      "context_ca": "Després de «L’últim», William Fox va portar Murnau d’Alemanya amb tot pagat i llibertat completa. El guió és de Carl Mayer, el mateix de «Caligari», a partir d’un relat de Hermann Sudermann, i es va rodar en decorats enormes construïts en perspectiva forçada perquè la ciutat semblés infinita.\n\nEs va estrenar amb la música i els efectes de so enregistrats a la mateixa pel·lícula, el sistema Movietone, i a la primera gala dels Oscar va guanyar tres premis, entre ells el de millor actriu per a Janet Gaynor. A la taquilla, en canvi, va decebre."
+      "context_ca": "Després de «L’últim», William Fox va portar Murnau d’Alemanya amb tot pagat i llibertat completa. El guió és de Carl Mayer, el mateix de «Caligari», a partir d’un relat de Hermann Sudermann, i es va rodar en decorats enormes construïts en perspectiva forçada perquè la ciutat semblés infinita.\n\nEs va estrenar amb la música i els efectes de so enregistrats a la mateixa pel·lícula, el sistema Movietone, i a la primera gala dels Oscar va guanyar tres premis, entre ells el de millor actriu per a Janet Gaynor. A la taquilla, en canvi, va decebre.",
+      "copy": {
+        "minutes": 95,
+        "height": 360
+      }
     },
     {
       "id": "the-lodger-a-story-of-the-london-fog-1927-by-alfred-hitchcock",
+      "ia": "the-lodger-a-story-of-the-london-fog-1927",
       "title": "The Lodger: A Story of the London Fog",
       "original_title": "The Lodger: A Story of the London Fog",
       "director": "Alfred Hitchcock",
@@ -1495,7 +1951,7 @@
       },
       "copy": {
         "minutes": 91,
-        "height": 720
+        "height": 480
       }
     },
     {
@@ -1528,6 +1984,193 @@
       "copy": {
         "minutes": 96,
         "height": 480
+      }
+    },
+    {
+      "id": "The_Cat_and_the_Canary",
+      "title": "The Cat and the Canary",
+      "original_title": "The Cat and the Canary",
+      "director": "Paul Leni",
+      "year": 1927,
+      "country": "EE. UU.",
+      "runtime": 82,
+      "lang": "en",
+      "blurb_es": "Una herencia, una mansión, una noche de tormenta y un asesino suelto: la película que fijó las reglas de la casa encantada en Hollywood.",
+      "blurb_en": "An inheritance, a mansion, a stormy night and a killer on the loose: the film that set Hollywood’s rules for the haunted house.",
+      "blurb_gl": "Unha herdanza, unha mansión, unha noite de tormenta e un asasino solto: a película que fixou as regras da casa encantada en Hollywood.",
+      "blurb_eu": "Herentzia bat, jauregi bat, ekaitz-gau bat eta hiltzaile bat aske: Hollywooden etxe sorginduaren arauak finkatu zituen filma.",
+      "blurb_ca": "Una herència, una mansió, una nit de tempesta i un assassí solt: la pel·lícula que va fixar les regles de la casa encantada a Hollywood.",
+      "tags": [
+        "horror",
+        "comedy"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 76804,
+      "published": "2009-12-02",
+      "copy": {
+        "minutes": 84,
+        "height": 416
+      },
+      "titles": {
+        "es": "El legado tenebroso",
+        "en": "The Cat and the Canary"
+      }
+    },
+    {
+      "id": "the-unknown-1927-full-length",
+      "title": "The Unknown",
+      "original_title": "The Unknown",
+      "director": "Tod Browning",
+      "year": 1927,
+      "country": "EE. UU.",
+      "runtime": 50,
+      "lang": "en",
+      "blurb_es": "Lon Chaney es un lanzador de cuchillos de circo que finge no tener brazos, y Joan Crawford la chica que no soporta que la toquen: la más perturbadora de Browning.",
+      "blurb_en": "Lon Chaney is a circus knife-thrower who pretends to have no arms, and Joan Crawford the girl who cannot bear to be touched: Browning at his most disturbing.",
+      "blurb_gl": "Lon Chaney é un lanzador de coitelos de circo que finxe non ter brazos, e Joan Crawford a rapaza que non soporta que a toquen: o Browning máis perturbador.",
+      "blurb_eu": "Lon Chaney besorik ez duela itxurak egiten dituen zirkuko labana-jaurtitzailea da, eta Joan Crawford ukitzea jasaten ez duen neska: Browningen filmik kezkagarriena.",
+      "blurb_ca": "Lon Chaney és un llançador de ganivets de circ que fa veure que no té braços, i Joan Crawford la noia que no suporta que la toquin: el Browning més pertorbador.",
+      "tags": [
+        "horror",
+        "drama"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 27503,
+      "published": "2025-07-31",
+      "copy": {
+        "minutes": 49,
+        "height": 480
+      },
+      "titles": {
+        "es": "Garras humanas",
+        "en": "The Unknown"
+      }
+    },
+    {
+      "id": "the-kid-brother-1927-by-lewis-milestone",
+      "title": "The Kid Brother",
+      "original_title": "The Kid Brother",
+      "director": "Ted Wilde",
+      "year": 1927,
+      "country": "EE. UU.",
+      "runtime": 84,
+      "lang": "en",
+      "blurb_es": "Harold Lloyd es el pequeño y apocado de una familia de hombres rudos que tendrá que demostrar lo que vale: muchos la tienen por su mejor película.",
+      "blurb_en": "Harold Lloyd is the timid youngest son in a family of tough men who must prove his worth: many consider it his best film.",
+      "blurb_gl": "Harold Lloyd é o pequeno e apoucado dunha familia de homes rudos que terá que demostrar o que vale: moitos téñena pola súa mellor película.",
+      "blurb_eu": "Harold Lloyd gizon zakarrez osatutako familia bateko gazte lotsatia da, zer balio duen erakutsi beharko duena: askoren ustez bere filmik onena.",
+      "blurb_ca": "Harold Lloyd és el petit i apocat d’una família d’homes rudes que haurà de demostrar què val: molts la consideren la seva millor pel·lícula.",
+      "tags": [
+        "comedy",
+        "romance"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 16661,
+      "published": "2024-11-25",
+      "copy": {
+        "minutes": 83,
+        "height": 1072
+      },
+      "titles": {
+        "es": "El hermanito",
+        "en": "The Kid Brother"
+      }
+    },
+    {
+      "id": "BusterKeatonCollege1927",
+      "title": "College",
+      "original_title": "College",
+      "director": "James W. Horne",
+      "year": 1927,
+      "country": "EE. UU.",
+      "runtime": 66,
+      "lang": "en",
+      "blurb_es": "Keaton, el empollón del instituto, intenta hacerse deportista en la universidad para conquistar a una chica, y fracasa en todos los deportes uno por uno.",
+      "blurb_en": "Keaton, the high-school bookworm, tries to become an athlete at college to win a girl, and fails at every sport one by one.",
+      "blurb_gl": "Keaton, o empollón do instituto, tenta facerse deportista na universidade para conquistar unha rapaza, e fracasa en todos os deportes un por un.",
+      "blurb_eu": "Keatonek, institutuko ikasle bikainak, unibertsitatean kirolari bihurtu nahi du neska bat konkistatzeko, eta kirol guztietan porrot egiten du banan-banan.",
+      "blurb_ca": "Keaton, l’empollón de l’institut, intenta fer-se esportista a la universitat per conquistar una noia, i fracassa en tots els esports un per un.",
+      "tags": [
+        "comedy"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 34847,
+      "published": "2017-08-16",
+      "copy": {
+        "minutes": 65,
+        "height": 360
+      },
+      "titles": {
+        "es": "El colegial",
+        "en": "College",
+        "ca": "El col·legial"
+      }
+    },
+    {
+      "id": "it_20190801",
+      "title": "It",
+      "original_title": "It",
+      "director": "Clarence G. Badger",
+      "year": 1927,
+      "country": "EE. UU.",
+      "runtime": 72,
+      "lang": "en",
+      "blurb_es": "Clara Bow, dependienta de unos grandes almacenes, se propone conquistar al dueño: la comedia que la convirtió en «la chica It».",
+      "blurb_en": "Clara Bow, a department-store shopgirl, sets out to win the owner: the comedy that made her “the It girl”.",
+      "blurb_gl": "Clara Bow, dependenta duns grandes almacéns, proponse conquistar o dono: a comedia que a converteu na «rapaza It».",
+      "blurb_eu": "Clara Bowek, saltoki handi bateko saltzaileak, jabea konkistatzea erabakitzen du: «It neska» bihurtu zuen komedia.",
+      "blurb_ca": "Clara Bow, dependenta d’uns grans magatzems, es proposa conquistar l’amo: la comèdia que la va convertir en «la noia It».",
+      "tags": [
+        "comedy",
+        "romance"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 82283,
+      "published": "2019-08-01",
+      "copy": {
+        "minutes": 76,
+        "height": 480
+      },
+      "titles": {
+        "es": "Ello",
+        "en": "It"
+      }
+    },
+    {
+      "id": "wings-1927",
+      "title": "Wings",
+      "original_title": "Wings",
+      "director": "William A. Wellman",
+      "year": 1927,
+      "country": "EE. UU.",
+      "runtime": 144,
+      "lang": "en",
+      "blurb_es": "Dos pilotos de la Primera Guerra Mundial enamorados de la misma chica y combates aéreos rodados en el aire: la primera ganadora del Óscar a la mejor película.",
+      "blurb_en": "Two First World War pilots in love with the same girl, and dogfights filmed in the air: the first winner of the Oscar for best picture.",
+      "blurb_gl": "Dous pilotos da Primeira Guerra Mundial namorados da mesma rapaza e combates aéreos rodados no aire: a primeira gañadora do Óscar á mellor película.",
+      "blurb_eu": "Lehen Mundu Gerrako bi pilotu neska berarekin maiteminduta eta airean filmatutako aire-borrokak: film onenaren Oscarra irabazi zuen lehena.",
+      "blurb_ca": "Dos pilots de la Primera Guerra Mundial enamorats de la mateixa noia i combats aeris rodats a l’aire: la primera guanyadora de l’Oscar a la millor pel·lícula.",
+      "tags": [
+        "drama",
+        "adventure",
+        "romance"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 28966,
+      "published": "2023-01-03",
+      "copy": {
+        "minutes": 144,
+        "height": 720
+      },
+      "titles": {
+        "es": "Alas",
+        "en": "Wings"
       }
     },
     {
@@ -1654,6 +2297,7 @@
     },
     {
       "id": "the-passion-of-joan-of-arc",
+      "ia": "passion-of-joan-of-arc-rendered",
       "title": "The Passion of Joan of Arc",
       "original_title": "La Passion de Jeanne d'Arc",
       "director": "Carl Theodor Dreyer",
@@ -1680,7 +2324,7 @@
       },
       "copy": {
         "minutes": 82,
-        "height": 720
+        "height": 1080
       }
     },
     {
@@ -1773,6 +2417,7 @@
     },
     {
       "id": "the-last-command",
+      "ia": "the-last-command_1928",
       "title": "The Last Command",
       "original_title": "The Last Command",
       "director": "Josef von Sternberg",
@@ -1873,6 +2518,37 @@
       "context_gl": "Josef von Sternberg rodouna para Paramount en 1928, coa fotografía de Harold Rosson —que anos despois faría «O mago de Oz»— e os decorados de Hans Dreier: néboa, tabernas do porto e unha soa noite de permiso en terra.\n\nChegou aos cines cando todo o mundo falaba xa do cine sonoro e pasou case sen ruído. Co tempo converteuse nunha das películas máis admiradas do final do cine mudo, e na mellor mostra do que Sternberg sabía facer coa luz antes de coñecer a Marlene Dietrich.",
       "context_eu": "Josef von Sternbergek Paramountentzat filmatu zuen 1928an, Harold Rossonen argazkiarekin —urte batzuk geroago «Ozeko aztia» egingo zuena— eta Hans Dreierren dekoratuekin: lainoa, portuko tabernak eta lehorrean emandako baimen-gau bakarra.\n\nDenek zinema soinudunaz hitz egiten zutenean iritsi zen zinemetara, eta ia oharkabean pasatu zen. Denborarekin, zinema mutuaren amaierako film miretsienetako bat bihurtu da, eta Sternbergek Marlene Dietrich ezagutu aurretik argiarekin egiten zekienaren adibiderik onena.",
       "context_ca": "Josef von Sternberg la va rodar per a Paramount el 1928, amb la fotografia de Harold Rosson —que anys després faria «El màgic d’Oz»— i els decorats de Hans Dreier: boira, tavernes del port i una sola nit de permís a terra.\n\nVa arribar als cinemes quan tothom ja parlava del cinema sonor i va passar gairebé sense soroll. Amb el temps s’ha convertit en una de les pel·lícules més admirades del final del cinema mut, i en la millor mostra del que Sternberg sabia fer amb la llum abans de conèixer Marlene Dietrich."
+    },
+    {
+      "id": "Wind1928",
+      "title": "The Wind",
+      "original_title": "The Wind",
+      "director": "Victor Sjöström",
+      "year": 1928,
+      "country": "EE. UU.",
+      "runtime": 95,
+      "lang": "en",
+      "blurb_es": "Lillian Gish llega a una pradera de Texas donde el viento no para nunca, hasta llevarla al límite: una de las últimas grandes películas mudas de Hollywood.",
+      "blurb_en": "Lillian Gish arrives on a Texas prairie where the wind never stops, until it drives her to the edge: one of Hollywood’s last great silent films.",
+      "blurb_gl": "Lillian Gish chega a unha pradaría de Texas onde o vento non para nunca, ata levala ao límite: unha das últimas grandes películas mudas de Hollywood.",
+      "blurb_eu": "Lillian Gish haizea inoiz gelditzen ez den Texasko larre batera iristen da, mugaraino eraman arte: Hollywoodeko azken film mutu handietako bat.",
+      "blurb_ca": "Lillian Gish arriba a una prada de Texas on el vent no para mai, fins a portar-la al límit: una de les últimes grans pel·lícules mudes de Hollywood.",
+      "tags": [
+        "drama",
+        "western"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 31416,
+      "published": "2023-06-06",
+      "copy": {
+        "minutes": 75,
+        "height": 480
+      },
+      "titles": {
+        "es": "El viento",
+        "en": "The Wind"
+      }
     },
     {
       "id": "ChelovekskinoapparatomManWithAMovieCamera",
@@ -2023,6 +2699,68 @@
       "copy": {
         "minutes": 93,
         "height": 480
+      }
+    },
+    {
+      "id": "diary-of-a-lost-girl-1929-by-georg-wilhelm-pabst",
+      "title": "Diary of a Lost Girl",
+      "original_title": "Tagebuch einer Verlorenen",
+      "director": "G. W. Pabst",
+      "year": 1929,
+      "country": "Alemania",
+      "runtime": 112,
+      "lang": "en",
+      "blurb_es": "Louise Brooks, después de «La caja de Pandora», como una chica repudiada por su familia y empujada de un reformatorio a un burdel.",
+      "blurb_en": "Louise Brooks, after “Pandora’s Box”, as a girl cast out by her family and pushed from a reformatory into a brothel.",
+      "blurb_gl": "Louise Brooks, despois de «A caixa de Pandora», como unha rapaza repudiada pola súa familia e empuxada dun reformatorio a un bordel.",
+      "blurb_eu": "Louise Brooks, «Pandoraren kutxa»-ren ondoren, familiak baztertutako eta zuzentegi batetik putetxe batera bultzatutako neska gisa.",
+      "blurb_ca": "Louise Brooks, després de «La capsa de Pandora», com una noia repudiada per la seva família i empesa d’un reformatori a un bordell.",
+      "tags": [
+        "drama"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 42637,
+      "published": "2024-12-29",
+      "copy": {
+        "minutes": 113,
+        "height": 1072
+      },
+      "titles": {
+        "es": "Tres páginas de un diario",
+        "en": "Diary of a Lost Girl",
+        "ca": "Diari d’una perduda"
+      }
+    },
+    {
+      "id": "WomanInTheMoon",
+      "title": "Woman in the Moon",
+      "original_title": "Frau im Mond",
+      "director": "Fritz Lang",
+      "year": 1929,
+      "country": "Alemania",
+      "runtime": 169,
+      "lang": "en",
+      "blurb_es": "Un viaje a la Luna en busca de oro con el asesoramiento del pionero de los cohetes Hermann Oberth: aquí se inventó la cuenta atrás antes del despegue.",
+      "blurb_en": "A journey to the Moon in search of gold, advised by rocket pioneer Hermann Oberth: the countdown before lift-off was invented here.",
+      "blurb_gl": "Unha viaxe á Lúa en busca de ouro co asesoramento do pioneiro dos foguetes Hermann Oberth: aquí inventouse a conta atrás antes do despegue.",
+      "blurb_eu": "Ilargirako bidaia urre bila, Hermann Oberth kohete-aitzindariaren aholkularitzarekin: hemen asmatu zen aireratu aurreko atzerako kontaketa.",
+      "blurb_ca": "Un viatge a la Lluna a la recerca d’or amb l’assessorament del pioner dels coets Hermann Oberth: aquí es va inventar el compte enrere abans de l’enlairament.",
+      "tags": [
+        "scifi",
+        "adventure"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 3007,
+      "published": "2015-07-17",
+      "copy": {
+        "minutes": 170,
+        "height": 480
+      },
+      "titles": {
+        "es": "La mujer en la luna",
+        "en": "Woman in the Moon"
       }
     },
     {
@@ -2499,6 +3237,38 @@
       }
     },
     {
+      "id": "bluebeard-1944-john-carradine-crime-horror-thriller",
+      "title": "Bluebeard",
+      "original_title": "Bluebeard",
+      "director": "Edgar G. Ulmer",
+      "year": 1944,
+      "country": "EE. UU.",
+      "runtime": 72,
+      "lang": "en",
+      "blurb_es": "John Carradine es un pintor y titiritero del París del siglo XIX que estrangula a sus modelos: Edgar G. Ulmer, el de «Detour», con cuatro decorados y mucho estilo.",
+      "blurb_en": "John Carradine is a painter and puppeteer in 19th-century Paris who strangles his models: Edgar G. Ulmer, of “Detour”, with a few sets and a lot of style.",
+      "blurb_gl": "John Carradine é un pintor e titiriteiro do París do século XIX que estrangula as súas modelos: Edgar G. Ulmer, o de «Detour», con catro decorados e moito estilo.",
+      "blurb_eu": "John Carradine XIX. mendeko Parisko margolari eta txotxongilolari bat da, bere modeloak itotzen dituena: Edgar G. Ulmer, «Detour»-ena, dekoratu gutxirekin eta estilo handiz.",
+      "blurb_ca": "John Carradine és un pintor i titellaire del París del segle XIX que escanya les seves models: Edgar G. Ulmer, el de «Detour», amb quatre decorats i molt d’estil.",
+      "tags": [
+        "horror",
+        "thriller"
+      ],
+      "sound": true,
+      "cineclub": false,
+      "tmdbId": 42186,
+      "published": "2021-05-13",
+      "copy": {
+        "minutes": 70,
+        "height": 1080
+      },
+      "titles": {
+        "es": "Barba Azul",
+        "en": "Bluebeard",
+        "ca": "Barbablava"
+      }
+    },
+    {
       "id": "Detour",
       "title": "Detour",
       "original_title": "Detour",
@@ -2590,6 +3360,38 @@
       "copy": {
         "minutes": 94,
         "height": 1072
+      }
+    },
+    {
+      "id": "Martha_Ivers",
+      "title": "The Strange Love of Martha Ivers",
+      "original_title": "The Strange Love of Martha Ivers",
+      "director": "Lewis Milestone",
+      "year": 1946,
+      "country": "EE. UU.",
+      "runtime": 116,
+      "lang": "en",
+      "blurb_es": "Barbara Stanwyck, Van Heflin y el debut en el cine de Kirk Douglas, en un melodrama negro sobre un crimen de infancia que nadie ha olvidado.",
+      "blurb_en": "Barbara Stanwyck, Van Heflin and Kirk Douglas’s screen debut, in a noir melodrama about a childhood crime nobody has forgotten.",
+      "blurb_gl": "Barbara Stanwyck, Van Heflin e o debut no cine de Kirk Douglas, nun melodrama negro sobre un crime de infancia que ninguén esqueceu.",
+      "blurb_eu": "Barbara Stanwyck, Van Heflin eta Kirk Douglasen zinemako debuta, inork ahaztu ez duen haurtzaroko krimen bati buruzko melodrama beltz batean.",
+      "blurb_ca": "Barbara Stanwyck, Van Heflin i el debut al cinema de Kirk Douglas, en un melodrama negre sobre un crim d’infància que ningú no ha oblidat.",
+      "tags": [
+        "noir",
+        "drama"
+      ],
+      "sound": true,
+      "cineclub": false,
+      "tmdbId": 27033,
+      "published": "2008-04-11",
+      "copy": {
+        "minutes": 116,
+        "height": 480
+      },
+      "titles": {
+        "es": "El extraño amor de Martha Ivers",
+        "en": "The Strange Love of Martha Ivers",
+        "ca": "L’estrany amor de Marta Ivers"
       }
     },
     {
@@ -3129,6 +3931,38 @@
       }
     },
     {
+      "id": "the-bat-1959-pnm-cropped",
+      "title": "The Bat",
+      "original_title": "The Bat",
+      "director": "Crane Wilbur",
+      "year": 1959,
+      "country": "EE. UU.",
+      "runtime": 80,
+      "lang": "en",
+      "blurb_es": "Vincent Price y Agnes Moorehead en una mansión alquilada donde un asesino enmascarado busca un botín escondido.",
+      "blurb_en": "Vincent Price and Agnes Moorehead in a rented mansion where a masked killer is searching for hidden loot.",
+      "blurb_gl": "Vincent Price e Agnes Moorehead nunha mansión alugada onde un asasino enmascarado busca un botín agochado.",
+      "blurb_eu": "Vincent Price eta Agnes Moorehead alokatutako jauregi batean, non hiltzaile mozorrotu bat ezkutatutako harrapakin baten bila dabilen.",
+      "blurb_ca": "Vincent Price i Agnes Moorehead en una mansió llogada on un assassí emmascarat busca un botí amagat.",
+      "tags": [
+        "horror",
+        "thriller"
+      ],
+      "sound": true,
+      "cineclub": false,
+      "tmdbId": 35813,
+      "published": "2021-09-20",
+      "copy": {
+        "minutes": 80,
+        "height": 1080
+      },
+      "titles": {
+        "es": "Las garras del murciélago",
+        "en": "The Bat",
+        "ca": "El ratpenat"
+      }
+    },
+    {
       "id": "TheLittleShopOfHorrors1960",
       "title": "The Little Shop of Horrors",
       "original_title": "The Little Shop of Horrors",
@@ -3383,6 +4217,37 @@
       "copy": {
         "minutes": 87,
         "height": 480
+      }
+    },
+    {
+      "id": "santa-claus-conquers-the-martians-1964",
+      "title": "Santa Claus Conquers the Martians",
+      "original_title": "Santa Claus Conquers the Martians",
+      "director": "Nicholas Webster",
+      "year": 1964,
+      "country": "EE. UU.",
+      "runtime": 81,
+      "lang": "en",
+      "blurb_es": "Los marcianos secuestran a Papá Noel porque sus niños están tristes: un disparate navideño de serie B, con una Pia Zadora niña, que se ha vuelto de culto.",
+      "blurb_en": "Martians kidnap Santa Claus because their children are sad: a B-movie Christmas absurdity, with a child Pia Zadora, that has become a cult film.",
+      "blurb_gl": "Os marcianos secuestran a Papá Noel porque os seus nenos están tristes: un disparate de Nadal de serie B, cunha Pia Zadora nena, que se volveu de culto.",
+      "blurb_eu": "Martetarrek Santa Claus bahitzen dute beren haurrak triste daudelako: B serieko Gabonetako zentzugabekeria, Pia Zadora haurra dela, kultuzko bihurtu dena.",
+      "blurb_ca": "Els marcians segresten el Pare Noel perquè els seus nens estan tristos: un disbarat nadalenc de sèrie B, amb una Pia Zadora nena, que s’ha tornat de culte.",
+      "tags": [
+        "comedy",
+        "scifi"
+      ],
+      "sound": true,
+      "cineclub": false,
+      "tmdbId": 32307,
+      "published": "2020-05-15",
+      "copy": {
+        "minutes": 81,
+        "height": 1080
+      },
+      "titles": {
+        "es": "Santa Claus conquista a los marcianos",
+        "en": "Santa Claus Conquers the Martians"
       }
     },
     {

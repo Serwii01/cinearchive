@@ -1,10 +1,26 @@
 import { articles, type Article, type ArticleCopy } from '../data/articles';
 import { defaultLang, type Lang } from '../i18n/ui';
+import { hoyMadrid } from './hoy';
 
+/** Todos, también los programados. Solo para tests y herramientas: la web usa publishedArticles. */
 export { articles };
 export type { Article, ArticleCopy };
 
-export const articleBySlug = (slug: string): Article | undefined => articles.find((a) => a.slug === slug);
+/**
+ * Los artículos que ya han salido: fecha de hoy o anterior, en hora de Madrid.
+ *
+ * Así se programan: un artículo con fecha futura está en el código pero no se
+ * ve en ninguna parte (ni listado, ni portada, ni buscador, y su URL da 404)
+ * hasta que llega su día. Sin cron ni despliegue: lo decide cada petición, y
+ * el listado y la portada solo se cachean unos minutos.
+ */
+export function publishedArticles(now = Date.now()): Article[] {
+  const hoy = hoyMadrid(now);
+  return articles.filter((a) => a.date <= hoy);
+}
+
+export const articleBySlug = (slug: string, now = Date.now()): Article | undefined =>
+  publishedArticles(now).find((a) => a.slug === slug);
 
 export const articleCopy = (a: Article, lang: Lang): ArticleCopy => a.copy[lang] ?? a.copy[defaultLang];
 

@@ -210,6 +210,80 @@
       "blurb_gl": "Composición, luz, movemento e ritmo: Freeburg aplica a teoría da pintura ao plano cinematográfico nun dos primeiros estudos de estética do cine.",
       "blurb_eu": "Konposizioa, argia, mugimendua eta erritmoa: Freeburgek pinturaren teoria plano zinematografikoari aplikatzen dio, zinemaren estetikari buruzko lehen azterlanetako batean.",
       "blurb_ca": "Composició, llum, moviment i ritme: Freeburg aplica la teoria de la pintura al pla cinematogràfic en un dels primers estudis d'estètica del cinema."
+    },
+    {
+      "id": "livingpicturesth00hopw",
+      "title": "Living Pictures: Their History, Photo-Production and Practical Working",
+      "author": "Henry V. Hopwood",
+      "year": 1899,
+      "lang": "en",
+      "blurb_es": "Uno de los primeros libros sobre el cine, escrito apenas cuatro años después de la primera proyección: de los juguetes ópticos al cinematógrafo, con grabados de cada aparato.",
+      "blurb_en": "One of the first books about cinema, written barely four years after the first screening: from optical toys to the cinematograph, with engravings of every device.",
+      "blurb_gl": "Un dos primeiros libros sobre o cine, escrito apenas catro anos despois da primeira proxección: dos xoguetes ópticos ao cinematógrafo, con gravados de cada aparello.",
+      "blurb_eu": "Zinemari buruzko lehen liburuetako bat, lehen proiekziotik lau urte eskasera idatzia: jostailu optikoetatik zinematografora, tresna bakoitzaren grabatuekin.",
+      "blurb_ca": "Un dels primers llibres sobre el cinema, escrit amb prou feines quatre anys després de la primera projecció: de les joguines òptiques al cinematògraf, amb gravats de cada aparell.",
+      "cover": "title"
+    },
+    {
+      "id": "handbookofkinema00bennuoft",
+      "title": "The Handbook of Kinematography",
+      "author": "Colin N. Bennett",
+      "year": 1911,
+      "lang": "en",
+      "blurb_es": "El manual del operador británico de 1911: cámaras, proyectores, revelado y la seguridad en la cabina, cuando la película de nitrato podía arder en segundos.",
+      "blurb_en": "The British projectionist’s manual of 1911: cameras, projectors, developing and safety in the booth, when nitrate film could catch fire in seconds.",
+      "blurb_gl": "O manual do operador británico de 1911: cámaras, proxectores, revelado e a seguridade na cabina, cando a película de nitrato podía arder en segundos.",
+      "blurb_eu": "1911ko operadore britainiarraren eskuliburua: kamerak, proiektagailuak, errebelatzea eta kabinako segurtasuna, nitratozko filmak segundotan su har zezakeenean.",
+      "blurb_ca": "El manual de l’operador britànic de 1911: càmeres, projectors, revelat i la seguretat a la cabina, quan la pel·lícula de nitrat podia cremar en segons."
+    },
+    {
+      "id": "practicalcinemat00talbrich",
+      "title": "Practical Cinematography and Its Applications",
+      "author": "Frederick A. Talbot",
+      "year": 1913,
+      "lang": "en",
+      "blurb_es": "Para qué servía el cine además de entretener en 1913: ciencia, medicina, cámara lenta, microscopio, guerra y viajes de exploración.",
+      "blurb_en": "What cinema was used for besides entertainment in 1913: science, medicine, slow motion, the microscope, war and expeditions.",
+      "blurb_gl": "Para que servía o cine ademais de entreter en 1913: ciencia, medicina, cámara lenta, microscopio, guerra e viaxes de exploración.",
+      "blurb_eu": "Zertarako balio zuen zinemak 1913an entretenitzeaz gain: zientzia, medikuntza, kamera geldoa, mikroskopioa, gerra eta esplorazio-bidaiak.",
+      "blurb_ca": "Per a què servia el cinema a més d’entretenir el 1913: ciència, medicina, càmera lenta, microscopi, guerra i viatges d’exploració."
+    },
+    {
+      "id": "artofphotoplay00ball",
+      "title": "The Art of the Photoplay",
+      "author": "Eustace Hale Ball",
+      "year": 1913,
+      "lang": "en",
+      "blurb_es": "Un guionista de la época de los cortometrajes explica cómo escribir para una pantalla sin palabras: situaciones, acción y rótulos justos.",
+      "blurb_en": "A screenwriter from the age of the one-reeler explains how to write for a screen without words: situations, action and just enough intertitles.",
+      "blurb_gl": "Un guionista da época das curtametraxes explica como escribir para unha pantalla sen palabras: situacións, acción e rótulos xustos.",
+      "blurb_eu": "Film laburren garaiko gidoigile batek hitzik gabeko pantaila baterako nola idatzi azaltzen du: egoerak, ekintza eta behar adina errotulu.",
+      "blurb_ca": "Un guionista de l’època dels curtmetratges explica com escriure per a una pantalla sense paraules: situacions, acció i els rètols justos.",
+      "cover": "title"
+    },
+    {
+      "id": "screencraft00harrrich",
+      "title": "Screencraft",
+      "author": "Louis Reeves Harrison",
+      "year": 1916,
+      "lang": "en",
+      "blurb_es": "Un crítico de Moving Picture World defiende que el guion de cine es un oficio propio, no teatro filmado, y enseña a construir una historia en imágenes.",
+      "blurb_en": "A Moving Picture World critic argues that screenwriting is a craft of its own, not filmed theatre, and shows how to build a story in images.",
+      "blurb_gl": "Un crítico de Moving Picture World defende que o guión de cine é un oficio propio, non teatro filmado, e ensina a construír unha historia en imaxes.",
+      "blurb_eu": "Moving Picture World-eko kritikari batek zinema-gidoia lanbide propioa dela defendatzen du, ez filmatutako antzerkia, eta irudietan istorio bat nola eraiki erakusten du.",
+      "blurb_ca": "Un crític de Moving Picture World defensa que el guió de cinema és un ofici propi, no teatre filmat, i ensenya a construir una història en imatges."
+    },
+    {
+      "id": "motionpicturedir00milnuoft",
+      "title": "Motion Picture Directing",
+      "author": "Peter Milne",
+      "year": 1922,
+      "lang": "en",
+      "blurb_es": "Cómo trabajaban los grandes directores de Hollywood a principios de los veinte, contado por un periodista que pasaba los días en los rodajes.",
+      "blurb_en": "How Hollywood’s great directors worked in the early twenties, told by a journalist who spent his days on film sets.",
+      "blurb_gl": "Como traballaban os grandes directores de Hollywood a comezos dos vinte, contado por un xornalista que pasaba os días nas rodaxes.",
+      "blurb_eu": "Nola egiten zuten lan Hollywoodeko zuzendari handiek hogeiko hamarkadaren hasieran, filmaketetan egunak ematen zituen kazetari batek kontatuta.",
+      "blurb_ca": "Com treballaven els grans directors de Hollywood a principis dels vint, explicat per un periodista que passava els dies als rodatges."
     }
   ]
 }

@@ -9,22 +9,27 @@
     {
       "id": 6817,
       "name": "Agnès Varda",
-      "profile_path": "/sZol5QAmWvpopzAPbSxhoSc1DOe.jpg"
+      "profile_path": "/aXnFLmz9EaRCt93uEXns8WVPmSG.jpg"
     },
     {
       "id": 5026,
       "name": "Akira Kurosawa",
-      "profile_path": "/g2iwSho2vJxVz7cbD1FAKAmPD6A.jpg"
+      "profile_path": "/ca8fRqLDfTJTCamLKHp70up23ET.jpg"
     },
     {
       "id": 2636,
       "name": "Alfred Hitchcock",
-      "profile_path": "/108fiNM6poRieMg7RIqLJRxdAwG.jpg"
+      "profile_path": "/osE39XteDT85B6sML8uTXFFv1sb.jpg"
     },
     {
       "id": 8452,
       "name": "Andrei Tarkovsky",
       "profile_path": "/mytn9s5kc6CqzKZtbuJ73oA6ujy.jpg"
+    },
+    {
+      "id": 69759,
+      "name": "Apichatpong Weerasethakul",
+      "profile_path": "/zZyGqhaPNzeb88bHkYiCQHHXyhY.jpg"
     },
     {
       "id": 3146,
@@ -37,14 +42,34 @@
       "profile_path": "/stwnTvZAoD8gEJEDHpDQyLCyDy5.jpg"
     },
     {
+      "id": 8635,
+      "name": "Buster Keaton",
+      "profile_path": "/ejJz8YWn1Dr1PFn6E70NZ0oZ6o6.jpg"
+    },
+    {
       "id": 11572,
       "name": "Carl Theodor Dreyer",
       "profile_path": "/l4g1K4ai3HgAIg0267O5ppnknVX.jpg"
     },
     {
+      "id": 130030,
+      "name": "Chantal Akerman",
+      "profile_path": "/yQH1lbMA56PKy88LE4o9gryvVK1.jpg"
+    },
+    {
+      "id": 13848,
+      "name": "Charlie Chaplin",
+      "profile_path": "/eZAynbZFJB4L8ZfMXTUSG3RmBcg.jpg"
+    },
+    {
       "id": 143035,
       "name": "Edward Yang",
-      "profile_path": "/j7K4l87WXqvzT1abKsvgMVnFOyW.jpg"
+      "profile_path": "/grXUQJ8iggrCROzi7JQLxYmfxAB.jpg"
+    },
+    {
+      "id": 2428,
+      "name": "Ernst Lubitsch",
+      "profile_path": "/gh9vaJCiHHwRf46brce3Wfp8CWl.jpg"
     },
     {
       "id": 9076,
@@ -79,7 +104,12 @@
     {
       "id": 64992,
       "name": "Hou Hsiao-hsien",
-      "profile_path": "/rqP4CEO6toAwGhsj8mmdu3Bta6I.jpg"
+      "profile_path": "/a36oHf3qsuqad12ShI3h36sZx4Z.jpg"
+    },
+    {
+      "id": 11435,
+      "name": "Howard Hawks",
+      "profile_path": "/hG2oF9wZlqwGqP6EhG0qaN9Afg7.jpg"
     },
     {
       "id": 6648,
@@ -97,6 +127,11 @@
       "profile_path": "/zP5EDY5MstfkdBmPXNCj8Y6v5KR.jpg"
     },
     {
+      "id": 24011,
+      "name": "Jia Zhangke",
+      "profile_path": "/oMWMIBAjyAscFe3xlqJ5Qugg6yS.jpg"
+    },
+    {
       "id": 8500,
       "name": "John Ford",
       "profile_path": "/ffgVJWV8pDomSdTkjOqdrwMX9G6.jpg"
@@ -107,9 +142,24 @@
       "profile_path": "/ngKRZZPKh8d7GaeMgcM0eXbzMte.jpg"
     },
     {
+      "id": 1126,
+      "name": "Krzysztof Kieślowski",
+      "profile_path": "/6K32bPL22jvJx1LO5pJDxZHCsAy.jpg"
+    },
+    {
+      "id": 56208,
+      "name": "Lucrecia Martel",
+      "profile_path": "/e70SUgZRzx5fFZ49zgn2uCqw8Jm.jpg"
+    },
+    {
       "id": 793,
       "name": "Luis Buñuel",
       "profile_path": "/a7wib1eRG6TyonDXpAbF7PZd0f8.jpg"
+    },
+    {
+      "id": 37493,
+      "name": "Luis García Berlanga",
+      "profile_path": "/1LSPcSK6S1UxVYlMir7V1R7jeCr.jpg"
     },
     {
       "id": 1032,
@@ -124,12 +174,22 @@
     {
       "id": 40,
       "name": "Orson Welles",
-      "profile_path": "/e9lGmqQq3EsHeUQgQLByo275hcc.jpg"
+      "profile_path": "/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+    },
+    {
+      "id": 557134,
+      "name": "Ousmane Sembène",
+      "profile_path": "/v5QkPWoui6zLgD8ROo8VfjFum6l.jpg"
     },
     {
       "id": 309,
       "name": "Pedro Almodóvar",
       "profile_path": "/dKlaXJk3NLcsC1CKMx6xmyW5BZD.jpg"
+    },
+    {
+      "id": 2725,
+      "name": "Rainer Werner Fassbinder",
+      "profile_path": "/uZFSBv6Q4ZSwZr8wfLobBCiiC14.jpg"
     },
     {
       "id": 10346,
@@ -139,7 +199,7 @@
     {
       "id": 12160,
       "name": "Satyajit Ray",
-      "profile_path": "/qP5mjuc3dL8n9c1zeY4W6L2w38L.jpg"
+      "profile_path": "/qTuD2RLc0CBgIAIMEG8DOYmdQcr.jpg"
     },
     {
       "id": 9603,
@@ -147,14 +207,29 @@
       "profile_path": "/ks9uuDtKu9m9w50t18PamLZ91to.jpg"
     },
     {
+      "id": 4385,
+      "name": "Sergio Leone",
+      "profile_path": "/2576qoW8l9Z1nKGM10ar60aIwUu.jpg"
+    },
+    {
       "id": 240,
       "name": "Stanley Kubrick",
       "profile_path": "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
     },
     {
+      "id": 37833,
+      "name": "Víctor Erice",
+      "profile_path": "/c1iNbHXNIN2qW0kRPCAaeMN4MnZ.jpg"
+    },
+    {
+      "id": 6818,
+      "name": "Werner Herzog",
+      "profile_path": "/qKlz1oM482Xf0jTPfLiR6qXlLYK.jpg"
+    },
+    {
       "id": 12453,
       "name": "Wong Kar-wai",
-      "profile_path": "/msp2p1lFpbsQ3Ntpdh1sbryIZBR.jpg"
+      "profile_path": "/cHW4xmQaHkoXIg5TZ0om6XyHuSJ.jpg"
     },
     {
       "id": 95501,

@@ -93,7 +93,7 @@ describe('foro: citas del archivo', () => {
     expect(localCite('cinema', f.id, 'es')).toMatchObject({ kind: 'cinema', href: `/cinema/${f.id}`, image: `/cinema/${f.id}.webp` });
     const b = books[0];
     expect(localCite('book', b.id, 'en')).toMatchObject({ kind: 'book', title: b.title, href: `/en/library/${b.id}` });
-    const a = articles[0];
+    const a = articles[articles.length - 1]; // uno ya publicado: los programados no se citan
     expect(localCite('article', a.slug, 'es')?.href).toBe(`/articles/${a.slug}`);
     expect(localCite('book', 'no-existe', 'es')).toBeNull();
   });

@@ -32,6 +32,12 @@ export const PD_SHORT_MAX = 40;
 export interface PdFilm {
   /** Identificador en Internet Archive (también es la URL de la ficha). */
   id: string;
+  /**
+   * El vídeo en Internet Archive cuando ya no es `id`: si Archive retira la
+   * copia, se apunta aquí otra y la ficha conserva su URL, su imagen y lo que
+   * la cita (críticas, sesiones y mensajes del cineclub). Ver pdIaId.
+   */
+  ia?: string;
   title: string;
   original_title: string;
   director: string;
@@ -77,6 +83,13 @@ export interface PdFilm {
    * que la película (`runtime`): falta metraje o va a otra velocidad.
    */
   copy?: { minutes: number; height: number };
+  /**
+   * false = no entra en la rotación del cineclub (lib/cineclub.ts). Lo llevan
+   * los largos añadidos después de que se anunciaran sesiones: con ellos
+   * cambiaría la película de todas las sesiones no fijadas. Se pueden fijar a
+   * mano en src/data/cineclub.json.
+   */
+  cineclub?: false;
   /** Contexto histórico, escrito a mano (de momento, las del cineclub). */
   context_es?: string;
   context_en?: string;
@@ -221,7 +234,7 @@ export function pdVideoLd(film: PdFilm, opts: { pageUrl: string; thumbUrl: strin
     description: opts.description,
     thumbnailUrl: [opts.thumbUrl],
     duration: pdIsoDuration(film.runtime),
-    embedUrl: pdEmbedUrl(film.id),
+    embedUrl: pdEmbedUrl(pdIaId(film)),
     url: opts.pageUrl,
     isFamilyFriendly: true,
   };
@@ -264,6 +277,9 @@ export const pdFilmPath = (f: PdFilm): string | null => (f.tmdbId ? `film/${film
 /** Imagen local (fotograma a 800 px, de scripts/fetch-pd.mjs); no toca TMDB ni archive.org en runtime. */
 export const pdThumbUrl = (id: string) => `/cinema/${id}.webp`;
 /** Reproductor incrustable de Internet Archive. */
+/** El ítem de Internet Archive que se ve (ver `ia` en PdFilm). */
+export const pdIaId = (f: Pick<PdFilm, 'id' | 'ia'>): string => f.ia ?? f.id;
+
 export const pdEmbedUrl = (id: string) => `https://archive.org/embed/${id}`;
 /** Página pública del ítem en Internet Archive. */
 export const pdIaUrl = (id: string) => `https://archive.org/details/${id}`;

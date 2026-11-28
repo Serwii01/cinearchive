@@ -8,6 +8,7 @@ import { criticasDe } from '../../../lib/critica';
 import {
   pdFilms,
   pdEmbedUrl,
+  pdIaId,
   pdIaUrl,
   pdThumbUrl,
   pdLicenseLabel,
@@ -126,7 +127,7 @@ const jsonLd = [
             {t('cinema.fullPage')}
           </a>
         )}
-        <a href={pdIaUrl(item.id)} target="_blank" rel="noopener noreferrer" class="btn btn-secondary no-underline">
+        <a href={pdIaUrl(pdIaId(item))} target="_blank" rel="noopener noreferrer" class="btn btn-secondary no-underline">
           {t('cinema.atIA')} ↗︎
         </a>
       </div>
@@ -138,7 +139,7 @@ const jsonLd = [
         <span class="label text-background">{t('cinema.watch')}</span>
       </div>
       <iframe
-        src={pdEmbedUrl(item.id)}
+        src={pdEmbedUrl(pdIaId(item))}
         title={nombre}
         loading="lazy"
         allow="fullscreen"

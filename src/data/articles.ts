@@ -1,4 +1,5 @@
 import type { Lang } from '../i18n/ui';
+import { programados } from './programados';
 
 /**
  * Artículos de Cine Archive: piezas de actualidad firmadas por la casa.
@@ -3787,7 +3788,7 @@ const segundoDeChomon: Article = {
   },
 };
 
-export const articles: Article[] = [
+const publicados: Article[] = [
   segundoDeChomon,
   sevillaPalmares2026,
   abreElCineclub,
@@ -3814,3 +3815,11 @@ export const articles: Article[] = [
   pattinson2026,
   emmys2026,
 ];
+
+/**
+ * Los programados (src/data/programados/, con fecha futura) van con los demás;
+ * lib/articles.ts esconde los que aún no han llegado a su fecha. Del más
+ * reciente al más antiguo; sort es estable, así que en el mismo día manda el
+ * orden de las listas.
+ */
+export const articles: Article[] = [...programados, ...publicados].sort((a, b) => b.date.localeCompare(a.date));

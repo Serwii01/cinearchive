@@ -1,6 +1,6 @@
 import { collections, collectionTitle } from './collections';
 import { dossiers, dossierCopy } from './dossiers';
-import { articles, articleCopy } from './articles';
+import { publishedArticles, articleCopy } from './articles';
 import { localizePath, type Lang } from '../i18n/ui';
 
 /**
@@ -52,7 +52,7 @@ export function mentionsOf(tmdbId: number, lang: Lang): Mention[] {
     }
   }
 
-  for (const a of articles) {
+  for (const a of publishedArticles()) {
     const citada =
       a.related?.includes(tmdbId) ||
       a.cover?.tmdbId === tmdbId ||

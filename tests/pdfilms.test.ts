@@ -192,3 +192,26 @@ describe('Cine abierto: títulos en cada idioma', () => {
     }
   });
 });
+
+describe('Cine abierto: copia distinta del id y cineclub', () => {
+  it('`ia` solo cuando cambia la copia, sin repetir otra ficha', async () => {
+    const { pdFilms, pdIaId } = await import('../src/lib/pdfilms');
+    const vistos = new Set<string>();
+    for (const f of pdFilms) {
+      if (f.ia !== undefined) expect(f.ia, f.id).not.toBe(f.id);
+      const ia = pdIaId(f);
+      expect(vistos.has(ia), ia).toBe(false);
+      vistos.add(ia);
+    }
+    expect(pdIaId({ id: 'a' })).toBe('a');
+    expect(pdIaId({ id: 'a', ia: 'b' })).toBe('b');
+  });
+
+  it('las que no entran en el cineclub no están en su rotación', async () => {
+    const { pdFilms } = await import('../src/lib/pdfilms');
+    const { CINECLUB_FILMS } = await import('../src/lib/cineclub');
+    const fuera = pdFilms.filter((f) => f.cineclub === false);
+    expect(fuera.length).toBeGreaterThan(0);
+    for (const f of fuera) expect(CINECLUB_FILMS.includes(f), f.id).toBe(false);
+  });
+});
