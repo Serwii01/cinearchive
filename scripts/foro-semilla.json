@@ -1,0 +1,55 @@
+{
+  "note": "Primeros hilos del foro (9-12-2026), firmados por la cuenta de la web (@cinearchive, nombre reservado en lib/social.ts). Son preguntas para abrir conversación, sin hacerse pasar por nadie. Los siembra scripts/sembrar-foro.mjs; si un título ya existe para esa cuenta, no lo repite.",
+  "threads": [
+    {
+      "category": "general",
+      "title": "Bienvenida: preséntate y cuéntanos la primera película que te enganchó al cine",
+      "body": "Abrimos el foro con lo más fácil: ¿cuál fue la película que te hizo pensar «esto del cine va en serio»?\n\nNo hace falta que sea un clásico ni una obra maestra. Vale la que viste de crío un domingo por la tarde, la que te pusieron en clase o la que descubriste en una plataforma a las dos de la mañana.\n\nSi quieres, cita su ficha escribiendo [[film:número]] con el número que sale en la dirección de la película, y aparecerá con su cartel."
+    },
+    {
+      "category": "cineclub",
+      "title": "¿Qué os gustaría ver en el cineclub?",
+      "body": "El cineclub proyecta una película de Cine abierto los viernes a las 22:00 y los domingos a las 18:00 (hora de Madrid), todos a la vez y con chat.\n\nLa película la elige el archivo por turno, pero podemos fijar sesiones concretas. ¿Qué os apetecería ver juntos? Ciclos, aniversarios, una noche de serie B…\n\nPara abrir boca, dos que funcionan muy bien en grupo:\n\n[[cinema:TheGeneral_201312]]\n\n[[cinema:carnival_of_souls]]"
+    },
+    {
+      "category": "peliculas",
+      "title": "Keaton o Chaplin (o Lloyd): ¿con quién os quedáis?",
+      "body": "La discusión eterna del cine mudo. Chaplin tenía el sentimiento, Keaton la cara de piedra y los planos imposibles, y Harold Lloyd colgaba de un reloj a diez pisos de altura.\n\nLas tres están enteras en Cine abierto:\n\n[[cinema:the-gold-rush-film-1925]]\n\n[[cinema:sherlock-jr-buster-keaton-1924]]\n\n[[cinema:silent-safety-last]]\n\n¿Con cuál os quedáis y por qué? Se aceptan defensas apasionadas."
+    },
+    {
+      "category": "recomendaciones",
+      "title": "Una película muda para alguien que nunca ha visto una",
+      "body": "Mucha gente no se atreve con el cine mudo porque piensa que es lento o difícil. Si tuvieras que elegir UNA para convencer a alguien, ¿cuál sería?\n\nNuestra apuesta sería algo corto y con ritmo, como «Una semana» de Keaton (20 minutos):\n\n[[cinema:OneWeek]]\n\n¿La vuestra?"
+    },
+    {
+      "category": "peliculas",
+      "title": "El expresionismo alemán: ¿Caligari, Nosferatu o Metrópolis?",
+      "body": "A raíz del artículo sobre el cine de Weimar:\n\n[[article:expresionismo-aleman-sombras-de-weimar]]\n\nTres películas que siguen copiándose cien años después. ¿Cuál os parece que ha envejecido mejor? ¿Y cuál ha influido más en lo que vemos hoy?\n\n[[cinema:DasKabinettdesDoktorCaligariTheCabinetofDrCaligari]]\n\n[[cinema:Nosferatu_most_complete_version_93_mins.]]\n\n[[cinema:Metropolis1927EnglishVersion]]"
+    },
+    {
+      "category": "general",
+      "title": "¿Versión original o doblada? Sin pelearse",
+      "body": "En España el doblaje tiene una tradición enorme y voces que forman parte de las películas tanto como los actores. También hay quien no soporta ver nada que no sea en versión original.\n\n[[article:doblaje-y-version-original]]\n\n¿Cómo las veis vosotros? ¿Depende de la película, del cansancio, de con quién la veas? ¿Algún doblaje que os parezca mejor que el original?"
+    },
+    {
+      "category": "recomendaciones",
+      "title": "Cine negro de serie B que merece más fama",
+      "body": "El cine negro barato de los años 40 y 50 tiene joyas rodadas en diez días con cuatro duros. «Detour» se hizo en menos de una semana y hoy está en todas las listas.\n\n[[cinema:Detour]]\n\n[[cinema:The_Big_Combo_1955]]\n\n¿Cuál añadiríais? Valen también las que no están en Cine abierto."
+    },
+    {
+      "category": "general",
+      "title": "¿Qué película de dominio público falta en Cine abierto?",
+      "body": "Cine abierto reúne películas que se pueden ver enteras y gratis porque están en dominio público o tienen licencia libre. Hay más de ciento cincuenta, pero seguro que se nos escapa alguna.\n\n¿Cuál echáis de menos? Si sabéis dónde hay una copia buena (Internet Archive, filmotecas…), dejad el enlace y la revisamos."
+    },
+    {
+      "category": "peliculas",
+      "title": "Películas que dan más miedo ahora que cuando se estrenaron",
+      "body": "Hay películas de terror que con los años se han vuelto más inquietantes, no menos: el grano, el silencio, los decorados torcidos…\n\n[[cinema:Haxan_tinted_and_subtitled]]\n\n[[cinema:NightOfTheLivingDeadwithSpanishSubtitles_595]]\n\n¿Cuáles os siguen poniendo los pelos de punta? Con [spoiler]…[/spoiler] podéis tapar lo que destripe el final."
+    },
+    {
+      "category": "general",
+      "title": "Ideas y fallos de la web: aquí se leen todos",
+      "body": "Si algo de Cine Archive no funciona, se ve raro en el móvil o echas de menos algo (una sección, un filtro, un juego…), cuéntalo aquí.\n\nLo que vamos cambiando se apunta en la página de novedades de la web. Gracias por pasaros por el foro."
+    }
+  ]
+}

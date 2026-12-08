@@ -36,7 +36,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
 
 <header class="border-b border-ink bg-background">
   <div class="frame flex items-stretch justify-between">
-    <div class="flex min-w-0 items-stretch">
+    <div class="flex min-w-0 shrink-0 xl:mr-4 items-stretch">
       {/* Volver: solo con la web instalada, que no tiene la barra del navegador
           (en iPhone no hay otro modo de ir atrás). Lo enseña el script de abajo. */}
       <button
@@ -50,7 +50,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
           <path d="M15 5 8 12l7 7"></path>
         </svg>
       </button>
-      <a href={localizePath(lang)} class="flex min-w-0 flex-col justify-center py-4 no-underline">
+      <a href={localizePath(lang)} class="flex shrink-0 flex-col justify-center py-4 no-underline">
         <span class="truncate font-display text-body-lg leading-none text-ink sm:text-headline-md">{t('site.title')}</span>
         <span class="label mt-1 hidden truncate sm:block xl:hidden 2xl:block">{t('site.tagline')}</span>
       </a>
@@ -65,7 +65,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
             <a
               href={item.href}
               class:list={[
-                'label flex items-center border-l border-ink px-4 no-underline transition-colors hover:bg-ink hover:text-white 2xl:px-5',
+                'label flex items-center whitespace-nowrap border-l border-ink px-3 no-underline transition-colors hover:bg-ink hover:text-white 2xl:px-5',
                 isActive(item.href) && 'bg-ink text-white',
               ]}
             >

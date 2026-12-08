@@ -6,6 +6,8 @@
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.21 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
+- [ ] Tras desplegar lo del 9-12: en el VPS, `scripts/vps/sembrar-foro.sh` (siembra los 10 hilos de @cinearchive). Responder desde tu cuenta a quien escriba en ellos los primeros días.
+- [ ] Ficha de persona: pintar sus premios con /api/awards?person=<id> (como en la de película).
 - [ ] Artículos programados: 12 escritos, uno cada jueves del 3-12-2026 al 18-02-2027 (src/data/programados/). Para seguir la serie, añadir archivos con fecha a partir del 25-02-2027. Hechas también 28 películas y 18 números de revista (sesión del 28-11).
 - [ ] Cineclub: los 26 largos nuevos llevan `cineclub: false` para no mover la rotación ya anunciada. Para meter alguno, fijarlo en src/data/cineclub.json (fecha, hora, película); quitar el `false` cambia las películas de todas las sesiones no fijadas. Se puede hacer cuando el cineclub pase del 20-12.
 - [ ] Lanzar de vez en cuando `node --env-file=.env scripts/fetch-pd.mjs`: avisa de las películas que Internet Archive retira («Ya no son movies»). El 28-11 había 7 rotas en producción; se arreglan con el campo `ia` (otra copia, misma URL de ficha).
@@ -34,6 +36,13 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Crónicas con fotos del Festival de Sevilla si Ana Gómez Collado pasa más (campo photos, fotos a 3600/1800/900 px).
 
 ## Última sesión
+
+### 2026-12-09 (fichas completas, cabecera y foro)
+- Ficha de película: siguen los 8 principales y debajo «Todo el reparto y el equipo» (lib/credits.ts, /api/films/[id]/credits, 6 h de caché): reparto en páginas de 24 (lib/ui/paginas.ts) y equipo por departamentos plegables con cargos traducidos (dept.*, job.*). Premios: los del palmarés propio y los de Wikidata (lib/premios.ts, /api/awards?imdb=|person=, 24 h; 'awards' en API_ROUTES), dos columnas con «Ver todos». Probado con «Parásitos»: 85 actores en 4 páginas, 11 departamentos, 14 premios y 7 candidaturas.
+- Ficha de persona: filmografía entera por secciones (dirección, intérprete, guion, producción, otros; lib/people.ts sin tope), 20 por página y selector de orden (conocidas, recientes, antiguas, valoradas). Probado con Tarantino. Falta pintar sus premios (el endpoint ya admite `person=`).
+- Cabecera de escritorio: con sesión y el Foro en la barra no cabía a 1280 px (logo cortado, «Para ti» en dos líneas). Ahora nada se parte, menos relleno hasta 2xl y «Para ti» y «Salir» solo desde 2xl (siguen en Mi cuenta y en el menú móvil).
+- Foro: 10 hilos de arranque firmados por la cuenta de la web @cinearchive (nombre reservado; sin contraseña ni correo confirmado, solo firma). Texto en scripts/foro-semilla.json; los siembra scripts/sembrar-foro.mjs (se puede repetir sin duplicar). Decisión de Sergio: nada de cuentas que se hagan pasar por gente.
+- La BD local no tenía las migraciones del foro del 17 nov: se aplicaron con scripts/migrate.mjs.
 
 ### 2026-12-08 (juegos)
 - Probados los cinco. Fotograma y Reparto: el buscador (lib/ui/guessbox.ts) busca además en todo TMDB con `remote` (/api/films/search, espera de 300 ms); lo de fuera de la bolsa cuenta como fallo. Clásicos sigue solo con su catálogo (ids de Cine abierto).

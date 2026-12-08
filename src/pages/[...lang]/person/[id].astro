@@ -2,7 +2,7 @@
 import { posterSet } from '../../../lib/posters';
 import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { getPersonCached, directedFilms, actedFilms, type FilmographyEntry } from '../../../lib/people';
+import { getPersonCached, directedFilms, actedFilms, writingFilms, productionFilms, otherCrewFilms, type FilmographyEntry } from '../../../lib/people';
 import { personIndexable } from '../../../lib/indexable';
 import { profileUrl } from '../../../lib/tmdb';
 import { resolveBackLink } from '../../../lib/backlink';
@@ -43,19 +43,39 @@ if (person.adult === true) {
 const photo = profileUrl(person.profile_path, 'h632');
 const directed = directedFilms(person);
 const acted = actedFilms(person);
+// Toda la filmografía, también guion, producción y el resto del equipo: antes
+// solo salían dirección e interpretación, y las 30 más recientes.
+const writing = writingFilms(person);
+const production = productionFilms(person);
+const otherCrew = otherCrewFilms(person);
 // Con la URL definitiva de cada ficha: el título del crédito de TMDB no siempre es el del slug.
-const titulosEnlaces = await savedTitles([...directed, ...acted].map((f) => f.id));
+const titulosEnlaces = await savedTitles([...directed, ...acted, ...writing, ...production, ...otherCrew].map((f) => f.id));
+// Los cargos del equipo, traducidos donde hay traducción («Screenplay» → «Guion»).
+const jobT = (j: string) => {
+  const k = `job.${j.split(' ').map((w) => (w[0] ?? '').toUpperCase() + w.slice(1)).join('')}`;
+  const v = t(k as Parameters<typeof t>[0]);
+  return v && v !== k ? v : j;
+};
+const cargos = (role: string) => role.split(' · ').map(jobT).join(' · ');
+const POR_PAGINA = 20;
 // Quien dirige encabeza con su dirección; el resto, con su faceta interpretativa.
 const isDirector = person.known_for_department === 'Directing' || directed.length >= 3;
-const sections: { label: string; films: FilmographyEntry[] }[] = isDirector
-  ? [
-      { label: t('person.directed'), films: directed },
-      { label: t('person.acted'), films: acted },
-    ]
-  : [
-      { label: t('person.acted'), films: acted },
-      { label: t('person.directed'), films: directed },
-    ];
+const sections: { label: string; films: FilmographyEntry[]; crew: boolean }[] = [
+  ...(isDirector
+    ? [
+        { label: t('person.directed'), films: directed, crew: true },
+        { label: t('person.acted'), films: acted, crew: false },
+      ]
+    : [
+        { label: t('person.acted'), films: acted, crew: false },
+        { label: t('person.directed'), films: directed, crew: true },
+      ]),
+  { label: t('person.writing'), films: writing, crew: true },
+  { label: t('person.production'), films: production, crew: true },
+  { label: t('person.otherWork'), films: otherCrew, crew: true },
+];
+const totalFilms = sections.reduce((n, s) => n + s.films.length, 0);
+const pagerT = { prev: t('pager.prev'), next: t('pager.next'), pageOf: t('pager.pageOf') };
 
 // Enlace de "volver" según el origen real (cabecera Referer).
 const back = resolveBackLink(Astro.request.headers.get('referer'), lang, t, [
@@ -144,13 +164,33 @@ const jsonLd = [
           </div>
         )}
 
+        {/* Ordenar toda la filmografía: discreto, a la derecha, solo si hay de
+            qué. Cada sección va por páginas de POR_PAGINA (script de abajo). */}
+        {totalFilms > 6 && (
+          <div class="mt-10 flex items-center justify-end gap-2">
+            <label for="filmo-orden" class="label">{t('person.sortLabel')}</label>
+            <select id="filmo-orden" data-orden class="border border-ink bg-white px-2 py-1 font-mono text-meta-data text-ink focus:bg-film-white focus:outline-none">
+              <option value="votes">{t('person.sortPopular')}</option>
+              <option value="new">{t('person.sortNewest')}</option>
+              <option value="old">{t('person.sortOldest')}</option>
+              <option value="rating">{t('person.sortRating')}</option>
+            </select>
+          </div>
+        )}
         {sections.map((s) =>
           s.films.length > 0 ? (
-            <section class="mt-10">
-              <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{s.label}</h2>
-              <div class="mt-4 grid ruled grid-cols-3 border border-ink lg:grid-cols-5">
-                {s.films.map((f) => (
-                  <a href={localizePath(lang, filmPathFor(f.id, lang, titulosEnlaces, f.title))} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
+            <section class="mt-10 first-of-type:mt-4" data-filmo data-pager={JSON.stringify(pagerT)} data-per={POR_PAGINA}>
+              <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{s.label} <span class="label">· {s.films.length}</span></h2>
+              <div data-lista class="mt-4 grid ruled grid-cols-3 border border-ink lg:grid-cols-5">
+                {s.films.map((f, i) => (
+                  <a
+                    href={localizePath(lang, filmPathFor(f.id, lang, titulosEnlaces, f.title))}
+                    data-votes={f.votes}
+                    data-date={f.date}
+                    data-rating={f.rating}
+                    hidden={i >= POR_PAGINA}
+                    class="group flex flex-col bg-surface no-underline hover:bg-film-white"
+                  >
                     <div class="aspect-[2/3] w-full border-b border-ink bg-charcoal">
                       {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
                       {f.poster ? (
@@ -161,11 +201,12 @@ const jsonLd = [
                     </div>
                     <div class="flex flex-1 flex-col p-2">
                       <p class="font-display text-body-md leading-tight text-ink max-sm:text-[0.9375rem]">{f.title}</p>
-                      <p class="font-mono text-meta-data text-muted">{[f.year, f.role].filter(Boolean).join(' · ')}</p>
+                      <p class="font-mono text-meta-data text-muted">{[f.year, s.crew ? cargos(f.role) : f.role].filter(Boolean).join(' · ')}</p>
                     </div>
                   </a>
                 ))}
               </div>
+              <nav data-paginas class="mt-3 flex flex-wrap items-center gap-3" aria-label={s.label} hidden></nav>
             </section>
           ) : null,
         )}
@@ -176,6 +217,38 @@ const jsonLd = [
 
   <script>
     import { wireBackLinks } from '../../../lib/ui/backnav';
+    import { paginador } from '../../../lib/ui/paginas';
     wireBackLinks();
+
+    // Filmografía: por páginas en cada sección y un solo «Ordenar» para todas.
+    const secciones = [...document.querySelectorAll<HTMLElement>('[data-filmo]')].map((sec) => {
+      const lista = sec.querySelector<HTMLElement>('[data-lista]')!;
+      const items = [...lista.children] as HTMLElement[];
+      const pager = paginador({
+        items,
+        porPagina: Number(sec.dataset.per) || 20,
+        nav: sec.querySelector<HTMLElement>('[data-paginas]')!,
+        T: JSON.parse(sec.dataset.pager || '{}'),
+        arriba: sec,
+      });
+      return { lista, items, pager };
+    });
+    const orden = document.querySelector<HTMLSelectElement>('[data-orden]');
+    const num = (el: HTMLElement, k: string) => Number(el.dataset[k]) || 0;
+    const criterios: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+      votes: (a, b) => num(b, 'votes') - num(a, 'votes'),
+      // Las que no tienen fecha (anunciadas) van al final en los dos sentidos.
+      new: (a, b) => (b.dataset.date || '0').localeCompare(a.dataset.date || '0'),
+      old: (a, b) => (a.dataset.date || '9').localeCompare(b.dataset.date || '9'),
+      rating: (a, b) => num(b, 'rating') - num(a, 'rating') || num(b, 'votes') - num(a, 'votes'),
+    };
+    orden?.addEventListener('change', () => {
+      const cmp = criterios[orden.value] ?? criterios.votes;
+      for (const s of secciones) {
+        const ordenados = [...s.items].sort(cmp);
+        s.lista.append(...ordenados);
+        s.pager.pon(ordenados);
+      }
+    });
   </script>
 </BaseLayout>
