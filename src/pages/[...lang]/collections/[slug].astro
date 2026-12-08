@@ -40,7 +40,7 @@ const collJsonLd = [
 ---
 
 <BaseLayout title={collectionTitle(collection, lang)} description={collectionBlurb(collection, lang)} jsonLd={collJsonLd}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'collections')} class="label no-underline hover:text-ink">← {t('collections.backToCollections')}</a>
     <header class="mt-6 border-b border-ink pb-6">
       <span class="label">{t('collections.title')} · {films.length} {t('collections.films')}</span>

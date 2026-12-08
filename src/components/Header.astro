@@ -10,14 +10,24 @@ const t = useTranslations(lang);
 // Las cinco secciones que la web ES. «Portada» no va: ya se vuelve con la
 // marca, que es lo que todo el mundo pulsa. Artículos y Cines entran porque
 // antes no tenían ni una puerta de navegación: a los artículos solo se llegaba
-// por la portada, y a Cines por el pie. Lo que no está aquí (Cine abierto,
-// Figuras, Colecciones, Atlas) cuelga de Filmoteca, que hace de portadilla.
+// por la portada, y a Cines por el pie. El Foro, por lo mismo (8-12-2026: solo
+// se llegaba desde la portada). Lo que no está aquí (Cine abierto, Figuras,
+// Colecciones, Atlas) cuelga de Filmoteca, que hace de portadilla.
 const nav = [
   { href: localizePath(lang, 'archive'), label: t('nav.archive') },
   { href: localizePath(lang, 'films'), label: t('nav.films') },
   { href: localizePath(lang, 'articles'), label: t('articles.short') },
   { href: localizePath(lang, 'discover'), label: t('nav.discover') },
   { href: localizePath(lang, 'cines'), label: t('nav.cinesShort') },
+  { href: localizePath(lang, 'foro'), label: t('forum.title') },
+];
+// En el menú desplegable (móvil y tableta) van además Cine abierto y Juegos:
+// en tableta no hay barra inferior, y sin esto no tenían entrada.
+const navMenu = [
+  ...nav.slice(0, 2),
+  { href: localizePath(lang, 'cinema'), label: t('nav.cinema') },
+  ...nav.slice(2),
+  { href: localizePath(lang, 'games'), label: t('games.title') },
 ];
 
 const current = Astro.url.pathname.replace(/\/$/, '');
@@ -42,7 +52,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
       </button>
       <a href={localizePath(lang)} class="flex min-w-0 flex-col justify-center py-4 no-underline">
         <span class="truncate font-display text-body-lg leading-none text-ink sm:text-headline-md">{t('site.title')}</span>
-        <span class="label mt-1 hidden truncate sm:block">{t('site.tagline')}</span>
+        <span class="label mt-1 hidden truncate sm:block xl:hidden 2xl:block">{t('site.tagline')}</span>
       </a>
     </div>
 
@@ -119,7 +129,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
   {/* Menú desplegable (móvil/tablet, < xl) */}
   <nav id="mobile-menu" class="hidden border-t border-ink xl:hidden" aria-label="Principal (móvil)">
     {
-      nav.map((item) => (
+      navMenu.map((item) => (
         <a
           href={item.href}
           class:list={[

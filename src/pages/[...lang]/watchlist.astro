@@ -5,7 +5,9 @@ import Stars from '../../components/Stars.astro';
 import { normalizeLang, useTranslations, localizePath, type Lang } from '../../i18n/ui';
 import { filmSlug } from '../../lib/slug';
 import { db } from '../../db/client';
-import { userFilms, userLists, userListFilms } from '../../db/schema';
+import { userFilms, userLists, userListFilms, filmsCache } from '../../db/schema';
+import { getWatchPrefs, canWatchNow } from '../../lib/myplatforms';
+import type { WatchAvailability } from '../../lib/tmdb';
 import { eq, desc, count, inArray } from 'drizzle-orm';
 import { getFilmsBrief } from '../../lib/films';
 
@@ -39,6 +41,23 @@ const byStatus = (key: 'favorite' | 'want' | 'seen') =>
       ? rows.filter((r) => r.status === 'seen' || r.status === 'favorite')
       : rows.filter((r) => r.status === 'want');
 
+// «Puedo verla ya»: de las pendientes, las que están en tus plataformas (o en
+// cualquiera con suscripción o gratis, si no has elegido) en tu país. Los datos
+// de JustWatch ya están en films_cache: no se pide nada fuera.
+const prefs = await getWatchPrefs(userId);
+const pendientes = rows.filter((r) => r.status === 'want').map((r) => r.tmdbId);
+const yaPuedo = new Set<number>();
+if (pendientes.length) {
+  const cache = await db
+    .select({ tmdbId: filmsCache.tmdbId, providers: filmsCache.providers })
+    .from(filmsCache)
+    .where(inArray(filmsCache.tmdbId, pendientes));
+  for (const c of cache) {
+    if (canWatchNow(c.providers as Record<string, WatchAvailability> | null, prefs.region, prefs.providers)) yaPuedo.add(c.tmdbId);
+  }
+}
+const nowLabel = prefs.providers.length ? t('watchlist.onMyPlatforms') : t('watchlist.streamingNow');
+
 // Listas personalizadas del usuario (junto a las de estado).
 const lists = await db
   .select()
@@ -61,7 +80,7 @@ const isEmpty = rows.length === 0 && lists.length === 0;
 
 <BaseLayout title={t('watchlist.title')} noindex>
   <section
-    class="frame py-12"
+    class="frame py-8 md:py-12"
     data-confirm={t('lists.confirmDelete')}
     data-rename={t('lists.rename')}
     data-delete={t('lists.delete')}
@@ -90,11 +109,23 @@ const isEmpty = rows.length === 0 && lists.length === 0;
       return items.length > 0 ? (
         <div class="mt-10">
           <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{g.label} <span class="label">· {items.length}</span></h2>
-          <div class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3">
+          {g.key === 'want' && (
+            <div class="mt-4 flex flex-wrap items-center gap-3">
+              {yaPuedo.size > 0 && (
+                <button type="button" id="want-now" aria-pressed="false" class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">
+                  {nowLabel} · {yaPuedo.size}
+                </button>
+              )}
+              <a href={`${localizePath(lang, 'account')}#alerts`} class="font-mono text-meta-data text-ink underline decoration-ochre underline-offset-2 hover:text-ochre">
+                {t('film.choosePlatforms')}
+              </a>
+            </div>
+          )}
+          <div class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3" data-group={g.key}>
             {items.map((r) => {
               const b = briefs.get(r.tmdbId);
               return (
-                <a href={localizePath(lang, `film/${filmSlug(r.tmdbId, b?.title)}`)} class="flex gap-3 bg-surface p-3 no-underline hover:bg-film-white">
+                <a href={localizePath(lang, `film/${filmSlug(r.tmdbId, b?.title)}`)} data-now={g.key === 'want' && yaPuedo.has(r.tmdbId) ? '1' : undefined} class="flex gap-3 bg-surface p-3 no-underline hover:bg-film-white">
                   <div class="h-24 w-16 shrink-0 border border-ink bg-charcoal">
                     {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
                     {b?.poster && <img src={b.poster} srcset={posterSet(b.poster)} sizes="64px" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />}
@@ -256,6 +287,19 @@ const isEmpty = rows.length === 0 && lists.length === 0;
       });
       if (res.ok) location.reload();
       else showError(L.delete);
+    });
+  });
+</script>
+
+<script>
+  // «Puedo verla ya»: deja en Pendientes solo las que están en tus plataformas.
+  const boton = document.getElementById('want-now');
+  const grupo = document.querySelector<HTMLElement>('[data-group="want"]');
+  boton?.addEventListener('click', () => {
+    const activo = boton.getAttribute('aria-pressed') !== 'true';
+    boton.setAttribute('aria-pressed', String(activo));
+    grupo?.querySelectorAll<HTMLElement>(':scope > a').forEach((a) => {
+      a.hidden = activo && a.dataset.now !== '1';
     });
   });
 </script>

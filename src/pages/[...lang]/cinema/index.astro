@@ -33,7 +33,7 @@ const selectCls =
 ---
 
 <BaseLayout title={t('cinema.title')} description={t('cinema.intro')}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'films')} class="label no-underline hover:text-ink">← {t('nav.films')}</a>
     <header class="mt-6 border-b border-ink pb-6">
       <span class="label">{t('cinema.title')} · {items.length} {t('cinema.count')}</span>
@@ -59,7 +59,13 @@ const selectCls =
       }
     </div>
 
-    <CinemaGroupNav lang={lang} clase="mt-12 border-t border-ink pt-8" />
+    {/* En el móvil, tipos y décadas van plegados tras un botón: eran dos
+        bloques de etiquetas antes de llegar a las películas. Se sirven abiertos
+        (sin JavaScript se ven) y el script los pliega en pantallas estrechas. */}
+    <details id="cinema-groups" open class="plegable mt-12 border-t border-ink pt-8">
+      <summary class="plegable-sum md:hidden">{t('cinema.byKind')} · {t('cinema.byDecade')}</summary>
+      <CinemaGroupNav lang={lang} clase="max-md:mt-4" />
+    </details>
 
     <section class="mt-12" aria-labelledby="cinema-all">
       <h2 id="cinema-all" class="label mb-3">{t('cinema.allFilms')}</h2>
@@ -79,6 +85,11 @@ const selectCls =
             class={`${selectCls} w-64 max-w-full py-1.5`}
           />
         </label>
+        {/* Lo mismo con los desplegables: el buscador queda a la vista y el resto
+            se abre con «Filtros». Si llegas con filtros puestos, se abre solo. */}
+        <details id="cinema-more" open class="plegable w-full md:w-auto">
+          <summary class="plegable-sum md:hidden">{t('discover.filters')}</summary>
+          <div class="flex flex-wrap items-end gap-3 max-md:mt-3">
         <label class="flex flex-col gap-1">
           <span class="label">{t('cinema.filterType')}</span>
           <select id="f-tipo" name="tipo" class={selectCls}>
@@ -116,13 +127,15 @@ const selectCls =
             {countries.map((c) => <option value={c}>{c}</option>)}
           </select>
         </label>
+          </div>
+        </details>
         <button id="f-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
         <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">
           {t('cinema.showing')} <span id="f-n">{items.length}</span> / {items.length}
         </p>
       </form>
 
-      <div id="cinema-grid" class="mt-6 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3">
+      <div id="cinema-grid" class="mt-6 grid ruled grid-cols-2 border border-ink lg:grid-cols-3">
         {items.map((f) => <CinemaCard film={f} lang={lang} filtrable />)}
       </div>
       <p id="cinema-empty" class="mt-10 hidden font-mono text-body-md text-muted">{t('cinema.empty')}</p>
@@ -194,4 +207,14 @@ const selectCls =
   form?.addEventListener('submit', (e) => e.preventDefault());
   // El reset vacía los campos después del evento: se aplica en el siguiente turno.
   form?.addEventListener('reset', () => setTimeout(() => apply()));
+
+  // En el móvil, filtros y atajos plegados de entrada, salvo que se llegue con
+  // filtros puestos (desde un enlace compartido o al volver de una ficha).
+  if (window.matchMedia('(max-width: 767px)').matches) {
+    const conFiltros = campos.some((n) => n !== 'q' && params.get(n));
+    const mas = document.getElementById('cinema-more') as HTMLDetailsElement | null;
+    const grupos = document.getElementById('cinema-groups') as HTMLDetailsElement | null;
+    if (mas && !conFiltros) mas.open = false;
+    if (grupos) grupos.open = false;
+  }
 </script>

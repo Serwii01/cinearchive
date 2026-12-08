@@ -2,7 +2,9 @@
 /**
  * Tarjeta de una película de Cine abierto. La usan el listado (con los datos
  * para filtrar en el navegador), las filas de «Por dónde empezar» y el «Si te
- * gusta esta» de cada ficha (`compacta`: sin sinopsis).
+ * gusta esta» de cada ficha (`compacta`: sin sinopsis). En el móvil el listado
+ * va a dos columnas y la tarjeta entera se queda sin sinopsis ni tipos: a una
+ * columna, las 159 películas eran casi noventa pantallas.
  */
 import { pdThumbUrl, pdLicenseLabel, pdDecade, pdIsShort, pdTitle, pdSearchText, type PdFilm } from '../lib/pdfilms';
 import { localizedField, useTranslations, localizePath, type Lang } from '../i18n/ui';
@@ -50,15 +52,15 @@ const datos = filtrable
       />
     </div>
     <div class="flex flex-1 flex-col p-3">
-      <h3 class={`font-display leading-tight text-ink transition-colors group-hover:text-muted ${compacta ? 'text-body-lg font-medium' : 'text-headline-md'}`}>
+      <h3 class={`font-display leading-tight text-ink transition-colors group-hover:text-muted ${compacta ? 'text-body-lg font-medium' : 'text-body-lg font-medium sm:text-headline-md'}`}>
         {pdTitle(f, lang)}
       </h3>
       <p class="mt-1 font-mono text-meta-data text-muted">
         {f.director} · {f.runtime}′{!f.sound && ` · ${t('cinema.silent')}`}
       </p>
-      {!compacta && <p class="mt-2 text-body-md text-charcoal">{localizedField(f, 'blurb', lang)}</p>}
+      {!compacta && <p class="mt-2 text-body-md text-charcoal max-sm:hidden">{localizedField(f, 'blurb', lang)}</p>}
       {!compacta && (
-        <p class="mt-auto pt-3 font-mono text-meta-data uppercase tracking-[0.06em] text-muted">
+        <p class="mt-auto pt-3 font-mono text-meta-data uppercase tracking-[0.06em] text-muted max-sm:hidden">
           {f.tags.slice(0, 3).map((tag) => t(`cinema.tag.${tag}` as Parameters<typeof t>[0])).join(' · ')}
         </p>
       )}

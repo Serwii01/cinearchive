@@ -6,6 +6,7 @@ import { backfillTitles } from '../lib/films';
 import { localizePath } from '../i18n/ui';
 import { localizedEntries, urlset, xmlResponse, type SitemapUrl } from '../lib/sitemap';
 import { curatedFilmIds, MIN_VOTOS } from '../lib/indexable';
+import { createMemo } from '../lib/memo';
 
 export const prerender = false;
 
@@ -32,13 +33,28 @@ export const prerender = false;
 const LANGS = ['es', 'en'] as const;
 const MAX = 2500; // películas; 5.000 URLs, la décima parte del límite de un sitemap
 
+// El resultado se guarda SEIS HORAS en memoria: la consulta lee el JSON de cada
+// película de films_cache para filtrar y tardaba ~21 s en el VPS (8-12-2026),
+// con la CPU ocupada y Google esperando. Un fallo de BD no se guarda: la
+// siguiente petición lo reintenta.
+const memo = createMemo<string>(6 * 3600_000, 4);
+
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://cinearchive.es');
+  // Las que faltan por títulos entran en las siguientes visitas del rastreador.
+  backfillTitles();
+  try {
+    return xmlResponse(await memo.get(base.href, () => generar(base)));
+  } catch {
+    return xmlResponse(urlset([])); // ante un fallo de BD, sitemap vacío (no rompemos el crawl)
+  }
+};
 
+async function generar(base: URL): Promise<string> {
   let rows: { tmdbId: number; es: string | null; en: string | null; fetchedAt: Date }[] = [];
   // Números de nuestros propios datos: seguros para ir dentro de la consulta.
   const curadas = sql.raw(`ARRAY[${[...curatedFilmIds()].join(',') || '0'}]::int[]`);
-  try {
+  {
     const res = await db.execute(sql`
       select f.tmdb_id as "tmdbId",
              f.titles->>'es' as es,
@@ -56,12 +72,7 @@ export const GET: APIRoute = async ({ site }) => {
                coalesce((f.tmdb->>'vote_count')::int, 0) desc
       limit ${MAX}`);
     rows = res.rows as typeof rows;
-  } catch {
-    rows = []; // ante un fallo de BD, devolvemos un sitemap vacío (no rompemos el crawl)
   }
-
-  // Las que faltan por títulos entran en las siguientes visitas del rastreador.
-  backfillTitles();
 
   const urls: SitemapUrl[] = [];
   for (const row of rows) {
@@ -71,5 +82,5 @@ export const GET: APIRoute = async ({ site }) => {
     }
     urls.push(...localizedEntries(paths, new Date(row.fetchedAt), 'es'));
   }
-  return xmlResponse(urlset(urls));
-};
+  return urlset(urls);
+}

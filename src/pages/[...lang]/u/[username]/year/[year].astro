@@ -35,7 +35,7 @@ const share = isSelf && !target.isPrivate ? { url: pageUrl, img: `/api/og/year/$
 ---
 
 <BaseLayout title={heading} description={t('year.description').replace('{user}', `@${target.username}`).replace('{year}', String(year))} noindex={target.isPrivate}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, `u/${target.username}`)} class="label no-underline hover:text-ink">← @{target.username}</a>
     <GoalCard goal={goal} year={year} lang={lang} class="mt-6" />
     <div class="mt-6">

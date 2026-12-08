@@ -21,7 +21,7 @@ const estado: 'ok' | 'error' | 'resend' = error ? 'error' : resend ? 'resend' : 
 ---
 
 <BaseLayout title={t('auth.verifyTitle')} noindex>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mx-auto max-w-md border border-ink bg-surface">
       <h1 class="border-b border-ink px-6 py-4 font-display text-headline-lg text-ink">
         {estado === 'ok' ? t('auth.verifyDone') : t('auth.verifyTitle')}

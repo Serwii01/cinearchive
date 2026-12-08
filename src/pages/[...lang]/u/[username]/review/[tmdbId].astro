@@ -87,7 +87,7 @@ const ld = target.isPrivate
 ---
 
 <BaseLayout title={title} noindex={target.isPrivate} jsonLd={ld ? [ld] : undefined}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={profileHref} class="label no-underline hover:text-ink">← @{target.username}</a>
 
     <article class="mt-6 grid grid-cols-1 gap-8 border-t border-ink pt-8 sm:grid-cols-[minmax(0,200px)_1fr]">

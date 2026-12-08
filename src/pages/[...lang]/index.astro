@@ -108,7 +108,7 @@ const homeJsonLd = [
   <section class="border-b border-ink">
     <div class="frame">
       <div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-[32rem]">
-        <home-carousel class="flex min-h-0 flex-col border-ink md:col-span-7 md:border-r" data-interval="7000">
+        <home-carousel class="flex min-h-0 flex-col border-ink max-md:hidden md:col-span-7 md:border-r" data-interval="7000">
           <div class="grid min-h-0 flex-1 overflow-hidden">
             {/* Un artículo por diapositiva: título y entradilla, nada más. */}
             {carouselArticles.map(({ slug, date, c }, i) => (
@@ -165,7 +165,7 @@ const homeJsonLd = [
         {/* Película del día, comprimida */}
         {
           film ? (
-            <div class="flex min-h-0 flex-col border-t border-ink md:col-span-5 md:overflow-hidden md:border-t-0">
+            <div class="flex min-h-0 flex-col border-ink md:col-span-5 md:overflow-hidden">
               <a href={filmHref!} aria-label={film.title} class="block border-b border-ink md:min-h-0 md:flex-1 md:overflow-hidden">
                 {/* Es la imagen más grande de la primera pantalla: va con prioridad, y
                     el móvil se queda con la de 780 px en vez de bajar la de 1280. */}
@@ -224,18 +224,18 @@ const homeJsonLd = [
 
   {/* ARTÍCULOS DE CINE ARCHIVE — lo vivo de la casa, justo debajo del héroe.
       Sin borde superior: el héroe ya cierra con el suyo y salían dos juntos. */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('articles.title')}</h2>
       <a href={localizePath(lang, 'articles')} class="label tap no-underline hover:text-ink">{t('home.seeAll')} →</a>
     </div>
-    <div class="grid ruled grid-cols-1 border border-ink md:grid-cols-2">
+    <div class="grid ruled grid-cols-1 border border-ink md:grid-cols-2 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[82%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {
         articlePicks.map(({ slug, date, c }) => (
           <a href={localizePath(lang, `articles/${slug}`)} class="group flex flex-col bg-surface p-6 no-underline transition-colors hover:bg-film-white">
             <span class="label">{c.kicker} · {formatDate(new Date(date), lang)}</span>
             <h3 class="mt-3 font-display text-headline-lg leading-tight text-ink transition-colors group-hover:text-muted">{c.title}</h3>
-            <p class="mt-3 text-body-md text-charcoal">{c.lead}</p>
+            <p class="mt-3 text-body-md text-charcoal max-md:line-clamp-4">{c.lead}</p>
             <span class="label mt-auto pt-6 text-ink">{t('articles.read')} →</span>
           </a>
         ))
@@ -246,29 +246,29 @@ const homeJsonLd = [
   </section>
 
   {/* BUSCADOR TMDB */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <TmdbSearch lang={lang} />
   </section>
 
   {/* ÚLTIMOS NÚMEROS (hemeroteca) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('home.latestIssues')}</h2>
       <a href={localizePath(lang, 'archive')} class="label no-underline hover:text-ink">{t('home.viewArchive')} →</a>
     </div>
 
-    <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4">
+    <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[44%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {latestIssues.map((item) => <IssueCard item={item} lang={lang} />)}
     </div>
   </section>
 
   {/* BIBLIOTECA (textos de dominio público) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('nav.library')}</h2>
       <a href={`${localizePath(lang, 'archive')}#biblioteca`} class="label tap no-underline hover:text-ink">{t('home.seeAll')} →</a>
     </div>
-    <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-4">
+    <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-4 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[44%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {
         bookPicks.map((b) => (
           <a href={localizePath(lang, `library/${b.id}`)} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
@@ -286,12 +286,12 @@ const homeJsonLd = [
   </section>
 
   {/* CINE ABIERTO (dominio público) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('nav.cinema')}</h2>
       <a href={localizePath(lang, 'cinema')} class="label tap no-underline hover:text-ink">{t('home.seeAll')} →</a>
     </div>
-    <div class="grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-4">
+    <div class="grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-4 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[72%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {
         cinemaPicks.map((f) => (
           <a href={localizePath(lang, `cinema/${f.id}`)} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
@@ -310,14 +310,14 @@ const homeJsonLd = [
   </section>
 
   {/* DOSIERES ESPECIALES (cine palestino · cine saharaui) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('dossiers.title')}</h2>
       <a href={localizePath(lang, 'dossiers')} class="label tap no-underline hover:text-ink">{t('home.seeAll')} →</a>
     </div>
     <p class="mb-8 max-w-2xl text-body-md text-charcoal">{t('dossiers.intro')}</p>
 
-    <div class="grid ruled grid-cols-1 border border-ink md:grid-cols-2">
+    <div class="grid ruled grid-cols-1 border border-ink md:grid-cols-2 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[82%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {
         dossierPicks.map(({ slug, c }) => (
           <a
@@ -328,7 +328,7 @@ const homeJsonLd = [
             <h3 class="mt-3 font-display text-headline-lg leading-tight text-ink transition-colors group-hover:text-muted">
               {c.title}
             </h3>
-            <p class="mt-3 text-body-md text-charcoal">{c.blurb}</p>
+            <p class="mt-3 text-body-md text-charcoal max-md:line-clamp-4">{c.blurb}</p>
             <p class="mt-auto pt-6 font-mono text-meta-data text-muted">
               {c.chronology[0].year} — {c.chronology[c.chronology.length - 1].year} · {c.films.length} {t('collections.films')}
             </p>
@@ -340,12 +340,12 @@ const homeJsonLd = [
   </section>
 
   {/* COLECCIONES (formas de recorrer el catálogo) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('nav.collections')}</h2>
       <a href={localizePath(lang, 'collections')} class="label tap no-underline hover:text-ink">{t('home.seeAll')} →</a>
     </div>
-    <div class="grid ruled grid-cols-1 border border-ink sm:grid-cols-3">
+    <div class="grid ruled grid-cols-1 border border-ink sm:grid-cols-3 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[78%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {
         collectionPicks.map((c) => (
           <a href={localizePath(lang, `collections/${c.slug}`)} class="group flex flex-col bg-surface no-underline transition-colors hover:bg-film-white">
@@ -362,7 +362,7 @@ const homeJsonLd = [
   </section>
 
   {/* FIGURAS */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('nav.figures')}</h2>
       <a href={localizePath(lang, 'figures')} class="label tap no-underline hover:text-ink">{t('home.seeAll')} →</a>
@@ -396,7 +396,7 @@ const homeJsonLd = [
   </section>
 
   {/* JUEGOS — el reto del día de Fotograma, como puerta a la sección. */}
-  <section class="frame pt-12">
+  <section class="frame pt-8 md:pt-12">
     <a
       href={localizePath(lang, 'games/fotograma')}
       class="group flex flex-col justify-between gap-6 border border-ink bg-ink p-6 text-white no-underline transition-colors hover:bg-charcoal md:flex-row md:items-center md:p-8"
@@ -411,7 +411,7 @@ const homeJsonLd = [
   </section>
 
   {/* FORO — el cineclub (próximas sesiones) y lo último que se habla. */}
-  <section class="frame pt-12" aria-labelledby="home-foro">
+  <section class="frame pt-8 md:pt-12" aria-labelledby="home-foro">
     <div class="flex flex-wrap items-end justify-between gap-3 border-b border-ink pb-3">
       <div>
         <span class="label">{t('forum.label')}</span>
@@ -437,7 +437,7 @@ const homeJsonLd = [
   </section>
 
   {/* ENCUENTRA TU CINE (salas reales · OpenStreetMap) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a
       href={localizePath(lang, 'cines')}
       class="group flex flex-col justify-between gap-6 border border-ink bg-surface p-6 no-underline transition-colors hover:bg-film-white md:flex-row md:items-center md:p-8"
@@ -454,7 +454,7 @@ const homeJsonLd = [
   </section>
 
   {/* ¿NECESITAS AYUDA? — acceso a la guía de secciones (Info) */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a
       href={localizePath(lang, 'info')}
       class="group flex flex-col justify-between gap-6 border border-ink bg-surface p-6 no-underline transition-colors hover:bg-film-white md:flex-row md:items-center md:p-8"

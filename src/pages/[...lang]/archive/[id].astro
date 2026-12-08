@@ -54,7 +54,7 @@ const jsonLd = [
 ---
 
 <BaseLayout title={`${item.title} — ${item.issue}`} description={blurb} image={coverUrl(item.id)} jsonLd={jsonLd}>
-  <article class="frame py-12">
+  <article class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'archive')} class="label no-underline hover:text-ink">← {t('archive.backToArchive')}</a>
 
     <header class="mt-6 border-b border-ink pb-6">

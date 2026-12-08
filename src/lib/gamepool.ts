@@ -356,6 +356,21 @@ export function repartoPuzzle(ref: Ref): RepartoPuzzle {
 export const repartoCheck = (ref: Ref, guess: number): boolean => repartoFilm(ref).id === guess;
 export const repartoSameSaga = (ref: Ref, guess: number): boolean => mismaSaga(repartoFilm(ref), guess);
 export const repartoAnswer = (ref: Ref, lang: Lang): FotoAnswer => poolAnswer(repartoFilm(ref), lang);
+/** La película de un reto de Reparto (solo servidor: para buscar las fotos del reparto). */
+export const repartoFilmId = (ref: Ref): number => repartoFilm(ref).id;
+
+/**
+ * Las fotos de los seis nombres, en su mismo orden, a partir del reparto de la
+ * ficha (TMDB). Por nombre y no por posición: el reparto de la bolsa y el de la
+ * ficha pueden diferir en un puesto. Sin foto, null (se pinta una silueta).
+ */
+export function repartoFotos(nombres: string[], cast: { name: string; profile_path: string | null }[]): (string | null)[] {
+  const porNombre = new Map(cast.map((c) => [c.name.toLowerCase(), c.profile_path]));
+  return nombres.map((n) => {
+    const path = porNombre.get(n.toLowerCase());
+    return path ? `${IMG}/w185${path}` : null;
+  });
+}
 
 /** Semilla nueva de Reparto ilimitado que no repita una película ya jugada (como freshFotoSeed). */
 export function freshRepartoSeed(seen: number[]): number {

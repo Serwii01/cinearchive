@@ -48,7 +48,7 @@ const jsonLd = [
 ---
 
 <BaseLayout title={c.title} description={c.blurb} jsonLd={jsonLd}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'dossiers')} class="label no-underline hover:text-ink">← {t('dossiers.back')}</a>
 
     <header class="mt-6 border-b border-ink pb-6">
@@ -70,7 +70,7 @@ const jsonLd = [
   </section>
 
   {/* CRONOLOGÍA */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('dossiers.chronology')}</h2>
       <span class="label">{c.chronology.length} {t('dossiers.milestones')}</span>
@@ -92,7 +92,7 @@ const jsonLd = [
   </section>
 
   {/* FESTIVAL */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('dossiers.festival')}</h2>
     </div>
@@ -120,7 +120,7 @@ const jsonLd = [
   </section>
 
   {/* PELÍCULAS */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="mb-6 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('dossiers.films')}</h2>
       <span class="label">{peliculas.length} {t('collections.films')}</span>
@@ -168,7 +168,7 @@ const jsonLd = [
   </section>
 
   {/* FUENTES + SALIDA AL OTRO DOSIER */}
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <div class="grid grid-cols-1 gap-10 md:grid-cols-12">
       <div class="md:col-span-7">
         <h2 class="border-b border-ink pb-3 text-headline-lg text-ink">{t('dossiers.sources')}</h2>

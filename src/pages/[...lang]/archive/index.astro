@@ -38,7 +38,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
 ---
 
 <BaseLayout title={t('nav.archive')} description={t('archive.umbrella')}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <header class="border-b border-ink pb-6">
       <span class="label">{t('nav.archive')}</span>
       <h1 class="mt-3 text-display-mobile md:text-display-lg">{t('nav.archive')}</h1>
@@ -236,4 +236,20 @@ const sections: { id?: string; href?: string; label: string }[] = [
   };
   textFilter('lib-filter', '#lib-grid > [data-search]', 'search', 'lib-empty');
   textFilter('aw-filter', '.award-row', 'search', 'aw-empty');
+
+  // En el móvil, las cuatro secciones abiertas eran decenas de pantallas: se
+  // queda abierta la que se pide en la URL (#biblioteca…) o la primera, y las
+  // demás quedan como un índice que se despliega. Sin JavaScript, todo abierto.
+  const secciones = Array.from(document.querySelectorAll<HTMLDetailsElement>('details.arch'));
+  const abrirLaPedida = () => {
+    const pedida = secciones.find((d) => `#${d.id}` === location.hash) ?? secciones[0];
+    for (const d of secciones) d.open = d === pedida;
+  };
+  if (window.matchMedia('(max-width: 767px)').matches) {
+    abrirLaPedida();
+    window.addEventListener('hashchange', () => {
+      const d = secciones.find((x) => `#${x.id}` === location.hash);
+      if (d) d.open = true;
+    });
+  }
 </script>

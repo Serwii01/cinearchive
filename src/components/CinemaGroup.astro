@@ -52,7 +52,7 @@ const jsonLd = [
 ---
 
 <BaseLayout title={titulo} description={descripcion} image={lista[0] ? pdThumbUrl(lista[0].id) : undefined} jsonLd={jsonLd}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'cinema')} class="label no-underline hover:text-ink">← {t('cinema.backToCinema')}</a>
     <header class="mt-6 border-b border-ink pb-6">
       <span class="label">{t('cinema.title')} · {films.length} {t('cinema.count')}</span>
@@ -60,7 +60,7 @@ const jsonLd = [
       <p class="mt-4 max-w-2xl text-body-lg text-charcoal">{intro}</p>
     </header>
 
-    <div class="mt-8 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-8 grid ruled grid-cols-2 border border-ink lg:grid-cols-3">
       {lista.map((f) => <CinemaCard film={f} lang={lang} />)}
     </div>
 

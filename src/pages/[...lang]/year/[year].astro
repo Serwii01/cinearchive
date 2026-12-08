@@ -36,7 +36,7 @@ const heading = t('year.cta').replace('{year}', String(year));
 ---
 
 <BaseLayout title={heading} noindex>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'diary')} class="label no-underline hover:text-ink">← {t('diary.title')}</a>
     {years.length > 1 && (
       <nav class="mt-6 flex ruled w-fit max-w-full flex-wrap border border-ink" aria-label={t('diary.years')}>

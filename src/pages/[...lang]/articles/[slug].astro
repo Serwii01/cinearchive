@@ -79,7 +79,7 @@ const jsonLd = [
 ---
 
 <BaseLayout title={c.title} description={c.lead} image={cover ?? undefined} ogType="article" jsonLd={jsonLd}>
-  <article class="frame py-12">
+  <article class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'articles')} class="label no-underline hover:text-ink">← {t('articles.back')}</a>
 
     <header class="mt-6 border-b border-ink pb-6">
@@ -89,12 +89,14 @@ const jsonLd = [
       <p class="mt-4 font-mono text-meta-data text-muted">{article.author ? t('articles.byAuthor').replace('{name}', article.author) : t('articles.by')}</p>
     </header>
 
+    {/* En el móvil, una cifra por línea con su explicación al lado: en dos
+        columnas el texto se partía palabra a palabra. */}
     {c.stats && c.stats.length > 0 && (
-      <div class="mt-8 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-5">
+      <div class="mt-8 grid ruled grid-cols-1 border border-ink sm:grid-cols-3 lg:grid-cols-5">
         {c.stats.map((st) => (
-          <div class="bg-surface p-4">
-            <p class="font-display text-display-mobile leading-none text-ink">{st.value}</p>
-            <p class="mt-2 font-mono text-meta-data text-muted">{st.label}</p>
+          <div class="bg-surface p-4 max-sm:flex max-sm:items-baseline max-sm:gap-4 max-sm:py-3">
+            <p class="font-display text-display-mobile leading-none text-ink max-sm:w-[5.5rem] max-sm:shrink-0 max-sm:text-headline-lg">{st.value}</p>
+            <p class="mt-2 font-mono text-meta-data text-muted max-sm:mt-0">{st.label}</p>
           </div>
         ))}
       </div>

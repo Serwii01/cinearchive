@@ -85,7 +85,7 @@ const listDesc = `${list.name} · ${films.length} ${t('lists.count')}${owner ? `
 
 <BaseLayout title={list.name} description={listDesc} noindex={!list.isPublic}>
   <section
-    class="frame py-12"
+    class="frame py-8 md:py-12"
     data-list={isOwner ? id : ''}
     data-confirm={t('lists.confirmDelete')}
     data-rename={t('lists.rename')}

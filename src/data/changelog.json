@@ -1,5 +1,63 @@
 [
   {
+    "version": "1.25",
+    "date": "2026-12-08",
+    "title": {
+      "es": "La web en el móvil, rehecha, y dónde ver cada película a la vista",
+      "en": "The site rebuilt for mobile, and where to watch every film up front",
+      "gl": "A web no móbil, refeita, e onde ver cada película á vista",
+      "eu": "Webgunea mugikorrean berregina, eta film bakoitza non ikusi bistan",
+      "ca": "El web al mòbil, refet, i on veure cada pel·lícula a la vista"
+    },
+    "changes": {
+      "es": [
+        "En cada película, arriba, una franja dice en qué plataformas está («Disponible en · España»); al pulsarla te lleva al cuadro completo de dónde verla.",
+        "Si tienes cuenta y has elegido tus plataformas (las de los avisos), la ficha te dice si está en las tuyas, se abre en tu país y en Pendientes puedes quedarte solo con las que puedes ver ya. Sin cuenta, la web recuerda el país que elijas.",
+        "En el móvil, la ficha de una película o de una persona empieza por el título, con el cartel pequeño al lado; el reparto y las películas parecidas se deslizan en una fila.",
+        "La portada en el móvil es mucho más corta: empieza por la película del día y cada sección es una fila que se desliza.",
+        "La barra de abajo del móvil lleva ahora a Cine abierto («Ver gratis») y al Foro; el Foro también está en el menú de arriba.",
+        "En Cine abierto los filtros se pliegan en el móvil y las películas van a dos columnas; el Archivo abre solo la sección que buscas.",
+        "Juegos: en Fotograma y Reparto se puede buscar cualquier película, no solo las del juego; Reparto enseña la foto de cada actor; la imagen y el campo de respuesta caben juntos en la pantalla; en «¿En qué año?» la página acompaña a la siguiente película; y en Cronología basta con tocar una película y luego su sitio."
+      ],
+      "en": [
+        "On every film, at the top, a strip says which platforms it is on («Available in · Spain»); tapping it takes you to the full where-to-watch box.",
+        "If you have an account and have chosen your platforms (the ones for alerts), the film page tells you if it is on yours, opens in your country, and in your watchlist you can keep only what you can watch right now. Without an account, the site remembers the country you pick.",
+        "On mobile, film and person pages start with the title, with a small poster beside it; the cast and similar films slide in a row.",
+        "The home page on mobile is much shorter: it starts with the film of the day and each section is a sliding row.",
+        "The mobile bottom bar now leads to Open Cinema («Watch free») and the Forum; the Forum is also in the top menu.",
+        "In Open Cinema the filters fold away on mobile and films show in two columns; the Archive opens only the section you are after.",
+        "Games: in Fotograma and Cast you can search any film, not just the game’s; Cast shows each actor’s photo; the image and the answer field fit on screen together; in «Which year?» the page follows you to the next film; and in Timeline you just tap a film and then its spot."
+      ],
+      "gl": [
+        "En cada película, arriba, unha franxa di en que plataformas está («Dispoñible en · España»); ao premela lévate ao cadro completo de onde vela.",
+        "Se tes conta e escolliches as túas plataformas (as dos avisos), a ficha dite se está nas túas, ábrese no teu país e en Pendentes podes quedar só coas que podes ver xa. Sen conta, a web lembra o país que escollas.",
+        "No móbil, a ficha dunha película ou dunha persoa comeza polo título, co cartel pequeno ao lado; o reparto e as películas parecidas deslízanse nunha fila.",
+        "A portada no móbil é moito máis curta: comeza pola película do día e cada sección é unha fila que se despraza.",
+        "A barra de abaixo do móbil leva agora a Cine aberto («Ver gratis») e ao Foro; o Foro tamén está no menú de arriba.",
+        "En Cine aberto os filtros préganse no móbil e as películas van a dúas columnas; o Arquivo abre só a sección que buscas.",
+        "Xogos: en Fotograma e Reparto pódese buscar calquera película, non só as do xogo; Reparto amosa a foto de cada actor; a imaxe e o campo de resposta caben xuntos na pantalla; en «En que ano?» a páxina acompaña á seguinte película; e en Cronoloxía abonda con tocar unha película e logo o seu sitio."
+      ],
+      "eu": [
+        "Film bakoitzean, goian, zerrenda batek esaten du zein plataformatan dagoen («Eskuragarri · Espainia»); sakatzean, non ikusi koadro osora eramaten zaitu.",
+        "Kontua baduzu eta zure plataformak aukeratu badituzu (abisuetakoak), fitxak esaten dizu zureetan dagoen, zure herrialdean irekitzen da eta Zain zerrendan orain ikus ditzakezunak bakarrik utz ditzakezu. Konturik gabe, webguneak gogoratzen du aukeratzen duzun herrialdea.",
+        "Mugikorrean, film edo pertsona baten fitxa izenburuarekin hasten da, kartel txikia ondoan duela; aktoreak eta antzeko filmak errenkada batean irristatzen dira.",
+        "Azala mugikorrean askoz laburragoa da: eguneko filmarekin hasten da eta atal bakoitza irristatzen den errenkada bat da.",
+        "Mugikorreko beheko barrak Zinema irekira («Doan ikusi») eta Forora eramaten du orain; Foroa goiko menuan ere badago.",
+        "Zinema irekian iragazkiak tolestu egiten dira mugikorrean eta filmak bi zutabetan doaz; Artxiboak bilatzen duzun atala bakarrik irekitzen du.",
+        "Jokoak: Fotograma eta Aktoreak jokoetan edozein film bila daiteke, ez jokokoak bakarrik; Aktoreak jokoak aktore bakoitzaren argazkia erakusten du; irudia eta erantzun-eremua batera sartzen dira pantailan; «Zein urtetan?» jokoan orriak hurrengo filmera laguntzen zaitu; eta Kronologian nahikoa da film bat eta gero bere lekua sakatzea."
+      ],
+      "ca": [
+        "A cada pel·lícula, a dalt, una franja diu a quines plataformes és («Disponible a · Espanya»); en prémer-la et porta al quadre complet d’on veure-la.",
+        "Si tens compte i has triat les teves plataformes (les dels avisos), la fitxa et diu si és a les teves, s’obre al teu país i a Pendents et pots quedar només amb les que pots veure ja. Sense compte, el web recorda el país que triïs.",
+        "Al mòbil, la fitxa d’una pel·lícula o d’una persona comença pel títol, amb el cartell petit al costat; el repartiment i les pel·lícules semblants llisquen en una fila.",
+        "La portada al mòbil és molt més curta: comença per la pel·lícula del dia i cada secció és una fila que llisca.",
+        "La barra de baix del mòbil porta ara a Cinema obert («Veure gratis») i al Fòrum; el Fòrum també és al menú de dalt.",
+        "A Cinema obert els filtres es pleguen al mòbil i les pel·lícules van a dues columnes; l’Arxiu obre només la secció que busques.",
+        "Jocs: a Fotograma i Repartiment es pot buscar qualsevol pel·lícula, no només les del joc; Repartiment ensenya la foto de cada actor; la imatge i el camp de resposta hi caben junts a la pantalla; a «En quin any?» la pàgina t’acompanya a la següent pel·lícula; i a Cronologia n’hi ha prou amb tocar una pel·lícula i després el seu lloc."
+      ]
+    }
+  },
+  {
     "version": "1.24",
     "date": "2026-11-17",
     "title": {

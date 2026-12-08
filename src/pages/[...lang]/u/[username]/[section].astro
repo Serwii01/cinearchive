@@ -60,7 +60,7 @@ const base = localizePath(lang, `u/${target.username}/${section}`);
 ---
 
 <BaseLayout title={heading} noindex={target.isPrivate || page > 1}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, `u/${target.username}`)} class="label no-underline hover:text-ink">← @{target.username}</a>
     <header class="mt-6 border-b border-ink pb-6">
       <span class="label">{label} · {total}</span>

@@ -166,3 +166,19 @@ describe('Fotograma ilimitado: sin repetir', () => {
     expect(() => freshFotoSeed('clasicos', vistas)).not.toThrow();
   });
 });
+
+describe('Reparto: fotos del reparto', () => {
+  it('casa cada nombre con su foto, sin importar el orden ni las mayúsculas', async () => {
+    const { repartoFotos } = await import('../src/lib/gamepool');
+    const cast = [
+      { name: 'Harrison Ford', profile_path: '/hf.jpg' },
+      { name: 'Mark Hamill', profile_path: '/mh.jpg' },
+      { name: 'Sin Foto', profile_path: null },
+    ];
+    const fotos = repartoFotos(['mark hamill', 'Harrison Ford', 'Sin Foto', 'No Está'], cast);
+    expect(fotos[0]).toMatch(/\/w185\/mh\.jpg$/);
+    expect(fotos[1]).toMatch(/\/w185\/hf\.jpg$/);
+    expect(fotos[2]).toBeNull();
+    expect(fotos[3]).toBeNull();
+  });
+});

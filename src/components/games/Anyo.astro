@@ -29,7 +29,7 @@ const ritmos = [
 ---
 
 <section
-  class="frame py-10"
+  class="frame py-6 md:py-8"
   data-anyo
   data-endless={endless ? '1' : undefined}
   data-lang={lang}
@@ -43,7 +43,7 @@ const ritmos = [
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{endless ? t('games.endlessTab') : t('games.daily')}{!endless && <> · <span data-num>—</span></>}</span>
-      <h1 class="mt-2 text-display-mobile md:text-display-lg">{t('games.anyo')}</h1>
+      <h1 class="mt-2 text-display-mobile">{t('games.anyo')}</h1>
     </div>
     <nav class="flex border border-ink" aria-label={t('games.paceLabel')}>
       {ritmos.map((r, i) => (
@@ -241,8 +241,14 @@ const ritmos = [
         if (terminado()) cuentaPartida();
         if (!endless) guarda(stateKey, state);
         pinta();
-        if (terminado()) (root.querySelector<HTMLElement>('[data-next]') ?? $('[data-share]')).focus({ preventScroll: true });
-        else root.querySelector<HTMLInputElement>('[data-cards] input')?.focus({ preventScroll: true });
+        // El foco pasa a la siguiente película y la página la acompaña: antes el
+        // campo quedaba fuera de la pantalla y había que bajar a buscarlo.
+        const siguiente = terminado()
+          ? (root.querySelector<HTMLElement>('[data-next]') ?? $('[data-share]'))
+          : root.querySelector<HTMLInputElement>('[data-cards] input');
+        siguiente?.focus({ preventScroll: true });
+        const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        (terminado() ? siguiente : siguiente?.closest('li'))?.scrollIntoView({ block: 'nearest', behavior: quieto ? 'auto' : 'smooth' });
       } catch {
         msg.textContent = T['games.error'];
       } finally {

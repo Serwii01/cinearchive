@@ -35,6 +35,27 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-08 (juegos)
+- Probados los cinco. Fotograma y Reparto: el buscador (lib/ui/guessbox.ts) busca además en todo TMDB con `remote` (/api/films/search, espera de 300 ms); lo de fuera de la bolsa cuenta como fallo. Clásicos sigue solo con su catálogo (ids de Cine abierto).
+- Reparto con fotos: api/games/reparto saca las fotos del reparto de la ficha (getFilm, films_cache) y las casa por nombre (`repartoFotos` en gamepool, test); seis tarjetas, 6 en fila en escritorio y 3×2 cuadradas en móvil.
+- Comodidad: lib/ui/encuadre.ts deja a la vista imagen/reparto y campo al cargar y tras cada intento (Fotograma, Reparto); imagen de Fotograma con tope 52svh; carátulas de Nota según el alto (58svh); «¿En qué año?» lleva la página a la siguiente película; Cronología con «toca y coloca» (un toque elige, otro la pone en su sitio; el arrastre empieza a los 6 px). Títulos de los juegos más bajos.
+- Nota ya tenía teclado (← →). Changelog: línea de juegos en la v1.25.
+### 2026-12-08 (mis plataformas, país y «dónde ver» en Google)
+- lib/myplatforms.ts (tests): país y plataformas de la cuenta son los de los avisos (user_preferences.watch_region/watch_providers); `watchNow` = suscripción, gratis o anuncios (sin plataformas elegidas, cualquiera). Ficha: región por defecto la de la cuenta; la franja dice «En tus plataformas» (marcada en ocre) si está en alguna; enlace «Elegir mis plataformas» → /account#alerts. Sin sesión, el país elegido se guarda en localStorage (ca:watchRegion) y se aplica en las demás fichas.
+- Pendientes (/watchlist): botón «En mis plataformas · N» (o «En streaming ahora») que deja solo las que se pueden ver ya, con films_cache.providers.
+- SEO de la ficha: <title> «Up (2009): dónde verla» y descripción «Dónde ver Up en España: Disney Plus. …» (watchNow sin filtro, país por defecto).
+- Móvil: ficha de persona como la de película (foto pequeña con los datos, filmografía a 3 columnas; 13,3 → 9 pantallas); cifras de los artículos una por línea. Modo oscuro revisado. Sin probar con sesión real: la franja «En tus plataformas» y el botón de Pendientes (en local no hay cuenta con contraseña).
+- Changelog: v1.25.
+### 2026-12-08 (versión móvil)
+- Ficha de película en móvil: cartel pequeño junto al título (el grande solo en md+), orden con max-md:contents + order-* (cabecera, botones, resto, «Dónde ver»); de 8,7 a 6,2 pantallas. Nueva franja «Disponible en» arriba (en todas las anchuras): primer grupo de plataformas de la región (orden WATCH_TYPES), lleva al cuadro completo con un resalte; se actualiza al cambiar la región. Reparto y similares en fila deslizable en móvil (.no-scrollbar).
+- Portada en móvil: sin el carrusel de artículos (repetía la lista de debajo), empieza por la película del día; artículos, hemeroteca, biblioteca, Cine abierto, dosieres y colecciones en filas deslizables; de 17,1 a 10,3 pantallas.
+- Barra inferior: Portada, Ver gratis (Cine abierto), Foro, Buscar, Cuenta. Foro también en la cabecera de escritorio; el menú desplegable añade Cine abierto y Juegos. En xl el subtítulo de la marca se oculta (no cabía con Foro).
+- Cine abierto en móvil: «Por tipo · por década» y «Filtros» plegados (abiertos si se llega con filtros), listado a dos columnas sin sinopsis; de 88,5 a 25,7 pantallas. Archivo en móvil: solo abierta la sección pedida (#ancla) o la primera. `frame py-12` → `py-8 md:py-12` en todas las páginas.
+- Ojo al probar en local: la caché HTML (htmlcache) sirve la portada vieja 10 min; añadir ?v=N a la URL.
+### 2026-12-08 (sitemaps lentos)
+- Search Console (informe del 4-12): noindex 287 → 994, indexadas 9.449 → 9.272, rastreadas sin indexar 39.102: el efecto buscado del 28-11, aún a medias. Impresiones de 0 a 6 al día: el problema real es de contenido que se busque, no de indexación.
+- sitemap-films y sitemap-people tardaban ~21 s en producción (la consulta lee el JSON de cada fila de films_cache). Ahora se guardan 6 h en memoria (lib/memo); un fallo de BD no se guarda. Sergio envió los tres sitemaps el 8-12 (films leído; editorial y people pendientes de que Google los lea).
+- AGENTS.md (copia de CLAUDE.md que hace ProjectHub para Codex) sigue sin subir: decidir si se sube o se ignora.
 ### 2026-11-28 (indexación en Google)
 - Diagnóstico con el informe de Search Console (23-11: 9.449 indexadas, 38.966 rastreadas sin indexar, 1.743 con redirección, 1.842 bloqueadas por robots, 287 noindex). sitemap-films ofrecía 2.500 películas cualesquiera de films_cache por orden de visita de bot (sin votos, sin sinopsis, incluso porno de TMDB) y sitemap-people 5.000 personas de ellas; las fichas de persona en gl/eu/ca eran la misma biografía sin noindex; y el contenido SSR (portada, artículos, dosieres, colecciones, palmarés, filmoteca, foro) no estaba en ningún sitemap.
 - lib/indexable.ts (tests): película indexable si es curada (Cine abierto, colecciones, atlas, cronología, catálogo, palmarés, artículos) o tiene ≥50 votos y sinopsis; persona si es Figura o tiene biografía y ≥5 películas, nunca en gl/eu/ca. Las de adultos (marca `adult` de TMDB, ahora guardada en films_cache) dan 404. Las que no pasan: noindex.

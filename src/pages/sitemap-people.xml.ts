@@ -4,6 +4,7 @@ import { db } from '../db/client';
 import { localizePath } from '../i18n/ui';
 import { localizedEntries, urlset, xmlResponse, type SitemapUrl } from '../lib/sitemap';
 import { curatedFilmIds, curatedPersonIds } from '../lib/indexable';
+import { createMemo } from '../lib/memo';
 
 export const prerender = false;
 
@@ -19,12 +20,25 @@ const MAX = 3000;
 const PERSONAS_VOTOS = 500;
 const LANGS = ['es', 'en'] as const;
 
+// El resultado se guarda SEIS HORAS en memoria: la consulta lee el JSON de cada
+// película de films_cache para filtrar y tardaba ~21 s en el VPS (8-12-2026),
+// con la CPU ocupada y Google esperando. Un fallo de BD no se guarda: la
+// siguiente petición lo reintenta.
+const memo = createMemo<string>(6 * 3600_000, 4);
+
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://cinearchive.es');
+  try {
+    return xmlResponse(await memo.get(base.href, () => generar(base)));
+  } catch {
+    return xmlResponse(urlset([])); // ante un fallo de BD, sitemap vacío (no rompemos el crawl)
+  }
+};
 
+async function generar(base: URL): Promise<string> {
   let ids: number[] = [];
   const curadas = sql.raw(`ARRAY[${[...curatedFilmIds()].join(',') || '0'}]::int[]`);
-  try {
+  {
     const { rows } = await db.execute(sql`
       with top as (
         select f.tmdb
@@ -44,8 +58,6 @@ export const GET: APIRoute = async ({ site }) => {
       )
       select id from people limit ${MAX}`);
     ids = [...new Set([...curatedPersonIds(), ...(rows as { id: number }[]).map((r) => r.id)])].slice(0, MAX);
-  } catch {
-    ids = [];
   }
 
   const urls: SitemapUrl[] = [];
@@ -54,5 +66,5 @@ export const GET: APIRoute = async ({ site }) => {
     for (const lang of LANGS) paths[lang] = new URL(localizePath(lang, `person/${id}`), base).href;
     urls.push(...localizedEntries(paths, null, 'es'));
   }
-  return xmlResponse(urlset(urls));
-};
+  return urlset(urls);
+}

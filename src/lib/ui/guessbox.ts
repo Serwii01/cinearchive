@@ -6,6 +6,12 @@
  * Solo navegador. Era parte de Fotograma; con un segundo juego que adivina
  * películas se saca aquí para que los dos se comporten igual con teclado,
  * ratón y dedo.
+ *
+ * Con `remote`, además de la bolsa del juego busca en todo TMDB
+ * (/api/films/search, con espera de 300 ms entre letras): solo con la bolsa,
+ * una película que no estaba no salía y parecía que el buscador fallaba, y la
+ * lista cerrada daba pistas de cuáles podían ser. Lo de fuera de la bolsa
+ * cuenta como fallo, como cualquier otro título.
  */
 import { matchTitles, type TitleEntry } from '../games';
 
@@ -20,6 +26,8 @@ export interface GuessBoxOptions {
   T: Record<string, string>;
   /** Se ha elegido una película (clic, toque o Intro). */
   onPick: (e: TitleEntry) => void;
+  /** Buscar también en todo TMDB (solo donde los ids son de TMDB). */
+  remote?: boolean;
 }
 
 export interface GuessBox {
@@ -32,6 +40,29 @@ export function guessBox(o: GuessBoxOptions): GuessBox {
   let titles: TitleEntry[] | null = null;
   let opciones: TitleEntry[] = [];
   let activa = -1;
+  // Resultados de TMDB para `remotasDe` (el texto con que se pidieron).
+  let remotas: TitleEntry[] = [];
+  let remotasDe = '';
+  let espera: ReturnType<typeof setTimeout> | undefined;
+  let enVuelo: Promise<void> | null = null;
+
+  async function pideRemotas(texto: string) {
+    try {
+      const r = await fetch(`/api/films/search?q=${encodeURIComponent(texto)}&lang=${o.lang === 'en' ? 'en' : 'es'}`);
+      if (!r.ok) return;
+      const d = (await r.json()) as { results: { tmdbId: number; title: string; originalTitle?: string; year: number | null }[] };
+      if (texto !== q.value.trim()) return; // ya se escribe otra cosa
+      remotas = d.results.slice(0, 10).map((x) => ({
+        id: x.tmdbId,
+        title: x.title,
+        original: x.originalTitle && x.originalTitle !== x.title ? x.originalTitle : undefined,
+        year: x.year ?? 0,
+      }));
+      remotasDe = texto;
+    } catch {
+      /* sin TMDB: queda la bolsa */
+    }
+  }
 
   async function cargaTitulos() {
     if (titles) return;
@@ -58,7 +89,7 @@ export function guessBox(o: GuessBoxOptions): GuessBox {
         li.setAttribute('role', 'option');
         li.setAttribute('aria-selected', String(i === activa));
         li.className = `cursor-pointer border-b border-ink/20 px-3 py-2 text-body-md ${i === activa ? 'bg-ink text-white' : 'text-ink hover:bg-film-white'}`;
-        li.textContent = `${op.title} (${op.year})`;
+        li.textContent = op.year ? `${op.title} (${op.year})` : op.title;
         // pointerdown y no click: el click llega después del blur del campo, que
         // cerraba la lista antes de que el toque llegase a la opción (móviles).
         li.addEventListener('pointerdown', (e) => {
@@ -82,16 +113,36 @@ export function guessBox(o: GuessBoxOptions): GuessBox {
       list.children[activa]?.scrollIntoView({ block: 'nearest' });
     } else q.removeAttribute('aria-activedescendant');
   }
-  const busca = () => {
-    opciones = matchTitles(q.value, titles ?? []);
-    activa = opciones.length ? 0 : -1;
+  const busca = (mantenActiva = false) => {
+    const locales = matchTitles(q.value, titles ?? []);
+    const vistas = new Set(locales.map((e) => String(e.id)));
+    const deFuera = o.remote && remotasDe === q.value.trim() ? remotas.filter((e) => !vistas.has(String(e.id))) : [];
+    opciones = [...locales, ...deFuera].slice(0, 12);
+    if (!mantenActiva || activa >= opciones.length) activa = opciones.length ? 0 : -1;
   };
+  /** Pide a TMDB lo escrito, tras una pausa al teclear, y repinta al llegar. */
+  function programaRemotas() {
+    if (!o.remote) return;
+    clearTimeout(espera);
+    const texto = q.value.trim();
+    if (texto.length < 2 || texto === remotasDe) return;
+    espera = setTimeout(() => {
+      enVuelo = pideRemotas(texto).then(() => {
+        enVuelo = null;
+        if (q.value.trim() === texto && document.activeElement === q) {
+          busca(true);
+          pintaLista();
+        }
+      });
+    }, 300);
+  }
 
   q.addEventListener('focus', () => void cargaTitulos());
   q.addEventListener('input', async () => {
     await cargaTitulos();
     busca();
     pintaLista();
+    programaRemotas();
   });
   q.addEventListener('keydown', (e) => {
     if (list.hidden) {
@@ -127,6 +178,7 @@ export function guessBox(o: GuessBoxOptions): GuessBox {
     if (q.value.trim().length < 2) return;
     if (list.hidden || activa < 0) {
       await cargaTitulos();
+      if (enVuelo) await enVuelo;
       busca();
     }
     const op = opciones[activa];
@@ -137,6 +189,7 @@ export function guessBox(o: GuessBoxOptions): GuessBox {
   return {
     clear() {
       q.value = '';
+      clearTimeout(espera);
       cierraLista();
     },
   };

@@ -17,12 +17,12 @@ const keys = ['games.pick', 'games.correct', 'games.incorrect', 'games.share', '
 const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
 ---
 
-<section class="frame py-10" data-nota data-lang={lang} data-i18n={JSON.stringify(i18n)}>
+<section class="frame py-6 md:py-8" data-nota data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{t('games.endless')}</span>
-      <h1 class="mt-2 text-display-mobile md:text-display-lg">{t('games.nota')}</h1>
+      <h1 class="mt-2 text-display-mobile">{t('games.nota')}</h1>
     </div>
     <dl class="flex gap-6 text-right">
       <div><dt class="label">{t('games.streak')}</dt><dd data-score class="font-display text-display-mobile leading-none text-ink">0</dd></div>
@@ -31,7 +31,9 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
   </header>
   <p class="mt-4 max-w-2xl text-body-md text-charcoal">{t('games.notaDesc')}</p>
 
-  <div class="mt-6 grid max-w-2xl grid-cols-2 gap-3 sm:gap-6" data-pair>
+  {/* El ancho sale también del alto de la pantalla: a lo ancho, las carátulas
+      medían más que la ventana y la nota (que sale sobre ellas) quedaba debajo. */}
+  <div class="mt-6 grid max-w-[min(42rem,58svh)] grid-cols-2 gap-3 sm:gap-6" data-pair>
     {['a', 'b'].map((lado) => (
       <button type="button" data-side={lado} disabled class="group flex flex-col border border-ink bg-surface text-left transition-colors enabled:hover:bg-film-white disabled:cursor-default">
         <span class="relative block aspect-[2/3] w-full border-b border-ink bg-charcoal">

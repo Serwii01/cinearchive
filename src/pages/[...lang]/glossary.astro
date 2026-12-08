@@ -43,7 +43,7 @@ const jsonLd = definedTermSetLd({
 ---
 
 <BaseLayout title={t('glossary.title')} description={t('glossary.intro')} jsonLd={jsonLd}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <header class="border-b border-ink pb-6">
       <a href={localizePath(lang, 'archive')} class="label no-underline hover:text-ink">← {t('nav.archive')}</a>
       <span class="label mt-6 block">{t('nav.glossary')} · {terms.length} {t('glossary.count')}</span>

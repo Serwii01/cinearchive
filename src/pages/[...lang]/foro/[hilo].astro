@@ -122,7 +122,7 @@ const ld = {
   ogType="article"
   jsonLd={[ld, breadcrumbLd([{ name: t('forum.title'), url: new URL(base, Astro.site).href }, { name: hilo.title, url }])]}
 >
-  <section class="frame py-12" data-thread={hilo.id} data-login={loginHref} data-error={t('diary.error')} data-limit={t('forum.rateLimited')} data-need-profile={t('forum.needProfile')} data-banned={t('forum.banned')}>
+  <section class="frame py-8 md:py-12" data-thread={hilo.id} data-login={loginHref} data-error={t('diary.error')} data-limit={t('forum.rateLimited')} data-need-profile={t('forum.needProfile')} data-banned={t('forum.banned')}>
     <a href={`${base}?cat=${hilo.category}`} class="label no-underline hover:text-ink">← {t('forum.title')} · {catLabel}</a>
 
     {/* El mensaje que abre el hilo, en su marco: es el tema; lo de debajo, la conversación. */}

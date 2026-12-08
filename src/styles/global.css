@@ -718,3 +718,34 @@ span.forum-vote {
   background: var(--c-ink);
   color: var(--c-white);
 }
+
+/* Filas que se deslizan en el móvil (reparto, similares): sin la barra de
+   desplazamiento, que en esas filas solo tapa los carteles. Se sigue pudiendo
+   deslizar con el dedo, la rueda y el teclado. */
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Bloques plegables del móvil (filtros de Cine abierto…): el resumen es un
+   botón a todo el ancho con una flecha que gira al abrir. En escritorio el
+   resumen va oculto (md:hidden) y el bloque se ve siempre abierto. */
+@layer components {
+  .plegable-sum {
+    @apply label flex cursor-pointer list-none items-center justify-between border border-ink px-3 py-3 text-ink;
+  }
+  .plegable-sum::-webkit-details-marker {
+    display: none;
+  }
+  .plegable-sum::after {
+    content: '▸';
+    transition: transform 0.15s ease;
+  }
+  .plegable[open] > .plegable-sum::after {
+    transform: rotate(90deg);
+  }
+}

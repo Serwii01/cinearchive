@@ -3,7 +3,10 @@
  * Barra de navegación inferior para móvil (< md).
  *
  * Las cinco secciones a las que se vuelve una y otra vez, al alcance del
- * pulgar. El resto sigue en el menú de la cabecera. Se ve tanto en el
+ * pulgar. El resto sigue en el menú de la cabecera. Desde el 8-12-2026 son
+ * Cine abierto y el Foro en vez de Archivo y Descubrir: eran lo más propio de
+ * la web y en el móvil no tenían ninguna puerta (Archivo y Descubrir siguen en
+ * el menú). Se ve tanto en el
  * navegador como con la web instalada.
  *
  * Funciona sin JavaScript y sin saber quién la pide (va en páginas
@@ -21,8 +24,8 @@ const t = useTranslations(lang);
 const home = localizePath(lang);
 const tabs = [
   { href: home, label: t('tabs.home'), icon: 'home' },
-  { href: localizePath(lang, 'archive'), label: t('nav.archive'), icon: 'archive' },
-  { href: localizePath(lang, 'discover'), label: t('tabs.discover'), icon: 'discover' },
+  { href: localizePath(lang, 'cinema'), label: t('tabs.cinema'), icon: 'cinema' },
+  { href: localizePath(lang, 'foro'), label: t('forum.title'), icon: 'forum' },
   { href: localizePath(lang, 'search'), label: t('tabs.search'), icon: 'search' },
   { href: localizePath(lang, 'account'), label: t('tabs.account'), icon: 'account' },
 ] as const;
@@ -58,25 +61,19 @@ const isActive = (href: string) => (href === home ? current === home : current =
                 stroke-linecap="square"
               >
                 {tab.icon === 'home' && <path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z" />}
-                {tab.icon === 'discover' && (
-                  <>
-                    <circle cx="12" cy="12" r="9" />
-                    <path d="m15.5 8.5-2 5-5 2 2-5z" />
-                  </>
-                )}
                 {tab.icon === 'search' && (
                   <>
                     <circle cx="11" cy="11" r="7" />
                     <line x1="16.5" y1="16.5" x2="21" y2="21" />
                   </>
                 )}
-                {tab.icon === 'archive' && (
+                {tab.icon === 'cinema' && (
                   <>
-                    <path d="M3 4h18v4H3z" />
-                    <path d="M5 8v12h14V8" />
-                    <line x1="10" y1="12" x2="14" y2="12" />
+                    <rect x="3" y="5" width="18" height="14" />
+                    <path d="m10 9 5 3-5 3z" />
                   </>
                 )}
+                {tab.icon === 'forum' && <path d="M4 5h16v11H9l-5 4z" />}
                 {tab.icon === 'account' && (
                   <>
                     <circle cx="12" cy="8" r="4" />

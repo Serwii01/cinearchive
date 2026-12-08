@@ -99,12 +99,15 @@ const jsonLd = [
   jsonLd={jsonLd}
   noindex={!personIndexable(person, directed.length + acted.length, lang)}
 >
-  <article class="frame py-12">
+  <article class="frame py-8 md:py-12">
     <a href={back.href} data-back class="label no-underline hover:text-ink">← {back.label}</a>
 
+    {/* En el móvil, como en la ficha de película: primero el nombre, luego la
+        foto pequeña con los datos al lado, y después la biografía y las
+        películas. La foto a todo el ancho se comía la primera pantalla. */}
     <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-12">
-      <div class="mx-auto w-full max-w-[16rem] md:mx-0 md:col-span-3">
-        <div class="border border-ink bg-charcoal">
+      <div class="w-full max-md:order-2 max-md:flex max-md:items-start max-md:gap-4 md:col-span-3">
+        <div class="border border-ink bg-charcoal max-md:w-28 max-md:shrink-0">
           {photo ? (
             <img src={photo} alt={person.name} width="421" height="632" decoding="async" class="w-full" />
           ) : (
@@ -112,7 +115,7 @@ const jsonLd = [
           )}
         </div>
         {facts.length > 0 && (
-          <dl class="mt-4 border border-ink">
+          <dl class="mt-4 border border-ink max-md:mt-0 max-md:min-w-0 max-md:flex-1">
             {facts.map((f, i) => (
               <div class:list={['p-3', i < facts.length - 1 && 'border-b border-outline-variant']}>
                 <dt class="label">{f.label}</dt>
@@ -123,7 +126,8 @@ const jsonLd = [
         )}
       </div>
 
-      <div class="md:col-span-9">
+      <div class="max-md:contents md:col-span-9">
+       <div class="max-md:order-1">
         {person.known_for_department && <span class="label">{person.known_for_department}</span>}
         <h1 class="mt-2 text-display-mobile md:text-display-lg">{person.name}</h1>
         {person.original_name && <p class="mt-2 font-mono text-body-md text-muted" lang="und">{person.original_name}</p>}
@@ -132,8 +136,10 @@ const jsonLd = [
             {t('nav.figures')} →
           </a>
         )}
+       </div>
+       <div class="max-md:order-3">
         {person.biography && (
-          <div class="prose-archive mt-5 max-w-3xl">
+          <div class="prose-archive max-w-3xl md:mt-5">
             {person.biography.split('\n').filter((p) => p.trim()).slice(0, 6).map((p) => <p>{p}</p>)}
           </div>
         )}
@@ -142,19 +148,19 @@ const jsonLd = [
           s.films.length > 0 ? (
             <section class="mt-10">
               <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{s.label}</h2>
-              <div class="mt-4 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-5">
+              <div class="mt-4 grid ruled grid-cols-3 border border-ink lg:grid-cols-5">
                 {s.films.map((f) => (
                   <a href={localizePath(lang, filmPathFor(f.id, lang, titulosEnlaces, f.title))} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
                     <div class="aspect-[2/3] w-full border-b border-ink bg-charcoal">
                       {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
                       {f.poster ? (
-                        <img src={f.poster} srcset={posterSet(f.poster)} sizes="(min-width: 1024px) 18vw, (min-width: 640px) 33vw, 50vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+                        <img src={f.poster} srcset={posterSet(f.poster)} sizes="(min-width: 1024px) 18vw, 33vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />
                       ) : (
                         <div class="film-grain h-full w-full"></div>
                       )}
                     </div>
                     <div class="flex flex-1 flex-col p-2">
-                      <p class="font-display text-body-md leading-tight text-ink">{f.title}</p>
+                      <p class="font-display text-body-md leading-tight text-ink max-sm:text-[0.9375rem]">{f.title}</p>
                       <p class="font-mono text-meta-data text-muted">{[f.year, f.role].filter(Boolean).join(' · ')}</p>
                     </div>
                   </a>
@@ -163,6 +169,7 @@ const jsonLd = [
             </section>
           ) : null,
         )}
+       </div>
       </div>
     </div>
   </article>

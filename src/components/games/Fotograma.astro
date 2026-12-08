@@ -38,13 +38,13 @@ const ritmos = [
 const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i > 0 && 'border-l border-ink', activo ? 'bg-ink text-white' : 'hover:bg-film-white hover:text-ink'];
 ---
 
-<section class="frame py-10" data-fotograma data-mode={mode} data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
+<section class="frame py-6 md:py-8" data-fotograma data-mode={mode} data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
 
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{endless ? t('games.endlessTab') : t('games.daily')}{!endless && <> · <span data-num>—</span></>}</span>
-      <h1 class="mt-2 text-display-mobile md:text-display-lg">{t('games.fotograma')}</h1>
+      <h1 class="mt-2 text-display-mobile">{t('games.fotograma')}</h1>
     </div>
     <div class="flex flex-wrap gap-2">
       <nav class="flex border border-ink" aria-label={t('games.modeLabel')}>
@@ -67,7 +67,9 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
   <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
     <div class="lg:col-span-8">
       <figure class="border border-ink bg-charcoal">
-        <div class="relative aspect-video overflow-hidden">
+        {/* Con tope de alto: la imagen y el campo de respuesta tienen que verse a la
+            vez, para ver cómo se abre tras cada fallo sin subir y bajar. */}
+        <div class="relative aspect-video max-h-[52svh] w-full overflow-hidden">
           <img data-img alt="" class="absolute inset-0 h-full w-full object-cover opacity-0 transition-[transform,opacity] duration-500 ease-out motion-reduce:transition-none" />
           <p data-status class="absolute inset-0 flex items-center justify-center p-6 text-center font-mono text-meta-data text-white">{t('games.loading')}</p>
         </div>
@@ -149,6 +151,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
 <script>
   import { attemptsBoxes, MAX_ATTEMPTS, ZOOM_LEVELS, SEEN_MAX, type TitleEntry } from '../../lib/games';
   import { guessBox } from '../../lib/ui/guessbox';
+  import { encuadra } from '../../lib/ui/encuadre';
 
   type Hint = { k: string; v: string };
   type Puzzle = { mode: string; day?: number; seed?: number; image: string; focus: { x: number; y: number }; hints: Hint[] };
@@ -309,6 +312,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
         persiste();
         caja.clear();
         pinta();
+        if (!state.done) encuadra(root.querySelector('figure'), form);
         if (state.done) {
           $('[data-result]').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
           // El formulario desaparece con el foco dentro: sin esto, el teclado se
@@ -324,7 +328,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
     }
 
     // --- Buscador del juego (combobox accesible, compartido con Reparto) ---
-    const caja = guessBox({ form, q, list, msg, mode, lang, T, onPick: (o) => void intenta(o) });
+    const caja = guessBox({ form, q, list, msg, mode, lang, T, remote: mode === 'actual', onPick: (o) => void intenta(o) });
     $('[data-skip]').addEventListener('click', () => void intenta(null));
 
     // --- Compartir ---
@@ -380,7 +384,10 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
         pinta();
         // Con ratón y teclado, se puede escribir nada más entrar. En el móvil no:
         // abriría el teclado encima de la imagen.
-        if (!state.done && matchMedia('(pointer: fine)').matches) q.focus({ preventScroll: true });
+        if (!state.done && matchMedia('(pointer: fine)').matches) {
+          q.focus({ preventScroll: true });
+          encuadra(root.querySelector('figure'), form);
+        }
       } catch (e) {
         status.textContent = (e as Error).message === 'unavailable' ? T['games.unavailable'] : T['games.error'];
       }

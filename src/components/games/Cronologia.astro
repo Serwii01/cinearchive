@@ -19,7 +19,7 @@ interface Props {
 const { lang, endless = false } = Astro.props;
 const t = useTranslations(lang);
 const keys = [
-  'games.moveUp', 'games.moveDown', 'games.triesLeft', 'games.chronoWon', 'games.chronoLost', 'games.correctPos', 'games.wrongPos',
+  'games.moveUp', 'games.moveDown', 'games.pickPlace', 'games.triesLeft', 'games.chronoWon', 'games.chronoLost', 'games.correctPos', 'games.wrongPos',
   'games.share', 'games.copied', 'games.error', 'games.shareChrono', 'games.shareChronoEndless', 'games.number', 'games.loading',
 ] as const;
 const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
@@ -29,12 +29,12 @@ const ritmos = [
 ];
 ---
 
-<section class="frame py-10" data-crono data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
+<section class="frame py-6 md:py-8" data-crono data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{endless ? t('games.endlessTab') : t('games.daily')}{!endless && <> · <span data-num>—</span></>}</span>
-      <h1 class="mt-2 text-display-mobile md:text-display-lg">{t('games.cronologia')}</h1>
+      <h1 class="mt-2 text-display-mobile">{t('games.cronologia')}</h1>
     </div>
     <nav class="flex border border-ink" aria-label={t('games.paceLabel')}>
       {ritmos.map((r, i) => (
@@ -119,6 +119,8 @@ const ritmos = [
     let state: State = { order: [], attempts: [], solved: false, done: false };
     let stateKey = '';
     let ocupado = false;
+    // «Toca y coloca»: la película elegida (su key) a la espera de su sitio.
+    let elegida: number | null = null;
 
     const porKey = (k: number) => cards.find((c) => c.key === k)!;
     const ultimas = () => state.attempts[state.attempts.length - 1];
@@ -158,7 +160,8 @@ const ritmos = [
           const li = document.createElement('li');
           li.dataset.key = String(k);
           const bien = marcas?.[i];
-          li.className = `flex items-center gap-2 border bg-surface p-2 sm:gap-3 ${state.done ? 'border-ink' : marcas ? (bien ? 'border-ochre-dim' : 'border-error') : 'border-ink'}`;
+          li.className = `flex items-center gap-2 border p-2 sm:gap-3 ${state.done ? 'border-ink' : marcas ? (bien ? 'border-ochre-dim' : 'border-error') : 'border-ink'} ${elegida === k ? 'bg-film-white outline outline-2 -outline-offset-2 outline-ochre' : 'bg-surface'}`;
+          if (elegida === k) li.setAttribute('aria-current', 'true');
           const asa = document.createElement('div');
           asa.className = `flex min-w-0 flex-1 items-center gap-3 ${state.done ? '' : 'cursor-grab touch-none'}`;
           const num = document.createElement('span');
@@ -212,14 +215,48 @@ const ritmos = [
      * escucha en la ventana y no solo en la tarjeta, para no perder el arrastre
      * si el puntero se sale de ella (o si el navegador no deja capturarlo).
      */
+    /**
+     * Un toque sin arrastrar elige la película, y el siguiente toque en otra la
+     * lleva a ese sitio de una vez. Con las flechas había que ir puesto a
+     * puesto persiguiendo el botón, que se movía con la tarjeta.
+     */
+    function toque(li: HTMLLIElement) {
+      const k = Number(li.dataset.key);
+      if (elegida === null) {
+        elegida = k;
+        msg.textContent = T['games.pickPlace'].replace('{title}', porKey(k).title);
+        pinta();
+        return;
+      }
+      if (elegida === k) {
+        elegida = null;
+        msg.textContent = '';
+        pinta();
+        return;
+      }
+      const desde = state.order.indexOf(elegida);
+      const hasta = state.order.indexOf(k);
+      elegida = null;
+      msg.textContent = '';
+      mueve(desde, hasta);
+    }
+
     function arrastrable(asa: HTMLElement, li: HTMLLIElement) {
       asa.addEventListener('pointerdown', (e) => {
         if (state.done || e.button > 0) return;
         e.preventDefault();
-        li.classList.add('shadow-[4px_4px_0_0_var(--c-ink)]', 'relative', 'z-10');
+        const y0 = e.clientY;
+        let arrastra = false;
         // Se cambia con la vecina mientras el puntero haya pasado su mitad: con
         // un arrastre rápido llegan pocos eventos y hay que saltar varias.
         const mover = (ev: PointerEvent) => {
+          // Hasta moverse unos píxeles es un toque, no un arrastre.
+          if (!arrastra) {
+            if (Math.abs(ev.clientY - y0) < 6) return;
+            arrastra = true;
+            elegida = null;
+            li.classList.add('shadow-[4px_4px_0_0_var(--c-ink)]', 'relative', 'z-10');
+          }
           for (let pasos = 0; pasos < 5; pasos++) {
             const antes = li.previousElementSibling as HTMLElement | null;
             const despues = li.nextElementSibling as HTMLElement | null;
@@ -235,6 +272,7 @@ const ritmos = [
           window.removeEventListener('pointerup', soltar);
           window.removeEventListener('pointercancel', soltar);
           li.classList.remove('shadow-[4px_4px_0_0_var(--c-ink)]', 'relative', 'z-10');
+          if (!arrastra) return toque(li);
           state.order = ([...ol.children] as HTMLElement[]).map((h) => Number(h.dataset.key));
           persiste();
           pinta();
@@ -259,6 +297,7 @@ const ritmos = [
       // Un doble clic gastaba dos intentos con el mismo orden.
       if (ocupado || state.done) return;
       ocupado = true;
+      elegida = null;
       check.disabled = true;
       const final = state.attempts.length === CHRONO_ATTEMPTS - 1;
       try {

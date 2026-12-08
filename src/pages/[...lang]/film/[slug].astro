@@ -16,6 +16,7 @@ import { translateAwards } from '../../../lib/omdb';
 import { movieLd, breadcrumbLd } from '../../../lib/seo';
 import { pdFilmByTmdbId, pdThumbUrl } from '../../../lib/pdfilms';
 import { filmIndexable, isAdult } from '../../../lib/indexable';
+import { getWatchPrefs, watchNow } from '../../../lib/myplatforms';
 import { threadsCiting } from '../../../lib/forum';
 import ForumAbout from '../../../components/forum/ForumAbout.astro';
 import { conSinopsisPropia } from '../../../lib/sinopsis';
@@ -115,9 +116,13 @@ const poster2x = posterSrcset(tmdb.poster_path);
 const year = tmdb.release_date ? tmdb.release_date.slice(0, 4) : '';
 
 // Dónde ver: los datos (JustWatch, vía TMDB) llegan dentro de la propia ficha,
-// para TODAS las regiones que ofrecemos. La página pinta España y el selector
-// cambia de región leyendo de nuestra API, sin tocar ninguna API externa.
-const DEFAULT_REGION = 'ES';
+// para TODAS las regiones que ofrecemos. La página pinta el país de la cuenta
+// (España sin sesión) y el selector cambia de región leyendo de nuestra API,
+// sin tocar ninguna API externa. Con sesión, «mis plataformas» son las de los
+// avisos (lib/myplatforms.ts).
+const prefs = Astro.locals.user ? await getWatchPrefs(Astro.locals.user.id) : null;
+const DEFAULT_REGION = prefs?.region ?? 'ES';
+const mine = prefs?.providers ?? [];
 const watch = providers[DEFAULT_REGION] ?? { region: DEFAULT_REGION, link: null, providers: [] };
 const watchLabels: Record<WatchType, string> = {
   sub: t('film.sub'),
@@ -131,6 +136,34 @@ const watchGroups = WATCH_TYPES.map((type) => ({
   label: watchLabels[type],
   items: watch.providers.filter((pr) => pr.type === type),
 })).filter((g) => g.items.length > 0);
+// Lo que se enseña arriba, en «Disponible en»: el primer grupo con algo, por
+// el orden de WATCH_TYPES (suscripción y gratis antes que alquiler o compra).
+// Si tienes plataformas elegidas y está en alguna, eso va primero y marcado.
+const enMias = mine.length ? watchNow(watch, mine) : [];
+const chip = enMias.length
+  ? { label: t('film.onYourPlatforms'), items: enMias, mia: true }
+  : watchGroups[0]
+    ? { ...watchGroups[0], mia: false }
+    : null;
+
+// Título y descripción para buscadores. «Dónde ver Up» es de lo que más se
+// busca sobre una película, y la ficha ya tiene la respuesta: va en el título
+// y, si está en alguna plataforma, al principio de la descripción (con el
+// país, que es el que ve quien llega sin sesión). Luego, la sinopsis.
+const seoTitle = year ? t('film.seoTitle').replace('{title}', tmdb.title).replace('{year}', year) : tmdb.title;
+const seoPlataformas = watchNow(watch, []).map((p) => p.name);
+const seoDesc = [
+  seoPlataformas.length
+    ? t('film.seoWatch')
+        .replace('{title}', tmdb.title)
+        .replace('{country}', countryName(DEFAULT_REGION, lang))
+        .replace('{list}', seoPlataformas.slice(0, 4).join(', '))
+    : '',
+  tmdb.overview ?? '',
+]
+  .filter(Boolean)
+  .join(' ')
+  .slice(0, 300);
 
 // Estado actual del usuario para esta película (si hay sesión).
 let userState: {
@@ -264,15 +297,15 @@ const crumbsJsonLd = breadcrumbLd([
 ---
 
 <BaseLayout
-  title={tmdb.title}
-  description={tmdb.overview}
+  title={seoTitle}
+  description={seoDesc}
   image={socialImg ?? undefined}
   ogType="article"
   jsonLd={[movieJsonLd, crumbsJsonLd]}
   noindex={untranslated || !filmIndexable(tmdb)}
   alternatePaths={alternatePaths}
 >
-  <article class="frame py-12">
+  <article class="frame py-8 md:py-12">
     <a href={back.href} data-back class="label no-underline hover:text-ink">← {back.label}</a>
 
     {/* En escritorio son dos columnas y DOS filas: «Dónde ver» baja a la
@@ -289,13 +322,16 @@ const crumbsJsonLd = breadcrumbLd([
       {/* En móvil el póster va pequeño: a ancho completo se comía la primera
           pantalla entera y el título no aparecía hasta bajar. Los controles
           siguen a todo el ancho, que son botones y necesitan sitio. */}
-      <div class="w-full md:col-span-4 md:col-start-1 md:row-start-1">
-        <div class="mx-auto w-full max-w-[11rem] border border-ink bg-charcoal sm:max-w-[16rem] md:mx-0 md:max-w-none">
+      {/* En móvil el orden lo ponen las clases order-*: cabecera (título y
+          «Disponible en»), botones, resto de la ficha y «Dónde ver». El póster
+          grande solo en escritorio: en móvil va uno pequeño junto al título. */}
+      <div class="w-full max-md:order-2 md:col-span-4 md:col-start-1 md:row-start-1">
+        <div class="hidden w-full border border-ink bg-charcoal md:block">
           {poster ? (
             <img
               src={poster}
               srcset={poster2x ?? undefined}
-              sizes="(min-width: 768px) 30vw, (min-width: 640px) 16rem, 11rem"
+              sizes="30vw"
               alt={tmdb.title}
               width="500"
               height="750"
@@ -308,7 +344,7 @@ const crumbsJsonLd = breadcrumbLd([
           )}
         </div>
 
-        <div class="mt-6">
+        <div class="md:mt-6">
           {Astro.locals.user ? (
             <div class="flex flex-col gap-4">
               <FilmControls
@@ -333,27 +369,88 @@ const crumbsJsonLd = breadcrumbLd([
 
       <!-- Ficha. Ocupa las dos filas para que «Dónde ver» pueda meterse debajo
            del póster sin que la columna derecha se parta. -->
-      <div class="md:col-span-8 md:col-start-5 md:row-start-1 md:row-span-2">
-        <span class="label">{tmdb.original_title}{year && ` · ${year}`}</span>
-        <h1 class="mt-2 text-display-mobile md:text-display-lg">{tmdb.title}</h1>
-        {tagline && <p class="mt-3 max-w-2xl font-display text-headline-md italic text-muted">«{tagline}»</p>}
-
-        <p class="mt-5 font-mono text-meta-data uppercase tracking-[0.08em] text-muted">
-          {dirPerson ? (
-            <a href={localizePath(lang, `person/${dirPerson.id}`)} class="text-muted no-underline hover:text-ink hover:underline">{dirPerson.name}</a>
-          ) : (
-            dir
+      {/* max-md:contents: en móvil esta columna desaparece como caja y sus dos
+          partes (cabecera y resto) se ordenan junto a los botones y «Dónde ver». */}
+      <div class="max-md:contents md:col-span-8 md:col-start-5 md:row-start-1 md:row-span-2">
+       <div class="max-md:order-1">
+        <div class="flex items-start gap-4 md:block">
+          {poster && (
+            <img
+              src={posterUrl(tmdb.poster_path, 'w185')}
+              srcset={posterSet(posterUrl(tmdb.poster_path, 'w185'))}
+              sizes="6.5rem"
+              alt=""
+              width="185"
+              height="278"
+              fetchpriority="high"
+              decoding="async"
+              class="w-[6.5rem] shrink-0 border border-ink bg-charcoal md:hidden"
+            />
           )}
-          {dirExtra && <span>{(dirPerson || dir ? ' · ' : '') + dirExtra}</span>}
-        </p>
+          <div class="min-w-0">
+            <span class="label">{tmdb.original_title}{year && ` · ${year}`}</span>
+            <h1 class="mt-2 text-headline-lg [overflow-wrap:anywhere] sm:text-display-mobile md:text-display-lg">{tmdb.title}</h1>
+            <p class="mt-3 font-mono text-meta-data uppercase tracking-[0.08em] text-muted md:mt-5">
+              {dirPerson ? (
+                <a href={localizePath(lang, `person/${dirPerson.id}`)} class="text-muted no-underline hover:text-ink hover:underline">{dirPerson.name}</a>
+              ) : (
+                dir
+              )}
+              {dirExtra && <span>{(dirPerson || dir ? ' · ' : '') + dirExtra}</span>}
+            </p>
+          </div>
+        </div>
+        {tagline && <p class="mt-4 max-w-2xl font-display text-headline-md italic text-muted">«{tagline}»</p>}
 
-        <div class="mt-4 flex flex-wrap gap-2">
+        {/* «Disponible en»: lo primero que se busca en la ficha, arriba y en
+            una línea. Lleva al cuadro completo de «Dónde ver», que sigue en su
+            sitio con todas las opciones y el selector de región. */}
+        <a
+          href="#watch-section"
+          id="watch-chip"
+          class="group mt-5 block border border-ink bg-surface no-underline transition-colors hover:bg-film-white"
+          data-available={t('film.availableOn')}
+          data-none={t('film.notAvailableShort')}
+          data-more={t('film.morePlatforms')}
+          data-mine-label={t('film.onYourPlatforms')}
+        >
+          <span class="flex items-center justify-between gap-3 bg-ink px-3 py-1.5">
+            <span class="label truncate text-background">
+              {t('film.availableOn')} · <span id="watch-chip-region">{regions.find((r) => r.code === DEFAULT_REGION)?.name}</span>
+            </span>
+            <span class="label shrink-0 text-background"><span class="hidden sm:inline">{t('film.seeAllSources')} </span>↓</span>
+          </span>
+          <span id="watch-chip-body" class="flex min-h-[3rem] items-center gap-3 px-3 py-2">
+            {chip ? (
+              <Fragment>
+                <span class:list={['label shrink-0', chip.mia && 'bg-ochre px-1.5 py-0.5 text-on-accent']}>{chip.label}</span>
+                <span class="flex shrink-0 items-center gap-1.5">
+                  {chip.items.slice(0, 4).map((pr) =>
+                    providerLogoUrl(pr.logo) ? (
+                      <img src={providerLogoUrl(pr.logo)} alt="" title={pr.name} width="28" height="28" loading="lazy" decoding="async" class="h-7 w-7 border border-ink object-contain" />
+                    ) : null,
+                  )}
+                </span>
+                <span class="min-w-0 truncate font-mono text-meta-data text-ink">
+                  {chip.items.slice(0, 2).map((pr) => pr.name).join(' · ')}
+                  {chip.items.length > 2 && ` ${t('film.morePlatforms').replace('{n}', String(chip.items.length - 2))}`}
+                </span>
+              </Fragment>
+            ) : (
+              <span class="font-mono text-meta-data text-muted">{t('film.notAvailableShort')}</span>
+            )}
+          </span>
+        </a>
+
+        <div class="mt-5 flex flex-wrap gap-2">
           {tmdb.genres.map((g) => (
             <span class="label border border-ink px-2 py-1">{genreName(g.id, lang)}</span>
           ))}
         </div>
 
         <p class="prose-archive mt-6 max-w-2xl text-body-lg text-charcoal">{tmdb.overview}</p>
+       </div>
+       <div class="max-md:order-3">
 
         {gratis && (
           <a
@@ -430,9 +527,11 @@ const crumbsJsonLd = breadcrumbLd([
         {cast.length > 0 && (
           <section class="mt-10">
             <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('film.cast')}</h2>
-            <ul class="mt-4 grid ruled grid-cols-2 border border-ink sm:grid-cols-4">
+            {/* En móvil, una fila que se desliza: en dos columnas, doce fotos a
+                media pantalla eran cuatro pantallas solo de reparto. */}
+            <ul class="no-scrollbar mt-4 grid ruled grid-cols-2 border border-ink max-sm:flex max-sm:snap-x max-sm:snap-mandatory max-sm:overflow-x-auto sm:grid-cols-4">
               {cast.map((c) => (
-                <li class="bg-surface">
+                <li class="bg-surface max-sm:w-[7.5rem] max-sm:shrink-0 max-sm:snap-start">
                   <a href={localizePath(lang, `person/${c.id}`)} class="group flex h-full flex-col no-underline hover:bg-film-white">
                     <div class="aspect-[2/3] w-full bg-charcoal">
                       {/* alt vacío: el nombre ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
@@ -440,7 +539,7 @@ const crumbsJsonLd = breadcrumbLd([
                         <img
                           src={profileUrl(c.profile_path)}
                           srcset={profileSrcset(c.profile_path) ?? undefined}
-                          sizes="(min-width: 640px) 15vw, 45vw"
+                          sizes="(min-width: 640px) 15vw, 7.5rem"
                           alt=""
                           loading="lazy"
                           decoding="async"
@@ -460,7 +559,7 @@ const crumbsJsonLd = breadcrumbLd([
             </ul>
           </section>
         )}
-
+       </div>
       </div>
 
       {/* Dónde ver — datos de JustWatch vía TMDB, incluidos en la ficha.
@@ -468,10 +567,12 @@ const crumbsJsonLd = breadcrumbLd([
           cae aquí mismo, justo donde estaba. */}
       {/* self-start: sin él, la columna se estira a lo alto de toda la fila
           y el recuadro queda kilométrico y medio vacío. */}
-      <div class="mt-10 flex flex-col gap-8 md:col-span-4 md:col-start-1 md:row-start-2 md:mt-0 md:self-start">
+      <div class="flex flex-col gap-8 max-md:order-4 md:col-span-4 md:col-start-1 md:row-start-2 md:self-start">
         <section
           id="watch-section"
-          class="border border-ink"
+          data-mine={JSON.stringify(mine)}
+          data-remember={Astro.locals.user ? undefined : '1'}
+          class="scroll-mt-6 border border-ink outline-4 outline-offset-4 outline-ochre transition-[outline-color]"
           data-id={tmdbId}
           data-labels={JSON.stringify(watchLabels)}
           data-order={JSON.stringify(WATCH_TYPES)}
@@ -520,6 +621,14 @@ const crumbsJsonLd = breadcrumbLd([
               película en esa región (es además la condición de uso del dato). */}
           <div id="watch-foot" class="flex flex-wrap items-center justify-between gap-2 border-t border-outline-variant px-3 py-2">
             <p class="font-mono text-meta-data text-muted">{t('film.sourcesBy')}</p>
+            {/* Las plataformas se eligen en la cuenta (las mismas de los avisos). */}
+            <a
+              href={Astro.locals.user ? `${localizePath(lang, 'account')}#alerts` : `${localizePath(lang, 'login')}?next=${encodeURIComponent(localizePath(lang, 'account') + '#alerts')}`}
+              rel="nofollow"
+              class="font-mono text-meta-data text-ink underline decoration-ochre underline-offset-2 hover:text-ochre"
+            >
+              {t('film.choosePlatforms')}
+            </a>
             {watch.link && (
               <a
                 id="watch-link"
@@ -605,14 +714,14 @@ const crumbsJsonLd = breadcrumbLd([
     {similar.length > 0 && (
       <section class="mt-14">
         <h2 class="border-b border-ink pb-3 text-headline-lg text-ink">{t('film.similar')}</h2>
-        <div class="mt-6 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-6">
+        <div class="no-scrollbar mt-6 grid ruled grid-cols-2 border border-ink max-sm:flex max-sm:snap-x max-sm:snap-mandatory max-sm:overflow-x-auto sm:grid-cols-3 lg:grid-cols-6">
           {similar.map((s) => (
-            <a href={enlace(s.id, s.title)} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
+            <a href={enlace(s.id, s.title)} class="group flex flex-col bg-surface no-underline hover:bg-film-white max-sm:w-[8.5rem] max-sm:shrink-0 max-sm:snap-start">
               <div class="aspect-[2/3] w-full border-b border-ink bg-charcoal">
                 <img
                   src={posterUrl(s.poster_path, 'w342')}
                   srcset={posterSrcset(s.poster_path) ?? undefined}
-                  sizes="(min-width:1024px) 16vw, (min-width:640px) 33vw, 50vw"
+                  sizes="(min-width:1024px) 16vw, (min-width:640px) 33vw, 8.5rem"
                   alt=""
                   loading="lazy"
                   decoding="async"
@@ -667,7 +776,8 @@ const crumbsJsonLd = breadcrumbLd([
 
       const escape = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] as string));
 
-      type P = { name: string; type: string; logo: string | null };
+      type P = { id: number; name: string; type: string; logo: string | null };
+      const mine: number[] = JSON.parse(ws.dataset.mine || '[]');
       const render = (watch: { link: string | null; providers: P[] } | null) => {
         const list = watch?.providers ?? [];
         if (list.length === 0) {
@@ -690,6 +800,8 @@ const crumbsJsonLd = breadcrumbLd([
           groups.innerHTML = html;
         }
 
+        pintarChip(watch, list);
+
         // El enlace de JustWatch es por región: se rehace en cada cambio.
         document.getElementById('watch-link')?.remove();
         if (foot && watch?.link) {
@@ -704,6 +816,64 @@ const crumbsJsonLd = breadcrumbLd([
         }
       };
 
+      // «Disponible en», arriba: cuenta lo mismo que el cuadro para la región
+      // elegida. El primer grupo con algo, en el orden del cuadro.
+      const chip = document.getElementById('watch-chip');
+      const chipBody = document.getElementById('watch-chip-body');
+      const chipRegion = document.getElementById('watch-chip-region');
+      const pintarChip = (_watch: unknown, list: P[]) => {
+        if (!chip || !chipBody) return;
+        if (chipRegion) chipRegion.textContent = sel.selectedOptions[0]?.textContent ?? '';
+        // Primero las tuyas (suscripción, gratis o anuncios), como en el servidor.
+        const ahora = ['sub', 'free', 'ads'];
+        const vistas = new Set<string>();
+        const enMias = mine.length
+          ? list.filter((p) => ahora.includes(p.type) && mine.includes(p.id) && !vistas.has(p.name) && vistas.add(p.name))
+          : [];
+        const tipo = order.find((ty) => list.some((p) => p.type === ty));
+        if (!tipo && !enMias.length) {
+          chipBody.innerHTML = `<span class="font-mono text-meta-data text-muted">${escape(chip.dataset.none || '')}</span>`;
+          return;
+        }
+        const items = enMias.length ? enMias : list.filter((p) => p.type === tipo);
+        const etiqueta = enMias.length
+          ? `<span class="label shrink-0 bg-ochre px-1.5 py-0.5 text-on-accent">${escape(chip.dataset.mineLabel || '')}</span>`
+          : `<span class="label shrink-0">${escape(labels[tipo!] || tipo!)}</span>`;
+        const logos = items
+          .slice(0, 4)
+          .filter((p) => p.logo)
+          .map((p) => `<img src="${LOGO}${escape(p.logo!)}" alt="" title="${escape(p.name)}" width="28" height="28" loading="lazy" decoding="async" class="h-7 w-7 border border-ink object-contain">`)
+          .join('');
+        const mas = items.length > 2 ? ` ${(chip.dataset.more || '').replace('{n}', String(items.length - 2))}` : '';
+        chipBody.innerHTML =
+          etiqueta +
+          `<span class="flex shrink-0 items-center gap-1.5">${logos}</span>` +
+          `<span class="min-w-0 truncate font-mono text-meta-data text-ink">${escape(items.slice(0, 2).map((p) => p.name).join(' · ') + mas)}</span>`;
+      };
+
+      // Al pulsarlo baja al cuadro y lo marca un momento, para que se vea
+      // adónde ha llevado.
+      chip?.addEventListener('click', (e) => {
+        e.preventDefault();
+        const quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        ws.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'start' });
+        ws.classList.add('outline');
+        window.setTimeout(() => ws.classList.remove('outline'), 1600);
+      });
+
+      // Sin sesión, el país elegido se recuerda en este navegador y se aplica en
+      // las demás fichas. Con sesión manda el de la cuenta (lo pinta el servidor).
+      const CLAVE = 'ca:watchRegion';
+      const recordar = ws.dataset.remember === '1';
+      sel.addEventListener('change', () => {
+        if (!recordar) return;
+        try {
+          localStorage.setItem(CLAVE, sel.value);
+        } catch {
+          /* sin almacenamiento: no pasa nada */
+        }
+      });
+
       sel.addEventListener('change', async () => {
         groups.style.opacity = '0.5';
         try {
@@ -716,6 +886,20 @@ const crumbsJsonLd = breadcrumbLd([
           groups.style.opacity = '1';
         }
       });
+
+      // Al cargar, si este navegador eligió otro país, se pasa a ese.
+      if (recordar) {
+        let guardado: string | null = null;
+        try {
+          guardado = localStorage.getItem(CLAVE);
+        } catch {
+          guardado = null;
+        }
+        if (guardado && guardado !== sel.value && [...sel.options].some((o) => o.value === guardado)) {
+          sel.value = guardado;
+          sel.dispatchEvent(new Event('change'));
+        }
+      }
     }
 
     /* ================= Mapa de localizaciones (Wikidata) ================= */

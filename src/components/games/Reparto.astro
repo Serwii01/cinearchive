@@ -32,13 +32,13 @@ const ritmos = [
 const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i);
 ---
 
-<section class="frame py-10" data-reparto data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
+<section class="frame py-6 md:py-8" data-reparto data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
 
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{endless ? t('games.endlessTab') : t('games.daily')}{!endless && <> · <span data-num>—</span></>}</span>
-      <h1 class="mt-2 text-display-mobile md:text-display-lg">{t('games.reparto')}</h1>
+      <h1 class="mt-2 text-display-mobile">{t('games.reparto')}</h1>
     </div>
     <nav class="flex border border-ink" aria-label={t('games.paceLabel')}>
       {ritmos.map((r, i) => (
@@ -56,12 +56,21 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
 
   <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
     <div class="lg:col-span-8">
+      {/* Seis tarjetas con la foto de cada actor, del sexto al protagonista:
+          una a la vista y otra más con cada fallo. Las fotos salen de la ficha
+          de la película (api/games/reparto); sin foto, una silueta. */}
       <figure class="border border-ink bg-surface">
-        <ol data-cast class="flex flex-col" aria-label={t('games.hint.cast')}>
+        <ol data-cast class="grid grid-cols-3 sm:grid-cols-6" aria-label={t('games.hint.cast')}>
           {puestos.map((n, i) => (
-            <li class:list={['flex items-baseline justify-between gap-4 px-4 py-3', i > 0 && 'border-t border-ink/30']}>
-              <span class="shrink-0 font-mono text-meta-data text-muted">{t('games.castPos').replace('{n}', String(n))}</span>
-              <span data-name class="text-right font-mono text-meta-data text-muted">{i === 0 ? t('games.loading') : t('games.locked')}</span>
+            <li class:list={['flex flex-col border-ink/30', i % 3 !== 0 && 'border-l', i >= 3 && 'max-sm:border-t', i % 6 !== 0 && 'sm:border-l']}>
+              <div class="relative aspect-square overflow-hidden bg-charcoal sm:aspect-[2/3]">
+                <img data-photo alt="" width="185" height="278" decoding="async" class="absolute inset-0 h-full w-full object-cover object-top" hidden />
+                <span data-lock class="absolute inset-0 flex items-center justify-center font-display text-headline-lg text-white/60"><span aria-hidden="true">?</span><span class="sr-only">{t('games.locked')}</span></span>
+              </div>
+              <div class="flex min-h-[4.5rem] flex-col gap-1 border-t border-ink/30 p-2">
+                <span class="font-mono text-[11px] uppercase leading-none tracking-wide text-muted">{t('games.castPos').replace('{n}', String(n))}</span>
+                <span data-name class="font-mono text-meta-data leading-tight text-muted">{i === 0 ? t('games.loading') : ''}</span>
+              </div>
             </li>
           ))}
         </ol>
@@ -133,8 +142,9 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
 <script>
   import { attemptsBoxes, MAX_ATTEMPTS, SEEN_MAX, type TitleEntry } from '../../lib/games';
   import { guessBox } from '../../lib/ui/guessbox';
+  import { encuadra } from '../../lib/ui/encuadre';
 
-  type Puzzle = { day?: number; seed?: number; cast: string[] };
+  type Puzzle = { day?: number; seed?: number; cast: string[]; photos?: (string | null)[] };
   type Answer = { title: string; year: number; poster: string | null; href: string };
   type Guess = { id: string | number; title: string; saga?: boolean } | null;
   type State = { guesses: Guess[]; solved: boolean; done: boolean; answer?: Answer };
@@ -182,11 +192,22 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
       $('[data-attempt]').textContent = state.done ? '' : T['games.attempt'].replace('{n}', String(fallos() + 1)).replace('{total}', String(MAX_ATTEMPTS));
       // Un nombre a la vista y otro más por cada fallo; todos al terminar.
       const visibles = state.done ? MAX_ATTEMPTS : fallos() + 1;
-      root.querySelectorAll<HTMLElement>('[data-cast] [data-name]').forEach((el, i) => {
+      root.querySelectorAll<HTMLElement>('[data-cast] > li').forEach((li, i) => {
         const abierto = i < visibles;
-        el.textContent = abierto ? puzzle!.cast[i] : T['games.locked'];
-        // Los nombres, grandes; lo que falta por salir, en pequeño, como en las pistas de Fotograma.
-        el.className = abierto ? 'text-right font-display text-headline-md leading-tight text-ink' : 'text-right font-mono text-meta-data text-muted';
+        const el = li.querySelector<HTMLElement>('[data-name]')!;
+        // Bloqueada: basta el «?» de la foto; el texto largo no cabía en la tarjeta.
+        el.textContent = abierto ? puzzle!.cast[i] : '';
+        // Los nombres, legibles; lo que falta por salir, en pequeño, como en las pistas de Fotograma.
+        el.className = abierto ? 'font-display text-body-md font-medium leading-tight text-ink' : 'font-mono text-meta-data leading-tight text-muted';
+        const foto = li.querySelector<HTMLImageElement>('[data-photo]')!;
+        const src = abierto ? puzzle!.photos?.[i] : null;
+        if (src) {
+          if (foto.getAttribute('src') !== src) foto.src = src;
+          foto.alt = puzzle!.cast[i];
+        }
+        foto.hidden = !src;
+        // Sin foto: el «?» se queda si está bloqueada; abierta sin foto, nada.
+        li.querySelector<HTMLElement>('[data-lock]')!.hidden = abierto;
       });
       $('[data-guesses]').replaceChildren(
         ...state.guesses.map((g) => {
@@ -273,6 +294,7 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
         if (!endless) guarda(stateKey, state);
         caja.clear();
         pinta();
+        if (!state.done) encuadra(root.querySelector('figure'), form);
         if (state.done) {
           $('[data-result]').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
           (root.querySelector<HTMLElement>('[data-next]') ?? $('[data-share]')).focus({ preventScroll: true });
@@ -284,7 +306,7 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
       }
     }
 
-    const caja = guessBox({ form, q, list, msg, mode: 'actual', lang, T, onPick: (o) => void intenta(o) });
+    const caja = guessBox({ form, q, list, msg, mode: 'actual', lang, T, remote: true, onPick: (o) => void intenta(o) });
     $('[data-skip]').addEventListener('click', () => void intenta(null));
 
     $('[data-share]').addEventListener('click', async () => {
@@ -321,7 +343,10 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
         }
         pinta();
         // Con ratón y teclado, se puede escribir nada más entrar; en el móvil no (abriría el teclado).
-        if (!state.done && matchMedia('(pointer: fine)').matches) q.focus({ preventScroll: true });
+        if (!state.done && matchMedia('(pointer: fine)').matches) {
+          q.focus({ preventScroll: true });
+          encuadra(root.querySelector('figure'), form);
+        }
       } catch {
         msg.textContent = T['games.error'];
       }

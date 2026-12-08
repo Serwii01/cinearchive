@@ -2,7 +2,8 @@ import type { APIRoute } from 'astro';
 import { z } from 'zod';
 import { normalizeLang } from '../../../i18n/ui';
 import { todayNumber, secondsToMidnight } from '../../../lib/games';
-import { repartoPuzzle, repartoCheck, repartoSameSaga, repartoAnswer, freshRepartoSeed, SEED_MAX, SEEN_MAX, type Ref } from '../../../lib/gamepool';
+import { repartoPuzzle, repartoCheck, repartoSameSaga, repartoAnswer, freshRepartoSeed, repartoFilmId, repartoFotos, SEED_MAX, SEEN_MAX, type Ref } from '../../../lib/gamepool';
+import { getFilm } from '../../../lib/films';
 import { rateLimit, clientIp } from '../../../lib/ratelimit';
 
 export const prerender = false;
@@ -13,7 +14,22 @@ export const prerender = false;
  * descubriendo con los fallos. Diario (una hora de caché como mucho) o
  * `?endless=1` con `&seen=` para no repetir película.
  */
-export const GET: APIRoute = ({ url, request }) => {
+/**
+ * El reto con las fotos de los seis: salen del reparto de la ficha de la
+ * película (films_cache; TMDB solo si nunca se ha abierto). Si falla, el reto
+ * va sin fotos y se juega igual, con los nombres.
+ */
+async function conFotos(ref: Ref) {
+  const puzzle = repartoPuzzle(ref);
+  try {
+    const { tmdb } = await getFilm(repartoFilmId(ref), 'es-ES');
+    return { ...puzzle, photos: repartoFotos(puzzle.cast, tmdb.credits?.cast ?? []) };
+  } catch {
+    return puzzle;
+  }
+}
+
+export const GET: APIRoute = async ({ url, request }) => {
   if (url.searchParams.get('endless')) {
     if (!rateLimit(`games:reparto-new:${clientIp(request)}`, 60, 60_000)) return Response.json({ error: 'rate_limited' }, { status: 429 });
     const seen = (url.searchParams.get('seen') ?? '')
@@ -21,9 +37,9 @@ export const GET: APIRoute = ({ url, request }) => {
       .slice(-SEEN_MAX)
       .map(Number)
       .filter((s) => Number.isInteger(s) && s >= 1 && s <= SEED_MAX);
-    return Response.json(repartoPuzzle({ seed: freshRepartoSeed(seen) }), { headers: { 'Cache-Control': 'no-store' } });
+    return Response.json(await conFotos({ seed: freshRepartoSeed(seen) }), { headers: { 'Cache-Control': 'no-store' } });
   }
-  return Response.json(repartoPuzzle({ day: todayNumber() }), {
+  return Response.json(await conFotos({ day: todayNumber() }), {
     headers: { 'Cache-Control': `public, max-age=${Math.min(3600, secondsToMidnight())}` },
   });
 };

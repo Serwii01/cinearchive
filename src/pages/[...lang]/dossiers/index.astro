@@ -12,7 +12,7 @@ const fichas = dossiers.map((d) => ({ slug: d.slug, c: dossierCopy(d, lang) }));
 ---
 
 <BaseLayout title={t('dossiers.title')} description={t('dossiers.intro')}>
-  <section class="frame py-12">
+  <section class="frame py-8 md:py-12">
     <a href={localizePath(lang, 'collections')} class="label no-underline hover:text-ink">← {t('nav.collections')}</a>
     <header class="mt-6 border-b border-ink pb-6">
       <span class="label">{t('dossiers.title')} · {dossiers.length} {t('dossiers.count')}</span>
