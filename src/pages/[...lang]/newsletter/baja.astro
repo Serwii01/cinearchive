@@ -16,7 +16,9 @@ const u = Astro.url.searchParams.get('u') ?? '';
 const tk = Astro.url.searchParams.get('t') ?? '';
 const hecho = Astro.url.searchParams.has('hecho');
 const valido = !!u && !!tk && verifyUnsubscribe(u, tk);
-const aqui = `${localizePath(lang, 'newsletter/baja')}?${new URLSearchParams({ u, t: tk })}`;
+// Baja del correo de estrenos de los domingos (l=estrenos) o de las novedades.
+const estrenos = Astro.url.searchParams.get('l') === 'estrenos';
+const aqui = `${localizePath(lang, 'newsletter/baja')}?${new URLSearchParams({ u, t: tk, ...(estrenos ? { l: 'estrenos' } : {}) })}`;
 ---
 
 <BaseLayout title={t('news.unsubTitle')} description={t('news.unsubTitle')} noindex>
@@ -24,12 +26,13 @@ const aqui = `${localizePath(lang, 'newsletter/baja')}?${new URLSearchParams({ u
     <span class="label">{t('news.label')}</span>
     <h1 class="mt-3 text-display-mobile">{t('news.unsubTitle')}</h1>
     {hecho ? (
-      <p class="mt-6 text-body-lg text-charcoal">{t('news.unsubDone')}</p>
+      <p class="mt-6 text-body-lg text-charcoal">{t(estrenos ? 'news.unsubDoneReleases' : 'news.unsubDone')}</p>
     ) : !valido ? (
       <p class="mt-6 text-body-lg text-charcoal">{t('news.unsubBad')} <a href={localizePath(lang, 'account')} class="text-ink">{t('news.toAccount')} →</a></p>
     ) : (
       <form method="post" action="/api/news/unsubscribe" class="mt-6">
-        <p class="text-body-lg text-charcoal">{t('news.unsubAsk')}</p>
+        <p class="text-body-lg text-charcoal">{t(estrenos ? 'news.unsubAskReleases' : 'news.unsubAsk')}</p>
+        {estrenos && <input type="hidden" name="l" value="estrenos" />}
         <input type="hidden" name="u" value={u} />
         <input type="hidden" name="t" value={tk} />
         <input type="hidden" name="volver" value={aqui} />

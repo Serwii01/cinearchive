@@ -284,8 +284,68 @@ export const userPreferences = pgTable('user_preferences', {
    * cada correo y aquí. Quien no tiene fila de preferencias cuenta como sí.
    */
   newsEmail: boolean('news_email').notNull().default(true),
+  /**
+   * Correo de los domingos con los estrenos en cines de la semana
+   * (lib/estrenosmail.ts, 9-12-2026). Mismo criterio que las novedades:
+   * encendido salvo que se apague, con baja en un clic que solo quita este.
+   */
+  releasesEmail: boolean('releases_email').notNull().default(true),
   updatedAt: timestamp('updated_at').notNull().defaultNow(),
 });
+
+/**
+ * Personas que sigue cada usuario (botón «Seguir» en su ficha, 9-12-2026).
+ * El nombre se guarda para pintar la lista sin preguntar a TMDB.
+ */
+export const personFollows = pgTable(
+  'person_follows',
+  {
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id, { onDelete: 'cascade' }),
+    personId: integer('person_id').notNull(),
+    name: text('name').notNull(),
+    createdAt: timestamp('created_at').notNull().defaultNow(),
+  },
+  (t) => ({
+    pk: primaryKey({ columns: [t.userId, t.personId] }),
+    personIdx: index('person_follows_person_idx').on(t.personId),
+  }),
+);
+
+/**
+ * Foto de la filmografía de cada persona seguida (lib/personjob.ts): qué
+ * películas tenía y cuáles estaban en Cine abierto la última vez. Lo que
+ * aparece de nuevo es un aviso para quien la sigue.
+ */
+export const personSnapshot = pgTable('person_snapshot', {
+  personId: integer('person_id').primaryKey(),
+  filmIds: integer('film_ids').array().notNull().default([]),
+  openIds: integer('open_ids').array().notNull().default([]),
+  checkedAt: timestamp('checked_at').notNull().defaultNow(),
+});
+
+/** Avisos de personas seguidas: 'new' (película nueva) u 'open' (ya en Cine abierto). */
+export const personAlerts = pgTable(
+  'person_alerts',
+  {
+    id: serial('id').primaryKey(),
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id, { onDelete: 'cascade' }),
+    personId: integer('person_id').notNull(),
+    personName: text('person_name').notNull(),
+    tmdbId: integer('tmdb_id').notNull(),
+    kind: text('kind').notNull(),
+    createdAt: timestamp('created_at').notNull().defaultNow(),
+    seenAt: timestamp('seen_at'),
+    emailedAt: timestamp('emailed_at'),
+  },
+  (t) => ({
+    uniq: uniqueIndex('person_alerts_uq').on(t.userId, t.personId, t.tmdbId, t.kind),
+    userIdx: index('person_alerts_user_idx').on(t.userId, t.createdAt),
+  }),
+);
 
 /** Reto anual: cuántas películas quiere ver el usuario ese año. */
 export const userGoals = pgTable(
@@ -315,6 +375,13 @@ export const watchSnapshot = pgTable(
     tmdbId: integer('tmdb_id').notNull(),
     region: text('region').notNull(),
     providerIds: integer('provider_ids').array().notNull().default([]),
+    /**
+     * Plataformas que faltaron en la última comprobación pero siguen en
+     * providerIds: JustWatch a veces pierde una plataforma un día y la recupera
+     * al siguiente. Solo si falta dos veces seguidas se da por ida y se avisa
+     * (streamalerts.ts compareSnapshot).
+     */
+    pendingOut: integer('pending_out').array().notNull().default([]),
     checkedAt: timestamp('checked_at').notNull().defaultNow(),
   },
   (t) => ({
@@ -348,6 +415,10 @@ export const streamAlerts = pgTable(
     providerId: integer('provider_id').notNull(),
     providerName: text('provider_name').notNull(),
     providerLogo: text('provider_logo'),
+    /** 'in': ha llegado a la plataforma; 'out': se ha ido (9-12-2026). */
+    kind: text('kind').notNull().default('in'),
+    /** Cómo se ve al llegar: 'sub', 'free' o 'ads' (null en los avisos de antes). */
+    watchType: text('watch_type'),
     createdAt: timestamp('created_at').notNull().defaultNow(),
     /** Cuándo lo vio en Notificaciones; null = nuevo. */
     seenAt: timestamp('seen_at'),
@@ -355,8 +426,9 @@ export const streamAlerts = pgTable(
     emailedAt: timestamp('emailed_at'),
   },
   (t) => ({
-    // Si una plataforma quita la película y la vuelve a poner, no se avisa dos veces.
-    uniq: uniqueIndex('stream_alerts_uq').on(t.userId, t.tmdbId, t.region, t.providerId),
+    // Si una plataforma quita la película y la vuelve a poner, no se avisa dos
+    // veces de cada cosa: una llegada y una salida por plataforma como mucho.
+    uniq: uniqueIndex('stream_alerts_uq').on(t.userId, t.tmdbId, t.region, t.providerId, t.kind),
     userIdx: index('stream_alerts_user_idx').on(t.userId, t.createdAt),
   }),
 );

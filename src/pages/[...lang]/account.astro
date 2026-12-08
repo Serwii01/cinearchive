@@ -42,6 +42,7 @@ const followEmail = prefs?.followEmail ?? false;
 const forumEmail = prefs?.forumEmail ?? false;
 // Sin fila de preferencias, las novedades cuentan como encendidas (lib/newsletter.ts).
 const newsEmail = prefs?.newsEmail ?? true;
+const releasesEmail = prefs?.releasesEmail ?? true;
 
 // Perfil público del usuario y solicitudes de seguimiento pendientes.
 const myProfile = await getMyProfile(user.id);
@@ -376,6 +377,10 @@ const inputCls =
               <input type="checkbox" name="newsEmail" checked={newsEmail} class="mt-1 h-4 w-4 accent-ink" />
               <span class="text-body-md text-charcoal">{t('account.newsEmail')}</span>
             </label>
+            <label class="mt-3 flex items-start gap-3">
+              <input type="checkbox" name="releasesEmail" checked={releasesEmail} class="mt-1 h-4 w-4 accent-ink" />
+              <span class="text-body-md text-charcoal">{t('account.releasesEmail')}</span>
+            </label>
 
             <div class="mt-8 flex flex-wrap items-center gap-4">
               <button type="submit" class="btn btn-primary">{t('account.save')}</button>
@@ -693,7 +698,8 @@ const inputCls =
     const followEmail = (form.querySelector('input[name="followEmail"]') as HTMLInputElement | null)?.checked ?? false;
     const forumEmail = (form.querySelector('input[name="forumEmail"]') as HTMLInputElement | null)?.checked ?? false;
     const newsEmail = (form.querySelector('input[name="newsEmail"]') as HTMLInputElement | null)?.checked ?? true;
-    const body = { locale: lang, favoriteGenres: genres, theme, favoriteDirectors, favoritePeople, followEmail, forumEmail, newsEmail };
+    const releasesEmail = (form.querySelector('input[name="releasesEmail"]') as HTMLInputElement | null)?.checked ?? true;
+    const body = { locale: lang, favoriteGenres: genres, theme, favoriteDirectors, favoritePeople, followEmail, forumEmail, newsEmail, releasesEmail };
 
     const res = await fetch('/api/me/preferences', {
       method: 'PATCH',

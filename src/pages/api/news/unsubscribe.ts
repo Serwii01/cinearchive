@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { setNewsEmail, verifyUnsubscribe } from '../../../lib/newsletter';
+import { isBajaDe, setNewsEmail, setReleasesEmail, verifyUnsubscribe } from '../../../lib/newsletter';
 import { rateLimit, clientIp } from '../../../lib/ratelimit';
 
 export const prerender = false;
@@ -20,7 +20,10 @@ export const POST: APIRoute = async ({ url, request }) => {
   const u = String(form?.get('u') ?? url.searchParams.get('u') ?? '');
   const t = String(form?.get('t') ?? url.searchParams.get('t') ?? '');
   if (!u || !t || !verifyUnsubscribe(u, t)) return new Response('invalid', { status: 400 });
-  await setNewsEmail(u, false);
+  // «l» dice de qué correo es la baja (estrenos de los domingos o novedades).
+  const de = form?.get('l') ?? url.searchParams.get('l');
+  if (isBajaDe(de) && de === 'estrenos') await setReleasesEmail(u, false);
+  else await setNewsEmail(u, false);
   const volver = form?.get('volver');
   if (typeof volver === 'string' && volver.startsWith('/') && !volver.startsWith('//')) {
     // A mano y no con Response.redirect: ese crea cabeceras inmutables, y el

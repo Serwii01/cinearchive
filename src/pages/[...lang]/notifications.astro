@@ -5,7 +5,8 @@ import Avatar from '../../components/Avatar.astro';
 import { LOCK_SVG } from '../../lib/ui/icons';
 import { normalizeLang, useTranslations, localizePath, formatDate, type Lang } from '../../i18n/ui';
 import { db } from '../../db/client';
-import { follows, user as userTable, profile, streamAlerts } from '../../db/schema';
+import { follows, user as userTable, profile, streamAlerts, personAlerts } from '../../db/schema';
+import { followedPeople } from '../../lib/personfollow';
 import { and, eq, desc, gt } from 'drizzle-orm';
 import { getFilmsBrief } from '../../lib/films';
 import { providerLogoUrl } from '../../lib/tmdb';
@@ -47,17 +48,31 @@ const alerts = await db
   .orderBy(desc(streamAlerts.createdAt))
   .limit(60);
 const alertBriefs = await getFilmsBrief([...new Set(alerts.map((a) => a.tmdbId))], lang);
-// Una fila por película y día: si llega a dos plataformas a la vez, un solo aviso con las dos.
-const alertRows: { tmdbId: number; at: Date; isNew: boolean; providers: { name: string; logo: string | null }[] }[] = [];
+// Una fila por película, día y sentido: si llega a dos plataformas a la vez,
+// un solo aviso con las dos; lo que se va, en su propia fila («Ya no está en»).
+type AlertProv = { name: string; logo: string | null; type: string | null };
+const alertRows: { tmdbId: number; at: Date; isNew: boolean; out: boolean; providers: AlertProv[] }[] = [];
 for (const a of alerts) {
   const day = a.createdAt.toISOString().slice(0, 10);
-  const row = alertRows.find((r) => r.tmdbId === a.tmdbId && r.at.toISOString().slice(0, 10) === day);
-  const prov = { name: a.providerName, logo: providerLogoUrl(a.providerLogo, 'w45') };
+  const out = a.kind === 'out';
+  const row = alertRows.find((r) => r.tmdbId === a.tmdbId && r.out === out && r.at.toISOString().slice(0, 10) === day);
+  const prov = { name: a.providerName, logo: providerLogoUrl(a.providerLogo, 'w45'), type: a.watchType };
   if (row) {
     row.providers.push(prov);
     row.isNew ||= !a.seenAt;
-  } else alertRows.push({ tmdbId: a.tmdbId, at: a.createdAt, isNew: !a.seenAt, providers: [prov] });
+  } else alertRows.push({ tmdbId: a.tmdbId, at: a.createdAt, isNew: !a.seenAt, out, providers: [prov] });
 }
+
+// Personas que sigues: sus películas nuevas y las suyas que entran en Cine
+// abierto (lib/personjob.ts), de los últimos tres meses.
+const avisosPersonas = await db
+  .select()
+  .from(personAlerts)
+  .where(and(eq(personAlerts.userId, userId), gt(personAlerts.createdAt, new Date(Date.now() - 90 * 24 * 60 * 60 * 1000))))
+  .orderBy(desc(personAlerts.createdAt))
+  .limit(60);
+const personaBriefs = await getFilmsBrief([...new Set(avisosPersonas.map((a) => a.tmdbId))], lang);
+const seguidas = await followedPeople(userId);
 
 // «Me gusta» recibidos en reseñas y listas. Lo nuevo es lo posterior a la
 // última visita a esta página (se lee antes de marcarla).
@@ -100,10 +115,14 @@ await markNotificationsSeen(userId);
                     <span class="label">{formatDate(r.at, lang)}{r.isNew && <span class="ml-2 bg-ochre px-1 text-on-accent">{t('alerts.new')}</span>}</span>
                     <span class="mt-1 block font-display text-headline-md leading-tight text-ink">{b?.title ?? `#${r.tmdbId}`}</span>
                     <span class="mt-2 flex flex-wrap items-center gap-2">
+                      {r.out && <span class="label text-muted">{t('alerts.left')}</span>}
                       {r.providers.map((p) => (
-                        <span class="inline-flex items-center gap-1 font-mono text-meta-data text-charcoal">
-                          {p.logo && <img src={p.logo} alt="" width="20" height="20" class="h-5 w-5 border border-ink" loading="lazy" />}
+                        <span class:list={['inline-flex items-center gap-1 font-mono text-meta-data', r.out ? 'text-muted line-through' : 'text-charcoal']}>
+                          {p.logo && <img src={p.logo} alt="" width="20" height="20" class:list={['h-5 w-5 border border-ink', r.out && 'opacity-50 grayscale']} loading="lazy" />}
                           {p.name}
+                          {!r.out && (p.type === 'free' || p.type === 'ads') && (
+                            <span class="ml-1 border border-ink px-1 text-ink">{t(p.type === 'free' ? 'alerts.free' : 'alerts.ads')}</span>
+                          )}
                         </span>
                       ))}
                     </span>
@@ -116,6 +135,50 @@ await markNotificationsSeen(userId);
         </ul>
       )}
       <p class="mt-2 font-mono text-meta-data text-muted">{t('alerts.justwatch')}</p>
+    </div>
+
+    {/* Personas que sigues (botón «Seguir» en su ficha) */}
+    <div class="mt-10" id="personas">
+      <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-ink pb-2">
+        <h2 class="text-headline-lg text-ink">{t('people.section')} <span class="label">· {avisosPersonas.length}</span></h2>
+      </div>
+      {seguidas.length === 0 ? (
+        <p class="mt-3 max-w-2xl font-mono text-body-md text-muted">{t('people.none')}</p>
+      ) : (
+        <p class="mt-3 font-mono text-meta-data text-muted">
+          {t('people.following')}{' '}
+          {seguidas.map((s, i) => (
+            <>
+              {i > 0 && ', '}
+              <a href={localizePath(lang, `person/${s.personId}`)} class="text-ink underline decoration-ochre">{s.name}</a>
+            </>
+          ))}
+        </p>
+      )}
+      {avisosPersonas.length > 0 && (
+        <ul class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
+          {avisosPersonas.map((a) => {
+            const b = personaBriefs.get(a.tmdbId);
+            return (
+              <li class="bg-surface">
+                <a href={localizePath(lang, `film/${filmSlug(a.tmdbId, b?.title)}`)} class="flex gap-3 p-3 no-underline hover:bg-film-white">
+                  <div class="h-20 w-14 shrink-0 border border-ink bg-charcoal">
+                    {b?.poster && <img src={b.poster} srcset={posterSet(b.poster)} sizes="56px" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />}
+                  </div>
+                  <div class="min-w-0">
+                    <span class="label">{formatDate(a.createdAt, lang)}{!a.seenAt && <span class="ml-2 bg-ochre px-1 text-on-accent">{t('alerts.new')}</span>}</span>
+                    <span class="mt-1 block font-display text-headline-md leading-tight text-ink">{b?.title ?? `#${a.tmdbId}`}{b?.year && <span class="font-mono text-meta-data text-muted"> ({b.year})</span>}</span>
+                    <span class="mt-2 block font-mono text-meta-data text-charcoal">
+                      {a.personName} · {t(a.kind === 'open' ? 'people.open' : 'people.newFilm')}
+                    </span>
+                  </div>
+                </a>
+              </li>
+            );
+          })}
+          {avisosPersonas.length % 2 === 1 && <li class="hidden bg-surface sm:block" aria-hidden="true"></li>}
+        </ul>
+      )}
     </div>
 
     {!myProfile ? (

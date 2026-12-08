@@ -236,7 +236,20 @@ export function testEmail(siteUrl: string): BuiltEmail {
   return build(c, siteUrl);
 }
 
-type AlertCopy = Omit<Copy, 'subject'> & { subject: (n: number) => string };
+type AlertCopy = Omit<Copy, 'subject'> & {
+  subject: (n: number) => string;
+  /** Solo salidas (9-12-2026): asunto, titular y entrada propios. */
+  subjectOut: (n: number) => string;
+  titleOut: string;
+  introOut: string;
+  /** Llegan unas y se van otras en el mismo correo. */
+  introMix: string;
+  /** «ya no está en Netflix». */
+  gone: (plataformas: string) => string;
+  /** Cómo se ve al llegar, si no es por suscripción. */
+  free: string;
+  ads: string;
+};
 
 const STREAM_ALERT: Record<Lang, AlertCopy> = {
   es: {
@@ -247,6 +260,13 @@ const STREAM_ALERT: Record<Lang, AlertCopy> = {
     note: 'Los datos de dónde ver son de JustWatch y pueden cambiar.',
     ignore: 'Puedes dejar de recibir estos correos en tu cuenta, en «Avisos de plataformas».',
     fallback: 'Si el botón no funciona, copia esta dirección en tu navegador:',
+    subjectOut: (n) => (n === 1 ? 'Una película que tienes pendiente ha dejado tu plataforma' : `${n} películas que tienes pendientes han dejado tus plataformas`),
+    titleOut: 'Ya no está donde estaba',
+    introOut: 'De tu lista de pendientes, esto ha dejado una plataforma de tu país:',
+    introMix: 'De tu lista de pendientes, esto ha llegado a una plataforma de tu país o se ha ido de ella:',
+    gone: (p) => `ya no está en ${p}`,
+    free: 'gratis',
+    ads: 'gratis con anuncios',
   },
   en: {
     subject: (n) => (n === 1 ? 'A film on your watchlist is now on your platform' : `${n} films on your watchlist are now on your platforms`),
@@ -256,6 +276,13 @@ const STREAM_ALERT: Record<Lang, AlertCopy> = {
     note: 'Where-to-watch data comes from JustWatch and may change.',
     ignore: 'You can stop these emails from your account, under “Platform alerts”.',
     fallback: 'If the button does not work, copy this address into your browser:',
+    subjectOut: (n) => (n === 1 ? 'A film on your watchlist has left your platform' : `${n} films on your watchlist have left your platforms`),
+    titleOut: 'No longer where it was',
+    introOut: 'From your watchlist, this has left a platform in your country:',
+    introMix: 'From your watchlist, this has arrived on a platform in your country or left it:',
+    gone: (p) => `no longer on ${p}`,
+    free: 'free',
+    ads: 'free with ads',
   },
   gl: {
     subject: (n) => (n === 1 ? 'Unha película que tes pendente xa está na túa plataforma' : `${n} películas que tes pendentes xa están nas túas plataformas`),
@@ -265,6 +292,13 @@ const STREAM_ALERT: Record<Lang, AlertCopy> = {
     note: 'Os datos de onde ver son de JustWatch e poden cambiar.',
     ignore: 'Podes deixar de recibir estes correos na túa conta, en «Avisos de plataformas».',
     fallback: 'Se o botón non funciona, copia este enderezo no teu navegador:',
+    subjectOut: (n) => (n === 1 ? 'Unha película que tes pendente deixou a túa plataforma' : `${n} películas que tes pendentes deixaron as túas plataformas`),
+    titleOut: 'Xa non está onde estaba',
+    introOut: 'Da túa lista de pendentes, isto deixou unha plataforma do teu país:',
+    introMix: 'Da túa lista de pendentes, isto chegou a unha plataforma do teu país ou marchou dela:',
+    gone: (p) => `xa non está en ${p}`,
+    free: 'de balde',
+    ads: 'de balde con anuncios',
   },
   eu: {
     subject: (n) => (n === 1 ? 'Zain duzun film bat zure plataforman dago jada' : `Zain dituzun ${n} film zure plataformetan daude jada`),
@@ -274,6 +308,13 @@ const STREAM_ALERT: Record<Lang, AlertCopy> = {
     note: 'Non ikusi datuak JustWatchenak dira eta alda daitezke.',
     ignore: 'Zure kontuan, «Plataformen abisuak» atalean, utz diezaiokezu mezu hauek jasotzeari.',
     fallback: 'Botoiak funtzionatzen ez badu, kopiatu helbide hau nabigatzailean:',
+    subjectOut: (n) => (n === 1 ? 'Zain duzun film batek zure plataforma utzi du' : `Zain dituzun ${n} filmek zure plataformak utzi dituzte`),
+    titleOut: 'Ez dago lehen zegoen lekuan',
+    introOut: 'Zure zain-zerrendatik, honek zure herrialdeko plataforma bat utzi du:',
+    introMix: 'Zure zain-zerrendatik, hau zure herrialdeko plataforma batera iritsi da edo handik joan da:',
+    gone: (p) => `jada ez dago ${p}-n`,
+    free: 'doan',
+    ads: 'doan, iragarkiekin',
   },
   ca: {
     subject: (n) => (n === 1 ? 'Una pel·lícula que tens pendent ja és a la teva plataforma' : `${n} pel·lícules que tens pendents ja són a les teves plataformes`),
@@ -283,12 +324,127 @@ const STREAM_ALERT: Record<Lang, AlertCopy> = {
     note: 'Les dades d’on veure-la són de JustWatch i poden canviar.',
     ignore: 'Pots deixar de rebre aquests correus al teu compte, a «Avisos de plataformes».',
     fallback: 'Si el botó no funciona, copia aquesta adreça al teu navegador:',
+    subjectOut: (n) => (n === 1 ? 'Una pel·lícula que tens pendent ha deixat la teva plataforma' : `${n} pel·lícules que tens pendents han deixat les teves plataformes`),
+    titleOut: 'Ja no és on era',
+    introOut: 'De la teva llista de pendents, això ha deixat una plataforma del teu país:',
+    introMix: 'De la teva llista de pendents, això ha arribat a una plataforma del teu país o se n’ha anat:',
+    gone: (p) => `ja no és a ${p}`,
+    free: 'gratis',
+    ads: 'gratis amb anuncis',
   },
 };
 
-/** Correo de «ya está en tu plataforma»: una línea por película («Título — Netflix»). */
-export function streamAlertEmail(lang: Lang, lines: string[], url: string): BuiltEmail {
+export interface AlertLlegada {
+  title: string;
+  provider: string;
+  /** 'sub', 'free' o 'ads'; null en avisos antiguos. */
+  type?: string | null;
+}
+
+/** Junta las plataformas de cada película en una sola línea, en el orden de llegada. */
+function porPelicula<T extends { title: string }>(items: T[], texto: (x: T) => string): Map<string, string[]> {
+  const m = new Map<string, string[]>();
+  for (const x of items) m.set(x.title, [...(m.get(x.title) ?? []), texto(x)]);
+  return m;
+}
+
+/**
+ * Correo de avisos de plataformas: una línea por película. Lo que llega
+ * («Título — Filmin», «Título — RTVE Play (gratis)») y lo que se va
+ * («Título — ya no está en Netflix»), en un mismo correo.
+ */
+export function streamAlertEmail(lang: Lang, llegadas: AlertLlegada[], idas: { title: string; provider: string }[], url: string): BuiltEmail {
   const a = STREAM_ALERT[lang] ?? STREAM_ALERT[defaultLang];
+  const tipo = (t?: string | null) => (t === 'free' ? ` (${a.free})` : t === 'ads' ? ` (${a.ads})` : '');
+  const entran = porPelicula(llegadas, (x) => x.provider + tipo(x.type));
+  const salen = porPelicula(idas, (x) => x.provider);
+  const lines = [
+    ...[...entran].map(([t, ps]) => `${t} — ${ps.join(', ')}`),
+    ...[...salen].map(([t, ps]) => `${t} — ${a.gone(ps.join(', '))}`),
+  ];
+  const soloSalen = entran.size === 0;
+  const c: Copy = {
+    ...a,
+    subject: soloSalen ? a.subjectOut(salen.size) : a.subject(entran.size),
+    title: soloSalen ? a.titleOut : a.title,
+    intro: soloSalen ? a.introOut : salen.size ? a.introMix : a.intro,
+  };
+  return { subject: c.subject, html: layout(c, url, lines), text: plain(c, url, lines) };
+}
+
+type PersonCopy = Omit<Copy, 'subject'> & {
+  subject: (n: number) => string;
+  /** «Nombre: Título (2027)» */
+  nueva: (persona: string, titulo: string) => string;
+  /** «Nombre: Título, ya en Cine abierto» */
+  abierta: (persona: string, titulo: string) => string;
+};
+
+const PERSON_ALERT: Record<Lang, PersonCopy> = {
+  es: {
+    subject: (n) => (n === 1 ? 'Novedades de alguien a quien sigues' : `${n} novedades de gente a la que sigues`),
+    title: 'Lo nuevo de quien sigues',
+    intro: 'Películas nuevas de las personas que sigues, o suyas que ya se pueden ver enteras en Cine abierto:',
+    cta: 'Ver mis avisos',
+    note: 'Las filmografías son de TMDB y pueden cambiar.',
+    ignore: 'Puedes dejar de recibir estos correos en tu cuenta, en «Avisos de plataformas», o dejar de seguir a alguien desde su ficha.',
+    fallback: 'Si el botón no funciona, copia esta dirección en tu navegador:',
+    nueva: (p, t) => `${p}: ${t}`,
+    abierta: (p, t) => `${p}: ${t}, ya en Cine abierto`,
+  },
+  en: {
+    subject: (n) => (n === 1 ? 'News from someone you follow' : `${n} updates from people you follow`),
+    title: 'New from people you follow',
+    intro: 'New films from the people you follow, or films of theirs you can now watch in full on Open Cinema:',
+    cta: 'See my alerts',
+    note: 'Filmographies come from TMDB and may change.',
+    ignore: 'You can stop these emails from your account, under “Platform alerts”, or unfollow someone from their page.',
+    fallback: 'If the button does not work, copy this address into your browser:',
+    nueva: (p, t) => `${p}: ${t}`,
+    abierta: (p, t) => `${p}: ${t}, now on Open Cinema`,
+  },
+  gl: {
+    subject: (n) => (n === 1 ? 'Novidades de alguén a quen segues' : `${n} novidades de xente á que segues`),
+    title: 'O novo de quen segues',
+    intro: 'Películas novas das persoas que segues, ou súas que xa se poden ver enteiras en Cine aberto:',
+    cta: 'Ver os meus avisos',
+    note: 'As filmografías son de TMDB e poden cambiar.',
+    ignore: 'Podes deixar de recibir estes correos na túa conta, en «Avisos de plataformas», ou deixar de seguir a alguén desde a súa ficha.',
+    fallback: 'Se o botón non funciona, copia este enderezo no teu navegador:',
+    nueva: (p, t) => `${p}: ${t}`,
+    abierta: (p, t) => `${p}: ${t}, xa en Cine aberto`,
+  },
+  eu: {
+    subject: (n) => (n === 1 ? 'Jarraitzen duzun norbaiten berritasunak' : `Jarraitzen dituzunen ${n} berritasun`),
+    title: 'Jarraitzen dituzunen berria',
+    intro: 'Jarraitzen dituzun pertsonen film berriak, edo haienak Zinema irekian osorik ikus daitezkeenak:',
+    cta: 'Ikusi nire abisuak',
+    note: 'Filmografiak TMDBrenak dira eta alda daitezke.',
+    ignore: 'Zure kontuan, «Plataformen abisuak» atalean, utz diezaiokezu mezu hauek jasotzeari, edo norbait jarraitzeari utzi haren fitxatik.',
+    fallback: 'Botoiak funtzionatzen ez badu, kopiatu helbide hau nabigatzailean:',
+    nueva: (p, t) => `${p}: ${t}`,
+    abierta: (p, t) => `${p}: ${t}, orain Zinema irekian`,
+  },
+  ca: {
+    subject: (n) => (n === 1 ? 'Novetats d’algú que segueixes' : `${n} novetats de gent que segueixes`),
+    title: 'El nou de qui segueixes',
+    intro: 'Pel·lícules noves de les persones que segueixes, o seves que ja es poden veure senceres a Cinema obert:',
+    cta: 'Veure els meus avisos',
+    note: 'Les filmografies són de TMDB i poden canviar.',
+    ignore: 'Pots deixar de rebre aquests correus al teu compte, a «Avisos de plataformes», o deixar de seguir algú des de la seva fitxa.',
+    fallback: 'Si el botó no funciona, copia aquesta adreça al teu navegador:',
+    nueva: (p, t) => `${p}: ${t}`,
+    abierta: (p, t) => `${p}: ${t}, ja a Cinema obert`,
+  },
+};
+
+/** Correo de personas seguidas: una línea por película («Nombre: Título (2027)»). */
+export function personAlertEmail(lang: Lang, items: { person: string; title: string; year: string; open: boolean }[], url: string): BuiltEmail {
+  const a = PERSON_ALERT[lang] ?? PERSON_ALERT[defaultLang];
+  const lines = items.map((i) => {
+    const titulo = i.year ? `${i.title} (${i.year})` : i.title;
+    return i.open ? a.abierta(i.person, titulo) : a.nueva(i.person, titulo);
+  });
   const c: Copy = { ...a, subject: a.subject(lines.length) };
   return { subject: c.subject, html: layout(c, url, lines), text: plain(c, url, lines) };
 }
@@ -433,6 +589,15 @@ const NEWS_FOOTER: Record<Lang, { why: string; unsubscribe: string; prefs: strin
   ca: { why: 'Et arriba perquè tens compte a Cine Archive.', unsubscribe: 'Donar-me de baixa de les novetats', prefs: 'O canvia-ho al teu compte' },
 };
 
+/** Pie del correo de estrenos de los domingos: la baja quita solo ese. */
+const RELEASES_FOOTER: Record<Lang, { why: string; unsubscribe: string; prefs: string }> = {
+  es: { why: 'Te llega cada domingo porque tienes cuenta en Cine Archive.', unsubscribe: 'No quiero los estrenos de los domingos', prefs: 'O cámbialo en tu cuenta' },
+  en: { why: 'You get this every Sunday because you have a Cine Archive account.', unsubscribe: 'Stop the Sunday releases email', prefs: 'Or change it in your account' },
+  gl: { why: 'Chégache cada domingo porque tes conta en Cine Archive.', unsubscribe: 'Non quero as estreas dos domingos', prefs: 'Ou cámbiao na túa conta' },
+  eu: { why: 'Igandero jasotzen duzu Cine Archiven kontua duzulako.', unsubscribe: 'Ez ditut igandeetako estreinaldiak nahi', prefs: 'Edo aldatu zure kontuan' },
+  ca: { why: 'T’arriba cada diumenge perquè tens compte a Cine Archive.', unsubscribe: 'No vull les estrenes dels diumenges', prefs: 'O canvia-ho al teu compte' },
+};
+
 export interface NewsletterParts {
   subject: string;
   preheader: string;
@@ -447,8 +612,15 @@ export interface NewsletterParts {
  * su enlace cada una y, al pie, por qué llega y la baja en un clic (que además
  * va en la cabecera List-Unsubscribe: ver lib/newsletter.ts).
  */
-export function newsletterEmail(lang: Lang, n: NewsletterParts, unsubscribeUrl: string, accountUrl: string): BuiltEmail {
-  const f = NEWS_FOOTER[lang] ?? NEWS_FOOTER[defaultLang];
+export function newsletterEmail(
+  lang: Lang,
+  n: NewsletterParts,
+  unsubscribeUrl: string,
+  accountUrl: string,
+  pie: 'news' | 'releases' = 'news',
+): BuiltEmail {
+  const pies = pie === 'releases' ? RELEASES_FOOTER : NEWS_FOOTER;
+  const f = pies[lang] ?? pies[defaultLang];
   const items = n.items
     .map(
       (i) => `<tr><td style="padding:0 0 18px">

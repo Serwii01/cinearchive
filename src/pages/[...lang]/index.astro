@@ -426,9 +426,10 @@ const homeJsonLd = [
       <ul class="mt-4 border border-ink">
         {foroHilos.map((h, i) => (
           <li class:list={['bg-surface', i > 0 && 'border-t border-ink/40']}>
-            <a href={localizePath(lang, threadPath(h.id, h.title))} class="flex items-baseline justify-between gap-3 px-4 py-3 no-underline hover:bg-film-white">
-              <span class="font-display text-body-lg leading-tight text-ink">{h.title}</span>
-              <span class="shrink-0 font-mono text-meta-data text-muted">@{h.author.username} · {h.replies} {t('forum.replies')}</span>
+            <a href={localizePath(lang, threadPath(h.id, h.title))} class="flex flex-col gap-1 px-4 py-3 no-underline hover:bg-film-white sm:flex-row sm:items-baseline sm:justify-between sm:gap-3">
+              <span class="min-w-0 font-display text-body-lg leading-tight text-ink">{h.title}</span>
+              {/* En el móvil, debajo del título: a la derecha no cabía y ensanchaba la página a 320 px. */}
+              <span class="font-mono sm:shrink-0 text-meta-data text-muted">@{h.author.username} · {h.replies} {t('forum.replies')}</span>
             </a>
           </li>
         ))}

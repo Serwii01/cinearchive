@@ -46,6 +46,8 @@ const patchSchema = z.object({
   forumEmail: z.boolean().optional(),
   // Novedades de Cine Archive por correo (ver lib/newsletter.ts).
   newsEmail: z.boolean().optional(),
+  // Estrenos de los domingos por correo (ver lib/estrenosmail.ts).
+  releasesEmail: z.boolean().optional(),
 });
 
 /** PATCH — actualizar preferencias. */
@@ -76,6 +78,7 @@ export const PATCH: APIRoute = async ({ locals, request }) => {
       followEmail: data.followEmail ?? false,
       forumEmail: data.forumEmail ?? false,
       newsEmail: data.newsEmail ?? true,
+      releasesEmail: data.releasesEmail ?? true,
       updatedAt: new Date(),
     })
     .onConflictDoUpdate({
@@ -89,6 +92,7 @@ export const PATCH: APIRoute = async ({ locals, request }) => {
         ...(data.followEmail !== undefined ? { followEmail: data.followEmail } : {}),
         ...(data.forumEmail !== undefined ? { forumEmail: data.forumEmail } : {}),
         ...(data.newsEmail !== undefined ? { newsEmail: data.newsEmail } : {}),
+        ...(data.releasesEmail !== undefined ? { releasesEmail: data.releasesEmail } : {}),
         updatedAt: new Date(),
       },
     });

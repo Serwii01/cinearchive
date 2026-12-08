@@ -77,13 +77,49 @@ describe('withCallback', () => {
 
 describe('aviso de plataformas', () => {
   it('una línea por película, escapada, y el asunto cuenta cuántas', () => {
-    const uno = streamAlertEmail('es', ['Perfect Days — Filmin'], 'https://cinearchive.es/notifications');
+    const uno = streamAlertEmail('es', [{ title: 'Perfect Days', provider: 'Filmin', type: 'sub' }], [], 'https://cinearchive.es/notifications');
     expect(uno.subject).toContain('Una película');
     expect(uno.html).toContain('<li>Perfect Days — Filmin</li>');
     expect(uno.text).toContain('- Perfect Days — Filmin');
-    const dos = streamAlertEmail('en', ['<b>X</b> — Netflix', 'Y — Max'], 'https://cinearchive.es/en/notifications');
+    const dos = streamAlertEmail(
+      'en',
+      [
+        { title: '<b>X</b>', provider: 'Netflix' },
+        { title: 'Y', provider: 'Max' },
+      ],
+      [],
+      'https://cinearchive.es/en/notifications',
+    );
     expect(dos.subject).toMatch(/^2 films/);
     expect(dos.html).toContain('&lt;b&gt;X&lt;/b&gt;');
     expect(dos.html).not.toContain('<b>X</b>');
+  });
+
+  it('junta las plataformas de una película y dice si es gratis', () => {
+    const c = streamAlertEmail(
+      'es',
+      [
+        { title: 'Viridiana', provider: 'Filmin', type: 'sub' },
+        { title: 'Viridiana', provider: 'RTVE Play', type: 'free' },
+      ],
+      [],
+      'https://cinearchive.es/notifications',
+    );
+    expect(c.text).toContain('- Viridiana — Filmin, RTVE Play (gratis)');
+    expect(c.subject).toContain('Una película');
+  });
+
+  it('solo salidas: asunto y entrada propios', () => {
+    const c = streamAlertEmail('es', [], [{ title: 'Drive', provider: 'Netflix' }], 'https://cinearchive.es/notifications');
+    expect(c.subject).toContain('ha dejado');
+    expect(c.text).toContain('- Drive — ya no está en Netflix');
+    expect(c.text).toContain('ha dejado una plataforma');
+  });
+
+  it('llegadas y salidas en el mismo correo', () => {
+    const c = streamAlertEmail('en', [{ title: 'A', provider: 'Max' }], [{ title: 'B', provider: 'Netflix' }], 'https://cinearchive.es/en/notifications');
+    expect(c.subject).toMatch(/^A film on your watchlist is now/);
+    expect(c.text).toContain('- B — no longer on Netflix');
+    expect(c.text).toContain('arrived on a platform in your country or left it');
   });
 });

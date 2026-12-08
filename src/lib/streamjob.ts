@@ -8,9 +8,10 @@
  *     que no se han mirado en las últimas 20 horas, de la más olvidada a la más
  *     reciente, con un tope por vuelta para no pedir a TMDB miles de golpe.
  *  2. Para cada una se pide solo su «dónde ver» (todas las regiones en una
- *     petición) y se compara con la foto anterior (watch_snapshot). Lo nuevo
- *     se convierte en un aviso para cada usuario que la tiene pendiente en esa
- *     región y usa esa plataforma.
+ *     petición) y se compara con la foto anterior (watch_snapshot). Lo que
+ *     llega y lo que se va (si falta dos veces seguidas) se convierte en un
+ *     aviso para cada usuario que la tiene pendiente en esa región y usa esa
+ *     plataforma.
  *  3. A quien lo pidió, un correo con lo nuevo (uno por vuelta como mucho).
  *
  * Corre dentro del propio proceso de Node con un temporizador: en un VPS de
@@ -21,7 +22,7 @@ import { db } from '../db/client';
 import { filmsCache, streamAlerts, user, userFilms, userPreferences, watchSnapshot } from '../db/schema';
 import { WATCH_REGIONS } from '../data/countries';
 import { flattenRegion, getWatchProvidersRaw, type WatchAvailability } from './tmdb';
-import { alertableProviders, newArrivals, wantsProvider } from './streamalerts';
+import { alertableProviders, compareSnapshot, wantsProvider } from './streamalerts';
 import { mapLimit } from './recs';
 import { getFilmsBrief } from './films';
 import { emailConfigured, sendEmail } from './email';
@@ -70,7 +71,13 @@ export async function runStreamAlerts(): Promise<StreamRunResult> {
     }
     const ids = [...byFilm.keys()];
     const snaps = ids.length ? await db.select().from(watchSnapshot).where(inArray(watchSnapshot.tmdbId, ids)) : [];
-    const prev = new Map(snaps.map((s) => [`${s.tmdbId}:${s.region}`, s.providerIds]));
+    const prev = new Map(snaps.map((s) => [`${s.tmdbId}:${s.region}`, s]));
+    // El «dónde ver» guardado antes de esta vuelta: de ahí sale el nombre y el
+    // logo de una plataforma que se ha ido (la foto solo guarda ids).
+    const cached = ids.length
+      ? await db.select({ tmdbId: filmsCache.tmdbId, providers: filmsCache.providers }).from(filmsCache).where(inArray(filmsCache.tmdbId, ids))
+      : [];
+    const oldProviders = new Map(cached.map((c) => [c.tmdbId, (c.providers ?? {}) as Record<string, WatchAvailability>]));
 
     let alerts = 0;
     await mapLimit(ids, TMDB_PARALLEL, async (tmdbId) => {
@@ -82,24 +89,38 @@ export async function runStreamAlerts(): Promise<StreamRunResult> {
       }
 
       for (const reg of byFilm.get(tmdbId)!) {
-        const now = alertableProviders(flattenRegion(reg, raw[reg]));
-        const arrivals = newArrivals(prev.get(`${tmdbId}:${reg}`) ?? null, now);
+        const flat = flattenRegion(reg, raw[reg]);
+        const now = alertableProviders(flat);
+        const antes = prev.get(`${tmdbId}:${reg}`);
+        const diff = compareSnapshot(antes?.providerIds ?? null, antes?.pendingOut ?? null, now);
+        const foto = { providerIds: diff.providerIds, pendingOut: diff.pendingOut, checkedAt: new Date() };
         await db
           .insert(watchSnapshot)
-          .values({ tmdbId, region: reg, providerIds: now.map((p) => p.id), checkedAt: new Date() })
-          .onConflictDoUpdate({ target: [watchSnapshot.tmdbId, watchSnapshot.region], set: { providerIds: now.map((p) => p.id), checkedAt: new Date() } });
-        if (arrivals.length === 0) continue;
+          .values({ tmdbId, region: reg, ...foto })
+          .onConflictDoUpdate({ target: [watchSnapshot.tmdbId, watchSnapshot.region], set: foto });
+
+        // Nombre y logo de lo que se ha ido: de la ficha guardada o, si sigue en
+        // alquiler o compra en esa plataforma, de lo que acaba de llegar.
+        const conocidas = [...(oldProviders.get(tmdbId)?.[reg]?.providers ?? []), ...flat.providers];
+        const idas = diff.departures.flatMap((id) => {
+          const p = conocidas.find((c) => c.id === id);
+          return p ? [p] : [];
+        });
+        if (diff.arrivals.length === 0 && idas.length === 0) continue;
 
         const fans = await db
           .select({ userId: userFilms.userId, providers: userPreferences.watchProviders })
           .from(userFilms)
           .leftJoin(userPreferences, eq(userPreferences.userId, userFilms.userId))
           .where(and(eq(userFilms.tmdbId, tmdbId), eq(userFilms.status, 'want'), sql`coalesce(${userPreferences.watchRegion}, 'ES') = ${reg}`));
-        const rows = fans.flatMap((f) =>
-          arrivals
+        const rows = fans.flatMap((f) => [
+          ...diff.arrivals
             .filter((p) => wantsProvider(f.providers ?? [], p.id))
-            .map((p) => ({ userId: f.userId, tmdbId, region: reg, providerId: p.id, providerName: p.name, providerLogo: p.logo })),
-        );
+            .map((p) => ({ userId: f.userId, tmdbId, region: reg, providerId: p.id, providerName: p.name, providerLogo: p.logo, kind: 'in', watchType: p.type })),
+          ...idas
+            .filter((p) => wantsProvider(f.providers ?? [], p.id))
+            .map((p) => ({ userId: f.userId, tmdbId, region: reg, providerId: p.id, providerName: p.name, providerLogo: p.logo, kind: 'out', watchType: null })),
+        ]);
         if (rows.length) {
           const ins = await db.insert(streamAlerts).values(rows).onConflictDoNothing().returning({ id: streamAlerts.id });
           alerts += ins.length;
@@ -132,6 +153,8 @@ async function sendAlertEmails(): Promise<number> {
       userId: streamAlerts.userId,
       tmdbId: streamAlerts.tmdbId,
       providerName: streamAlerts.providerName,
+      kind: streamAlerts.kind,
+      watchType: streamAlerts.watchType,
       email: user.email,
       locale: userPreferences.locale,
     })
@@ -151,12 +174,17 @@ async function sendAlertEmails(): Promise<number> {
   for (const list of byUser.values()) {
     const lang = normalizeLang(list[0].locale);
     const briefs = await getFilmsBrief([...new Set(list.map((r) => r.tmdbId))], lang);
-    // Una línea por película, con todas sus plataformas nuevas juntas.
-    const perFilm = new Map<number, string[]>();
-    for (const r of list) perFilm.set(r.tmdbId, [...(perFilm.get(r.tmdbId) ?? []), r.providerName]);
-    const lines = [...perFilm.entries()].map(([id, ps]) => `${briefs.get(id)?.title ?? `#${id}`} — ${ps.join(', ')}`);
     const url = new URL(localizePath(lang, 'notifications'), site).href;
-    const ok = await sendEmail({ to: list[0].email, ...streamAlertEmail(lang, lines, url) });
+    const titulo = (id: number) => briefs.get(id)?.title ?? `#${id}`;
+    const ok = await sendEmail({
+      to: list[0].email,
+      ...streamAlertEmail(
+        lang,
+        list.filter((r) => r.kind !== 'out').map((r) => ({ title: titulo(r.tmdbId), provider: r.providerName, type: r.watchType })),
+        list.filter((r) => r.kind === 'out').map((r) => ({ title: titulo(r.tmdbId), provider: r.providerName })),
+        url,
+      ),
+    });
     if (ok) {
       await db.update(streamAlerts).set({ emailedAt: new Date() }).where(inArray(streamAlerts.id, list.map((r) => r.id)));
       sent++;

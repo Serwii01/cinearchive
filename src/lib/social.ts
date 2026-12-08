@@ -1,6 +1,6 @@
 import { and, count, desc, eq, gt, isNotNull, isNull, lt, lte, or, sql } from 'drizzle-orm';
 import { db } from '../db/client';
-import { profile, follows, user, userFilms, userViewings, streamAlerts } from '../db/schema';
+import { profile, follows, user, userFilms, userViewings, streamAlerts, personAlerts } from '../db/schema';
 import { buildFeed, pageFeed, type FeedItem } from './feed';
 import { newLikeCount } from './filmsocial';
 import { newForumNotificationCount } from './forumactivity';
@@ -235,7 +235,12 @@ export async function notificationCount(userId: string): Promise<number> {
     .select({ c: count() })
     .from(streamAlerts)
     .where(and(eq(streamAlerts.userId, userId), isNull(streamAlerts.seenAt)));
-  const alerts = Number(al?.c ?? 0);
+  // Y los de personas que sigue (película nueva, o suya en Cine abierto).
+  const [pa] = await db
+    .select({ c: count() })
+    .from(personAlerts)
+    .where(and(eq(personAlerts.userId, userId), isNull(personAlerts.seenAt)));
+  const alerts = Number(al?.c ?? 0) + Number(pa?.c ?? 0);
   if (!p) return alerts; // sin perfil no participa en la red social, pero los avisos sí le llegan
 
   const [pend] = await db
@@ -262,6 +267,7 @@ export async function notificationCount(userId: string): Promise<number> {
 export async function markNotificationsSeen(userId: string): Promise<void> {
   await db.update(profile).set({ notificationsSeenAt: new Date() }).where(eq(profile.userId, userId));
   await db.update(streamAlerts).set({ seenAt: new Date() }).where(and(eq(streamAlerts.userId, userId), isNull(streamAlerts.seenAt)));
+  await db.update(personAlerts).set({ seenAt: new Date() }).where(and(eq(personAlerts.userId, userId), isNull(personAlerts.seenAt)));
 }
 
 /* ------------------------------------------------------------------ *

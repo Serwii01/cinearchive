@@ -37,17 +37,27 @@ export function verifyUnsubscribe(userId: string, token: string): boolean {
   return token.length === esperado.length && timingSafeEqual(Buffer.from(token), Buffer.from(esperado));
 }
 
-export function unsubscribeUrl(userId: string, lang: Lang, base = site()): string {
+/**
+ * De qué se da de baja el enlace: 'news' (las novedades) o 'estrenos' (el
+ * correo de estrenos de los domingos, 9-12-2026). Cada correo quita solo lo
+ * suyo: quien no quiere los estrenos puede seguir con el boletín.
+ */
+export type BajaDe = 'news' | 'estrenos';
+export const isBajaDe = (v: unknown): v is BajaDe => v === 'news' || v === 'estrenos';
+
+export function unsubscribeUrl(userId: string, lang: Lang, base = site(), de: BajaDe = 'news'): string {
   const u = new URL(localizePath(lang, 'newsletter/baja'), base);
   u.searchParams.set('u', userId);
   u.searchParams.set('t', unsubscribeToken(userId));
+  if (de !== 'news') u.searchParams.set('l', de);
   return u.href;
 }
 /** URL a la que los clientes de correo hacen el POST de baja en un clic. */
-export function oneClickUrl(userId: string, base = site()): string {
+export function oneClickUrl(userId: string, base = site(), de: BajaDe = 'news'): string {
   const u = new URL('/api/news/unsubscribe', base);
   u.searchParams.set('u', userId);
   u.searchParams.set('t', unsubscribeToken(userId));
+  if (de !== 'news') u.searchParams.set('l', de);
   return u.href;
 }
 
@@ -57,6 +67,14 @@ export async function setNewsEmail(userId: string, on: boolean): Promise<void> {
     .insert(userPreferences)
     .values({ userId, newsEmail: on, updatedAt: new Date() })
     .onConflictDoUpdate({ target: userPreferences.userId, set: { newsEmail: on, updatedAt: new Date() } });
+}
+
+/** Apaga el correo de estrenos de los domingos de una cuenta. */
+export async function setReleasesEmail(userId: string, on: boolean): Promise<void> {
+  await db
+    .insert(userPreferences)
+    .values({ userId, releasesEmail: on, updatedAt: new Date() })
+    .onConflictDoUpdate({ target: userPreferences.userId, set: { releasesEmail: on, updatedAt: new Date() } });
 }
 
 /** Enlace de una novedad: una dirección completa tal cual, o una ruta de la web en el idioma de cada cual. */

@@ -45,7 +45,7 @@ const clase = (href: string, accent = false) => {
 };
 const btnClass = mobile
   ? 'label block w-full border-b border-ink px-4 py-4 text-left transition-colors hover:bg-ink hover:text-white'
-  : 'label hidden items-center border-l border-ink px-4 transition-colors hover:bg-ink hover:text-white 2xl:flex';
+  : 'label hidden items-center border-l border-ink px-4 transition-colors hover:bg-ink hover:text-white min-[1700px]:flex';
 
 const l = {
   login: localizePath(lang, 'login'),
@@ -65,10 +65,11 @@ const l = {
   <span data-variant="user" class="contents">
     {/* La campana vive en la barra en escritorio; en el menú móvil, como enlace. */}
     {mobile && <a href={l.notifications} class={clase(l.notifications)}>{t('nav.notifications')}</a>}
-    {/* En escritorio, «Para ti» y «Salir» solo desde 2xl: con el Foro en la barra y
-        la campana y la foto, a 1280 px no cabía todo y el logo se cortaba. Por
-        debajo siguen a mano en Mi cuenta (y en el menú móvil). */}
-    <a href={l.recs} class:list={[clase(l.recs), !mobile && 'hidden 2xl:flex']}>{t('nav.recommendations')}</a>
+    {/* En escritorio, «Para ti» y «Salir» solo desde 1700 px: con el Foro en la
+        barra, la campana y la foto no cabía todo, y lo que se encogía era la
+        foto (9-12-2026, a 1536 px con la barra de desplazamiento de Windows).
+        Por debajo siguen a mano en Mi cuenta (y en el menú móvil). */}
+    <a href={l.recs} class:list={[clase(l.recs), !mobile && 'hidden min-[1700px]:flex']}>{t('nav.recommendations')}</a>
     <a href={l.account} class={clase(l.account, true)}>{t('nav.account')}</a>
     <button type="button" data-logout aria-label={t('nav.logout')} title={t('nav.logout')} class={btnClass}>
       {

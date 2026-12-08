@@ -33,6 +33,50 @@ export function newArrivals(prevIds: readonly number[] | null, now: WatchProvide
   return now.filter((p) => !before.has(p.id));
 }
 
+export interface SnapshotDiff {
+  /** Plataformas que acaban de llegar (con su tipo: suscripción, gratis, anuncios). */
+  arrivals: WatchProvider[];
+  /** Ids de las que se han ido: faltaban ya en la comprobación anterior y siguen sin estar. */
+  departures: number[];
+  /** Lo que se guarda como foto nueva: lo que hay más lo que falta por primera vez. */
+  providerIds: number[];
+  /** Las que faltan por primera vez: si mañana siguen sin estar, se avisa. */
+  pendingOut: number[];
+}
+
+/**
+ * Compara la foto anterior con lo que hay ahora. Las llegadas avisan a la
+ * primera; las salidas, a la segunda vez que falta una plataforma, porque
+ * JustWatch a veces pierde una un día y la recupera al siguiente, y un aviso de
+ * «se ha ido» que no es verdad es peor que uno que llega un día tarde.
+ *
+ * Ni TMDB ni JustWatch dicen cuándo VA a irse una película: solo se puede
+ * avisar de que ya se fue. Sin foto anterior no hay nada que avisar.
+ */
+export function compareSnapshot(
+  prevIds: readonly number[] | null,
+  prevPending: readonly number[] | null,
+  now: WatchProvider[],
+): SnapshotDiff {
+  const nowIds = new Set(now.map((p) => p.id));
+  if (prevIds == null) return { arrivals: [], departures: [], providerIds: [...nowIds], pendingOut: [] };
+  const before = new Set(prevIds);
+  const pending = new Set(prevPending ?? []);
+  const departures: number[] = [];
+  const pendingOut: number[] = [];
+  for (const id of before) {
+    if (nowIds.has(id)) continue;
+    if (pending.has(id)) departures.push(id);
+    else pendingOut.push(id);
+  }
+  return {
+    arrivals: now.filter((p) => !before.has(p.id)),
+    departures,
+    providerIds: [...nowIds, ...pendingOut],
+    pendingOut,
+  };
+}
+
 /** ¿Le interesa esta plataforma? Sin plataformas elegidas, todas. */
 export function wantsProvider(userProviders: readonly number[], providerId: number): boolean {
   return userProviders.length === 0 || userProviders.includes(providerId);

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { alertableProviders, newArrivals, wantsProvider } from '../src/lib/streamalerts';
+import { alertableProviders, compareSnapshot, newArrivals, wantsProvider } from '../src/lib/streamalerts';
 import type { WatchAvailability, WatchProvider } from '../src/lib/tmdb';
 
 const p = (id: number, type: WatchProvider['type'], name = `P${id}`): WatchProvider => ({ id, name, logo: null, type });
@@ -34,5 +34,41 @@ describe('wantsProvider', () => {
   it('con plataformas elegidas, solo de esas', () => {
     expect(wantsProvider([8, 337], 337)).toBe(true);
     expect(wantsProvider([8, 337], 119)).toBe(false);
+  });
+});
+
+describe('compareSnapshot', () => {
+  const pv = (id: number, type: WatchProvider['type'] = 'sub') => ({ id, name: `P${id}`, logo: null, type }) as WatchProvider;
+
+  it('sin foto anterior no avisa de nada y guarda lo que hay', () => {
+    const d = compareSnapshot(null, null, [pv(8)]);
+    expect(d).toEqual({ arrivals: [], departures: [], providerIds: [8], pendingOut: [] });
+  });
+
+  it('una llegada avisa a la primera, con su tipo', () => {
+    const d = compareSnapshot([8], [], [pv(8), pv(35, 'free')]);
+    expect(d.arrivals.map((p) => [p.id, p.type])).toEqual([[35, 'free']]);
+    expect(d.departures).toEqual([]);
+  });
+
+  it('la primera vez que falta una plataforma no avisa: la deja pendiente y en la foto', () => {
+    const d = compareSnapshot([8, 337], [], [pv(8)]);
+    expect(d.departures).toEqual([]);
+    expect(d.pendingOut).toEqual([337]);
+    expect([...d.providerIds].sort((a, b) => a - b)).toEqual([8, 337]);
+  });
+
+  it('si falta dos veces seguidas, se ha ido', () => {
+    const d = compareSnapshot([8, 337], [337], [pv(8)]);
+    expect(d.departures).toEqual([337]);
+    expect(d.pendingOut).toEqual([]);
+    expect(d.providerIds).toEqual([8]);
+  });
+
+  it('si vuelve antes de la segunda vez, ni salida ni llegada', () => {
+    const d = compareSnapshot([8, 337], [337], [pv(8), pv(337)]);
+    expect(d.departures).toEqual([]);
+    expect(d.arrivals).toEqual([]);
+    expect(d.pendingOut).toEqual([]);
   });
 });
