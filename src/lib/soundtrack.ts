@@ -37,6 +37,36 @@ export interface BandaSonora {
   /** Enlaces directos (los que falten los pone la ficha como búsqueda). */
   escuchar: Partial<Record<Escucha, string>>;
   disco: Partial<Record<Disco, string>>;
+  /** Ficha del disco (portada, sello, cortes…), si alguna tienda la da. */
+  ficha?: FichaDisco | null;
+  /** De dónde salen los enlaces directos, para la nota al pie de la ficha. */
+  fuentes?: Fuente[];
+}
+
+export type Fuente = 'wikidata' | 'deezer' | 'apple' | 'discogs';
+
+export interface Corte {
+  n: number;
+  titulo: string;
+  /** Segundos. */
+  dur: number | null;
+}
+
+/**
+ * Lo que se sabe del disco, para la web de archivo: portada, fecha, sello,
+ * intérpretes y la lista de cortes. Sale de la primera tienda que lo tenga
+ * (Deezer, que lo da todo sin clave; si no, Apple; si no, Discogs).
+ */
+export interface FichaDisco {
+  portada: string | null;
+  /** «2010-07-09» o solo «2010». */
+  fecha: string | null;
+  sello: string | null;
+  artistas: string[];
+  cortes: Corte[];
+  /** Segundos en total. */
+  duracion: number | null;
+  fuente: Exclude<Fuente, 'wikidata'>;
 }
 
 export interface PeliculaBso {
@@ -217,6 +247,129 @@ export function partirDiscogs(titulo: string): { artist: string; title: string }
   return i < 0 ? { artist: '', title: titulo } : { artist: titulo.slice(0, i), title: titulo.slice(i + 3) };
 }
 
+// ------------------------------------------------- ficha del disco (puras)
+
+/** Solo portadas de estos servidores: la CSP de Caddy los admite y nada más. */
+const HOST_PORTADA = /^https:\/\/(cdn-images\.dzcdn\.net|e-cdns-images\.dzcdn\.net|is\d+-ssl\.mzstatic\.com|i\.discogs\.com)\//;
+export const portadaValida = (url: unknown): url is string => typeof url === 'string' && HOST_PORTADA.test(url);
+
+const MAX_CORTES = 80;
+const texto = (s: unknown) => (typeof s === 'string' && s.trim() ? s.trim() : null);
+const fechaValida = (s: unknown) => {
+  const f = texto(s)?.slice(0, 10) ?? null;
+  return f && /^\d{4}(-\d{2}-\d{2})?$/.test(f) && !f.startsWith('0000') ? f : null;
+};
+const sinRepetir = (xs: (string | null)[]) => [...new Set(xs.filter((x): x is string => !!x))];
+
+/** «2:34» o «1:02:03» (Discogs) → segundos. Pura. */
+export function segundos(dur: unknown): number | null {
+  const m = typeof dur === 'string' ? /^(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(dur.trim()) : null;
+  if (!m) return null;
+  return Number(m[1] ?? 0) * 3600 + Number(m[2]) * 60 + Number(m[3]);
+}
+
+export interface AlbumDeezer {
+  cover_medium?: string;
+  release_date?: string;
+  label?: string;
+  duration?: number;
+  contributors?: { name?: string; role?: string }[];
+  artist?: { name?: string };
+  tracks?: { data?: { title?: string; duration?: number }[] };
+}
+
+/** Respuesta de api.deezer.com/album/<id> → ficha. Pura. */
+export function deDeezer(a: AlbumDeezer): FichaDisco {
+  const cortes = (a.tracks?.data ?? [])
+    .filter((t) => texto(t.title))
+    .slice(0, MAX_CORTES)
+    .map((t, i) => ({ n: i + 1, titulo: texto(t.title)!, dur: typeof t.duration === 'number' && t.duration > 0 ? t.duration : null }));
+  const principales = (a.contributors ?? []).filter((c) => c.role === 'Main').map((c) => texto(c.name));
+  return {
+    portada: portadaValida(a.cover_medium) ? a.cover_medium : null,
+    fecha: fechaValida(a.release_date),
+    sello: texto(a.label),
+    artistas: sinRepetir(principales.length ? principales : [texto(a.artist?.name)]),
+    cortes,
+    duracion: typeof a.duration === 'number' && a.duration > 0 ? a.duration : null,
+    fuente: 'deezer',
+  };
+}
+
+export interface FilaItunes {
+  wrapperType?: string;
+  artistName?: string;
+  artworkUrl100?: string;
+  releaseDate?: string;
+  trackName?: string;
+  trackNumber?: number;
+  discNumber?: number;
+  trackTimeMillis?: number;
+}
+
+/**
+ * Respuesta de itunes.apple.com/lookup?entity=song → ficha. El primer
+ * resultado es el álbum y el resto, sus canciones. Apple no da el sello aparte
+ * (solo una línea de «℗» con la licencia), así que se queda sin él. Pura.
+ */
+export function deItunes(filas: FilaItunes[]): FichaDisco | null {
+  const album = filas.find((f) => f.wrapperType === 'collection');
+  if (!album) return null;
+  const canciones = filas
+    .filter((f) => f.wrapperType === 'track' && texto(f.trackName))
+    .sort((a, b) => (a.discNumber ?? 1) - (b.discNumber ?? 1) || (a.trackNumber ?? 0) - (b.trackNumber ?? 0))
+    .slice(0, MAX_CORTES);
+  const cortes = canciones.map((c, i) => ({
+    n: i + 1,
+    titulo: texto(c.trackName)!,
+    dur: c.trackTimeMillis ? Math.round(c.trackTimeMillis / 1000) : null,
+  }));
+  // La portada a 300 px (Apple la sirve al tamaño que se pida en la URL).
+  const portada = album.artworkUrl100?.replace(/\/100x100bb\.(jpg|png)$/, '/300x300bb.$1');
+  const total = cortes.reduce((s, c) => s + (c.dur ?? 0), 0);
+  return {
+    portada: portadaValida(portada) ? portada : null,
+    fecha: fechaValida(album.releaseDate),
+    sello: null,
+    artistas: sinRepetir([texto(album.artistName)]),
+    cortes,
+    duracion: total > 0 ? total : null,
+    fuente: 'apple',
+  };
+}
+
+export interface MasterDiscogs {
+  year?: number;
+  artists?: { name?: string }[];
+  images?: { type?: string; uri?: string; uri150?: string }[];
+  tracklist?: { type_?: string; title?: string; duration?: string }[];
+}
+
+/** Respuesta de api.discogs.com/masters/<id> → ficha (sin sello: está en cada edición). Pura. */
+export function deDiscogs(m: MasterDiscogs): FichaDisco {
+  const cortes = (m.tracklist ?? [])
+    .filter((t) => (t.type_ ?? 'track') === 'track' && texto(t.title))
+    .slice(0, MAX_CORTES)
+    .map((t, i) => ({ n: i + 1, titulo: texto(t.title)!, dur: segundos(t.duration) }));
+  const img = m.images?.find((i) => i.type === 'primary') ?? m.images?.[0];
+  const portada = img?.uri150 ?? img?.uri;
+  const total = cortes.reduce((s, c) => s + (c.dur ?? 0), 0);
+  return {
+    portada: portadaValida(portada) ? portada : null,
+    fecha: m.year && m.year > 1800 ? String(m.year) : null,
+    sello: null,
+    // Discogs numera a los homónimos: «John Williams (4)».
+    artistas: sinRepetir((m.artists ?? []).map((a) => texto(a.name)?.replace(/\s*\(\d+\)$/, '') ?? null)),
+    cortes,
+    duracion: total > 0 ? total : null,
+    fuente: 'discogs',
+  };
+}
+
+/** El número del final de un enlace de tienda («…/album/601778» → «601778»). Pura. */
+export const idDe = (url: string | undefined, tramo: string): string | null =>
+  url ? (new RegExp(`/${tramo}/(\\d+)(?:[/?#]|$)`).exec(url)?.[1] ?? null) : null;
+
 // ------------------------------------------------------------- consultas
 
 async function getJson<T>(url: string, headers: Record<string, string> = {}, ms = 10_000): Promise<T | null> {
@@ -324,23 +477,60 @@ export function getBandaSonora(tmdbId: number, p: PeliculaBso): Promise<BandaSon
   return memo
     .get(String(tmdbId), async () => {
       const wd = p.imdb ? await wikidata(p.imdb) : null;
-      const { bso, entera } = await completa(wd ?? { album: null, escuchar: {}, disco: {} }, p);
-      if ((p.imdb && !wd) || !entera) throw new Incompleta(bso);
+      const base = wd ?? { album: null, escuchar: {}, disco: {} };
+      const fuentes: Fuente[] = wd && (wd.album || Object.keys(wd.escuchar).length || Object.keys(wd.disco).length) ? ['wikidata'] : [];
+      const { bso, entera } = await completa(base, p, fuentes);
+      const ficha = await fichaDisco(bso);
+      bso.ficha = ficha ?? null;
+      bso.fuentes = fuentes;
+      if ((p.imdb && !wd) || !entera || ficha === undefined) throw new Incompleta(bso);
       return bso;
     })
     .catch((e) => (e instanceof Incompleta ? e.bso : Promise.reject(e)));
 }
 
 /** Capa 2: lo que Wikidata no tenga, se busca en Discogs, Deezer e iTunes a la vez. */
-async function completa(out: BandaSonora, p: PeliculaBso): Promise<{ bso: BandaSonora; entera: boolean }> {
+async function completa(out: BandaSonora, p: PeliculaBso, fuentes: Fuente[]): Promise<{ bso: BandaSonora; entera: boolean }> {
   const [dc, dz, it] = await Promise.all([
     out.disco.discogs ? null : discogs(p),
     out.escuchar.deezer ? null : deezer(p),
     out.escuchar.apple ? null : itunes(p),
   ]);
-  if (dc) out.disco.discogs = dc.url;
-  if (dz) out.escuchar.deezer = dz.url;
-  if (it) out.escuchar.apple = it.url;
+  if (dc) (out.disco.discogs = dc.url), fuentes.push('discogs');
+  if (dz) (out.escuchar.deezer = dz.url), fuentes.push('deezer');
+  if (it) (out.escuchar.apple = it.url), fuentes.push('apple');
   out.album ??= dc?.album ?? it?.album ?? dz?.album ?? null;
   return { bso: out, entera: dc !== undefined && dz !== undefined && it !== undefined };
+}
+
+/**
+ * Capa 3: la ficha del disco ya identificado, de la primera tienda que lo
+ * tenga. Deezer va primero porque lo da todo (sello, fecha, portada, cortes)
+ * sin clave; Apple no tiene sello; Discogs pide token. null si no hay disco;
+ * undefined si la tienda no respondió (y entonces no se guarda una semana).
+ */
+async function fichaDisco(b: BandaSonora): Promise<FichaDisco | null | undefined> {
+  const dz = idDe(b.escuchar.deezer, 'album');
+  if (dz) {
+    if (!rateLimit('bso:deezer', 40, 5_000)) return undefined;
+    const a = await getJson<AlbumDeezer & { error?: unknown }>(`https://api.deezer.com/album/${dz}`);
+    if (!a || a.error) return undefined;
+    return deDeezer(a);
+  }
+  const ap = idDe(b.escuchar.apple, 'album');
+  if (ap) {
+    if (!rateLimit('bso:itunes', 9, 60_000)) return undefined;
+    const d = await getJson<{ results?: FilaItunes[] }>(`https://itunes.apple.com/lookup?id=${ap}&entity=song&country=ES&limit=200`);
+    if (!d) return undefined;
+    return deItunes(d.results ?? []);
+  }
+  const dc = idDe(b.disco.discogs, 'master');
+  const token = process.env.DISCOGS_TOKEN;
+  if (dc && token) {
+    if (!rateLimit('bso:discogs', 50, 60_000)) return undefined;
+    const m = await getJson<MasterDiscogs>(`https://api.discogs.com/masters/${dc}`, { authorization: `Discogs token=${token}` });
+    if (!m) return undefined;
+    return deDiscogs(m);
+  }
+  return null;
 }

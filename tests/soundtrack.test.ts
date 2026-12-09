@@ -132,3 +132,69 @@ describe('quiereBandaSonora', () => {
     expect(quiereBandaSonora(null, 0)).toBe(false);
   });
 });
+
+// ------------------------------------------------- ficha del disco
+import { deDeezer, deDiscogs, deItunes, idDe, portadaValida, segundos } from '../src/lib/soundtrack';
+
+describe('ficha del disco', () => {
+  it('lee el álbum de Deezer: sello, fecha, intérpretes y cortes', () => {
+    const f = deDeezer({
+      cover_medium: 'https://cdn-images.dzcdn.net/images/cover/abc/250x250-000000-80-0-0.jpg',
+      release_date: '2010-07-09',
+      label: 'Watertower Music',
+      duration: 2953,
+      contributors: [{ name: 'Hans Zimmer', role: 'Main' }, { name: 'Otro', role: 'Featured' }],
+      tracks: { data: [{ title: 'Half Remembered Dream', duration: 71 }, { title: '', duration: 10 }, { title: 'Time', duration: 275 }] },
+    });
+    expect(f).toMatchObject({ fecha: '2010-07-09', sello: 'Watertower Music', artistas: ['Hans Zimmer'], duracion: 2953, fuente: 'deezer' });
+    expect(f.portada).toMatch(/^https:\/\/cdn-images\.dzcdn\.net\//);
+    expect(f.cortes).toEqual([
+      { n: 1, titulo: 'Half Remembered Dream', dur: 71 },
+      { n: 2, titulo: 'Time', dur: 275 },
+    ]);
+  });
+
+  it('lee Apple: ordena por disco y corte, suma la duración y agranda la portada', () => {
+    const f = deItunes([
+      { wrapperType: 'collection', artistName: 'Hans Zimmer', releaseDate: '2010-07-09T07:00:00Z', artworkUrl100: 'https://is1-ssl.mzstatic.com/image/thumb/x/100x100bb.jpg' },
+      { wrapperType: 'track', trackName: 'B', trackNumber: 1, discNumber: 2, trackTimeMillis: 60_000 },
+      { wrapperType: 'track', trackName: 'A', trackNumber: 2, discNumber: 1, trackTimeMillis: 30_400 },
+    ])!;
+    expect(f.cortes.map((c) => c.titulo)).toEqual(['A', 'B']);
+    expect(f).toMatchObject({ fecha: '2010-07-09', sello: null, duracion: 90, fuente: 'apple' });
+    expect(f.portada).toBe('https://is1-ssl.mzstatic.com/image/thumb/x/300x300bb.jpg');
+    expect(deItunes([])).toBeNull();
+  });
+
+  it('lee Discogs: solo cortes (no encabezados), año y artista sin el número de homónimo', () => {
+    const f = deDiscogs({
+      year: 1977,
+      artists: [{ name: 'John Williams (4)' }],
+      images: [{ type: 'secondary', uri: 'https://i.discogs.com/b.jpg' }, { type: 'primary', uri150: 'https://i.discogs.com/a.jpg' }],
+      tracklist: [{ type_: 'heading', title: 'Cara A' }, { type_: 'track', title: 'Main Title', duration: '5:20' }, { title: 'Sin duración', duration: '' }],
+    });
+    expect(f).toMatchObject({ fecha: '1977', artistas: ['John Williams'], portada: 'https://i.discogs.com/a.jpg', duracion: 320 });
+    expect(f.cortes).toEqual([
+      { n: 1, titulo: 'Main Title', dur: 320 },
+      { n: 2, titulo: 'Sin duración', dur: null },
+    ]);
+  });
+
+  it('no deja pasar portadas de otros servidores (la CSP no las admitiría)', () => {
+    expect(portadaValida('https://cdn-images.dzcdn.net/x.jpg')).toBe(true);
+    expect(portadaValida('https://is5-ssl.mzstatic.com/x.jpg')).toBe(true);
+    expect(portadaValida('http://cdn-images.dzcdn.net/x.jpg')).toBe(false);
+    expect(portadaValida('https://evil.example/x.jpg')).toBe(false);
+    expect(deDeezer({ cover_medium: 'https://evil.example/x.jpg' }).portada).toBeNull();
+  });
+
+  it('convierte duraciones y saca ids de los enlaces', () => {
+    expect(segundos('2:34')).toBe(154);
+    expect(segundos('1:02:03')).toBe(3723);
+    expect(segundos('')).toBeNull();
+    expect(idDe('https://www.deezer.com/album/601778', 'album')).toBe('601778');
+    expect(idDe('https://music.apple.com/es/album/380349905', 'album')).toBe('380349905');
+    expect(idDe('https://www.discogs.com/master/90350', 'master')).toBe('90350');
+    expect(idDe(undefined, 'album')).toBeNull();
+  });
+});

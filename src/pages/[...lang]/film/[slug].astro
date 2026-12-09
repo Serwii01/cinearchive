@@ -717,59 +717,89 @@ const crumbsJsonLd = breadcrumbLd([
           </div>
         </section>
 
-        {/* Banda sonora (lib/soundtrack.ts), junto a «Dónde ver»: es la otra
-            forma de «ver» la película. La ficha trae enlaces de búsqueda y el
-            navegador los cambia por los del álbum (lib/ui/bandasonora.ts). El
-            disco es un SVG propio: nada de logotipos de las tiendas. */}
+        {/* Banda sonora (lib/soundtrack.ts), junto a «Dónde ver»: la otra forma
+            de «ver» la película. Mismas piezas que el resto de la ficha: barra
+            negra, casillas con regla, cajitas como las plataformas y, al pie,
+            leyenda y fuentes como el mapa y JustWatch. La ficha pinta ya el
+            compositor y los enlaces de búsqueda; el navegador pide el disco al
+            llegar (lib/ui/bandasonora.ts) y rellena portada, datos y cortes. */}
+        {/* `v=2`: la respuesta ganó la ficha del disco y el navegador guarda la
+            anterior un día; con otra URL no se mezclan. Subirlo si cambia. */}
         {conBso && (
           <section
-            class="group border border-ink"
+            class="border border-ink"
             data-bso
-            data-src={`/api/soundtrack?tmdb=${tmdbId}`}
-            data-t={JSON.stringify({ open: t('film.bsoOpen') })}
+            data-src={`/api/soundtrack?tmdb=${tmdbId}&v=2`}
+            data-t={JSON.stringify({
+              locale: locales[lang],
+              open: t('film.bsoOpen'),
+              coverAlt: t('film.bsoCoverAlt'),
+              sources: t('film.bsoSources'),
+              dataFrom: t('film.bsoDataFrom'),
+              notFound: t('film.bsoNotFound'),
+              and: t('film.bsoAnd'),
+              composers: composers.map((c) => c.name),
+            })}
           >
             <h2 class="border-b border-ink bg-ink px-3 py-2 label text-background">{t('film.bsoAlbum')}</h2>
-            <div class="flex items-center gap-4 border-b border-outline-variant px-3 py-4">
-              {/* La funda, y el vinilo asomando: gira al pasar por encima. */}
-              <div class="relative h-20 w-28 shrink-0" aria-hidden="true">
-                <svg
-                  viewBox="0 0 100 100"
-                  class="absolute right-0 top-0 h-20 w-20 transition-transform duration-500 group-hover:translate-x-1 motion-safe:group-hover:animate-[spin_4s_linear_infinite]"
-                >
-                  <circle cx="50" cy="50" r="49" class="fill-ink" />
-                  {[44, 39, 34, 29, 24].map((r) => (
-                    <circle cx="50" cy="50" r={r} fill="none" class="stroke-charcoal" stroke-width="0.8" />
-                  ))}
-                  <path d="M50 4 A46 46 0 0 1 92 32" fill="none" class="stroke-background" stroke-opacity="0.25" stroke-width="3" />
-                  <circle cx="50" cy="50" r="17" class="fill-ochre" />
-                  <circle cx="50" cy="50" r="11" fill="none" class="stroke-ink" stroke-opacity="0.35" stroke-width="0.8" />
-                  <circle cx="50" cy="50" r="2.5" class="fill-background" />
-                </svg>
-                <div class="absolute left-0 top-0 flex h-20 w-20 items-end border border-ink bg-ochre p-1.5">
-                  <span class="font-display text-[1.6rem] leading-none text-ink">
-                    {composers[0]?.name.split(/\s+/).map((p) => p[0]).join('').slice(0, 3)}
-                  </span>
-                </div>
+
+            {/* Cabecera del disco: portada (si la hay) y título, como una ficha de archivo. */}
+            <div class="flex gap-3 border-b border-outline-variant px-3 py-3">
+              <div class="h-24 w-24 shrink-0 border border-ink bg-surface-dim" data-bso-portada hidden>
+                <img alt="" width="96" height="96" loading="lazy" decoding="async" class="h-full w-full object-cover" />
               </div>
-              <div class="min-w-0">
-                <p class="label">{t('film.music')}</p>
-                <p class="mt-1 font-display text-[1.35rem] leading-tight text-ink">
+              <div class="min-w-0 self-center">
+                <p class="label">{t('film.bsoAlbumLabel')}</p>
+                <p class="mt-1 font-display text-[1.35rem] leading-tight text-ink" data-bso-album hidden></p>
+                <p class="mt-1 font-mono text-meta-data text-muted" data-bso-estado>{t('film.bsoLooking')}</p>
+              </div>
+            </div>
+
+            <dl class="grid ruled grid-cols-2 border-b border-outline-variant">
+              <div class="col-span-2 bg-surface p-3">
+                <dt class="label">{t('film.music')}</dt>
+                <dd class="mt-1 font-mono text-meta-data text-ink">
                   {composers.map((c, i) => (
                     <Fragment>
                       {i > 0 && ', '}
-                      <a href={localizePath(lang, `person/${c.id}`)} class="hover:text-ochre-dim">{c.name}</a>
+                      <a href={localizePath(lang, `person/${c.id}`)} class="underline decoration-ochre underline-offset-2 hover:text-ochre-dim">{c.name}</a>
                     </Fragment>
                   ))}
-                </p>
-                <p class="mt-1 font-mono text-meta-data italic text-charcoal" data-bso-album hidden></p>
+                </dd>
               </div>
-            </div>
+              {(
+                [
+                  ['artistas', 'film.bsoPerformers', true],
+                  ['fecha', 'film.bsoReleased', false],
+                  ['sello', 'film.bsoRecordLabel', false],
+                  ['cortes', 'film.bsoTracks', false],
+                  ['duracion', 'film.bsoLength', false],
+                ] as const
+              ).map(([campo, clave, ancho]) => (
+                <div class:list={['bg-surface p-3', ancho && 'col-span-2']} data-bso-campo={campo} hidden>
+                  <dt class="label">{t(clave)}</dt>
+                  <dd class="mt-1 font-mono text-meta-data text-ink"></dd>
+                </div>
+              ))}
+            </dl>
+
+            {/* Lista de cortes, plegada: es índice de archivo, no lo primero que se lee. */}
+            <details class="group border-b border-outline-variant" data-bso-lista hidden>
+              <summary class="flex cursor-pointer list-none items-center justify-between px-3 py-2 hover:bg-surface-dim">
+                <span class="label">{t('film.bsoTracklist')}</span>
+                <span class="font-mono text-meta-data text-muted transition-transform group-open:rotate-90" aria-hidden="true">→</span>
+              </summary>
+              <ol class="max-h-80 overflow-y-auto border-t border-outline-variant px-3 py-2 font-mono text-meta-data"></ol>
+            </details>
+
             {(['escuchar', 'disco'] as const).map((grupo) => (
-              <div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3 last:border-b-0 sm:flex-row sm:items-center">
-                <span class="label shrink-0 sm:w-24">{sinDosPuntos(t(grupo === 'escuchar' ? 'film.bsoListen' : 'film.bsoRecord'))}</span>
+              <div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3">
+                <span class="label">{sinDosPuntos(t(grupo === 'escuchar' ? 'film.bsoListen' : 'film.bsoRecord'))}</span>
                 <ul class="flex flex-wrap gap-2">
                   {bsoSitios[grupo].map(([k, nombre]) => (
                     <li>
+                      {/* Mismo código que la leyenda del pie: cuadro ocre = va
+                          al disco; cuadro vacío y borde apagado = búsqueda. */}
                       <a
                         href={bsoBusca[k]}
                         target="_blank"
@@ -777,18 +807,9 @@ const crumbsJsonLd = breadcrumbLd([
                         title={t('film.bsoSearch').replace('{s}', nombre)}
                         data-bso-k={k}
                         data-name={nombre}
-                        class="flex items-center gap-1.5 border border-ink px-2 py-1 font-mono text-meta-data text-ink no-underline transition-colors hover:bg-ink hover:text-background data-[directo]:bg-ochre data-[directo]:hover:bg-ink"
+                        class="group/bso flex items-center gap-2 whitespace-nowrap border border-outline-variant px-2 py-1 font-mono text-meta-data text-muted no-underline transition-colors hover:border-ink hover:text-ink data-[directo]:border-ink data-[directo]:text-ink"
                       >
-                        <svg viewBox="0 0 12 12" class="h-3 w-3 shrink-0" aria-hidden="true">
-                          {grupo === 'escuchar' ? (
-                            <path d="M3 1.5v9l7.5-4.5z" fill="currentColor" />
-                          ) : (
-                            <Fragment>
-                              <circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.4" />
-                              <circle cx="6" cy="6" r="1.4" fill="currentColor" />
-                            </Fragment>
-                          )}
-                        </svg>
+                        <i class="leyenda-loc leyenda-loc--relato group-data-[directo]/bso:bg-ochre" aria-hidden="true"></i>
                         {nombre}
                       </a>
                     </li>
@@ -796,6 +817,15 @@ const crumbsJsonLd = breadcrumbLd([
                 </ul>
               </div>
             ))}
+
+            {/* Pie, como el de «Dónde ver» y la leyenda del mapa. */}
+            <div class="px-3 py-2">
+              <ul class="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-meta-data text-muted">
+                <li class="flex items-center gap-2"><i class="leyenda-loc" aria-hidden="true"></i>{t('film.bsoDirect')}</li>
+                <li class="flex items-center gap-2"><i class="leyenda-loc leyenda-loc--relato" aria-hidden="true"></i>{t('film.bsoSearchOnly')}</li>
+              </ul>
+              <p class="mt-1 font-mono text-meta-data text-muted" data-bso-fuentes hidden></p>
+            </div>
           </section>
         )}
 
