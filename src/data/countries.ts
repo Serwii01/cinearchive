@@ -26,8 +26,20 @@ export const COUNTRIES: Country[] = [
   { code: 'RU', es: 'Rusia', en: 'Russia' },
 ];
 
-export const countryName = (code: string, lang: 'es' | 'en'): string =>
-  COUNTRIES.find((c) => c.code === code)?.[lang] ?? code;
+/**
+ * Nombre del país en el idioma de la página. Castellano e inglés salen de la
+ * tabla; gallego, euskera y catalán, de Intl (antes caían en el código: «en
+ * ES» en la descripción de cada ficha).
+ */
+export const countryName = (code: string, lang: string): string => {
+  const fila = COUNTRIES.find((c) => c.code === code);
+  if (lang === 'es' || lang === 'en') return fila?.[lang] ?? code;
+  try {
+    return new Intl.DisplayNames([lang], { type: 'region' }).of(code) ?? fila?.es ?? code;
+  } catch {
+    return fila?.es ?? code;
+  }
+};
 
 /**
  * Regiones que ofrece el selector de "dónde ver". TMDB/JustWatch cubre 131, pero

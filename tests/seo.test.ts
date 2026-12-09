@@ -125,3 +125,19 @@ describe('datos estructurados de Biblioteca, Hemeroteca y Glosario', () => {
     expect(ld.hasDefinedTerm).toEqual([{ '@type': 'DefinedTerm', name: 'Raccord', description: 'Continuidad', inDefinedTermSet: 'https://x/glossary' }]);
   });
 });
+
+import { metaDescription } from '../src/lib/seo';
+
+describe('metaDescription', () => {
+  it('deja igual lo corto, salvo espacios y comas con espacio delante', () => {
+    expect(metaDescription('Dónde ver Origen:  Movistar Plus+ Ficción Total , Amazon.')).toBe('Dónde ver Origen: Movistar Plus+ Ficción Total, Amazon.');
+  });
+  it('corta lo largo en una palabra, con puntos suspensivos y sin pasar del tope', () => {
+    const largo = 'Dom Cobb es un ladrón hábil, el mejor de todos, especializado en el peligroso arte de extracción: el robo de secretos valiosos desde las profundidades del subconsciente durante el sueño.';
+    const d = metaDescription(largo);
+    expect(d.length).toBeLessThanOrEqual(160);
+    expect(d.endsWith('…')).toBe(true);
+    expect(largo.startsWith(d.slice(0, -1))).toBe(true);
+    expect(d.at(-2)).not.toBe(' ');
+  });
+});

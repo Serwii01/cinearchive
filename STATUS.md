@@ -42,6 +42,12 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-09 noche, más tarde (SEO)
+- Visitas (panel del CRM): el 99 % «directo» es casi todo robots (/foro igual en los cinco idiomas; EE. UU. y China por delante de España). De buscadores, el índice de Bing (bing, duckduckgo, yahoo, ecosia) trae más que Google, y chatgpt.com es la primera web que enlaza.
+- Hecho: el VideoObject de Cine abierto sale también suelto (`pdVideoObjectLd`, mismo `@id`); `max-image-preview:large` en todas las páginas indexables; las descripciones se limpian y recortan a ~160 en BaseLayout (`metaDescription` en lib/seo.ts); `countryName` da el país en gallego/euskera/catalán (antes «en ES»); personas con título «Nombre: películas, biografía y dónde verlas»; fichas y personas solo anuncian hreflang es/en (gl/eu/ca ya llevaban noindex sin texto propio, como el sitemap); IndexNow (lib/indexnow.ts): clave en /indexnow-key.txt (INDEXNOW_KEY o hash de BETTER_AUTH_SECRET), aviso al abrir un hilo y una vuelta cada 6 h por los artículos del día.
+- Pendiente de Sergio: Bing Webmaster Tools (importar desde Search Console), filtrar robots en Umami y entrar en Google en el panel del navegador para mirar Search Console (rendimiento, páginas no indexadas, sitemaps).
+- Ideas para después: hemeroteca y biblioteca con resumen y enlaces (hoy cada número tiene un solo enlace interno); paginar /cinema.
+
 ### 2026-12-09 noche, tarde (revisión de la web en producción y cinco arreglos)
 - Revisadas en producción ~70 páginas (5 idiomas), 800 imágenes, 1.200 enlaces, móvil, accesibilidad, cabeceras, sitemaps y APIs: nada roto. Ojo al repetirlo: un rastreo rápido agota el tope de Caddy (240/min por IP, cuenta también las imágenes) y salen 429 que no son fallos.
 - Arreglado: `/dossiers/` entra en la caché compartida (httpcache.ts; antes 2,5–3 s en frío); `/search` lleva noindex; canónica, hreflang y sitemap-0 sin barra final y Caddy redirige `/x/` → `/x` (301, GET/HEAD, fuera /api, conserva la consulta); `/api/soundtrack` da 404 (cacheado un día) si TMDB no conoce la película (getFilm añade el motivo de TMDB a su error); `/sitemap.xml` redirige a `sitemap-index.xml`, que ahora lista también editorial, films y people (`customSitemaps`).

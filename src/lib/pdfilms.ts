@@ -230,6 +230,7 @@ export function pdVideoLd(film: PdFilm, opts: { pageUrl: string; thumbUrl: strin
   const directores = film.director.split(',').map((name) => ({ '@type': 'Person', name: name.trim() }));
   const video: Record<string, unknown> = {
     '@type': 'VideoObject',
+    '@id': `${opts.pageUrl}#video`,
     name: nombre,
     description: opts.description,
     thumbnailUrl: [opts.thumbUrl],
@@ -258,6 +259,16 @@ export function pdVideoLd(film: PdFilm, opts: { pageUrl: string; thumbUrl: strin
     ...(pdLicenseUrl(film.license) ? { license: pdLicenseUrl(film.license) } : {}),
     ...(film.published ? { video } : {}),
   };
+}
+
+/**
+ * El vídeo de pdVideoLd como bloque propio. Dentro de Movie, Google no siempre
+ * lo toma por el vídeo de la página y la película no sale en la pestaña de
+ * vídeos; suelto (con el mismo @id, para que se sepa que es el mismo) sí.
+ */
+export function pdVideoObjectLd(movie: object): object | null {
+  const video = (movie as { video?: Record<string, unknown> }).video;
+  return video ? { '@context': 'https://schema.org', ...video } : null;
 }
 
 /**

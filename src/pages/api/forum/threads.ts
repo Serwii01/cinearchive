@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { avisaIndexNow, threadUrl } from '../../../lib/indexnow';
 import { z } from 'zod';
 import { createThread, validateThread, BODY_MAX, TITLE_MAX, FORUM_CATEGORIES } from '../../../lib/forum';
 import { rateLimit } from '../../../lib/ratelimit';
@@ -23,5 +24,7 @@ export const POST: APIRoute = async ({ locals, request }) => {
   const motivo = validateThread(parsed.data);
   if (motivo) return json(400, { error: motivo });
   const id = await createThread(w.userId, parsed.data);
+  // Que Bing (y ChatGPT, que busca en él) lo sepa ya; sin esperar la respuesta.
+  void avisaIndexNow([threadUrl(process.env.SITE_URL ?? 'https://cinearchive.es', id, parsed.data.title)]);
   return json(200, { id });
 };

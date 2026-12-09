@@ -5,6 +5,7 @@ import {
   pdRelated,
   pdIsoDuration,
   pdVideoLd,
+  pdVideoObjectLd,
   pdFilmPath,
   pdIsShort,
   pdLicenseUrl,
@@ -119,6 +120,12 @@ describe('Cine abierto: la lógica', () => {
     expect(ld.video.uploadDate).toBe('2010-01-02');
     expect(ld.video.embedUrl).toBe('https://archive.org/embed/Nosferatu');
     expect(ld.video.duration).toBe('PT1H34M');
+    // Y suelto, con el mismo @id, para que Google lo tome por el vídeo de la página.
+    const video = pdVideoObjectLd(ld) as Record<string, any>;
+    expect(video['@context']).toBe('https://schema.org');
+    expect(video['@type']).toBe('VideoObject');
+    expect(video['@id']).toBe('https://cinearchive.es/cinema/Nosferatu#video');
+    expect(pdVideoObjectLd(pdVideoLd(peli({}), { pageUrl: 'u', thumbUrl: 't', description: 'd' }))).toBeNull();
     // Sin fecha no se promete el vídeo (Google lo exige).
     expect((pdVideoLd(peli({}), { pageUrl: 'u', thumbUrl: 't', description: 'd' }) as Record<string, unknown>).video).toBeUndefined();
   });

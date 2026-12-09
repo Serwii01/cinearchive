@@ -13,6 +13,7 @@ import { startStreamAlerts } from './lib/streamjob';
 import { startEstrenosMail } from './lib/estrenosmail';
 import { startPersonAlerts } from './lib/personjob';
 import { startCacheCap } from './lib/cachecap';
+import { startIndexNow } from './lib/indexnow';
 import { languages, defaultLang, localizePath, stripLangPrefix, getLangFromUrl } from './i18n/ui';
 
 const LANGS = Object.keys(languages);
@@ -83,6 +84,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
     startPersonAlerts();
     startEstrenosMail();
     startCacheCap();
+    startIndexNow();
   }
 
   // Límite global por IP: primera barrera de la app contra inundación de

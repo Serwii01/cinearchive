@@ -303,3 +303,16 @@ export function definedTermSetLd(opts: {
     })),
   };
 }
+
+/**
+ * Descripción para la meta description: espacios limpios, sin « ,» y como
+ * mucho ~160 caracteres, cortada en una palabra y con «…». Google corta hacia
+ * los 155–160 y lo que pasa de ahí no se ve: mejor que el corte sea nuestro.
+ */
+export function metaDescription(text: string, max = 160): string {
+  const limpio = text.replace(/\s+/g, ' ').replace(/\s+([,.;:])/g, '$1').trim();
+  if (limpio.length <= max) return limpio;
+  const corte = limpio.slice(0, max - 1);
+  const espacio = corte.lastIndexOf(' ');
+  return `${(espacio > max * 0.6 ? corte.slice(0, espacio) : corte).replace(/[\s,.;:·—-]+$/, '')}…`;
+}

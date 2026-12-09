@@ -9,6 +9,7 @@ import Footer from '../components/Footer.astro';
 import Ticker from '../components/Ticker.astro';
 import ProfileNudge from '../components/ProfileNudge.astro';
 import TabBar from '../components/TabBar.astro';
+import { metaDescription } from '../lib/seo';
 import {
   getLangFromUrl,
   languages,
@@ -37,6 +38,13 @@ interface Props {
    * castellano en los cinco idiomas, y cada una era una redirección.
    */
   alternatePaths?: Partial<Record<Lang, string>>;
+  /**
+   * Idiomas que se anuncian como alternativas hreflang, si no son los cinco.
+   * Las fichas y las personas solo se indexan en castellano e inglés (en los
+   * otros tres el texto suele ser el castellano): anunciar esas versiones,
+   * que llevan noindex, era mandar a Google a páginas que luego no quiere.
+   */
+  alternateLangs?: Lang[];
 }
 
 // De la URL pedida (originPathname), no de Astro.url: en los 404, que se pintan
@@ -44,13 +52,15 @@ interface Props {
 const lang: Lang = getLangFromUrl(new URL(Astro.originPathname, Astro.url));
 const t = useTranslations(lang);
 
-const { title, description, image, noindex, ogType = 'website', jsonLd, alternatePaths } = Astro.props;
+const { title, description, image, noindex, ogType = 'website', jsonLd, alternatePaths, alternateLangs } = Astro.props;
 // El selector de idioma de la cabecera lleva a estas mismas rutas: si cambiara
 // solo el prefijo, desde /film/el-padrino-238 llevaría a /en/film/el-padrino-238,
 // que redirige a /en/film/the-godfather-238 (Search Console contaba cientos así).
 if (alternatePaths) Astro.locals.alternatePaths = alternatePaths;
 const pageTitle = title ? `${title} — ${t('site.title')}` : `${t('site.title')} — ${t('site.tagline')}`;
-const pageDesc = description ?? t('site.description');
+// Una sola vez para toda la web: limpia y recorta lo que pase de lo que
+// Google enseña (las fichas llegaban con 300 caracteres).
+const pageDesc = metaDescription(description ?? t('site.description'));
 
 // Escapa `<` para que un `</script>` en el contenido no rompa el bloque JSON-LD.
 const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
@@ -68,7 +78,7 @@ const canonical = new URL(ruta, Astro.site);
 const langs = Object.keys(languages) as Lang[];
 const alternates = noindex
   ? []
-  : langs.map((code) => ({
+  : langs.filter((code) => !alternateLangs || alternateLangs.includes(code)).map((code) => ({
       code,
       href: new URL(localizePath(code, alternatePaths?.[code] ?? stripLangPrefix(ruta)), Astro.site).href,
     }));
@@ -128,7 +138,11 @@ const umamiSrc = umamiId && umamiHost ? `https://${umamiHost}/script.js` : '';
     <meta name="mobile-web-app-capable" content="yes" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDesc} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    {/* max-image-preview:large: sin ella Google solo da miniaturas pequeñas y
+        las páginas no entran en Discover con la imagen grande. */}
+    {noindex
+      ? <meta name="robots" content="noindex, follow" />
+      : <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" />}
     <link rel="canonical" href={canonical.href} />
     <link
       rel="alternate"

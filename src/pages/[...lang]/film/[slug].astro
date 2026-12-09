@@ -153,7 +153,7 @@ const chip = enMias.length
 // y, si está en alguna plataforma, al principio de la descripción (con el
 // país, que es el que ve quien llega sin sesión). Luego, la sinopsis.
 const seoTitle = year ? t('film.seoTitle').replace('{title}', tmdb.title).replace('{year}', year) : tmdb.title;
-const seoPlataformas = watchNow(watch, []).map((p) => p.name);
+const seoPlataformas = watchNow(watch, []).map((p) => p.name.trim());
 const seoDesc = [
   seoPlataformas.length
     ? t('film.seoWatch')
@@ -164,8 +164,7 @@ const seoDesc = [
   tmdb.overview ?? '',
 ]
   .filter(Boolean)
-  .join(' ')
-  .slice(0, 300);
+  .join(' ');
 
 // Estado actual del usuario para esta película (si hay sesión).
 let userState: {
@@ -338,6 +337,7 @@ const crumbsJsonLd = breadcrumbLd([
   jsonLd={[movieJsonLd, crumbsJsonLd]}
   noindex={untranslated || !filmIndexable(tmdb)}
   alternatePaths={alternatePaths}
+  alternateLangs={['es', 'en']}
 >
   <article class="frame py-8 md:py-12">
     <a href={back.href} data-back class="label no-underline hover:text-ink">← {back.label}</a>

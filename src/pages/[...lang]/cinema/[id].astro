@@ -14,7 +14,7 @@ import {
   pdLicenseLabel,
   pdRelated,
   pdFilmPath,
-  pdVideoLd,
+  pdVideoLd, pdVideoObjectLd,
   pdTitle,
   pdKindPath,
   pdKinds,
@@ -75,12 +75,15 @@ const thumbAbs = new URL(pdThumbUrl(item.id), Astro.site).href;
 // El título en el idioma de la página: es el que se busca («El acorazado Potemkin»).
 const nombre = pdTitle(item, lang);
 const titulo = `${nombre} (${item.year}) · ${t('cinema.fullMovie')}`;
+const peliLd = pdVideoLd(item, { pageUrl, thumbUrl: thumbAbs, description: blurb, title: nombre });
+const videoLd = pdVideoObjectLd(peliLd);
 const jsonLd = [
   breadcrumbLd([
     { name: t('cinema.title'), url: new URL(localizePath(lang, 'cinema'), Astro.site).href },
     { name: nombre, url: pageUrl },
   ]),
-  pdVideoLd(item, { pageUrl, thumbUrl: thumbAbs, description: blurb, title: nombre }),
+  peliLd,
+  ...(videoLd ? [videoLd] : []),
 ];
 ---
 
