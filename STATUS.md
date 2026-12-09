@@ -7,7 +7,8 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Siguientes pasos
 - [ ] Foro sembrado el 9-12 (los 10 hilos de @cinearchive): responder desde tu cuenta a quien escriba en ellos los primeros días.
-- [ ] Banda sonora en la ficha de película: pendiente de decidir. Propuesta: en «Música» de Datos curiosos, enlace directo al álbum si Wikidata lo tiene (P406 → Spotify P2205 / Apple Music P2281 / MusicBrainz P436, perezoso y cacheado como premios), y si no, búsqueda en Spotify, YouTube Music y Apple Music; nada en cine mudo.
+- [ ] Banda sonora: poner `DISCOGS_TOKEN` en el `.env` del VPS (token personal en discogs.com/settings/developers) y reiniciar `app`. Sin él funciona todo menos la búsqueda en Discogs (capa 2).
+- [ ] Banda sonora, más adelante: fragmentos de 30 s de Deezer/iTunes en un `<audio>` (habría que añadir sus dominios a `media-src`). Sin reproductores incrustados de Spotify/Deezer (cookies de terceros, CSP).
 - [ ] Artículos programados: 12 escritos, uno cada jueves del 3-12-2026 al 18-02-2027 (src/data/programados/). Para seguir la serie, añadir archivos con fecha a partir del 25-02-2027. Hechas también 28 películas y 18 números de revista (sesión del 28-11).
 - [ ] Cineclub: los 26 largos nuevos llevan `cineclub: false` para no mover la rotación ya anunciada. Para meter alguno, fijarlo en src/data/cineclub.json (fecha, hora, película); quitar el `false` cambia las películas de todas las sesiones no fijadas. Se puede hacer cuando el cineclub pase del 20-12.
 - [ ] Lanzar de vez en cuando `node --env-file=.env scripts/fetch-pd.mjs`: avisa de las películas que Internet Archive retira («Ya no son movies»). El 28-11 había 7 rotas en producción; se arreglan con el campo `ia` (otra copia, misma URL de ficha).
@@ -40,6 +41,12 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Revisar en el móvil lo añadido estas semanas (foro, notificaciones, estrenos, atlas)
 
 ## Última sesión
+
+### 2026-12-09 (banda sonora en la ficha; rama musica/banda-sonora, sale de perfil/figuras-seguidas)
+- En «Música» de Datos curiosos: «Escuchar: Spotify · Apple Music · Deezer · YouTube Music» y «El disco: Discogs · Rate Your Music». La ficha pinta enlaces de búsqueda y el navegador pide /api/soundtrack al llegar (como premios) y cambia los que tengan álbum por enlaces directos, con «Banda sonora: <álbum>». Sin compositor y antes de 1930, no sale.
+- lib/soundtrack.ts, por capas: 1) Wikidata P406 → Spotify P2205, Apple P2281, Deezer P2723, YouTube Music P4300, Discogs P1954, RYM P8392; 2) lo que falte: Discogs (con DISCOGS_TOKEN, género Stage & Screen/estilo Soundtrack), Deezer e iTunes (sin clave), con el título original latino, el inglés y el de la web (dos consultas por sitio como mucho); 3) búsquedas. Solo vale un álbum si `coincide` (título de la película + compositor o «soundtrack»/género, sin remezclas ni discos anteriores). Caché en memoria 7 días; si una fuente falla o no hay cupo, no se guarda.
+- Probado en vivo: Origen, Parásitos, Amélie, Up, Chihiro, Totoro, Cinema Paradiso, El imperio contraataca y El laberinto del fauno con enlaces directos; El espíritu de la colmena (también un grupo de música) bien descartada; Pulp Fiction sin Deezer/Apple (no está en la tienda española).
+- Descartados: RYM/Sonemic sin API (403 y sus condiciones lo prohíben: solo enlaces), Odesli cerró su API pública, Spotify exige clave y limita apps nuevas, MusicBrainz no da enlaces de streaming.
 
 ### 2026-12-09 (figuras que sigues en el perfil; rama perfil/figuras-seguidas)
 - Perfil público (/u/<usuario>): junto a Seguidores y Siguiendo, «N Figuras» con las personas de TMDB que sigue (foto, oficio, enlace a su ficha). Mismas reglas que seguidores: el número siempre; la lista solo si `canViewActivity` (público, uno mismo o seguidor aceptado). La lista va ya en la página (máx. 100, sin API). En tu propio perfil, «Dejar de seguir» con confirmación en la fila (DELETE /api/me/person-follow).

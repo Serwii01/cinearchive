@@ -50,6 +50,7 @@ import { db } from '../../../db/client';
 import { userFilms } from '../../../db/schema';
 import { and, eq } from 'drizzle-orm';
 import '../../../styles/map.css';
+import { busquedas, quiereBandaSonora, titulosDeBusqueda } from '../../../lib/soundtrack';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -260,8 +261,17 @@ const composers = (tmdb.credits?.crew ?? [])
   .slice(0, 3)
   .map((c) => ({ id: c.id, name: c.name }));
 
-const facts: { label: string; value: string | null | false | undefined; composers?: typeof composers }[] = [
-  { label: t('film.music'), value: composers.map((c) => c.name).join(', '), composers },
+// Banda sonora (lib/soundtrack.ts): la ficha pinta ya los enlaces de búsqueda
+// y el navegador los cambia por los del álbum si se encuentra (/api/soundtrack).
+const conBso = quiereBandaSonora(year ? Number(year) : null, composers.length);
+const bsoBusca = busquedas({ titulos: titulosDeBusqueda(tmdb.original_title, tmdb.title, titles?.en) });
+const bsoSitios = {
+  escuchar: [['spotify', 'Spotify'], ['apple', 'Apple Music'], ['deezer', 'Deezer'], ['youtube', 'YouTube Music']],
+  disco: [['discogs', 'Discogs'], ['rym', 'Rate Your Music']],
+} as const;
+
+const facts: { label: string; value: string | null | false | undefined; composers?: typeof composers; bso?: boolean }[] = [
+  { label: t('film.music'), value: composers.map((c) => c.name).join(', ') || (conBso && ' '), composers, bso: conBso },
   { label: t('film.budget'), value: fmtMoney(tmdb.budget) },
   { label: t('film.revenue'), value: fmtMoney(tmdb.revenue) },
   { label: t('film.profit'), value: profitVal != null ? fmtMoney(profitVal) : null },
@@ -533,6 +543,35 @@ const crumbsJsonLd = breadcrumbLd([
                     ) : (
                       f.value
                     )}
+                    {f.bso && (
+                      <div
+                        class="mt-2 font-mono text-meta-data text-charcoal"
+                        data-bso
+                        data-src={`/api/soundtrack?tmdb=${tmdbId}`}
+                        data-t={JSON.stringify({ open: t('film.bsoOpen'), album: t('film.bsoAlbum') })}
+                      >
+                        <p class="text-ink" data-bso-album hidden></p>
+                        {(['escuchar', 'disco'] as const).map((grupo) => (
+                          <p class="mt-1">
+                            <span class="label">{t(grupo === 'escuchar' ? 'film.bsoListen' : 'film.bsoRecord')}</span>{' '}
+                            {bsoSitios[grupo].map(([k, nombre], i) => (
+                              <Fragment>
+                                {i > 0 && ' · '}
+                                <a
+                                  href={bsoBusca[k]}
+                                  target="_blank"
+                                  rel="noopener nofollow"
+                                  title={t('film.bsoSearch').replace('{s}', nombre)}
+                                  data-bso-k={k}
+                                  data-name={nombre}
+                                  class="underline decoration-ochre underline-offset-2 hover:text-ochre-dim"
+                                >{nombre}</a>
+                              </Fragment>
+                            ))}
+                          </p>
+                        ))}
+                      </div>
+                    )}
                   </dd>
                 </div>
               ))}
@@ -802,6 +841,7 @@ const crumbsJsonLd = breadcrumbLd([
 
   <script>
     import { cargaPremios } from '../../../lib/ui/premios';
+    import { cargaBandaSonora } from '../../../lib/ui/bandasonora';
     import { wireBackLinks } from '../../../lib/ui/backnav';
     wireBackLinks();
 
@@ -1057,6 +1097,9 @@ const crumbsJsonLd = breadcrumbLd([
 
     /* =============== Premios y candidaturas (Wikidata) =============== */
     cargaPremios(document.querySelector<HTMLElement>('#premios[data-src]'));
+
+    /* ============ Banda sonora: de búsqueda a enlace directo ============ */
+    cargaBandaSonora(document.querySelector<HTMLElement>('[data-bso][data-src]'));
 
     /* ================= Mapa de localizaciones (Wikidata) ================= */
     // Leaflet pesa, y la ficha es de lo más visitado del sitio: no se carga al

@@ -100,6 +100,7 @@ const API_ROUTES: ReadonlySet<string> = new Set([
   'people',
   'places',
   'search',
+  'soundtrack',
   'users',
   'visits',
 ]);
