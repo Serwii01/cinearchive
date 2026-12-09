@@ -7,7 +7,7 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Siguientes pasos
 - [ ] Tras desplegar lo del 9-12: en el VPS, `scripts/vps/sembrar-foro.sh` (siembra los 10 hilos de @cinearchive). Responder desde tu cuenta a quien escriba en ellos los primeros días.
-- [ ] Ficha de persona: pintar sus premios con /api/awards?person=<id> (como en la de película).
+- [x] Ficha de persona: pintar sus premios (hecho el 9-12-2026).
 - [ ] Artículos programados: 12 escritos, uno cada jueves del 3-12-2026 al 18-02-2027 (src/data/programados/). Para seguir la serie, añadir archivos con fecha a partir del 25-02-2027. Hechas también 28 películas y 18 números de revista (sesión del 28-11).
 - [ ] Cineclub: los 26 largos nuevos llevan `cineclub: false` para no mover la rotación ya anunciada. Para meter alguno, fijarlo en src/data/cineclub.json (fecha, hora, película); quitar el `false` cambia las películas de todas las sesiones no fijadas. Se puede hacer cuando el cineclub pase del 20-12.
 - [ ] Lanzar de vez en cuando `node --env-file=.env scripts/fetch-pd.mjs`: avisa de las películas que Internet Archive retira («Ya no son movies»). El 28-11 había 7 rotas en producción; se arreglan con el campo `ia` (otra copia, misma URL de ficha).
@@ -36,6 +36,10 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Crónicas con fotos del Festival de Sevilla si Ana Gómez Collado pasa más (campo photos, fotos a 3600/1800/900 px).
 
 ## Última sesión
+
+### 2026-12-09 (premios en la ficha de persona)
+- La ficha de persona pinta sus premios y candidaturas (Wikidata, `/api/awards?person=<id>`), entre la biografía y la filmografía, con la obra cuando Wikidata la da. Si no hay nada, la sección desaparece.
+- El código del navegador que los pinta pasó de la ficha de película a `src/lib/ui/premios.ts` (`cargaPremios`) y lo usan las dos fichas.
 
 ### 2026-12-09 (atlas: todos los países, 41 cinematografías, páginas, logros y buscador)
 - Petición de Sergio: mejoras 1, 2, 3, 4 y 6 del atlas.
@@ -73,7 +77,7 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ### 2026-12-09 (fichas completas, cabecera y foro)
 - Ficha de película: siguen los 8 principales y debajo «Todo el reparto y el equipo» (lib/credits.ts, /api/films/[id]/credits, 6 h de caché): reparto en páginas de 24 (lib/ui/paginas.ts) y equipo por departamentos plegables con cargos traducidos (dept.*, job.*). Premios: los del palmarés propio y los de Wikidata (lib/premios.ts, /api/awards?imdb=|person=, 24 h; 'awards' en API_ROUTES), dos columnas con «Ver todos». Probado con «Parásitos»: 85 actores en 4 páginas, 11 departamentos, 14 premios y 7 candidaturas.
-- Ficha de persona: filmografía entera por secciones (dirección, intérprete, guion, producción, otros; lib/people.ts sin tope), 20 por página y selector de orden (conocidas, recientes, antiguas, valoradas). Probado con Tarantino. Falta pintar sus premios (el endpoint ya admite `person=`).
+- Ficha de persona: filmografía entera por secciones (dirección, intérprete, guion, producción, otros; lib/people.ts sin tope), 20 por página y selector de orden (conocidas, recientes, antiguas, valoradas). Probado con Tarantino. Sus premios, desde el 9-12-2026.
 - Cabecera de escritorio: con sesión y el Foro en la barra no cabía a 1280 px (logo cortado, «Para ti» en dos líneas). Ahora nada se parte, menos relleno hasta 2xl y «Para ti» y «Salir» solo desde 2xl (siguen en Mi cuenta y en el menú móvil).
 - Foro: 10 hilos de arranque firmados por la cuenta de la web @cinearchive (nombre reservado; sin contraseña ni correo confirmado, solo firma). Texto en scripts/foro-semilla.json; los siembra scripts/sembrar-foro.mjs (se puede repetir sin duplicar). Decisión de Sergio: nada de cuentas que se hagan pasar por gente.
 - La BD local no tenía las migraciones del foro del 17 nov: se aplicaron con scripts/migrate.mjs.

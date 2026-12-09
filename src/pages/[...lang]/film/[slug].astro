@@ -801,6 +801,7 @@ const crumbsJsonLd = breadcrumbLd([
   </article>
 
   <script>
+    import { cargaPremios } from '../../../lib/ui/premios';
     import { wireBackLinks } from '../../../lib/ui/backnav';
     wireBackLinks();
 
@@ -1055,82 +1056,7 @@ const crumbsJsonLd = breadcrumbLd([
     }
 
     /* =============== Premios y candidaturas (Wikidata) =============== */
-    const premios = document.querySelector<HTMLElement>('#premios[data-src]');
-    if (premios) {
-      type Premio = { award: string; year: number | null; work?: string };
-      const T = JSON.parse(premios.dataset.t || '{}') as { wins: string; noms: string; none: string; showAll: string };
-      const caja = premios.querySelector<HTMLElement>('[data-premios]')!;
-      const hayPalmares = !!premios.querySelector('ul');
-      const columna = (titulo: string, lista: Premio[]) => {
-        const div = document.createElement('div');
-        const h = document.createElement('p');
-        h.className = 'label';
-        h.textContent = `${titulo} · ${lista.length}`;
-        const ul = document.createElement('ul');
-        ul.className = 'mt-2 flex flex-col gap-1.5';
-        const VISIBLES = 10;
-        lista.forEach((pr, i) => {
-          const li = document.createElement('li');
-          li.className = 'text-body-md leading-snug text-ink';
-          li.hidden = i >= VISIBLES;
-          li.textContent = pr.award;
-          const extra = [pr.year, pr.work].filter(Boolean).join(' · ');
-          if (extra) {
-            const s = document.createElement('span');
-            s.className = 'font-mono text-meta-data text-muted';
-            s.textContent = ` · ${extra}`;
-            li.append(s);
-          }
-          ul.append(li);
-        });
-        div.append(h, ul);
-        if (lista.length > VISIBLES) {
-          const b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'label mt-2 underline decoration-ochre underline-offset-2 hover:text-ochre-dim';
-          b.textContent = (T.showAll || '').replace('{n}', String(lista.length));
-          b.addEventListener('click', () => {
-            ul.querySelectorAll('li').forEach((li) => (li.hidden = false));
-            b.remove();
-          });
-          div.append(b);
-        }
-        return div;
-      };
-      const pide = async () => {
-        try {
-          const r = await fetch(premios.dataset.src!);
-          if (!r.ok) throw new Error();
-          const d = (await r.json()) as { wins: Premio[]; nominations: Premio[] };
-          if (!d.wins.length && !d.nominations.length) {
-            // Sin nada en Wikidata: si tampoco está en el palmarés, fuera la sección.
-            if (hayPalmares) caja.remove();
-            else premios.remove();
-            return;
-          }
-          const grid = document.createElement('div');
-          grid.className = 'grid grid-cols-1 gap-6 sm:grid-cols-2';
-          if (d.wins.length) grid.append(columna(T.wins, d.wins));
-          if (d.nominations.length) grid.append(columna(T.noms, d.nominations));
-          caja.replaceChildren(grid);
-          premios.querySelector<HTMLElement>('[data-premios-fuente]')!.hidden = false;
-        } catch {
-          if (hayPalmares) caja.remove();
-          else premios.remove();
-        }
-      };
-      if ('IntersectionObserver' in window) {
-        const obs = new IntersectionObserver(
-          (e) => {
-            if (!e.some((x) => x.isIntersecting)) return;
-            obs.disconnect();
-            void pide();
-          },
-          { rootMargin: '400px' },
-        );
-        obs.observe(premios);
-      } else void pide();
-    }
+    cargaPremios(document.querySelector<HTMLElement>('#premios[data-src]'));
 
     /* ================= Mapa de localizaciones (Wikidata) ================= */
     // Leaflet pesa, y la ficha es de lo más visitado del sitio: no se carga al

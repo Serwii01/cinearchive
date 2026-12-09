@@ -76,6 +76,9 @@ const sections: { label: string; films: FilmographyEntry[]; crew: boolean }[] = 
 ];
 const totalFilms = sections.reduce((n, s) => n + s.films.length, 0);
 const pagerT = { prev: t('pager.prev'), next: t('pager.next'), pageOf: t('pager.pageOf') };
+// Premios (Wikidata, por el id de TMDB de la persona): los pinta lib/ui/premios.ts
+// al llegar a la sección. Mismos textos que en la ficha de película.
+const premiosT = { wins: t('film.awardsWins'), noms: t('film.awardsNoms'), showAll: t('film.showAll') };
 
 // Enlace de "volver" según el origen real (cabecera Referer).
 const back = resolveBackLink(Astro.request.headers.get('referer'), lang, t, [
@@ -184,6 +187,12 @@ const jsonLd = [
           </div>
         )}
 
+        <section id="premios" class="mt-10" data-src={`/api/awards?person=${id}&lang=${lang}`} data-t={JSON.stringify(premiosT)}>
+          <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('film.awardsTitle')}</h2>
+          <div data-premios class="mt-4"><p class="font-mono text-meta-data text-muted">{t('film.loading')}</p></div>
+          <p data-premios-fuente class="mt-3 font-mono text-meta-data text-muted" hidden>{t('film.awardsSource')}</p>
+        </section>
+
         {/* Ordenar toda la filmografía: discreto, a la derecha, solo si hay de
             qué. Cada sección va por páginas de POR_PAGINA (script de abajo). */}
         {totalFilms > 6 && (
@@ -238,7 +247,9 @@ const jsonLd = [
   <script>
     import { wireBackLinks } from '../../../lib/ui/backnav';
     import { paginador } from '../../../lib/ui/paginas';
+    import { cargaPremios } from '../../../lib/ui/premios';
     wireBackLinks();
+    cargaPremios(document.querySelector<HTMLElement>('#premios[data-src]'));
 
     // Seguir a la persona. Sin sesión el botón es un enlace a entrar (y vuelve aquí).
     const seguir = document.querySelector<HTMLAnchorElement>('[data-seguir]');
