@@ -42,6 +42,10 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-09 noche (banda sonora y figuras, probadas y en main)
+- Probado en casa con `npm run dev` y la BD local (migración 0036 aplicada): Origen y Parásitos encuentran el álbum y cambian a directos Apple Music + Deezer / Apple Music + Discogs (sin DISCOGS_TOKEN); la petición sale solo al bajar a «Datos curiosos» (IntersectionObserver). Perfil /u/pruebadiario: «2 Figuras» y la ventana con foto y «Dirección». Sin probar: «Dejar de seguir» desde el propio perfil (pide sesión). 833 tests en verde.
+- Rama musica/banda-sonora juntada en main (fast-forward) y quitado el relevo del instituto.
+
 ### 2026-12-09 (banda sonora en la ficha; rama musica/banda-sonora, sale de perfil/figuras-seguidas)
 - En «Música» de Datos curiosos: «Escuchar: Spotify · Apple Music · Deezer · YouTube Music» y «El disco: Discogs · Rate Your Music». La ficha pinta enlaces de búsqueda y el navegador pide /api/soundtrack al llegar (como premios) y cambia los que tengan álbum por enlaces directos, con «Banda sonora: <álbum>». Sin compositor y antes de 1930, no sale.
 - lib/soundtrack.ts, por capas: 1) Wikidata P406 → Spotify P2205, Apple P2281, Deezer P2723, YouTube Music P4300, Discogs P1954, RYM P8392; 2) lo que falte: Discogs (con DISCOGS_TOKEN, género Stage & Screen/estilo Soundtrack), Deezer e iTunes (sin clave), con el título original latino, el inglés y el de la web (dos consultas por sitio como mucho); 3) búsquedas. Solo vale un álbum si `coincide` (título de la película + compositor o «soundtrack»/género, sin remezclas ni discos anteriores). Caché en memoria 7 días; si una fuente falla o no hay cupo, no se guarda.
