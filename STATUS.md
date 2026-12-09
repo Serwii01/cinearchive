@@ -37,6 +37,9 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-09 (atlas: Sáhara Occidental entero)
+- Natural Earth da las fronteras «de hecho»: Marruecos llegaba hasta Mauritania y el Sáhara Occidental era solo la franja al este del muro. `saharaEntero()` en `scripts/build-worldcountries.mjs` le pasa a EH la parte de Marruecos al sur de 27° 40′ (frontera internacional, como la ONU). Regenerado `worldcountries.json`.
+
 ### 2026-12-09 (premios en la ficha de persona)
 - La ficha de persona pinta sus premios y candidaturas (Wikidata, `/api/awards?person=<id>`), entre la biografía y la filmografía, con la obra cuando Wikidata la da. Si no hay nada, la sección desaparece.
 - El código del navegador que los pinta pasó de la ficha de película a `src/lib/ui/premios.ts` (`cargaPremios`) y lo usan las dos fichas.

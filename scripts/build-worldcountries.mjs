@@ -66,6 +66,32 @@ function ringCentroid(pts) {
   return a ? { area: Math.abs(a / 2), x: cx / (3 * a), y: cy / (3 * a) } : { area: 0, x: pts[0][0], y: pts[0][1] };
 }
 
+// Natural Earth dibuja las fronteras «de hecho»: Marruecos llega hasta
+// Mauritania y el Sáhara Occidental es solo la franja al este del muro. Decisión
+// de Sergio (9-12-2026): el Sáhara Occidental se ve entero, con su frontera
+// internacional (27° 40′ N), como lo reconoce la ONU (territorio no autónomo).
+// Se le pasa a EH la parte de Marruecos al sur de esa línea: la costa de Marruecos
+// de ahí abajo se une al contorno de EH, y en Marruecos se cierra el corte.
+function saharaEntero(features) {
+  const ma = features.find((f) => f.properties.ISO_A2_EH === 'MA');
+  const eh = features.find((f) => f.properties.ISO_A2_EH === 'EH');
+  if (ma?.geometry.type !== 'Polygon' || eh?.geometry.type !== 'Polygon') throw new Error('Sáhara: MA o EH no son un polígono simple');
+  const LIMITE = 27.7; // un poco por encima de 27° 40′, donde acaban los puntos de la frontera
+  const anillo = ma.geometry.coordinates[0];
+  const sur = anillo.map((p, i) => (p[1] < LIMITE ? i : -1)).filter((i) => i >= 0);
+  const [i, j] = [sur[0], sur.at(-1)];
+  if (sur.length !== j - i + 1) throw new Error('Sáhara: la parte sur de Marruecos no es un tramo seguido');
+  const mismo = (a, b) => a[0] === b[0] && a[1] === b[1];
+  // En EH, el muro va de la costa sur al norte; lo de antes (el borde este) se queda.
+  const ehAnillo = eh.geometry.coordinates[0];
+  const k = ehAnillo.findIndex((p, n) => n > 0 && anillo.slice(i, j + 1).some((q) => mismo(p, q)) && !mismo(p, ehAnillo[0]));
+  const c = anillo.findIndex((q) => mismo(q, ehAnillo[k]));
+  if (k < 0 || c < i || c > j) throw new Error('Sáhara: no encuentro dónde se tocan MA y EH en la costa');
+  // Borde este de EH + costa de Marruecos hacia el norte + cierre por la frontera de 27° 40′.
+  eh.geometry.coordinates = [[...ehAnillo.slice(0, k), ...anillo.slice(c, j + 1), ehAnillo[0]]];
+  ma.geometry.coordinates = [[...anillo.slice(0, i + 1), ...anillo.slice(j)]];
+}
+
 async function main() {
   const res = await fetch(SRC, { signal: AbortSignal.timeout(60_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -75,6 +101,7 @@ async function main() {
   const finos = (await res50.json()).features.filter((f) => DE_50M.includes(f.properties.ISO_A2_EH));
   if (finos.length !== DE_50M.length) throw new Error(`50m: faltan países de ${DE_50M.join(', ')}`);
   features = [...features.filter((f) => !DE_50M.includes(f.properties.ISO_A2_EH)), ...finos];
+  saharaEntero(features);
 
   // Primera pasada: límites de lo proyectado para encuadrar el lienzo.
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
