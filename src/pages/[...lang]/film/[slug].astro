@@ -270,8 +270,11 @@ const bsoSitios = {
   disco: [['discogs', 'Discogs'], ['rym', 'Rate Your Music']],
 } as const;
 
-const facts: { label: string; value: string | null | false | undefined; composers?: typeof composers; bso?: boolean }[] = [
-  { label: t('film.music'), value: composers.map((c) => c.name).join(', ') || (conBso && ' '), composers, bso: conBso },
+// En la tarjeta las etiquetas van como las de «Dónde ver»: sin los dos puntos.
+const sinDosPuntos = (s: string) => s.replace(/\s*:\s*$/, '');
+
+const facts: { label: string; value: string | null | false | undefined; composers?: typeof composers }[] = [
+  { label: t('film.music'), value: composers.map((c) => c.name).join(', '), composers },
   { label: t('film.budget'), value: fmtMoney(tmdb.budget) },
   { label: t('film.revenue'), value: fmtMoney(tmdb.revenue) },
   { label: t('film.profit'), value: profitVal != null ? fmtMoney(profitVal) : null },
@@ -543,35 +546,6 @@ const crumbsJsonLd = breadcrumbLd([
                     ) : (
                       f.value
                     )}
-                    {f.bso && (
-                      <div
-                        class="mt-2 font-mono text-meta-data text-charcoal"
-                        data-bso
-                        data-src={`/api/soundtrack?tmdb=${tmdbId}`}
-                        data-t={JSON.stringify({ open: t('film.bsoOpen'), album: t('film.bsoAlbum') })}
-                      >
-                        <p class="text-ink" data-bso-album hidden></p>
-                        {(['escuchar', 'disco'] as const).map((grupo) => (
-                          <p class="mt-1">
-                            <span class="label">{t(grupo === 'escuchar' ? 'film.bsoListen' : 'film.bsoRecord')}</span>{' '}
-                            {bsoSitios[grupo].map(([k, nombre], i) => (
-                              <Fragment>
-                                {i > 0 && ' · '}
-                                <a
-                                  href={bsoBusca[k]}
-                                  target="_blank"
-                                  rel="noopener nofollow"
-                                  title={t('film.bsoSearch').replace('{s}', nombre)}
-                                  data-bso-k={k}
-                                  data-name={nombre}
-                                  class="underline decoration-ochre underline-offset-2 hover:text-ochre-dim"
-                                >{nombre}</a>
-                              </Fragment>
-                            ))}
-                          </p>
-                        ))}
-                      </div>
-                    )}
                   </dd>
                 </div>
               ))}
@@ -742,6 +716,88 @@ const crumbsJsonLd = breadcrumbLd([
             )}
           </div>
         </section>
+
+        {/* Banda sonora (lib/soundtrack.ts), junto a «Dónde ver»: es la otra
+            forma de «ver» la película. La ficha trae enlaces de búsqueda y el
+            navegador los cambia por los del álbum (lib/ui/bandasonora.ts). El
+            disco es un SVG propio: nada de logotipos de las tiendas. */}
+        {conBso && (
+          <section
+            class="group border border-ink"
+            data-bso
+            data-src={`/api/soundtrack?tmdb=${tmdbId}`}
+            data-t={JSON.stringify({ open: t('film.bsoOpen') })}
+          >
+            <h2 class="border-b border-ink bg-ink px-3 py-2 label text-background">{t('film.bsoAlbum')}</h2>
+            <div class="flex items-center gap-4 border-b border-outline-variant px-3 py-4">
+              {/* La funda, y el vinilo asomando: gira al pasar por encima. */}
+              <div class="relative h-20 w-28 shrink-0" aria-hidden="true">
+                <svg
+                  viewBox="0 0 100 100"
+                  class="absolute right-0 top-0 h-20 w-20 transition-transform duration-500 group-hover:translate-x-1 motion-safe:group-hover:animate-[spin_4s_linear_infinite]"
+                >
+                  <circle cx="50" cy="50" r="49" class="fill-ink" />
+                  {[44, 39, 34, 29, 24].map((r) => (
+                    <circle cx="50" cy="50" r={r} fill="none" class="stroke-charcoal" stroke-width="0.8" />
+                  ))}
+                  <path d="M50 4 A46 46 0 0 1 92 32" fill="none" class="stroke-background" stroke-opacity="0.25" stroke-width="3" />
+                  <circle cx="50" cy="50" r="17" class="fill-ochre" />
+                  <circle cx="50" cy="50" r="11" fill="none" class="stroke-ink" stroke-opacity="0.35" stroke-width="0.8" />
+                  <circle cx="50" cy="50" r="2.5" class="fill-background" />
+                </svg>
+                <div class="absolute left-0 top-0 flex h-20 w-20 items-end border border-ink bg-ochre p-1.5">
+                  <span class="font-display text-[1.6rem] leading-none text-ink">
+                    {composers[0]?.name.split(/\s+/).map((p) => p[0]).join('').slice(0, 3)}
+                  </span>
+                </div>
+              </div>
+              <div class="min-w-0">
+                <p class="label">{t('film.music')}</p>
+                <p class="mt-1 font-display text-[1.35rem] leading-tight text-ink">
+                  {composers.map((c, i) => (
+                    <Fragment>
+                      {i > 0 && ', '}
+                      <a href={localizePath(lang, `person/${c.id}`)} class="hover:text-ochre-dim">{c.name}</a>
+                    </Fragment>
+                  ))}
+                </p>
+                <p class="mt-1 font-mono text-meta-data italic text-charcoal" data-bso-album hidden></p>
+              </div>
+            </div>
+            {(['escuchar', 'disco'] as const).map((grupo) => (
+              <div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3 last:border-b-0 sm:flex-row sm:items-center">
+                <span class="label shrink-0 sm:w-24">{sinDosPuntos(t(grupo === 'escuchar' ? 'film.bsoListen' : 'film.bsoRecord'))}</span>
+                <ul class="flex flex-wrap gap-2">
+                  {bsoSitios[grupo].map(([k, nombre]) => (
+                    <li>
+                      <a
+                        href={bsoBusca[k]}
+                        target="_blank"
+                        rel="noopener nofollow"
+                        title={t('film.bsoSearch').replace('{s}', nombre)}
+                        data-bso-k={k}
+                        data-name={nombre}
+                        class="flex items-center gap-1.5 border border-ink px-2 py-1 font-mono text-meta-data text-ink no-underline transition-colors hover:bg-ink hover:text-background data-[directo]:bg-ochre data-[directo]:hover:bg-ink"
+                      >
+                        <svg viewBox="0 0 12 12" class="h-3 w-3 shrink-0" aria-hidden="true">
+                          {grupo === 'escuchar' ? (
+                            <path d="M3 1.5v9l7.5-4.5z" fill="currentColor" />
+                          ) : (
+                            <Fragment>
+                              <circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.4" />
+                              <circle cx="6" cy="6" r="1.4" fill="currentColor" />
+                            </Fragment>
+                          )}
+                        </svg>
+                        {nombre}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </section>
+        )}
 
         {/* La saga, con carteles pequeños: es para orientarse, no para elegir. */}
         {saga && (

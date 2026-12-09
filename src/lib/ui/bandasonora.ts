@@ -2,13 +2,13 @@
  * Banda sonora en la ficha de película (lib/soundtrack.ts). La ficha ya trae
  * enlaces de BÚSQUEDA en cada sitio, que funcionan sin esperar a nada; al
  * llegar a la sección se pide /api/soundtrack y los que tengan álbum
- * identificado pasan a ser enlaces DIRECTOS, con el nombre del álbum encima.
+ * identificado pasan a ser enlaces DIRECTOS (en ocre), con el nombre del álbum bajo el compositor.
  *
- * El bloque lleva `data-src` y `data-t` ({ open, album }); cada enlace,
+ * El bloque lleva `data-src` y `data-t` ({ open }); cada enlace,
  * `data-bso-k` (spotify, apple, deezer, youtube, discogs, rym) y `data-name`.
  */
 type Respuesta = { album: string | null; escuchar: Record<string, string>; disco: Record<string, string> };
-type Textos = { open: string; album: string };
+type Textos = { open: string };
 
 export function cargaBandaSonora(bloque: HTMLElement | null): void {
   if (!bloque?.dataset.src) return;
@@ -30,7 +30,8 @@ export function cargaBandaSonora(bloque: HTMLElement | null): void {
       });
       const album = bloque.querySelector<HTMLElement>('[data-bso-album]');
       if (album && d.album) {
-        album.textContent = `${T.album}: ${d.album}`;
+        // La tarjeta ya se titula «Banda sonora»: aquí basta el nombre del disco.
+        album.textContent = d.album;
         album.hidden = false;
       }
     } catch {

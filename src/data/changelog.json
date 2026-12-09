@@ -30,7 +30,7 @@
         "Las fichas de directores, actrices y actores enseñan sus premios y candidaturas (Óscar, Globos de Oro, BAFTA, festivales…), con la película por la que fueron.",
         "En el atlas, el Sáhara Occidental se ve entero, con su frontera internacional, y Marruecos acaba donde acaba.",
         "En tu perfil, junto a seguidores y siguiendo, aparecen las figuras del cine que sigues (directores, actrices, actores…), con su foto y su oficio. Se ven como el resto del perfil: si es público, cualquiera; si es privado, solo quien te sigue. En tu propio perfil puedes dejar de seguirlas desde ahí.",
-        "Cada película tiene su banda sonora a mano: en «Música», enlaces para escucharla en Spotify, Apple Music, Deezer y YouTube Music, y para ver el disco en Discogs y Rate Your Music. Cuando encontramos el álbum exacto, el enlace va directo a él y te decimos cuál es; si no, te lleva a buscarlo."
+        "Cada película tiene su banda sonora a mano, en su propio recuadro junto a «Dónde ver», con el compositor y el disco: enlaces para escucharla en Spotify, Apple Music, Deezer y YouTube Music, y para ver el disco en Discogs y Rate Your Music. Cuando encontramos el álbum exacto, el enlace va directo a él y te decimos cuál es; si no, te lleva a buscarlo."
       ],
       "en": [
         "On every film, at the top, a strip says which platforms it is on («Available in · Spain»); tapping it takes you to the full where-to-watch box.",
@@ -52,7 +52,7 @@
         "Pages for directors and actors now show their awards and nominations (Oscars, Golden Globes, BAFTAs, festivals…), with the film each one was for.",
         "In the atlas, Western Sahara now appears whole, with its international border, and Morocco ends where it ends.",
         "On your profile, next to followers and following, you will now see the film figures you follow (directors, actors…), with their photo and what they do. They are visible like the rest of your profile: to anyone if it is public, only to your followers if it is private. On your own profile you can unfollow them from there.",
-        "Every film has its soundtrack at hand: under «Music», links to listen on Spotify, Apple Music, Deezer and YouTube Music, and to see the record on Discogs and Rate Your Music. When we find the exact album, the link goes straight to it and we tell you which one it is; otherwise it takes you to a search."
+        "Every film has its soundtrack at hand, in its own box next to «Where to watch», with the composer and the record: links to listen on Spotify, Apple Music, Deezer and YouTube Music, and to see the record on Discogs and Rate Your Music. When we find the exact album, the link goes straight to it and we tell you which one it is; otherwise it takes you to a search."
       ],
       "gl": [
         "En cada película, arriba, unha franxa di en que plataformas está («Dispoñible en · España»); ao premela lévate ao cadro completo de onde vela.",
@@ -74,7 +74,7 @@
         "As fichas de directores, actrices e actores amosan os seus premios e candidaturas (Óscar, Globos de Ouro, BAFTA, festivais…), coa película pola que foron.",
         "No atlas, o Sáhara Occidental vese enteiro, coa súa fronteira internacional, e Marrocos remata onde remata.",
         "No teu perfil, xunto a seguidores e seguindo, aparecen as figuras do cine que segues (directores, actrices, actores…), coa súa foto e o seu oficio. Vense coma o resto do perfil: se é público, calquera; se é privado, só quen te segue. No teu propio perfil podes deixar de seguilas desde aí.",
-        "Cada película ten a súa banda sonora a man: en «Música», ligazóns para escoitala en Spotify, Apple Music, Deezer e YouTube Music, e para ver o disco en Discogs e Rate Your Music. Cando atopamos o álbum exacto, a ligazón vai directa a el e dicímosche cal é; se non, lévate a buscalo."
+        "Cada película ten a súa banda sonora a man, no seu propio cadro xunto a «Onde ver», co compositor e o disco: ligazóns para escoitala en Spotify, Apple Music, Deezer e YouTube Music, e para ver o disco en Discogs e Rate Your Music. Cando atopamos o álbum exacto, a ligazón vai directa a el e dicímosche cal é; se non, lévate a buscalo."
       ],
       "eu": [
         "Film bakoitzean, goian, zerrenda batek esaten du zein plataformatan dagoen («Eskuragarri · Espainia»); sakatzean, non ikusi koadro osora eramaten zaitu.",
@@ -96,7 +96,7 @@
         "Zuzendari eta aktoreen fitxek beren sariak eta hautagaitzak erakusten dituzte (Oscarrak, Urrezko Globoak, BAFTAk, jaialdiak…), zein filmengatik izan ziren adierazita.",
         "Atlasean, Mendebaldeko Sahara osorik ikusten da, nazioarteko mugarekin, eta Maroko bere mugan amaitzen da.",
         "Zure profilean, jarraitzaileen eta jarraitzen dituzunen ondoan, jarraitzen dituzun zinemako figurak agertzen dira (zuzendariak, aktoreak…), argazkiarekin eta zertan aritzen diren. Profilaren gainerakoa bezala ikusten dira: publikoa bada, edonork; pribatua bada, jarraitzen zaituztenek bakarrik. Zure profilean bertan utz diezaiekezu jarraitzeari.",
-        "Film bakoitzak bere soinu-banda eskura du: «Musika» atalean, Spotify, Apple Music, Deezer eta YouTube Music-en entzuteko estekak, eta diskoa Discogs eta Rate Your Music-en ikusteko. Album zehatza aurkitzen dugunean, esteka zuzenean doa hara eta zein den esaten dizugu; bestela, bilatzera eramaten zaitu."
+        "Film bakoitzak bere soinu-banda eskura du, bere koadroan, «Non ikusi» atalaren ondoan, konpositorea eta diskoa barne: Spotify, Apple Music, Deezer eta YouTube Music-en entzuteko estekak, eta diskoa Discogs eta Rate Your Music-en ikusteko. Album zehatza aurkitzen dugunean, esteka zuzenean doa hara eta zein den esaten dizugu; bestela, bilatzera eramaten zaitu."
       ],
       "ca": [
         "A cada pel·lícula, a dalt, una franja diu a quines plataformes és («Disponible a · Espanya»); en prémer-la et porta al quadre complet d’on veure-la.",
@@ -118,7 +118,7 @@
         "Les fitxes de directors, actrius i actors ensenyen els seus premis i candidatures (Oscar, Globus d’Or, BAFTA, festivals…), amb la pel·lícula per la qual van ser.",
         "A l’atles, el Sàhara Occidental es veu sencer, amb la seva frontera internacional, i el Marroc acaba on acaba.",
         "Al teu perfil, al costat de seguidors i seguint, apareixen les figures del cinema que segueixes (directors, actrius, actors…), amb la seva foto i el seu ofici. Es veuen com la resta del perfil: si és públic, qualsevol; si és privat, només qui et segueix. Al teu perfil pots deixar de seguir-les des d’allà.",
-        "Cada pel·lícula té la seva banda sonora a mà: a «Música», enllaços per escoltar-la a Spotify, Apple Music, Deezer i YouTube Music, i per veure el disc a Discogs i Rate Your Music. Quan trobem l’àlbum exacte, l’enllaç hi va directe i et diem quin és; si no, et porta a cercar-lo."
+        "Cada pel·lícula té la seva banda sonora a mà, en el seu propi requadre al costat de «On veure-la», amb el compositor i el disc: enllaços per escoltar-la a Spotify, Apple Music, Deezer i YouTube Music, i per veure el disc a Discogs i Rate Your Music. Quan trobem l’àlbum exacte, l’enllaç hi va directe i et diem quin és; si no, et porta a cercar-lo."
       ]
     }
   },
