@@ -305,6 +305,10 @@ export const personFollows = pgTable(
       .references(() => user.id, { onDelete: 'cascade' }),
     personId: integer('person_id').notNull(),
     name: text('name').notNull(),
+    /** Foto y oficio de TMDB, para la lista «Figuras» del perfil sin pedir a TMDB
+     *  cada vez. Se guardan al seguir y personjob.ts los pone al día. */
+    profilePath: text('profile_path'),
+    department: text('department'),
     createdAt: timestamp('created_at').notNull().defaultNow(),
   },
   (t) => ({

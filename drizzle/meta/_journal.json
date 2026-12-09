@@ -253,6 +253,13 @@
       "when": 1796776374402,
       "tag": "0035_activar_correos_existentes",
       "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1796822503475,
+      "tag": "0036_figuras_seguidas",
+      "breakpoints": true
     }
   ]
 }

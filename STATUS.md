@@ -6,7 +6,8 @@
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.21 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
-- [ ] Tras desplegar lo del 9-12: en el VPS, `scripts/vps/sembrar-foro.sh` (siembra los 10 hilos de @cinearchive). Responder desde tu cuenta a quien escriba en ellos los primeros días.
+- [ ] Foro sembrado el 9-12 (los 10 hilos de @cinearchive): responder desde tu cuenta a quien escriba en ellos los primeros días.
+- [ ] Banda sonora en la ficha de película: pendiente de decidir. Propuesta: en «Música» de Datos curiosos, enlace directo al álbum si Wikidata lo tiene (P406 → Spotify P2205 / Apple Music P2281 / MusicBrainz P436, perezoso y cacheado como premios), y si no, búsqueda en Spotify, YouTube Music y Apple Music; nada en cine mudo.
 - [ ] Artículos programados: 12 escritos, uno cada jueves del 3-12-2026 al 18-02-2027 (src/data/programados/). Para seguir la serie, añadir archivos con fecha a partir del 25-02-2027. Hechas también 28 películas y 18 números de revista (sesión del 28-11).
 - [ ] Cineclub: los 26 largos nuevos llevan `cineclub: false` para no mover la rotación ya anunciada. Para meter alguno, fijarlo en src/data/cineclub.json (fecha, hora, película); quitar el `false` cambia las películas de todas las sesiones no fijadas. Se puede hacer cuando el cineclub pase del 20-12.
 - [ ] Lanzar de vez en cuando `node --env-file=.env scripts/fetch-pd.mjs`: avisa de las películas que Internet Archive retira («Ya no son movies»). El 28-11 había 7 rotas en producción; se arreglan con el campo `ia` (otra copia, misma URL de ficha).
@@ -39,6 +40,11 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Revisar en el móvil lo añadido estas semanas (foro, notificaciones, estrenos, atlas)
 
 ## Última sesión
+
+### 2026-12-09 (figuras que sigues en el perfil; rama perfil/figuras-seguidas)
+- Perfil público (/u/<usuario>): junto a Seguidores y Siguiendo, «N Figuras» con las personas de TMDB que sigue (foto, oficio, enlace a su ficha). Mismas reglas que seguidores: el número siempre; la lista solo si `canViewActivity` (público, uno mismo o seguidor aceptado). La lista va ya en la página (máx. 100, sin API). En tu propio perfil, «Dejar de seguir» con confirmación en la fila (DELETE /api/me/person-follow).
+- `person_follows` gana `profile_path` y `department` (migración 0036). Se guardan al seguir (getPersonCached, casi siempre en caché) y personjob.ts los pone al día en cada vuelta: así se rellenan solos los que ya se seguían (en ≤ 6 h tras desplegar).
+- /notifications no cambia. Oficio con `deptLabelKey` (claves search.dept.*), test en tests/personfollow.test.ts; changelog en la 1.25.
 
 ### 2026-12-09 (atlas: Sáhara Occidental entero)
 - Natural Earth da las fronteras «de hecho»: Marruecos llegaba hasta Mauritania y el Sáhara Occidental era solo la franja al este del muro. `saharaEntero()` en `scripts/build-worldcountries.mjs` le pasa a EH la parte de Marruecos al sur de 27° 40′ (frontera internacional, como la ONU). Regenerado `worldcountries.json`.

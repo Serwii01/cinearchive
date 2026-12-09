@@ -22,6 +22,8 @@ import {
   getMyProfile,
   instagramUrl,
 } from '../../../lib/social';
+import { countFollowedPeople, followedPeople, deptLabelKey } from '../../../lib/personfollow';
+import { profileUrl } from '../../../lib/tmdb';
 
 export const prerender = false;
 
@@ -40,6 +42,11 @@ const state = await followState(viewer?.id ?? null, target.userId);
 const isSelf = state === 'self';
 const canView = canViewActivity(viewer?.id ?? null, target, state);
 const counts = await followCounts(target.userId);
+// Figuras (directores, actrices…) que sigue: con las mismas reglas que
+// seguidores y siguiendo. El número se ve siempre; la lista, solo si el perfil
+// es visible. Son 100 como mucho, así que van ya en la página, sin API.
+const figurasTotal = await countFollowedPeople(target.userId);
+const figuras = canView && figurasTotal > 0 ? await followedPeople(target.userId) : [];
 // Para seguir hace falta tener perfil propio (username).
 const viewerHasProfile = viewer ? !!(await getMyProfile(viewer.id)) : false;
 
@@ -229,11 +236,13 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
               <>
                 <button type="button" data-conn="followers" class="text-left no-underline hover:text-muted"><strong class="text-headline-md">{counts.followers}</strong> {t('profile.followers')}</button>
                 <button type="button" data-conn="following" class="text-left no-underline hover:text-muted"><strong class="text-headline-md">{counts.following}</strong> {t('profile.following')}</button>
+                <button type="button" data-figuras-open class="text-left no-underline hover:text-muted"><strong class="text-headline-md" data-figuras-n>{figurasTotal}</strong> {t('profile.figures')}</button>
               </>
             ) : (
               <>
                 <span><strong class="text-headline-md">{counts.followers}</strong> {t('profile.followers')}</span>
                 <span><strong class="text-headline-md">{counts.following}</strong> {t('profile.following')}</span>
+                <span><strong class="text-headline-md">{figurasTotal}</strong> {t('profile.figures')}</span>
               </>
             )}
           </div>
@@ -439,6 +448,56 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
       <ul id="conn-list" class="max-h-[60vh] divide-y divide-outline overflow-y-auto"></ul>
     </div>
   </div>
+
+  {/* Figuras que sigue (botón «Seguir» de las fichas de persona) */}
+  {canView && (
+    <div
+      id="figuras-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-ink/60 p-4 sm:p-8"
+      data-confirm={t('profile.confirm')}
+      data-cancel={t('profile.cancel')}
+      data-empty={t('profile.noFigures')}
+    >
+      <div class="w-full max-w-md border-2 border-ink bg-surface" role="dialog" aria-modal="true" aria-labelledby="figuras-title">
+        <header class="flex items-center justify-between border-b-2 border-ink px-4 py-3">
+          <h2 id="figuras-title" class="font-display text-headline-md text-ink">{t('profile.figuresTitle')}</h2>
+          <button id="figuras-close" type="button" aria-label={t('profile.close')} class="flex h-8 w-8 items-center justify-center border border-ink font-mono text-headline-md leading-none transition-colors hover:bg-ink hover:text-white">✕</button>
+        </header>
+        <ul id="figuras-list" class="max-h-[60vh] divide-y divide-outline overflow-y-auto">
+          {figuras.length === 0 ? (
+            <li class="px-4 py-6 text-center font-mono text-meta-data text-muted">{t('profile.noFigures')}</li>
+          ) : (
+            figuras.map((p) => {
+              const oficio = deptLabelKey(p.department);
+              const foto = profileUrl(p.profilePath);
+              return (
+                <li class="flex items-center" data-row>
+                  <a href={localizePath(lang, `person/${p.personId}`)} class="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 no-underline hover:bg-film-white">
+                    <span class="inline-flex h-12 w-10 shrink-0 items-center justify-center overflow-hidden border border-ink bg-charcoal text-white">
+                      {foto ? (
+                        <img src={foto} alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+                      ) : (
+                        <span class="font-display text-body-md leading-none">{p.name.trim().split(/\s+/).slice(0, 2).map((w) => w[0]?.toUpperCase() ?? '').join('')}</span>
+                      )}
+                    </span>
+                    <span class="min-w-0">
+                      <span class="block truncate font-display text-headline-md text-ink">{p.name}</span>
+                      {oficio && <span class="block font-mono text-meta-data text-muted">{t(oficio)}</span>}
+                    </span>
+                  </a>
+                  {isSelf && (
+                    <span class="flex shrink-0 items-center gap-1 pr-3" data-figura-box data-id={p.personId}>
+                      <button type="button" data-act class="label border border-ink px-2 py-1 transition-colors hover:bg-error hover:text-white">{t('profile.unfollow')}</button>
+                    </span>
+                  )}
+                </li>
+              );
+            })
+          )}
+        </ul>
+      </div>
+    </div>
+  )}
 
   {/* Visor de la foto de perfil en grande */}
   {target.avatarType && (
@@ -671,6 +730,67 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && isOpen()) close();
+    });
+  }
+
+  // --- Figuras que sigue: la lista ya viene en la página ---
+  const figModal = document.getElementById('figuras-modal') as HTMLElement | null;
+  const figOpen = document.querySelector<HTMLElement>('[data-figuras-open]');
+  if (figModal && figOpen) {
+    const figList = document.getElementById('figuras-list') as HTMLElement;
+    let figFocus: HTMLElement | null = null;
+    const figClose = () => {
+      figModal.classList.add('hidden');
+      figModal.classList.remove('flex');
+      document.body.style.overflow = '';
+      figFocus?.focus();
+    };
+    figOpen.addEventListener('click', () => {
+      figFocus = document.activeElement as HTMLElement;
+      figModal.classList.remove('hidden');
+      figModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('figuras-close')?.focus();
+    });
+    document.getElementById('figuras-close')?.addEventListener('click', figClose);
+    figModal.addEventListener('click', (e) => { if (e.target === figModal) figClose(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && figModal.classList.contains('flex')) figClose(); });
+
+    // Dejar de seguir (solo en tu propio perfil), con confirmación en la fila.
+    figList.addEventListener('click', async (e) => {
+      const el = e.target as HTMLElement;
+      const box = el.closest<HTMLElement>('[data-figura-box]');
+      if (!box) return;
+      e.preventDefault();
+      if (el.closest('[data-act]')) {
+        box.dataset.prev = box.innerHTML;
+        box.replaceChildren();
+        const si = document.createElement('button');
+        si.type = 'button';
+        si.dataset.yes = '';
+        si.className = 'label border border-error bg-error px-2 py-1 text-white';
+        si.textContent = figModal.dataset.confirm!;
+        const no = document.createElement('button');
+        no.type = 'button';
+        no.dataset.no = '';
+        no.className = 'label border border-ink px-2 py-1 transition-colors hover:bg-ink hover:text-white';
+        no.textContent = figModal.dataset.cancel!;
+        box.append(si, no);
+      } else if (el.closest('[data-no]')) {
+        box.innerHTML = box.dataset.prev ?? '';
+      } else if (el.closest('[data-yes]')) {
+        const r = await fetch(`/api/me/person-follow?id=${encodeURIComponent(box.dataset.id!)}`, { method: 'DELETE' }).catch(() => null);
+        if (!r?.ok) { box.innerHTML = box.dataset.prev ?? ''; return; }
+        box.closest('[data-row]')?.remove();
+        const n = document.querySelector('[data-figuras-n]');
+        if (n) n.textContent = String(Math.max(0, (parseInt(n.textContent || '0', 10) || 0) - 1));
+        if (!figList.querySelector('[data-row]')) {
+          const li = document.createElement('li');
+          li.className = 'px-4 py-6 text-center font-mono text-meta-data text-muted';
+          li.textContent = figModal.dataset.empty!;
+          figList.append(li);
+        }
+      }
     });
   }
 

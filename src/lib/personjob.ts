@@ -62,6 +62,18 @@ export async function runPersonAlerts(): Promise<{ people: number; alerts: numbe
       const n = novedadesPersona(prev.get(personId) ?? null, peliculasDe(person), abiertas, hoy);
       const foto = { filmIds: n.filmIds, openIds: n.openIds, checkedAt: new Date() };
       await db.insert(personSnapshot).values({ personId, ...foto }).onConflictDoUpdate({ target: personSnapshot.personId, set: foto });
+      // Foto y oficio de la lista «Figuras» del perfil: así se rellenan también
+      // los que se siguieron antes de que existieran (migración 0036) y se
+      // corrigen si TMDB cambia la foto.
+      await db
+        .update(personFollows)
+        .set({ profilePath: person.profile_path ?? null, department: person.known_for_department ?? null })
+        .where(
+          and(
+            eq(personFollows.personId, personId),
+            sql`(${personFollows.profilePath} is distinct from ${person.profile_path ?? null}::text or ${personFollows.department} is distinct from ${person.known_for_department ?? null}::text)`,
+          ),
+        );
       if (n.nuevas.length === 0 && n.abiertasNuevas.length === 0) return;
 
       const fans = await db.select({ userId: personFollows.userId, name: personFollows.name }).from(personFollows).where(eq(personFollows.personId, personId));
