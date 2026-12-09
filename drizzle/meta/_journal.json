@@ -239,6 +239,20 @@
       "when": 1796773215104,
       "tag": "0033_estrenos_y_personas",
       "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1796776090282,
+      "tag": "0034_correos_activados",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1796776374402,
+      "tag": "0035_activar_correos_existentes",
+      "breakpoints": true
     }
   ]
 }

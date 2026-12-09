@@ -35,11 +35,11 @@ const UPDATED: Record<Lang, string> = {
 /** Fecha de los textos legales (privacidad y términos). */
 /** Última revisión de la política de privacidad (foro y cineclub). */
 const DATE_PRIVACY: Record<Lang, string> = {
-  es: '16 de noviembre de 2026',
-  en: 'November 16, 2026',
-  gl: '16 de novembro de 2026',
-  eu: '2026ko azaroaren 16a',
-  ca: '16 de novembre de 2026',
+  es: '9 de diciembre de 2026',
+  en: 'December 9, 2026',
+  gl: '9 de decembro de 2026',
+  eu: '2026ko abenduaren 9a',
+  ca: '9 de desembre de 2026',
 };
 
 const DATE_LEGAL: Record<Lang, string> = {
@@ -97,13 +97,21 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
+        heading: 'Correos que te enviamos',
+        body: [
+          'Además de los correos imprescindibles de la cuenta (confirmar tu correo, recuperar la contraseña), al crear tu cuenta quedan activados estos envíos: los estrenos de cine de la semana, cada domingo; las novedades de Cine Archive; y avisos de tu actividad (películas de tus pendientes que llegan o se van de tus plataformas, novedades de las personas que sigues, respuestas o menciones en el foro y nuevos seguidores).',
+          'Te lo avisamos al registrarte y puedes desactivar cada uno cuando quieras, sin coste, en Mi cuenta o desde el enlace que trae cada correo (los estrenos y las novedades se dan de baja con un solo clic). No compartimos tu dirección con nadie para estos envíos.',
+          'Base legal: tu relación con el servicio como persona registrada y nuestro interés legítimo en informarte de contenidos de Cine Archive similares a los que usas (artículo 21.2 de la Ley 34/2002, de servicios de la sociedad de la información), siempre con la posibilidad de oponerte en cada envío.',
+        ],
+      },
+      {
         heading: 'Servicios de terceros',
         body: [
           'La información de las películas procede de The Movie Database (TMDB) y OMDb; la disponibilidad en plataformas la aporta TMDB a partir de datos de JustWatch. Estas consultas se hacen desde nuestro servidor: no enviamos tus datos personales a esos servicios, solo identificadores o términos de búsqueda de películas.',
           'La hemeroteca incrusta el visor de Internet Archive (archive.org). Al abrir un número, tu navegador se conecta a archive.org, que aplica su propia política de privacidad.',
           'El cineclub reproduce la película desde Internet Archive (archive.org): mientras la ves, tu navegador descarga el vídeo de sus servidores.',
           'Si inicias sesión con Google o GitHub, esos proveedores nos facilitan los datos básicos de tu perfil (nombre y correo) según su propia política.',
-          'Para enviar correos transaccionales (como el de restablecer la contraseña) usamos Resend como proveedor de envío; solo trata tu dirección de correo y el contenido del mensaje, en nuestro nombre.',
+          'Para enviar los correos (los de la cuenta y los del apartado «Correos que te enviamos») usamos Resend como proveedor de envío; solo trata tu dirección de correo y el contenido del mensaje, en nuestro nombre.',
         ],
       },
       {
@@ -182,13 +190,21 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
+        heading: 'Emails we send you',
+        body: [
+          'Besides the essential account emails (confirming your address, resetting your password), the following are switched on when you create your account: the week’s cinema releases, every Sunday; Cine Archive news; and alerts about your activity (films on your watchlist arriving on or leaving your platforms, news from people you follow, forum replies or mentions, and new followers).',
+          'We tell you this when you sign up, and you can switch off each of them at any time, free of charge, in My account or from the link in every email (releases and news unsubscribe in one click). We do not share your address with anyone for these emails.',
+          'Legal basis: your relationship with the service as a registered user and our legitimate interest in telling you about Cine Archive content similar to what you use (article 21.2 of Spanish Law 34/2002 on information society services), always with the option to object in every email.',
+        ],
+      },
+      {
         heading: 'Third-party services',
         body: [
           'Film information comes from The Movie Database (TMDB) and OMDb; streaming availability is supplied by TMDB from JustWatch data. These queries run from our server: we do not send your personal data to them, only film identifiers or search terms.',
           'The periodicals section embeds the Internet Archive viewer (archive.org). When you open an issue, your browser connects to archive.org, which applies its own privacy policy.',
           'The film club plays the film from the Internet Archive (archive.org): while you watch, your browser downloads the video from its servers.',
           'If you sign in with Google or GitHub, those providers share basic profile data (name and email) with us under their own policies.',
-          'To send transactional emails (such as the password reset) we use Resend as our delivery provider; it processes only your email address and the message content, on our behalf.',
+          'To send emails (account emails and those under “Emails we send you”) we use Resend as our delivery provider; it processes only your email address and the message content, on our behalf.',
         ],
       },
       {
@@ -267,13 +283,21 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
+        heading: 'Correos que che enviamos',
+        body: [
+          'Ademais dos correos imprescindibles da conta (confirmar o teu correo, recuperar o contrasinal), ao crear a túa conta quedan activados estes envíos: as estreas de cine da semana, cada domingo; as novidades de Cine Archive; e avisos da túa actividade (películas das túas pendentes que chegan ou marchan das túas plataformas, novidades das persoas que segues, respostas ou mencións no foro e novos seguidores).',
+          'Avisámolo ao rexistrarte e podes desactivar cada un cando queiras, sen custo, na Miña conta ou desde a ligazón que trae cada correo (as estreas e as novidades dánse de baixa cun só clic). Non compartimos o teu enderezo con ninguén para estes envíos.',
+          'Base legal: a túa relación co servizo como persoa rexistrada e o noso interese lexítimo en informarte de contidos de Cine Archive similares aos que usas (artigo 21.2 da Lei 34/2002, de servizos da sociedade da información), sempre coa posibilidade de opoñerte en cada envío.',
+        ],
+      },
+      {
         heading: 'Servizos de terceiros',
         body: [
           'A información das películas procede de The Movie Database (TMDB) e OMDb; a dispoñibilidade en plataformas achégaa TMDB a partir de datos de JustWatch. Estas consultas fanse desde o noso servidor: non enviamos os teus datos persoais a eses servizos, só identificadores ou termos de busca de películas.',
           'A hemeroteca incrusta o visor de Internet Archive (archive.org). Ao abrir un número, o teu navegador conéctase a archive.org, que aplica a súa propia política de privacidade.',
           'O cineclube reproduce a película desde Internet Archive (archive.org): mentres a ves, o teu navegador descarga o vídeo dos seus servidores.',
           'Se inicias sesión con Google ou GitHub, eses provedores facilítannos os datos básicos do teu perfil (nome e correo) segundo a súa propia política.',
-          'Para enviar correos transaccionais (como o de restablecer o contrasinal) usamos Resend como provedor de envío; só trata o teu enderezo de correo e o contido da mensaxe, no noso nome.',
+          'Para enviar os correos (os da conta e os do apartado «Correos que che enviamos») usamos Resend como provedor de envío; só trata o teu enderezo de correo e o contido da mensaxe, no noso nome.',
         ],
       },
       {
@@ -352,13 +376,21 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
+        heading: 'Bidaltzen dizkizugun mezuak',
+        body: [
+          'Kontuaren ezinbesteko mezuez gain (zure helbidea berrestea, pasahitza berreskuratzea), kontua sortzean bidalketa hauek aktibatuta geratzen dira: asteko zinema-estreinaldiak, igandero; Cine Archiveren berritasunak; eta zure jardueraren abisuak (zure zain dauden filmak zure plataformetara iristen edo handik joaten direnean, jarraitzen dituzun pertsonen berritasunak, foroko erantzunak edo aipamenak eta jarraitzaile berriak).',
+          'Erregistratzean jakinarazten dizugu, eta bakoitza nahi duzunean desaktiba dezakezu, doan, Nire kontua atalean edo mezu bakoitzak dakarren estekatik (estreinaldiei eta berritasunei klik bakarrarekin eman diezaiekezu baja). Ez dugu zure helbidea inorekin partekatzen bidalketa hauetarako.',
+          'Oinarri legala: erregistratutako pertsona gisa zerbitzuarekin duzun harremana eta erabiltzen dituzunen antzeko Cine Archiveko edukien berri emateko dugun interes legitimoa (informazioaren gizartearen zerbitzuei buruzko 34/2002 Legearen 21.2 artikulua), bidalketa bakoitzean aurka egiteko aukerarekin beti.',
+        ],
+      },
+      {
         heading: 'Hirugarrenen zerbitzuak',
         body: [
           'Filmen informazioa The Movie Database (TMDB) eta OMDb-tik dator; plataformetako eskuragarritasuna TMDBk ematen du, JustWatch-en datuetatik. Kontsulta horiek gure zerbitzaritik egiten dira: ez dizkiegu zure datu pertsonalak bidaltzen, filmen identifikatzaileak edo bilaketa-terminoak baizik.',
           'Hemerotekak Internet Archive-ren (archive.org) ikustailea txertatzen du. Ale bat irekitzean, zure nabigatzailea archive.org-era konektatzen da, eta hark bere pribatutasun-politika aplikatzen du.',
           'Zineklubak Internet Archive-tik (archive.org) erreproduzitzen du filma: ikusten duzun bitartean, zure nabigatzaileak haren zerbitzarietatik deskargatzen du bideoa.',
           'Google edo GitHub-ekin saioa hasten baduzu, hornitzaile horiek zure profileko oinarrizko datuak (izena eta korreoa) ematen dizkigute beren politikaren arabera.',
-          'Posta transakzionalak bidaltzeko (pasahitza berrezartzekoa, adibidez) Resend erabiltzen dugu bidalketa-hornitzaile gisa; zure posta-helbidea eta mezuaren edukia soilik tratatzen ditu, gure izenean.',
+          'Mezuak bidaltzeko (kontukoak eta «Bidaltzen dizkizugun mezuak» atalekoak) Resend erabiltzen dugu bidalketa-hornitzaile gisa; zure posta-helbidea eta mezuaren edukia soilik tratatzen ditu, gure izenean.',
         ],
       },
       {
@@ -437,13 +469,21 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
+        heading: 'Correus que t’enviem',
+        body: [
+          'A més dels correus imprescindibles del compte (confirmar el teu correu, recuperar la contrasenya), en crear el compte queden activats aquests enviaments: les estrenes de cinema de la setmana, cada diumenge; les novetats de Cine Archive; i avisos de la teva activitat (pel·lícules de les pendents que arriben o se’n van de les teves plataformes, novetats de les persones que segueixes, respostes o mencions al fòrum i nous seguidors).',
+          'T’ho avisem en registrar-te i pots desactivar cadascun quan vulguis, sense cost, a El meu compte o des de l’enllaç que porta cada correu (les estrenes i les novetats es donen de baixa amb un sol clic). No compartim la teva adreça amb ningú per a aquests enviaments.',
+          'Base legal: la teva relació amb el servei com a persona registrada i el nostre interès legítim a informar-te de continguts de Cine Archive semblants als que fas servir (article 21.2 de la Llei 34/2002, de serveis de la societat de la informació), sempre amb la possibilitat d’oposar-t’hi en cada enviament.',
+        ],
+      },
+      {
         heading: 'Serveis de tercers',
         body: [
           'La informació de les pel·lícules prové de The Movie Database (TMDB) i OMDb; la disponibilitat a plataformes la proporciona TMDB a partir de dades de JustWatch. Aquestes consultes es fan des del nostre servidor: no enviem les teves dades personals a aquests serveis, només identificadors o termes de cerca de pel·lícules.',
           "L'hemeroteca incrusta el visor d'Internet Archive (archive.org). En obrir un número, el teu navegador es connecta a archive.org, que aplica la seva pròpia política de privadesa.",
           "El cineclub reprodueix la pel·lícula des d'Internet Archive (archive.org): mentre la mires, el teu navegador descarrega el vídeo dels seus servidors.",
           'Si inicies sessió amb Google o GitHub, aquests proveïdors ens faciliten les dades bàsiques del teu perfil (nom i correu) segons la seva pròpia política.',
-          "Per enviar correus transaccionals (com el de restablir la contrasenya) fem servir Resend com a proveïdor d'enviament; només tracta la teva adreça de correu i el contingut del missatge, en nom nostre.",
+          "Per enviar els correus (els del compte i els de l’apartat «Correus que t’enviem») fem servir Resend com a proveïdor d'enviament; només tracta la teva adreça de correu i el contingut del missatge, en nom nostre.",
         ],
       },
       {

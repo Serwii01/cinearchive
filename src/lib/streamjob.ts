@@ -160,8 +160,9 @@ async function sendAlertEmails(): Promise<number> {
     })
     .from(streamAlerts)
     .innerJoin(user, eq(user.id, streamAlerts.userId))
-    .innerJoin(userPreferences, eq(userPreferences.userId, streamAlerts.userId))
-    .where(and(eq(userPreferences.alertsEmail, true), eq(user.emailVerified, true), isNull(streamAlerts.emailedAt), gt(streamAlerts.createdAt, since)));
+    // leftJoin + coalesce: sin fila de preferencias, el correo va (activado por defecto desde el 9-12-2026).
+    .leftJoin(userPreferences, eq(userPreferences.userId, streamAlerts.userId))
+    .where(and(sql`coalesce(${userPreferences.alertsEmail}, true)`, eq(user.emailVerified, true), isNull(streamAlerts.emailedAt), gt(streamAlerts.createdAt, since)));
 
   const byUser = new Map<string, typeof rows>();
   for (const r of rows) {
@@ -172,7 +173,7 @@ async function sendAlertEmails(): Promise<number> {
   const site = process.env.SITE_URL ?? process.env.BETTER_AUTH_URL ?? 'http://localhost:4321';
   let sent = 0;
   for (const list of byUser.values()) {
-    const lang = normalizeLang(list[0].locale);
+    const lang = normalizeLang(list[0].locale ?? undefined);
     const briefs = await getFilmsBrief([...new Set(list.map((r) => r.tmdbId))], lang);
     const url = new URL(localizePath(lang, 'notifications'), site).href;
     const titulo = (id: number) => briefs.get(id)?.title ?? `#${id}`;

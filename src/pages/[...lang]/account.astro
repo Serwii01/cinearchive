@@ -38,8 +38,9 @@ const people = [
   ...(prefs?.favoriteDirectors ?? []).filter((n) => !nombresConId.has(n.toLowerCase())).map((name) => ({ id: null, name })),
 ];
 const theme = prefs?.theme ?? 'light';
-const followEmail = prefs?.followEmail ?? false;
-const forumEmail = prefs?.forumEmail ?? false;
+// Todos los correos vienen encendidos (9-12-2026); el registro y la privacidad lo avisan.
+const followEmail = prefs?.followEmail ?? true;
+const forumEmail = prefs?.forumEmail ?? true;
 // Sin fila de preferencias, las novedades cuentan como encendidas (lib/newsletter.ts).
 const newsEmail = prefs?.newsEmail ?? true;
 const releasesEmail = prefs?.releasesEmail ?? true;
@@ -422,7 +423,7 @@ const inputCls =
           lang={lang}
           region={prefs?.watchRegion ?? 'ES'}
           providers={prefs?.watchProviders ?? []}
-          email={prefs?.alertsEmail ?? false}
+          email={prefs?.alertsEmail ?? true}
           emailAvailable={emailConfigured()}
         />
 
@@ -695,8 +696,8 @@ const inputCls =
     // Con id van como personas; los nombres sueltos heredados, como nombres.
     const favoritePeople = people.filter((p): p is { id: number; name: string } => p.id != null);
     const favoriteDirectors = people.map((p) => p.name);
-    const followEmail = (form.querySelector('input[name="followEmail"]') as HTMLInputElement | null)?.checked ?? false;
-    const forumEmail = (form.querySelector('input[name="forumEmail"]') as HTMLInputElement | null)?.checked ?? false;
+    const followEmail = (form.querySelector('input[name="followEmail"]') as HTMLInputElement | null)?.checked ?? true;
+    const forumEmail = (form.querySelector('input[name="forumEmail"]') as HTMLInputElement | null)?.checked ?? true;
     const newsEmail = (form.querySelector('input[name="newsEmail"]') as HTMLInputElement | null)?.checked ?? true;
     const releasesEmail = (form.querySelector('input[name="releasesEmail"]') as HTMLInputElement | null)?.checked ?? true;
     const body = { locale: lang, favoriteGenres: genres, theme, favoriteDirectors, favoritePeople, followEmail, forumEmail, newsEmail, releasesEmail };

@@ -57,9 +57,9 @@ describe('correo de seguidor nuevo', async () => {
     expect(m.html).not.toContain('<script>');
   });
 
-  it('solo se manda a quien lo ha pedido, con el correo confirmado y una vez al día por pareja', () => {
+  it('va a quien no lo ha quitado (encendido por defecto), con el correo confirmado y una vez al día por pareja', () => {
     const src = readFileSync('src/lib/followmail.ts', 'utf8');
-    expect(src).toContain('eq(userPreferences.followEmail, true)');
+    expect(src).toContain('coalesce(${userPreferences.followEmail}, true)');
     expect(src).toContain('eq(user.emailVerified, true)');
     expect(src).toMatch(/check\(`follow-email:/);
   });

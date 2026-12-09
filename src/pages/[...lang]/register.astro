@@ -59,6 +59,13 @@ if (Astro.locals.user) return Astro.redirect(localizePath(lang, 'account'));
       </form>
 
       <SocialButtons lang={lang} />
+      {/* Los correos vienen activados (9-12-2026): se avisa aquí, al crear la
+          cuenta, y en la política de privacidad, con la baja a mano. Vale
+          también para entrar con Google o GitHub, que crean la cuenta. */}
+      <p class="mt-4 font-mono text-meta-data text-muted">
+        {t('auth.emailsNotice')}{' '}
+        <a href={localizePath(lang, 'privacy')} target="_blank" rel="noopener" class="text-ink underline decoration-ochre">{t('auth.emailsMore')}</a>
+      </p>
 
       <a href={localizePath(lang, 'login')} class="block border-t border-ink px-6 py-4 text-center font-mono text-meta-data text-muted no-underline hover:text-ink">
         {t('auth.haveAccount')}

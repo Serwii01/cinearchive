@@ -7,7 +7,7 @@
  * Se llama sin esperar desde lib/forumactivity.ts: quien escribe no tiene por
  * qué notar si el correo tarda o falla.
  */
-import { and, eq, inArray } from 'drizzle-orm';
+import { and, eq, inArray, sql } from 'drizzle-orm';
 import { db } from '../db/client';
 import { user, userPreferences } from '../db/schema';
 import { sendEmail } from './email';
@@ -29,15 +29,16 @@ export async function avisarPorCorreo(opts: {
   if (!opts.destinatarios.length) return 0;
   const filas = await db
     .select({ id: user.id, email: user.email, locale: userPreferences.locale })
-    .from(userPreferences)
-    .innerJoin(user, eq(user.id, userPreferences.userId))
+    .from(user)
+    // Sin fila de preferencias cuenta como sí: activado por defecto desde el 9-12-2026.
+    .leftJoin(userPreferences, eq(userPreferences.userId, user.id))
     .where(
       and(
         inArray(
-          userPreferences.userId,
+          user.id,
           opts.destinatarios.map((d) => d.userId),
         ),
-        eq(userPreferences.forumEmail, true),
+        sql`coalesce(${userPreferences.forumEmail}, true)`,
         eq(user.emailVerified, true),
       ),
     );
@@ -45,7 +46,7 @@ export async function avisarPorCorreo(opts: {
   let enviados = 0;
   for (const f of filas) {
     if (!check(`forum-email:${f.id}:${opts.threadId}`, 1, MEDIA_HORA_MS).ok) continue;
-    const lang = normalizeLang(f.locale);
+    const lang = normalizeLang(f.locale ?? undefined);
     const ruta = localizePath(lang, threadPath(opts.threadId, opts.threadTitle));
     const url = new URL(`${ruta}${opts.postId ? `#r${opts.postId}` : ''}`, site).href;
     const mencion = opts.destinatarios.find((d) => d.userId === f.id)?.mencion ?? false;

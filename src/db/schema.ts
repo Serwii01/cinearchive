@@ -272,11 +272,11 @@ export const userPreferences = pgTable('user_preferences', {
   watchRegion: text('watch_region').notNull().default('ES'),
   watchProviders: integer('watch_providers').array().notNull().default([]),
   /** Además del aviso en la web, un correo. Desactivado salvo que lo pida. */
-  alertsEmail: boolean('alerts_email').notNull().default(false),
+  alertsEmail: boolean('alerts_email').notNull().default(true),
   /** Correo cuando alguien empieza a seguirte o te pide seguirte. Apagado por defecto. */
-  followEmail: boolean('follow_email').notNull().default(false),
+  followEmail: boolean('follow_email').notNull().default(true),
   /** Correo cuando responden en el foro a tus hilos o mensajes, o te mencionan. Apagado por defecto. */
-  forumEmail: boolean('forum_email').notNull().default(false),
+  forumEmail: boolean('forum_email').notNull().default(true),
   /**
    * Novedades de Cine Archive por correo (lib/newsletter.ts). Encendido por
    * defecto para las cuentas que ya existían (16-11-2026, decisión de Sergio:
