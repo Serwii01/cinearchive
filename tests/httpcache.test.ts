@@ -17,6 +17,7 @@ describe('sharedTtl', () => {
     expect(sharedTtl('/cines')).toBe(1800);
     expect(sharedTtl('/film/ciudadano-kane-15')).toBe(3600);
     expect(sharedTtl('/person/1234')).toBe(3600);
+    expect(sharedTtl('/dossiers/cine-saharaui')).toBe(3600);
   });
 
   it('la portada se reconoce también como "/"', () => {

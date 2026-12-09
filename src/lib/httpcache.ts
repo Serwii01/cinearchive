@@ -33,6 +33,9 @@ const CACHE_PREFIX: [string, number][] = [
   ['/film/', 3600],
   ['/person/', 3600],
   ['/collections/', 3600],
+  // Los dosieres faltaban y cada visita los generaba de nuevo (hasta 3 s la
+  // primera vez, por las fichas de TMDB que reúnen).
+  ['/dossiers/', 3600],
 ];
 
 /**

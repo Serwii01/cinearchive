@@ -52,6 +52,26 @@ analitica.{$DOMAIN} {
 		format json
 	}
 
+	# --- Una sola dirección por página ---
+	# Las páginas prerenderizadas respondían igual en /games y en /games/: dos
+	# URLs para lo mismo. Los enlaces y la canónica van sin barra, así que la
+	# forma con barra redirige a la otra (conservando la consulta, si la hay).
+	# La API queda fuera: un 301 a un POST lo convertiría en GET.
+	@barra_sin_consulta {
+		path_regexp barra ^(/.+?)/+$
+		not path /api/*
+		method GET HEAD
+		expression {query} == ""
+	}
+	redir @barra_sin_consulta {re.barra.1} permanent
+	@barra_con_consulta {
+		path_regexp barrac ^(/.+?)/+$
+		not path /api/*
+		method GET HEAD
+		expression {query} != ""
+	}
+	redir @barra_con_consulta {re.barrac.1}?{query} permanent
+
 	# --- Rastreadores fuera ---
 	# Herramientas SEO de terceros y rastreadores conocidos por no respetar
 	# robots.txt: no traen visitas y cada ficha que piden cuesta una llamada a TMDB.

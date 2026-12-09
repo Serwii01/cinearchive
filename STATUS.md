@@ -42,6 +42,11 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-09 noche, tarde (revisión de la web en producción y cinco arreglos)
+- Revisadas en producción ~70 páginas (5 idiomas), 800 imágenes, 1.200 enlaces, móvil, accesibilidad, cabeceras, sitemaps y APIs: nada roto. Ojo al repetirlo: un rastreo rápido agota el tope de Caddy (240/min por IP, cuenta también las imágenes) y salen 429 que no son fallos.
+- Arreglado: `/dossiers/` entra en la caché compartida (httpcache.ts; antes 2,5–3 s en frío); `/search` lleva noindex; canónica, hreflang y sitemap-0 sin barra final y Caddy redirige `/x/` → `/x` (301, GET/HEAD, fuera /api, conserva la consulta); `/api/soundtrack` da 404 (cacheado un día) si TMDB no conoce la película (getFilm añade el motivo de TMDB a su error); `/sitemap.xml` redirige a `sitemap-index.xml`, que ahora lista también editorial, films y people (`customSitemaps`).
+- Quedan de la revisión (no hechas): `/cinema` carga 196 portadas (~5,6 MB al bajar entera) y el HTML de /atlas, /archive y /cinema pesa 300–430 KB: paginar o cargar por tandas; sacar `/_astro/*` y las imágenes del tope de Caddy (varias personas tras una IP podrían llegar a él); etiquetas mono < 12 px en móvil; los sitemaps de películas y personas topan en 5.000 y 6.000.
+
 ### 2026-12-09 noche (banda sonora y figuras, probadas y en main)
 - Probado en casa con `npm run dev` y la BD local (migración 0036 aplicada): Origen y Parásitos encuentran el álbum y cambian a directos Apple Music + Deezer / Apple Music + Discogs (sin DISCOGS_TOKEN); la petición sale solo al bajar a «Datos curiosos» (IntersectionObserver). Perfil /u/pruebadiario: «2 Figuras» y la ventana con foto y «Dirección». Sin probar: «Dejar de seguir» desde el propio perfil (pide sesión). 833 tests en verde.
 - Rama musica/banda-sonora juntada en main (fast-forward) y quitado el relevo del instituto.

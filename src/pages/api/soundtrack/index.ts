@@ -28,7 +28,12 @@ export const GET: APIRoute = async ({ url, request }) => {
       compositores,
     });
     return Response.json(bso, { headers: { 'Cache-Control': 'public, max-age=86400' } });
-  } catch {
+  } catch (e) {
+    // Una película que TMDB no conoce no es un fallo nuestro: 404, y que el
+    // navegador lo recuerde un día en vez de volver a preguntar a TMDB.
+    if (e instanceof Error && e.message.includes('TMDB 404')) {
+      return Response.json({ error: 'not_found' }, { status: 404, headers: { 'Cache-Control': 'public, max-age=86400' } });
+    }
     return Response.json({ error: 'unavailable' }, { status: 502 });
   }
 };

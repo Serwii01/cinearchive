@@ -121,13 +121,17 @@ async function loadFilm(tmdbId: number, locale: string): Promise<FilmDetail> {
   const pideTraducciones = getTranslations(tmdbId).catch(() => null);
   let tmdb: TmdbMovie | undefined;
   let fallo = false;
+  let motivo = '';
   try {
     tmdb = await getMovieBase(tmdbId, locale);
-  } catch {
+  } catch (e) {
     fallo = true;
+    motivo = e instanceof Error ? e.message : '';
     tmdb = cached?.tmdb as TmdbMovie | undefined;
   }
-  if (!tmdb) throw new Error(`No se pudo obtener la película ${tmdbId}.`);
+  // El motivo de TMDB va en el mensaje: así quien llama distingue una película
+  // que no existe («TMDB 404») de un TMDB caído.
+  if (!tmdb) throw new Error(`No se pudo obtener la película ${tmdbId}. ${motivo}`.trim());
   const translations = await pideTraducciones;
 
   // Dónde ver: viene incrustado en la respuesta de TMDB que acabamos de pedir,

@@ -7,6 +7,9 @@ import swVersion from './integrations/sw-version.mjs';
 // Dominio público de la app. En el VPS se sobrescribe con la variable de entorno SITE_URL.
 const SITE = process.env.SITE_URL ?? 'https://cinearchive.es';
 
+/** Quita la barra final de una URL absoluta, salvo la de la raíz del dominio. */
+const sinBarra = (url) => url.replace(/^(https?:\/\/[^/]+\/.+?)\/+$/, '$1');
+
 // https://astro.build/config
 export default defineConfig({
   site: SITE,
@@ -51,6 +54,17 @@ export default defineConfig({
       // Fuera del sitemap las páginas privadas/de auth y las que van a `noindex`
       // (la guía de estilo y la página sin conexión llevan noindex: ofrecerlas en
       // el sitemap es mandarle a Google señales contrarias).
+      // El índice lista también los sitemaps que se generan en el servidor
+      // (src/pages/sitemap-*.xml.ts): antes solo traía sitemap-0 y quien leyera
+      // el índice sin pasar por robots.txt no veía ni fichas ni personas.
+      customSitemaps: ['editorial', 'films', 'people'].map((s) => `${SITE}/sitemap-${s}.xml`),
+      // Sin barra final, como la canónica de BaseLayout y los enlaces internos
+      // (Caddy redirige /games/ a /games).
+      serialize: (item) => ({
+        ...item,
+        url: sinBarra(item.url),
+        links: item.links?.map((l) => ({ ...l, url: sinBarra(l.url) })),
+      }),
       filter: (page) =>
         !/\/(?:account|watchlist|notifications|stats|recommendations|login|register|forgot|reset|admin|style|offline)(?:\/|$)/.test(
           page,
