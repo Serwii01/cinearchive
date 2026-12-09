@@ -173,6 +173,116 @@
               }
             }
           ]
+        },
+        {
+          "title": "The Golem",
+          "year": 1920,
+          "tmdbId": 2972,
+          "poster": "/7zdqM0MgZBfy3tuJdNO4cWAGBtj.jpg",
+          "original_title": "Der Golem, wie er in die Welt kam",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Golem: How He Came into the World"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El Golem"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El Golem"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Destiny",
+          "year": 1921,
+          "tmdbId": 29267,
+          "poster": "/zgRB2MhCTfOMkxRO7seX6GxOaKJ.jpg",
+          "original_title": "Der müde Tod",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Destiny"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La muerte cansada"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La muerte cansada"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Dr. Mabuse: The Gambler",
+          "year": 1922,
+          "tmdbId": 5998,
+          "poster": "/giarOpuBw8fRlNejbBbPMlRHz1I.jpg",
+          "original_title": "Dr. Mabuse, der Spieler",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Dr. Mabuse, the Gambler"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Dr. Mabuse, el jugador"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Last Laugh",
+          "year": 1924,
+          "tmdbId": 5991,
+          "poster": "/7Y6Dxr3oYt1w7ew70YNdLLDYEjk.jpg",
+          "original_title": "Der letzte Mann",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Last Laugh"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El último"
+              }
+            }
+          ]
         }
       ]
     },
@@ -339,6 +449,116 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "La terra"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Strike",
+          "year": 1925,
+          "tmdbId": 44967,
+          "poster": "/mrDTaMxQKxWZ3uEs2G58vJWJDDL.jpg",
+          "original_title": "Стачка",
+          "original_language": "ru",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Strike"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La huelga"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La huelga"
+              }
+            }
+          ]
+        },
+        {
+          "title": "October",
+          "year": 1928,
+          "tmdbId": 697,
+          "poster": "/tsfz9Ak1slSnxr6mSmRD3Wj7YZS.jpg",
+          "original_title": "Октябрь",
+          "original_language": "ru",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "October (Ten Days that Shook the World)"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Octubre"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Storm Over Asia",
+          "year": 1928,
+          "tmdbId": 84273,
+          "poster": "/myksAJCJsrwAtCs4YMYuNmSaXi7.jpg",
+          "original_title": "Потомок Чингисхана",
+          "original_language": "ru",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Storm Over Asia"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Tempestad en Asia"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Tempesta sobre Àsia"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Arsenal",
+          "year": 1929,
+          "tmdbId": 85715,
+          "poster": "/uKFpCZSNwOPyz28uOcAuHisolVA.jpg",
+          "original_title": "Арсенал",
+          "original_language": "ru",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Arsenal"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Arsenal"
               }
             }
           ]
@@ -531,6 +751,151 @@
               }
             }
           ]
+        },
+        {
+          "title": "It Happened One Night",
+          "year": 1934,
+          "tmdbId": 3078,
+          "poster": "/wx4ptyx3vlPBVl5DzBA8KomcJww.jpg",
+          "original_title": "It Happened One Night",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Sucedió una noche"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Sucedió una noche"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Va succeir una nit"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Philadelphia Story",
+          "year": 1940,
+          "tmdbId": 981,
+          "poster": "/dKUubjvxO78XDts6VP1Ggcp4R9O.jpg",
+          "original_title": "The Philadelphia Story",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Historias de Filadelfia"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Històries de Filadèlfia"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Double Indemnity",
+          "year": 1944,
+          "tmdbId": 996,
+          "poster": "/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg",
+          "original_title": "Double Indemnity",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Perdición"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Pacto de sangre"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Perdició"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Singin' in the Rain",
+          "year": 1952,
+          "tmdbId": 872,
+          "poster": "/jDNkVrNtVeTdctYdUUgEHNl7VnM.jpg",
+          "original_title": "Singin' in the Rain",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Cantando bajo la lluvia"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Cantando bajo la lluvia"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Cantant sota la pluja"
+              }
+            }
+          ]
         }
       ]
     },
@@ -675,6 +1040,116 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "La regla del juego"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Pépé le Moko",
+          "year": 1937,
+          "tmdbId": 26252,
+          "poster": "/y6FTSnCSBVJVPa7M1LuVroLN0ag.jpg",
+          "original_title": "Pépé le Moko",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Hôtel du Nord",
+          "year": 1938,
+          "tmdbId": 48369,
+          "poster": "/9gJXoE2kkyFUflet4VzjQbMMwV8.jpg",
+          "original_title": "Hôtel du Nord",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Hotel del Norte"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Le jour se lève",
+          "year": 1939,
+          "tmdbId": 27053,
+          "poster": "/cjbHvOHbZ2sMgHJM8P7L1Pt5wAV.jpg",
+          "original_title": "Le jour se lève",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Daybreak"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Amanece (Al despertar el día)"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Children of Paradise",
+          "year": 1945,
+          "tmdbId": 2457,
+          "poster": "/yiy9stl1jjVhW44ypkWMFDT8Ix3.jpg",
+          "original_title": "Les Enfants du Paradis",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Children of Paradise"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Los niños del paraíso"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
               }
             }
           ]
@@ -829,6 +1304,123 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Els oblidats"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Vámonos con Pancho Villa",
+          "year": 1936,
+          "tmdbId": 106266,
+          "poster": "/dRGfPAvdAOdOvYCr6Rqw4V91073.jpg",
+          "original_title": "¡Vámonos con Pancho Villa!",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Let's Go with Pancho Villa!"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Río Escondido",
+          "year": 1948,
+          "tmdbId": 119793,
+          "poster": "/mYTBLf8YaAYVQLfIS38A4TaMhxx.jpg",
+          "original_title": "Río escondido",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Hidden River"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Nosotros los pobres",
+          "year": 1948,
+          "tmdbId": 53510,
+          "poster": "/ApnG8a3kNHyOUhuUjs2Zt2i24wC.jpg",
+          "original_title": "Nosotros los pobres",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "We the Poor"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Nosotros los pobres"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Aventurera",
+          "year": 1950,
+          "tmdbId": 114896,
+          "poster": "/kgPbBocMNaVbkoDza49MZUyUenr.jpg",
+          "original_title": "Aventurera",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
               }
             }
           ]
@@ -997,6 +1589,151 @@
               "iso_3166_1": "MX",
               "data": {
                 "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Paisan",
+          "year": 1946,
+          "tmdbId": 8429,
+          "poster": "/r5IGAFASCXmp8m51vUbER3WwVcB.jpg",
+          "original_title": "Paisà",
+          "original_language": "it",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Paisan"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Paisà (Camarada)"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Paisà"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Shoeshine",
+          "year": 1946,
+          "tmdbId": 43469,
+          "poster": "/qhhbo7rzJ1U8y1jW5cpR2j5GhvR.jpg",
+          "original_title": "Sciuscià",
+          "original_language": "it",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Shoeshine"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El limpiabotas"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El limpiabotas"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Germany Year Zero",
+          "year": 1948,
+          "tmdbId": 8016,
+          "poster": "/sdxegsjrrvujXvv2GLPENyDlWDI.jpg",
+          "original_title": "Germania anno zero",
+          "original_language": "it",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Germany, Year Zero"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Alemania, año cero"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Alemania Año Cero"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Alemanya, any zero"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Bitter Rice",
+          "year": 1949,
+          "tmdbId": 31058,
+          "poster": "/9vvbZgbkfE7urqQXRNiONmvYTtF.jpg",
+          "original_title": "Riso amaro",
+          "original_language": "it",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Bitter Rice"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Arroz amargo"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Arròs amarg"
               }
             }
           ]
@@ -1189,6 +1926,123 @@
               }
             }
           ]
+        },
+        {
+          "title": "Ikiru",
+          "year": 1952,
+          "tmdbId": 3782,
+          "poster": "/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+          "original_title": "生きる",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Ikiru"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Vivir"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Vivir"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Viure"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Life of Oharu",
+          "year": 1952,
+          "tmdbId": 43364,
+          "poster": "/8sIZjJdLrXPxrSERSLese1gUIwt.jpg",
+          "original_title": "西鶴一代女",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Life of Oharu"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La vida de Oharu, mujer galante"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Sansho the Bailiff",
+          "year": 1954,
+          "tmdbId": 20532,
+          "poster": "/cOBsWxFtEoqXIPx4JZP5E7g1WEo.jpg",
+          "original_title": "山椒大夫",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Sansho the Bailiff"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El intendente Sansho"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Floating Clouds",
+          "year": 1955,
+          "tmdbId": 77285,
+          "poster": "/6nMSSTPvNG9vfyHqIXafWg6RHgU.jpg",
+          "original_title": "浮雲",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Floating Clouds"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Nubes flotantes"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1322,6 +2176,88 @@
               }
             }
           ]
+        },
+        {
+          "title": "A Generation",
+          "year": 1955,
+          "tmdbId": 43322,
+          "poster": "/zUQKN61bjCxSgubchybgzExMCNR.jpg",
+          "original_title": "Pokolenie",
+          "original_language": "pl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "A Generation"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Generación"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Man on the Tracks",
+          "year": 1957,
+          "tmdbId": 132133,
+          "poster": "/rkJqzbT8vCcputkk3Co9N6Y8HvF.jpg",
+          "original_title": "Człowiek na torze",
+          "original_language": "pl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Man on the Tracks"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Innocent Sorcerers",
+          "year": 1960,
+          "tmdbId": 80324,
+          "poster": "/kJtHK7ly5RMVVuU6sfxEmewSQIR.jpg",
+          "original_title": "Niewinni czarodzieje",
+          "original_language": "pl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Innocent Sorcerers"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Knife in the Water",
+          "year": 1962,
+          "tmdbId": 11502,
+          "poster": "/tkdeCwZhy9hzzVjZFjw0RPGWUIg.jpg",
+          "original_title": "Nóż w wodzie",
+          "original_language": "pl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Knife in the Water"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El cuchillo en el agua"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1445,6 +2381,109 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Ankur"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Aparajito",
+          "year": 1956,
+          "tmdbId": 897,
+          "poster": "/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg",
+          "original_title": "অপরাজিত",
+          "original_language": "bn",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Aparajito"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El invencible"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Aparajito (El Invencible)"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The World of Apu",
+          "year": 1959,
+          "tmdbId": 896,
+          "poster": "/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg",
+          "original_title": "অপুর সংসার",
+          "original_language": "bn",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The World of Apu"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Apur Sansar (El mundo de Apu)"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El mundo de Apu"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Bhuvan Shome",
+          "year": 1969,
+          "tmdbId": 210923,
+          "poster": "/5AVlOL89rwGu7NxghSFoefNto0X.jpg",
+          "original_title": "भुवन शोमे",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Bhuvan Shome"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Bhuvan Shome"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Garm Hava",
+          "year": 1973,
+          "tmdbId": 183654,
+          "poster": "/mrBK3u2CwiewljKRdyorURUEZQC.jpg",
+          "original_title": "गर्म हवा",
+          "original_language": "ur",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Garm Hava"
               }
             }
           ]
@@ -1578,6 +2617,116 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "El ingenuo salvaje"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Room at the Top",
+          "year": 1959,
+          "tmdbId": 43103,
+          "poster": "/uuyruoqh7oBtjwN1mJyOF04CPjO.jpg",
+          "original_title": "Room at the Top",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Un lugar en la cumbre"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Un lloc a dalt de tot"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Look Back in Anger",
+          "year": 1959,
+          "tmdbId": 50011,
+          "poster": "/TCukFyvrXbIVp9KSt5Yr2HFy77.jpg",
+          "original_title": "Look Back in Anger",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Mirando hacia atrás con ira"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Mirant enrere amb ira"
+              }
+            }
+          ]
+        },
+        {
+          "title": "A Kind of Loving",
+          "year": 1962,
+          "tmdbId": 33765,
+          "poster": "/zOmiMh7lkHbzWHwazcHFGYVnVHY.jpg",
+          "original_title": "A Kind of Loving",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Esa clase de amor"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Billy Liar",
+          "year": 1963,
+          "tmdbId": 26535,
+          "poster": "/gphAIMqyO6Jqg8m7aINCguHVwmq.jpg",
+          "original_title": "Billy Liar",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Billy, el embustero"
               }
             }
           ]
@@ -1749,6 +2898,123 @@
               }
             }
           ]
+        },
+        {
+          "title": "Les Cousins",
+          "year": 1959,
+          "tmdbId": 2363,
+          "poster": "/c0p1ps8j2l8pVRw3GModHPdCIBV.jpg",
+          "original_title": "Les Cousins",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Cousins"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Los primos"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Jules and Jim",
+          "year": 1962,
+          "tmdbId": 1628,
+          "poster": "/bVcbwamrYlLzctaOz3f9RTCsIEH.jpg",
+          "original_title": "Jules et Jim",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Jules and Jim"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Jules y Jim"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Vivre sa vie",
+          "year": 1962,
+          "tmdbId": 1626,
+          "poster": "/A0BjScjASfMFgyGI5sU0CwfKh3l.jpg",
+          "original_title": "Vivre sa vie: film en douze tableaux",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Vivre Sa Vie"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Vivir su vida"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Vivir Su Vida"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Contempt",
+          "year": 1963,
+          "tmdbId": 266,
+          "poster": "/kNElbRcp4Qz6wmJ9kH5vdY004Hq.jpg",
+          "original_title": "Le Mépris",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Contempt"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El desprecio"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El menyspreu"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
         }
       ]
     },
@@ -1889,6 +3155,102 @@
               }
             }
           ]
+        },
+        {
+          "title": "Night and Fog in Japan",
+          "year": 1960,
+          "tmdbId": 109276,
+          "poster": "/aISevPUvqMcElqyL4nilpkxusSg.jpg",
+          "original_title": "日本の夜と霧",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Night and Fog in Japan"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Noche y niebla en Japón"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Insect Woman",
+          "year": 1963,
+          "tmdbId": 42984,
+          "poster": "/tIY9Phiuk1rQOSpXLe4d4j0Msd0.jpg",
+          "original_title": "にっぽん昆虫記",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Insect Woman"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La mujer insecto"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Pale Flower",
+          "year": 1964,
+          "tmdbId": 61475,
+          "poster": "/xEB48waFBIx4WEySuOpk1vOFZ6E.jpg",
+          "original_title": "乾いた花",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Pale Flower"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Flor pálida"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Tokyo Drifter",
+          "year": 1966,
+          "tmdbId": 45706,
+          "poster": "/dkscSldTB6FGUMMLnInUfKYLfPR.jpg",
+          "original_title": "東京流れ者",
+          "original_language": "ja",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Tokyo Drifter"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El vagabundo de Tokio"
+              }
+            }
+          ]
         }
       ]
     },
@@ -2019,6 +3381,109 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Tierra en trance"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Given Word",
+          "year": 1962,
+          "tmdbId": 59990,
+          "poster": "/wjNydK6CnoJFEp69OzAcSsAaIME.jpg",
+          "original_title": "O Pagador de Promessas",
+          "original_language": "pt",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Given Word"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El pagador de promesas"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Antonio das Mortes",
+          "year": 1969,
+          "tmdbId": 74349,
+          "poster": "/fOoqqn5A2XoPLblvAPpujRonzZm.jpg",
+          "original_title": "O Dragão da Maldade contra o Santo Guerreiro",
+          "original_language": "pt",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Antonio das Mortes"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El dragón de la maldad contra el santo guerrero"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Macunaíma",
+          "year": 1969,
+          "tmdbId": 68173,
+          "poster": "/x04KJLU1alGon5xELPE5UpkwABz.jpg",
+          "original_title": "Macunaíma",
+          "original_language": "pt",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Macunaima"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "How Tasty Was My Little Frenchman",
+          "year": 1971,
+          "tmdbId": 105347,
+          "poster": "/yls9gNguacmJa0UWnBD59u8pC4E.jpg",
+          "original_title": "Como Era Gostoso o Meu Francês",
+          "original_language": "pt",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "How Tasty Was My Little Frenchman"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Qué sabroso era mi amigo francés"
               }
             }
           ]
@@ -2170,6 +3635,116 @@
               }
             }
           ]
+        },
+        {
+          "title": "The Shop on Main Street",
+          "year": 1965,
+          "tmdbId": 25905,
+          "poster": "/pOjsOzPzYrCFsMsatKxAwYzIeCg.jpg",
+          "original_title": "Obchod na korze",
+          "original_language": "sk",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Shop on Main Street"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La tienda en la calle Mayor"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "A Report on the Party and the Guests",
+          "year": 1966,
+          "tmdbId": 105348,
+          "poster": "/3Nl4QFdesxZcgPBs0qLn4koE2Ee.jpg",
+          "original_title": "O slavnosti a hostech",
+          "original_language": "cs",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Party and the Guests"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La fiesta y los invitados"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Marketa Lazarová",
+          "year": 1967,
+          "tmdbId": 25904,
+          "poster": "/ithTIIREH8cjB5Vt4SQyOMLtnbn.jpg",
+          "original_title": "Marketa Lazarová",
+          "original_language": "cs",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Valerie and Her Week of Wonders",
+          "year": 1970,
+          "tmdbId": 46315,
+          "poster": "/lY0IkdouazLBpPYot8dsPAsJqHK.jpg",
+          "original_title": "Valerie a týden divů",
+          "original_language": "cs",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Valerie and Her Week of Wonders"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Valerie y su Semana de las Maravillas"
+              }
+            },
+            {
+              "iso_639_1": "gl",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
         }
       ]
     },
@@ -2298,6 +3873,116 @@
             {
               "iso_639_1": "es",
               "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Executioner",
+          "year": 1963,
+          "tmdbId": 4498,
+          "poster": "/z7U7XZWeRmsxqMtVahHHYQYIxlY.jpg",
+          "original_title": "El verdugo",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Executioner"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Aunt Tula",
+          "year": 1964,
+          "tmdbId": 131344,
+          "poster": "/9ciIwyVrNM1TxBMTt6jxR0XJGut.jpg",
+          "original_title": "La tía Tula",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La tía Tula"
+              }
+            },
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Aunt Tula"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Nueve cartas a Berta",
+          "year": 1966,
+          "tmdbId": 166199,
+          "poster": "/hUnqmWY7A5I4qONO5aqAp8xJ3TJ.jpg",
+          "original_title": "Nueve cartas a Berta",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Nine Letters to Berta"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Peppermint Frappé",
+          "year": 1967,
+          "tmdbId": 105584,
+          "poster": "/vBoDIvqSU88rWLcpzNmnstc8FBV.jpg",
+          "original_title": "Peppermint frappé",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Peppermint Frappé"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
               "data": {
                 "title": ""
               }
@@ -2464,6 +4149,123 @@
               }
             }
           ]
+        },
+        {
+          "title": "The Bitter Tears of Petra von Kant",
+          "year": 1972,
+          "tmdbId": 10310,
+          "poster": "/bkxrRfXaoTvZObG1Gd91x2mnmFX.jpg",
+          "original_title": "Die bitteren Tränen der Petra von Kant",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Bitter Tears of Petra von Kant"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Las amargas lágrimas de Petra von Kant"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Kings of the Road",
+          "year": 1976,
+          "tmdbId": 10834,
+          "poster": "/wKSQ0pTOXYzDWaEXvJEXlhgj2PY.jpg",
+          "original_title": "Im Lauf der Zeit",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Kings of the Road"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "En el curso del tiempo"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "En el curso del tiempo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Marriage of Maria Braun",
+          "year": 1979,
+          "tmdbId": 661,
+          "poster": "/tXjZEzlf4WQwZ4Dt53gXeJVuO7p.jpg",
+          "original_title": "Die Ehe der Maria Braun",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Marriage of Maria Braun"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El matrimonio de Maria Braun"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El matrimonio de María Braun"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Fitzcarraldo",
+          "year": 1982,
+          "tmdbId": 9343,
+          "poster": "/oBCnYEKcg1rMhr5JjDnrRpilvDd.jpg",
+          "original_title": "Fitzcarraldo",
+          "original_language": "de",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
         }
       ]
     },
@@ -2613,6 +4415,95 @@
               }
             }
           ]
+        },
+        {
+          "title": "Borom Sarret",
+          "year": 1963,
+          "tmdbId": 69909,
+          "poster": "/dZv1eXYJAfys02TtdilGRRtMS7X.jpg",
+          "original_title": "Borom sarret",
+          "original_language": "wo",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Wagoner"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Borom Sarret"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Xala",
+          "year": 1975,
+          "tmdbId": 76636,
+          "poster": "/4bx6Wceii1OZf0e3qp4EurUFoK7.jpg",
+          "original_title": "Xala",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Baara",
+          "year": 1978,
+          "tmdbId": 162543,
+          "poster": "/ovP0fh0WpjPemxlXkmbCwcSr1fj.jpg",
+          "original_title": "Baara",
+          "original_language": "bm",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Work"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Hyenas",
+          "year": 1992,
+          "tmdbId": 124085,
+          "poster": "/or2P5W4SHTOYS40F2LifY8wm1e4.jpg",
+          "original_title": "Hyènes",
+          "original_language": "wo",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Hyenas"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
         }
       ]
     },
@@ -2732,6 +4623,95 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Los misterios del organismo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Man Is Not a Bird",
+          "year": 1965,
+          "tmdbId": 71725,
+          "poster": "/kIMtLC1BC6kFidOi43Sol9nt8wp.jpg",
+          "original_title": "Čovek nije tica",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Man Is Not a Bird"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Three",
+          "year": 1965,
+          "tmdbId": 202768,
+          "poster": "/llAYnQ0F7gact7MozgpA6TM6DbP.jpg",
+          "original_title": "Tri",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Three"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Love Affair, or the Case of the Missing Switchboard Operator",
+          "year": 1967,
+          "tmdbId": 42696,
+          "poster": "/yMt9UFVIiTfX5PIZNHzA5uE1uKw.jpg",
+          "original_title": "Ljubavni slucaj ili tragedija sluzbenice P.T.T.",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Love Affair, or the Case of the Missing Switchboard Operator"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La tragedia de una empleada de teléfonos"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Rats Woke Up",
+          "year": 1967,
+          "tmdbId": 225725,
+          "poster": "/3VNTs9OI2C0vrwn3c0hcfKEeApF.jpg",
+          "original_title": "Буђење пацова",
+          "original_language": "sh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Rats Woke Up"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Las ratas se han despertado"
               }
             }
           ]
@@ -2865,6 +4845,109 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Nocturno 29"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Cada vez que...",
+          "year": 1968,
+          "tmdbId": 333542,
+          "poster": null,
+          "original_title": "Cada vez que...",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Ditirambo",
+          "year": 1969,
+          "tmdbId": 257618,
+          "poster": "/AvI8djEvyOyzf4WOcILvCd5etX0.jpg",
+          "original_title": "Ditirambo",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Liberxina 90",
+          "year": 1970,
+          "tmdbId": 266043,
+          "poster": "/hwubgxkcaj9jHYvrvcuFGrAYhqU.jpg",
+          "original_title": "Liberxina 90",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Liberxina 90"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Umbracle",
+          "year": 1972,
+          "tmdbId": 137619,
+          "poster": "/zMAl2Rxz0k77Idn7dBFWis30GAY.jpg",
+          "original_title": "Umbracle",
+          "original_language": "ca",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
               }
             }
           ]
@@ -3013,6 +5096,109 @@
             {
               "iso_639_1": "es",
               "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Death of a Bureaucrat",
+          "year": 1966,
+          "tmdbId": 43778,
+          "poster": "/89PQSEQOt1yKp0A6b89p50tX5iR.jpg",
+          "original_title": "La muerte de un burócrata",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Death of a Bureaucrat"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La muerte de un burócrata"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The First Charge of the Machete",
+          "year": 1969,
+          "tmdbId": 264972,
+          "poster": "/pcAognU6k4fXRKTooZ2B0OtuVqK.jpg",
+          "original_title": "La primera carga al machete",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The First Charge of the Machete"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Jackal of Nahueltoro",
+          "year": 1969,
+          "tmdbId": 72855,
+          "poster": "/tjcWfo5AJgU7TIyG5TFTpVhgS0t.jpg",
+          "original_title": "El Chacal de Nahueltoro",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El Chacal de Nahueltoro"
+              }
+            },
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Jackal of Nahueltoro"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Battle of Chile: Part I",
+          "year": 1975,
+          "tmdbId": 132144,
+          "poster": "/toUSMKjN9RxQl6TD1VVLas8zPk.jpg",
+          "original_title": "La batalla de Chile (Parte 1). La insurrección de la burguesía",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Battle of Chile: Part I"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
               "data": {
                 "title": ""
               }
@@ -3207,6 +5393,158 @@
               }
             }
           ]
+        },
+        {
+          "title": "The Graduate",
+          "year": 1967,
+          "tmdbId": 37247,
+          "poster": "/8XaDpF0COV1MLsDirJMnxmYc1Wp.jpg",
+          "original_title": "The Graduate",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El graduado"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El graduado"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El graduat"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Easy Rider",
+          "year": 1969,
+          "tmdbId": 624,
+          "poster": "/3H3vwPGX6EbBRffIVHp3eHHcjka.jpg",
+          "original_title": "Easy Rider",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Easy Rider (Buscando mi destino)"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Buscando mi destino"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Five Easy Pieces",
+          "year": 1970,
+          "tmdbId": 26617,
+          "poster": "/sUEzamvvoTIhPIVhfZw3pUEo6bY.jpg",
+          "original_title": "Five Easy Pieces",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Mi vida es mi vida"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Mi vida es mi vida"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Cinc peces fàcils"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Godfather",
+          "year": 1972,
+          "tmdbId": 238,
+          "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+          "original_title": "The Godfather",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El padrino"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El Padrino"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El padrí"
+              }
+            },
+            {
+              "iso_639_1": "eu",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Aitajauna"
+              }
+            }
+          ]
         }
       ]
     },
@@ -3358,6 +5696,95 @@
               "iso_3166_1": "MX",
               "data": {
                 "title": "El sabor de las cerezas"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Cow",
+          "year": 1969,
+          "tmdbId": 43984,
+          "poster": "/9MVUDF3o1ihrWSgGSvkF7IPesF9.jpg",
+          "original_title": "گاو",
+          "original_language": "fa",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Cow"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La vaca"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Runner",
+          "year": 1984,
+          "tmdbId": 213938,
+          "poster": "/4X2Lle2CWxGCKcoYyMgqT2x43rR.jpg",
+          "original_title": "دونده",
+          "original_language": "fa",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Runner"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Through the Olive Trees",
+          "year": 1994,
+          "tmdbId": 47104,
+          "poster": "/6YTFB34QqK06OBm5GDOsnROsNUo.jpg",
+          "original_title": "زیر درختان زیتون",
+          "original_language": "fa",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Through the Olive Trees"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "A través de los olivos"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "A través de los olivos"
+              }
+            }
+          ]
+        },
+        {
+          "title": "A Moment of Innocence",
+          "year": 1996,
+          "tmdbId": 43976,
+          "poster": "/jBgImBSOFUJg8voD7xbLqS1s1tf.jpg",
+          "original_title": "نون و گلدون",
+          "original_language": "fa",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "A Moment of Innocence"
               }
             }
           ]
@@ -3515,6 +5942,109 @@
               }
             }
           ]
+        },
+        {
+          "title": "Rouge",
+          "year": 1987,
+          "tmdbId": 68883,
+          "poster": "/q2wAAeGagOmqmqEkEgveLJYBj89.jpg",
+          "original_title": "胭脂扣",
+          "original_language": "cn",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Rouge"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Rouge"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Killer",
+          "year": 1989,
+          "tmdbId": 10835,
+          "poster": "/8hTxlSqMAHBXAh1eB69ir0BXhzE.jpg",
+          "original_title": "喋血雙雄",
+          "original_language": "cn",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Killer"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "The Killer (El asesino)"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Days of Being Wild",
+          "year": 1990,
+          "tmdbId": 18311,
+          "poster": "/rf20PpEshh1sLqAK7CVMlscSJHX.jpg",
+          "original_title": "阿飛正傳",
+          "original_language": "cn",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Days of Being Wild"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Días salvajes"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Días de ser salvajes"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Song of the Exile",
+          "year": 1990,
+          "tmdbId": 41822,
+          "poster": "/aKXsbhdVGrqDTtw5wD5Wln3ukoI.jpg",
+          "original_title": "客途秋恨",
+          "original_language": "cn",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Song of the Exile"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Canción del exilio"
+              }
+            }
+          ]
         }
       ]
     },
@@ -3662,6 +6192,123 @@
               }
             }
           ]
+        },
+        {
+          "title": "Taipei Story",
+          "year": 1985,
+          "tmdbId": 106380,
+          "poster": "/veJ93QUnTBX4WXk5qSl1s42Uosj.jpg",
+          "original_title": "青梅竹馬",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Taipei Story"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Una historia de Taipei"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Una història de Taipei"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Una historia de Taipei"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Dust in the Wind",
+          "year": 1986,
+          "tmdbId": 45996,
+          "poster": "/9QbsT3gkG0WdchoDY8kqIwcVN0i.jpg",
+          "original_title": "戀戀風塵",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Dust in the Wind"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Puppetmaster",
+          "year": 1993,
+          "tmdbId": 96712,
+          "poster": "/nb3jOZsFUDSjUXQgw951FMNE9O7.jpg",
+          "original_title": "戲夢人生",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Puppetmaster"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El maestro de marionetas"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El mestre titellaire"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Yi Yi",
+          "year": 2000,
+          "tmdbId": 25538,
+          "poster": "/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg",
+          "original_title": "一一",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Yi Yi"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Yi Yi"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Yi Yi"
+              }
+            }
+          ]
         }
       ]
     },
@@ -3799,6 +6446,116 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Adéu a la meva concubina"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Horse Thief",
+          "year": 1986,
+          "tmdbId": 42018,
+          "poster": "/ttuQUddPHLjwdVq61DdrKYQw0A9.jpg",
+          "original_title": "盗马贼",
+          "original_language": "bo",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Horse Thief"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El ladrón de caballos"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Ju Dou",
+          "year": 1990,
+          "tmdbId": 41821,
+          "poster": "/ejvX1lukPZZ10jatUWmKaXbhjGI.jpg",
+          "original_title": "菊豆",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Ju Dou"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Ju Dou: Semilla de crisantemo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Blue Kite",
+          "year": 1993,
+          "tmdbId": 44162,
+          "poster": "/r3VkKXNPOyxyGc6fSENL1ewLT0d.jpg",
+          "original_title": "蓝风筝",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Blue Kite"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La cometa azul"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El papalote azul"
+              }
+            }
+          ]
+        },
+        {
+          "title": "To Live",
+          "year": 1994,
+          "tmdbId": 31439,
+          "poster": "/bv0qREWTw8TPAtgt22ELp1UlKVl.jpg",
+          "original_title": "活着",
+          "original_language": "zh",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "To Live"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "¡Vivir!"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "To Live"
               }
             }
           ]
@@ -3956,6 +6713,130 @@
               }
             }
           ]
+        },
+        {
+          "title": "Silvia Prieto",
+          "year": 1999,
+          "tmdbId": 49984,
+          "poster": "/v1B6sTIhjDZGdXmfFgVjsVwXJO0.jpg",
+          "original_title": "Silvia Prieto",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Nine Queens",
+          "year": 2000,
+          "tmdbId": 18079,
+          "poster": "/u2L4Foderu7SCPci5c3jsUfEJPP.jpg",
+          "original_title": "Nueve reinas",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Nine Queens"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Bolivia",
+          "year": 2001,
+          "tmdbId": 49913,
+          "poster": "/4DEsWiHiSGQpzcgB2OlIQC6rkkO.jpg",
+          "original_title": "Bolivia",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Holy Girl",
+          "year": 2004,
+          "tmdbId": 44413,
+          "poster": "/srA4HPJe0YpDTZ4L4Nj5psD7v48.jpg",
+          "original_title": "La niña santa",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Holy Girl"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
         }
       ]
     },
@@ -4093,6 +6974,102 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Italiano para principiantes"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Lovers",
+          "year": 1999,
+          "tmdbId": 10621,
+          "poster": "/5RL8wNrSkdU13XhpbBPvdbNiQ2k.jpg",
+          "original_title": "Lovers",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Julien Donkey-Boy",
+          "year": 1999,
+          "tmdbId": 42881,
+          "poster": "/mK8pJA05Sdp3Hc4KWHMqhaMEbVW.jpg",
+          "original_title": "Julien Donkey-Boy",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The King Is Alive",
+          "year": 2000,
+          "tmdbId": 10613,
+          "poster": "/ktnT4AsCy2tG3lld3DDdiLPzT3w.jpg",
+          "original_title": "The King Is Alive",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El rey está vivo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Open Hearts",
+          "year": 2002,
+          "tmdbId": 102,
+          "poster": "/hOrV2fCw2kmSiS4ZMGFPfXqr3lt.jpg",
+          "original_title": "Elsker dig for evigt",
+          "original_language": "da",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Open Hearts"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Te quiero para siempre"
               }
             }
           ]
@@ -4271,6 +7248,137 @@
               }
             }
           ]
+        },
+        {
+          "title": "Peppermint Candy",
+          "year": 1999,
+          "tmdbId": 41245,
+          "poster": "/jPP0gFDgdXRa1YgP8Cn8arzOHI3.jpg",
+          "original_title": "박하사탕",
+          "original_language": "ko",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Peppermint Candy"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Peppermint Candy"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Peppermint Candy"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Joint Security Area",
+          "year": 2000,
+          "tmdbId": 2440,
+          "poster": "/lTpdrei4eWsEsCi4tYYKwdYCFxw.jpg",
+          "original_title": "공동경비구역 JSA",
+          "original_language": "ko",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Joint Security Area"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Joint Security Area (JSA)"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "JSA: Zona de riesgo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Host",
+          "year": 2006,
+          "tmdbId": 1255,
+          "poster": "/dEDLY3KeghKFzks5nTDWdigVikr.jpg",
+          "original_title": "괴물",
+          "original_language": "ko",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Host"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "The Host"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "L'hoste"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El Huésped"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Poetry",
+          "year": 2010,
+          "tmdbId": 47909,
+          "poster": "/5RS3zovYbHdpZqLqyEOr24qWKwf.jpg",
+          "original_title": "시",
+          "original_language": "ko",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Poetry"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Poesía"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
         }
       ]
     },
@@ -4418,6 +7526,102 @@
               }
             }
           ]
+        },
+        {
+          "title": "The Paper Will Be Blue",
+          "year": 2006,
+          "tmdbId": 73682,
+          "poster": "/4MlOWyZpZEDK7kYzW3mAR3P4vsf.jpg",
+          "original_title": "Hîrtia va fi albastrã",
+          "original_language": "ro",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Paper Will Be Blue"
+              }
+            }
+          ]
+        },
+        {
+          "title": "California Dreamin'",
+          "year": 2007,
+          "tmdbId": 24220,
+          "poster": "/tPvlAyp6ZKoHWyHF4jYzMANHjjO.jpg",
+          "original_title": "Nesfârșit",
+          "original_language": "ro",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "California Dreamin'"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Tales from the Golden Age",
+          "year": 2009,
+          "tmdbId": 39376,
+          "poster": "/nZN1CSj8xiSCdO6Tmg2d3YI78vi.jpg",
+          "original_title": "Amintiri din epoca de aur",
+          "original_language": "ro",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Tales from the Golden Age"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Historias de la edad de oro"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Historias de la edad de oro"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Beyond the Hills",
+          "year": 2012,
+          "tmdbId": 103740,
+          "poster": "/zV2v5jFXlN2We3GS2IkGQ6e2Bmm.jpg",
+          "original_title": "După dealuri",
+          "original_language": "ro",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Beyond the Hills"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Más allá de las colinas"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Más allá de las colinas"
+              }
+            }
+          ]
         }
       ]
     },
@@ -4511,6 +7715,109 @@
             {
               "iso_639_1": "en",
               "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Kissing on the Mouth",
+          "year": 2005,
+          "tmdbId": 47440,
+          "poster": "/kujRa1G6A5Ghw4y41yQh0GTp3aW.jpg",
+          "original_title": "Kissing on the Mouth",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Quiet City",
+          "year": 2007,
+          "tmdbId": 46883,
+          "poster": "/gWeR5wKhyyyPL5rUPazzsjhZVgY.jpg",
+          "original_title": "Quiet City",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Baghead",
+          "year": 2008,
+          "tmdbId": 5759,
+          "poster": "/pO3Au8iDpZsJt7Xco6fRsNvm3vz.jpg",
+          "original_title": "Baghead",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Cabeza de bolsa"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Cyrus",
+          "year": 2010,
+          "tmdbId": 39053,
+          "poster": "/qkJ0rB1qf62TJ6thxEVRT7Eccqn.jpg",
+          "original_title": "Cyrus",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
               "data": {
                 "title": ""
               }
@@ -4667,6 +7974,2378 @@
               "iso_3166_1": "ES",
               "data": {
                 "title": "Chevalier"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Kinetta",
+          "year": 2005,
+          "tmdbId": 91410,
+          "poster": "/bjgIJAcL0HonVzvvZ2ebTN1F9SA.jpg",
+          "original_title": "Κινέττα",
+          "original_language": "el",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Kinetta"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Kinetta"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Kinetta"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Miss Violence",
+          "year": 2013,
+          "tmdbId": 211052,
+          "poster": "/pEGEVgqLwhDV8ZGG5DK7NHDIU3T.jpg",
+          "original_title": "Miss Violence",
+          "original_language": "el",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Miss Violence"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Lobster",
+          "year": 2015,
+          "tmdbId": 254320,
+          "poster": "/7Y9ILV1unpW9mLpGcqyGQU72LUy.jpg",
+          "original_title": "The Lobster",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Langosta"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Llagosta"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La Langosta"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Suntan",
+          "year": 2016,
+          "tmdbId": 378483,
+          "poster": "/8hg1vOBISfPrS8fYohGarAUmmDV.jpg",
+          "original_title": "Suntan",
+          "original_language": "el",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cine-palestino",
+      "from": 1968,
+      "to": null,
+      "countries": [
+        "PS"
+      ],
+      "directors": [
+        "Mustafa Abu Ali",
+        "Michel Khleifi",
+        "Elia Suleiman",
+        "Hany Abu-Assad",
+        "Annemarie Jacir"
+      ],
+      "name": {
+        "es": "Cine palestino",
+        "en": "Palestinian cinema",
+        "gl": "Cine palestino",
+        "eu": "Zinema palestinarra",
+        "ca": "Cinema palestí"
+      },
+      "blurb": {
+        "es": "Nació con la Unidad de Cine de Palestina en 1968 y se hizo voz propia con Khleifi y Suleiman: la vida cotidiana bajo la ocupación, contada con ironía, rabia y memoria, a menudo desde el exilio.",
+        "en": "It was born with the Palestine Film Unit in 1968 and found its own voice with Khleifi and Suleiman: everyday life under occupation, told with irony, anger and memory, often from exile.",
+        "gl": "Naceu coa Unidade de Cine de Palestina en 1968 e fíxose voz propia con Khleifi e Suleiman: a vida cotiá baixo a ocupación, contada con ironía, rabia e memoria, a miúdo desde o exilio.",
+        "eu": "1968an jaio zen Palestinako Zinema Unitatearekin, eta Khleifi eta Suleimanekin aurkitu zuen bere ahotsa: okupazio pean eguneroko bizitza, ironiaz, amorruz eta oroimenez kontatua, askotan erbestetik.",
+        "ca": "Va néixer amb la Unitat de Cinema de Palestina el 1968 i es va fer veu pròpia amb Khleifi i Suleiman: la vida quotidiana sota l’ocupació, explicada amb ironia, ràbia i memòria, sovint des de l’exili."
+      },
+      "films": [
+        {
+          "title": "Wedding in Galilee",
+          "year": 1987,
+          "tmdbId": 49168,
+          "poster": "/vr59JpOje6I21Ij8BS4M9MKJb36.jpg",
+          "original_title": "عرس الجليل",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Wedding in Galilee"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Divine Intervention",
+          "year": 2002,
+          "tmdbId": 27744,
+          "poster": "/pczspk2mTCVmG5eyErnB4BZD2HY.jpg",
+          "original_title": "يد إلهية‎",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Divine Intervention"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Intervención divina"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Paradise Now",
+          "year": 2005,
+          "tmdbId": 67,
+          "poster": "/qWZkYa8VdcDZk8uzRB2PfhpM9IL.jpg",
+          "original_title": "Paradise Now",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "El Paraíso Ahora"
+              }
+            }
+          ]
+        },
+        {
+          "title": "No Other Land",
+          "year": 2024,
+          "tmdbId": 1232493,
+          "poster": "/bVlXZnI24U4QPlGvggUbeShMhz8.jpg",
+          "original_title": "لا أرض أخرى",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "No Other Land"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "No Other Land"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "No Other Land"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Chronicle of a Disappearance",
+          "year": 1996,
+          "tmdbId": 49104,
+          "poster": "/1F3cyDFl14E1epelr6KmuPaPHck.jpg",
+          "original_title": "سجل اختفاء",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Chronicle of a Disappearance"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Salt of This Sea",
+          "year": 2008,
+          "tmdbId": 8932,
+          "poster": "/uWGCcevFpXGo3P7sx5Drofmz9T3.jpg",
+          "original_title": "ملح هذا البحر",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Salt of This Sea"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La sal de este mar"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Omar",
+          "year": 2013,
+          "tmdbId": 187028,
+          "poster": "/mzCdtXQYdLPrNr16Ld5ZowavKoa.jpg",
+          "original_title": "عمر",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Omar"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Omar"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Omar"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Wajib",
+          "year": 2017,
+          "tmdbId": 467263,
+          "poster": "/7yzu2DQmBkYpqYTm303WcSCySVJ.jpg",
+          "original_title": "واجب",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Wajib"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Invitación de boda"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cine-saharaui",
+      "from": 2003,
+      "to": null,
+      "countries": [
+        "EH"
+      ],
+      "directors": [
+        "Pedro Pérez Rosado",
+        "Álvaro Longoria",
+        "Iara Lee"
+      ],
+      "name": {
+        "es": "Cine saharaui",
+        "en": "Sahrawi cinema",
+        "gl": "Cine saharauí",
+        "eu": "Zinema saharaui",
+        "ca": "Cinema sahrauí"
+      },
+      "blurb": {
+        "es": "Un pueblo en el exilio que se filma a sí mismo: desde 2003 el festival FiSahara proyecta cine en los campamentos de refugiados de Tinduf, que hoy tienen escuela audiovisual propia. Casi siempre, en coproducción con España.",
+        "en": "A people in exile filming itself: since 2003 the FiSahara festival has screened films in the Tindouf refugee camps, which now have their own film school. Almost always co-produced with Spain.",
+        "gl": "Un pobo no exilio que se filma a si mesmo: desde 2003 o festival FiSahara proxecta cine nos campamentos de refuxiados de Tinduf, que hoxe teñen escola audiovisual propia. Case sempre, en coprodución con España.",
+        "eu": "Erbestean dagoen herri bat bere burua filmatzen: 2003tik FiSahara jaialdiak zinema proiektatzen du Tindufeko errefuxiatu-kanpalekuetan, gaur egun ikus-entzunezko eskola propioa dutenak. Ia beti, Espainiarekin koprodukzioan.",
+        "ca": "Un poble a l’exili que es filma a si mateix: des del 2003 el festival FiSahara projecta cinema als campaments de refugiats de Tinduf, que avui tenen escola audiovisual pròpia. Gairebé sempre, en coproducció amb Espanya."
+      },
+      "films": [
+        {
+          "title": "Sons of the Clouds: The Last Colony",
+          "year": 2012,
+          "tmdbId": 111078,
+          "poster": "/yrxhtozTufdLyqv9K8DXENUEAff.jpg",
+          "original_title": "Hijos de las nubes: la última colonia",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Sons of the Clouds: The Last Colony"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Wilaya",
+          "year": 2012,
+          "tmdbId": 104636,
+          "poster": "/xZp2a29ds4KyfbRXjeCK6ExatJT.jpg",
+          "original_title": "Wilaya",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Life Is Waiting: Referendum and Resistance in Western Sahara",
+          "year": 2015,
+          "tmdbId": 365186,
+          "poster": "/hC3xsSNqz3174d5hnqxtLdEDT7N.jpg",
+          "original_title": "Life is waiting: referendum and resistance in Western Sahara",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "3 Stolen Cameras",
+          "year": 2017,
+          "tmdbId": 761303,
+          "poster": "/xqB13Y4X05Sv2tIw2xHhllYAPJE.jpg",
+          "original_title": "3 camerat masroka",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "3 Stolen Cameras"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Hamada",
+          "year": 2018,
+          "tmdbId": 457629,
+          "poster": "/XkwAQMsfSJ07QBs5ku8TB5I64f.jpg",
+          "original_title": "Hamada",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oro-egipcio",
+      "from": 1945,
+      "to": 1970,
+      "countries": [
+        "EG"
+      ],
+      "directors": [
+        "Youssef Chahine",
+        "Salah Abu Seif",
+        "Henry Barakat",
+        "Kamal El Sheikh"
+      ],
+      "name": {
+        "es": "Edad de oro del cine egipcio",
+        "en": "Golden age of Egyptian cinema",
+        "gl": "Idade de ouro do cine exipcio",
+        "eu": "Egiptoko zinemaren urrezko aroa",
+        "ca": "Edat d’or del cinema egipci"
+      },
+      "blurb": {
+        "es": "El Cairo fue el Hollywood del mundo árabe: melodramas, musicales y cine negro que se veían de Marrakech a Bagdad. Chahine y Abu Seif le metieron calle, deseo y lucha de clases.",
+        "en": "Cairo was the Hollywood of the Arab world: melodramas, musicals and noir watched from Marrakesh to Baghdad. Chahine and Abu Seif brought in the street, desire and class struggle.",
+        "gl": "O Cairo foi o Hollywood do mundo árabe: melodramas, musicais e cine negro que se vían de Marrakech a Bagdad. Chahine e Abu Seif metéronlle rúa, desexo e loita de clases.",
+        "eu": "Kairo arabiar munduko Hollywood izan zen: Marrakechetik Bagdadera ikusten ziren melodramak, musikalak eta zinema beltza. Chahinek eta Abu Seifek kalea, desira eta klase-borroka ekarri zituzten.",
+        "ca": "El Caire va ser el Hollywood del món àrab: melodrames, musicals i cinema negre que es veien de Marràqueix a Bagdad. Chahine i Abu Seif hi van posar carrer, desig i lluita de classes."
+      },
+      "films": [
+        {
+          "title": "Struggle in the Valley",
+          "year": 1954,
+          "tmdbId": 199456,
+          "poster": "/x2LEsBwFOajHK80K8gxq9cv9dfH.jpg",
+          "original_title": "صراع في الوادي",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Blazing Sun"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Duelo en el valle"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Duelo en el valle"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Cairo Station",
+          "year": 1958,
+          "tmdbId": 47324,
+          "poster": "/zm8ET6PSfPT6pozgvjR7htaZFjy.jpg",
+          "original_title": "باب الحديد",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Cairo Station"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Estación central"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Estación Cairo"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Estació Central"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Nightingale's Prayer",
+          "year": 1959,
+          "tmdbId": 193388,
+          "poster": "/9Q8BYbJ9GQc9QLQhMIuaeMQkLPc.jpg",
+          "original_title": "دعاء الكروان‎",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Nightingale's Prayer"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Night of Counting the Years",
+          "year": 1969,
+          "tmdbId": 46707,
+          "poster": "/drBl3a8mIM1GEqXljX4CY3sBGw4.jpg",
+          "original_title": "المومياء",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Night of Counting the Years"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La momia"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La momia"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Beginning and the End",
+          "year": 1960,
+          "tmdbId": 273123,
+          "poster": "/sdfyVkEozbXMsY1euPsx0wRteUa.jpg",
+          "original_title": "بداية ونهاية",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Beginning and the End"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Sin",
+          "year": 1965,
+          "tmdbId": 198808,
+          "poster": "/AjeFj2Uqq9sYL0tkYexEIJK6X4a.jpg",
+          "original_title": "الحرام",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Sin"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Land",
+          "year": 1970,
+          "tmdbId": 123648,
+          "poster": "/serzJZX1jK5i8lYHEUcWxHJPknC.jpg",
+          "original_title": "الأرض",
+          "original_language": "ar",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Land"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La tierra"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "La tierra"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Al-ard"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuevo-cine-turco",
+      "from": 1997,
+      "to": null,
+      "countries": [
+        "TR"
+      ],
+      "directors": [
+        "Nuri Bilge Ceylan",
+        "Zeki Demirkubuz",
+        "Semih Kaplanoğlu",
+        "Reha Erdem"
+      ],
+      "name": {
+        "es": "Nuevo cine turco",
+        "en": "New Turkish cinema",
+        "gl": "Novo cine turco",
+        "eu": "Turkiako zinema berria",
+        "ca": "Nou cinema turc"
+      },
+      "blurb": {
+        "es": "Pueblos de Anatolia, inviernos largos y hombres que no saben hablarse. Ceylan abrió el camino con cámaras casi caseras y acabó con la Palma de Oro.",
+        "en": "Anatolian villages, long winters and men who cannot talk to each other. Ceylan led the way with almost home-made cameras and ended up winning the Palme d’Or.",
+        "gl": "Aldeas de Anatolia, invernos longos e homes que non saben falarse. Ceylan abriu o camiño con cámaras case caseiras e acabou coa Palma de Ouro.",
+        "eu": "Anatoliako herrixkak, negu luzeak eta elkarri hitz egiten ez dakiten gizonak. Ceylanek ireki zuen bidea ia etxeko kamerekin, eta Urrezko Palmarekin amaitu zuen.",
+        "ca": "Pobles d’Anatòlia, hiverns llargs i homes que no saben parlar-se. Ceylan va obrir el camí amb càmeres gairebé casolanes i va acabar amb la Palma d’Or."
+      },
+      "films": [
+        {
+          "title": "Distant",
+          "year": 2002,
+          "tmdbId": 31026,
+          "poster": "/7XKGrHh1BRnMiIRMRYRsWPQDJfh.jpg",
+          "original_title": "Uzak",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Distant"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Lejano"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Climates",
+          "year": 2006,
+          "tmdbId": 18421,
+          "poster": "/ikTWwbyIwaFlqAGpD8jwqgghQz0.jpg",
+          "original_title": "İklimler",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Climates"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Los climas"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Once Upon a Time in Anatolia",
+          "year": 2011,
+          "tmdbId": 74879,
+          "poster": "/o08n2xyXGTkzKy122TTNat57SHb.jpg",
+          "original_title": "Bir Zamanlar Anadolu'da",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Once Upon a Time in Anatolia"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Érase una vez en Anatolia"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Érase una vez en Anatolia"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Winter Sleep",
+          "year": 2014,
+          "tmdbId": 265169,
+          "poster": "/95j83qOqH3Ivz4RYkaSjGT0VSNr.jpg",
+          "original_title": "Kış Uykusu",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Winter Sleep"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Sueño de invierno"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Sueños de invierno"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Small Town",
+          "year": 1997,
+          "tmdbId": 52111,
+          "poster": "/3l8X5JRmdZckhaHbIml0UY0mbP5.jpg",
+          "original_title": "Kasaba",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Small Town"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Clouds of May",
+          "year": 1999,
+          "tmdbId": 52072,
+          "poster": "/vWuqYkYSRzhlMc9Vfr2EIpR7OpC.jpg",
+          "original_title": "Mayıs Sıkıntısı",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Clouds of May"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Nubes de mayo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Times and Winds",
+          "year": 2006,
+          "tmdbId": 5850,
+          "poster": "/rNFveNOjsQPSjacdQ6kNzJfP6ib.jpg",
+          "original_title": "Beş Vakit",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Times and Winds"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Honey",
+          "year": 2010,
+          "tmdbId": 44160,
+          "poster": "/1zeG8HGIJI4ae9SI7SGHhHc7pzG.jpg",
+          "original_title": "Bal",
+          "original_language": "tr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Honey"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Miel"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Mel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bollywood",
+      "from": 1970,
+      "to": null,
+      "countries": [
+        "IN"
+      ],
+      "directors": [
+        "Yash Chopra",
+        "Ramesh Sippy",
+        "Manmohan Desai",
+        "Aditya Chopra",
+        "Sanjay Leela Bhansali"
+      ],
+      "name": {
+        "es": "Bollywood",
+        "en": "Bollywood",
+        "gl": "Bollywood",
+        "eu": "Bollywood",
+        "ca": "Bollywood"
+      },
+      "blurb": {
+        "es": "El cine en hindi de Bombay: tres horas de amor, familia, venganza y canciones. Con Amitabh Bachchan y luego Shah Rukh Khan se convirtió en la industria que más películas hace del mundo.",
+        "en": "Hindi cinema from Bombay: three hours of love, family, revenge and songs. With Amitabh Bachchan and then Shah Rukh Khan it became the world’s most prolific film industry.",
+        "gl": "O cine en hindi de Bombai: tres horas de amor, familia, vinganza e cancións. Con Amitabh Bachchan e despois Shah Rukh Khan converteuse na industria que máis películas fai do mundo.",
+        "eu": "Bombaiko hindi zinema: hiru ordu maitasun, familia, mendeku eta abesti. Amitabh Bachchanekin eta gero Shah Rukh Khanekin, munduan film gehien egiten dituen industria bihurtu zen.",
+        "ca": "El cinema en hindi de Bombai: tres hores d’amor, família, venjança i cançons. Amb Amitabh Bachchan i després Shah Rukh Khan es va convertir en la indústria que fa més pel·lícules del món."
+      },
+      "films": [
+        {
+          "title": "Sholay",
+          "year": 1975,
+          "tmdbId": 12259,
+          "poster": "/ya9bwgqA4eNl5bQ9QqS0jcmRoBS.jpg",
+          "original_title": "शोले",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Sholay"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Sholay"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Deewaar",
+          "year": 1975,
+          "tmdbId": 22460,
+          "poster": "/pwzfljCp52jieXTBE0lynz7bu2g.jpg",
+          "original_title": "दीवार",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Deewaar"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Dilwale Dulhania Le Jayenge",
+          "year": 1995,
+          "tmdbId": 19404,
+          "poster": "/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg",
+          "original_title": "दिलवाले दुल्हनिया ले जायेंगे",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Dilwale Dulhania Le Jayenge"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Un amor contra viento y marea"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Amor Contra Viento Y Marea"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Lagaan: Once Upon a Time in India",
+          "year": 2001,
+          "tmdbId": 19666,
+          "poster": "/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
+          "original_title": "लगान",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Lagaan: Once Upon a Time in India"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Lagaan: Érase una vez en la India"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Lagaan, érase una vez en la India"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Amar Akbar Anthony",
+          "year": 1977,
+          "tmdbId": 38022,
+          "poster": "/lMJ3UBvck9bCesdIZpcv3CMkCcw.jpg",
+          "original_title": "अमर अकबर एन्थोनी",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Amar Akbar Anthony"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Kuch Kuch Hota Hai",
+          "year": 1998,
+          "tmdbId": 11854,
+          "poster": "/5FmtHHDGPofW5Zjns1EM1D8503c.jpg",
+          "original_title": "कुछ कुछ होता है",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Kuch Kuch Hota Hai"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Kuch Kuch Hota Hai"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Algo sucede en mi corazón"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Devdas",
+          "year": 2002,
+          "tmdbId": 15917,
+          "poster": "/4IJObbE9c3rO0bZxMwMtt5n9g2n.jpg",
+          "original_title": "देवदास",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Devdas"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Devdas"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Devdas"
+              }
+            }
+          ]
+        },
+        {
+          "title": "3 Idiots",
+          "year": 2009,
+          "tmdbId": 20453,
+          "poster": "/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+          "original_title": "3 Idiots",
+          "original_language": "hi",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "3 Idiotas"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cine-filipino",
+      "from": 1975,
+      "to": null,
+      "countries": [
+        "PH"
+      ],
+      "directors": [
+        "Lino Brocka",
+        "Ishmael Bernal",
+        "Mike De Leon",
+        "Lav Diaz",
+        "Brillante Mendoza"
+      ],
+      "name": {
+        "es": "Cine filipino de autor",
+        "en": "Filipino auteur cinema",
+        "gl": "Cine filipino de autor",
+        "eu": "Filipinetako egile-zinema",
+        "ca": "Cinema filipí d’autor"
+      },
+      "blurb": {
+        "es": "Bajo la dictadura de Marcos, Brocka y Bernal filmaron los barrios pobres de Manila con rabia y melodrama. Décadas después, Lav Diaz estira la historia del país en películas de ocho horas.",
+        "en": "Under the Marcos dictatorship, Brocka and Bernal filmed Manila’s slums with anger and melodrama. Decades later, Lav Diaz stretches the nation’s history into eight-hour films.",
+        "gl": "Baixo a ditadura de Marcos, Brocka e Bernal filmaron os barrios pobres de Manila con rabia e melodrama. Décadas despois, Lav Diaz estira a historia do país en películas de oito horas.",
+        "eu": "Marcosen diktaduran, Brockak eta Bernalek Manilako auzo pobreak filmatu zituzten amorruz eta melodramaz. Hamarkada batzuk geroago, Lav Diazek herrialdearen historia zortzi orduko filmetan luzatzen du.",
+        "ca": "Sota la dictadura de Marcos, Brocka i Bernal van filmar els barris pobres de Manila amb ràbia i melodrama. Dècades després, Lav Diaz estira la història del país en pel·lícules de vuit hores."
+      },
+      "films": [
+        {
+          "title": "Manila in the Claws of Light",
+          "year": 1975,
+          "tmdbId": 70580,
+          "poster": "/iFM8bcQnyBPlzd0JItgWNn6TjT2.jpg",
+          "original_title": "Maynila sa mga Kuko ng Liwanag",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Manila in the Claws of Light"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Manila en las garras de las tinieblas"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Insiang",
+          "year": 1976,
+          "tmdbId": 108949,
+          "poster": "/v8ABYJ28OXvzEceox2NrN9Vgycr.jpg",
+          "original_title": "Insiang",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Himala",
+          "year": 1982,
+          "tmdbId": 197976,
+          "poster": "/1mPdNJrn1okqgAtLv1Q71anvpPQ.jpg",
+          "original_title": "Himala",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Norte, the End of History",
+          "year": 2013,
+          "tmdbId": 186975,
+          "poster": "/1oXWr90QW2HwRctVs1vhOGbBa1o.jpg",
+          "original_title": "Norte, Hangganan ng Kasaysayan",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Norte, the End of History"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Kisapmata",
+          "year": 1981,
+          "tmdbId": 217434,
+          "poster": "/p76F73cUl0XwyRnVe8kzfgHNUft.jpg",
+          "original_title": "Kisapmata",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Batch '81",
+          "year": 1982,
+          "tmdbId": 56126,
+          "poster": "/lTz0Zq9RNZTV4CPbg6Bpvee66VU.jpg",
+          "original_title": "ΑΚΩ 81",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Batch '81"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Evolution of a Filipino Family",
+          "year": 2004,
+          "tmdbId": 163957,
+          "poster": "/3Y5fOWPfjuKvjagRuIIF2fC1EGS.jpg",
+          "original_title": "Ebolusyon ng Isang Pamilyang Pilipino",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Evolution of a Filipino Family"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Kinatay",
+          "year": 2009,
+          "tmdbId": 64450,
+          "poster": "/5HisC856GsPrrC6DbgWEl1IjX7x.jpg",
+          "original_title": "Kinatay",
+          "original_language": "tl",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Butchered"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nollywood",
+      "from": 1992,
+      "to": null,
+      "countries": [
+        "NG"
+      ],
+      "directors": [
+        "Kenneth Nnebue",
+        "Tunde Kelani",
+        "Kunle Afolayan",
+        "Genevieve Nnaji",
+        "Kemi Adetiba"
+      ],
+      "name": {
+        "es": "Nollywood",
+        "en": "Nollywood",
+        "gl": "Nollywood",
+        "eu": "Nollywood",
+        "ca": "Nollywood"
+      },
+      "blurb": {
+        "es": "Nigeria empezó vendiendo películas en vídeo por los mercados de Lagos y hoy es la segunda industria del mundo en número de títulos: dramas familiares, brujería, comedia y, cada vez más, cine de autor.",
+        "en": "Nigeria started by selling films on video in Lagos markets and is now the world’s second industry by number of titles: family dramas, witchcraft, comedy and, more and more, auteur cinema.",
+        "gl": "Nixeria empezou vendendo películas en vídeo nos mercados de Lagos e hoxe é a segunda industria do mundo en número de títulos: dramas familiares, bruxaría, comedia e, cada vez máis, cine de autor.",
+        "eu": "Nigeriak Lagoseko merkatuetan bideoan filmak salduz hasi zen, eta gaur munduko bigarren industria da titulu kopuruan: familia-dramak, sorginkeria, komedia eta, gero eta gehiago, egile-zinema.",
+        "ca": "Nigèria va començar venent pel·lícules en vídeo als mercats de Lagos i avui és la segona indústria del món en nombre de títols: drames familiars, bruixeria, comèdia i, cada vegada més, cinema d’autor."
+      },
+      "films": [
+        {
+          "title": "Living in Bondage",
+          "year": 1992,
+          "tmdbId": 365021,
+          "poster": "/8zgt8tnLr2WmKYh77unX7kOTVed.jpg",
+          "original_title": "Living in Bondage",
+          "original_language": "ig",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Figurine",
+          "year": 2009,
+          "tmdbId": 381961,
+          "poster": "/lbCIz6ciYN996ca1B5cOfjSfHhk.jpg",
+          "original_title": "Araromire",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Figurine: Araromire"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Araromire"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Lionheart",
+          "year": 2018,
+          "tmdbId": 543774,
+          "poster": "/ndS2uJ8Sum1qEU0fn5c8tdGAMDe.jpg",
+          "original_title": "Lionheart",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Eyimofe (This Is My Desire)",
+          "year": 2020,
+          "tmdbId": 665429,
+          "poster": "/kWt6xCyoCIpLr7mbTpxeN6St46o.jpg",
+          "original_title": "Eyimofe",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Eyimofe (This Is My Desire)"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Saworoide",
+          "year": 1999,
+          "tmdbId": 195836,
+          "poster": null,
+          "original_title": "Saworoide",
+          "original_language": "yo",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "October 1",
+          "year": 2014,
+          "tmdbId": 325803,
+          "poster": "/bwP6r44YzP58Dxdiupj5NVWgZgT.jpg",
+          "original_title": "October 1",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Wedding Party",
+          "year": 2016,
+          "tmdbId": 412196,
+          "poster": "/qJpP0QJZE1Lcxswchana8opO9uW.jpg",
+          "original_title": "The Wedding Party",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "King of Boys",
+          "year": 2018,
+          "tmdbId": 570465,
+          "poster": "/3nO3VboeVLVOwIHMkTRIwTrrKQP.jpg",
+          "original_title": "King of Boys",
+          "original_language": "en",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cine-quebequense",
+      "from": 1963,
+      "to": null,
+      "countries": [
+        "CA"
+      ],
+      "directors": [
+        "Pierre Perrault",
+        "Claude Jutra",
+        "Gilles Carle",
+        "Denys Arcand",
+        "Denis Villeneuve",
+        "Xavier Dolan"
+      ],
+      "name": {
+        "es": "Cine quebequés",
+        "en": "Quebec cinema",
+        "gl": "Cine quebequés",
+        "eu": "Quebeceko zinema",
+        "ca": "Cinema quebequès"
+      },
+      "blurb": {
+        "es": "Nació del cine directo, con cámaras ligeras en los pueblos del San Lorenzo, y del deseo de un Quebec propio y en francés. De Jutra y Arcand a Villeneuve y Dolan.",
+        "en": "It was born from direct cinema, with light cameras in the villages along the St. Lawrence, and from the wish for a Quebec of its own, in French. From Jutra and Arcand to Villeneuve and Dolan.",
+        "gl": "Naceu do cine directo, con cámaras lixeiras nas aldeas do San Lourenzo, e do desexo dun Quebec propio e en francés. De Jutra e Arcand a Villeneuve e Dolan.",
+        "eu": "Zinema zuzenetik jaio zen, kamera arinekin San Lorentzo ibaiaren herrixketan, eta Quebec propio eta frantsesez bat izateko nahitik. Jutra eta Arcandetik Villeneuve eta Dolanera.",
+        "ca": "Va néixer del cinema directe, amb càmeres lleugeres als pobles del Sant Llorenç, i del desig d’un Quebec propi i en francès. De Jutra i Arcand a Villeneuve i Dolan."
+      },
+      "films": [
+        {
+          "title": "Mon oncle Antoine",
+          "year": 1971,
+          "tmdbId": 74689,
+          "poster": "/9gcADZrXrRoCO3U02e1temvQu7Z.jpg",
+          "original_title": "Mon oncle Antoine",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Jesus of Montreal",
+          "year": 1989,
+          "tmdbId": 4486,
+          "poster": "/evtfMmuJyCQch2JIdWO2SdGWgJA.jpg",
+          "original_title": "Jésus de Montréal",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Jesus of Montreal"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Jesús de Montreal"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Incendies",
+          "year": 2010,
+          "tmdbId": 46738,
+          "poster": "/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg",
+          "original_title": "Incendies",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Incendios"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Incendios"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Incendis"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Mommy",
+          "year": 2014,
+          "tmdbId": 265177,
+          "poster": "/uPDP0cHGOpkr47rdCdHWo4CyiPj.jpg",
+          "original_title": "Mommy",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Mommy"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Pour la suite du monde",
+          "year": 1963,
+          "tmdbId": 67403,
+          "poster": "/zDFfPk7XoJoK5ldYXyX3RvxuVgp.jpg",
+          "original_title": "Pour la suite du monde",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Of Whales, the Moon, and Men"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Les Ordres",
+          "year": 1974,
+          "tmdbId": 69765,
+          "poster": "/qddTj2jgakcuXX4nAU5hjoFAVZv.jpg",
+          "original_title": "Les ordres",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Orders"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Órdenes"
+              }
+            }
+          ]
+        },
+        {
+          "title": "The Decline of the American Empire",
+          "year": 1986,
+          "tmdbId": 18499,
+          "poster": "/j5Bi5lr7Z2tr9fEJI0YuS0AS2iG.jpg",
+          "original_title": "Le Déclin de l'empire américain",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "The Decline of the American Empire"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "El declive del imperio americano"
+              }
+            }
+          ]
+        },
+        {
+          "title": "C.R.A.Z.Y.",
+          "year": 2005,
+          "tmdbId": 11421,
+          "poster": "/AoFk3zmjnfSQC7LkE0aqkzZlOPZ.jpg",
+          "original_title": "C.R.A.Z.Y.",
+          "original_language": "fr",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "C.R.A.Z.Y."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuevo-cine-mexicano",
+      "from": 1992,
+      "to": null,
+      "countries": [
+        "MX"
+      ],
+      "directors": [
+        "Alfonso Cuarón",
+        "Alejandro G. Iñárritu",
+        "Guillermo del Toro",
+        "Carlos Reygadas"
+      ],
+      "name": {
+        "es": "Nuevo cine mexicano",
+        "en": "New Mexican cinema",
+        "gl": "Novo cine mexicano",
+        "eu": "Mexikoko zinema berria",
+        "ca": "Nou cinema mexicà"
+      },
+      "blurb": {
+        "es": "En los noventa una generación salida de las escuelas de cine sacudió México con historias cruzadas, monstruos y juventud sin red; luego conquistó Hollywood y volvió a casa para hacer Roma.",
+        "en": "In the nineties a generation out of film school shook Mexico with intertwined stories, monsters and youth without a safety net; then it conquered Hollywood and came home to make Roma.",
+        "gl": "Nos noventa unha xeración saída das escolas de cine sacudiu México con historias cruzadas, monstros e mocidade sen rede; logo conquistou Hollywood e volveu á casa para facer Roma.",
+        "eu": "Laurogeita hamarreko hamarkadan zinema-eskoletatik ateratako belaunaldi batek Mexiko astindu zuen istorio gurutzatuekin, munstroekin eta sarerik gabeko gaztaroarekin; gero Hollywood konkistatu eta etxera itzuli zen Roma egitera.",
+        "ca": "Als noranta una generació sortida de les escoles de cinema va sacsejar Mèxic amb històries creuades, monstres i joventut sense xarxa; després va conquerir Hollywood i va tornar a casa per fer Roma."
+      },
+      "films": [
+        {
+          "title": "Amores perros",
+          "year": 2000,
+          "tmdbId": 55,
+          "poster": "/1lX74fPZsBoOyyE5fWL5xT7k9sV.jpg",
+          "original_title": "Amores perros",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Amores Perros"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Y tu mamá también",
+          "year": 2001,
+          "tmdbId": 1391,
+          "poster": "/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg",
+          "original_title": "Y tu mamá también",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Y Tu Mamá También"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Pan's Labyrinth",
+          "year": 2006,
+          "tmdbId": 1417,
+          "poster": "/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg",
+          "original_title": "El laberinto del fauno",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Pan's Labyrinth"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Roma",
+          "year": 2018,
+          "tmdbId": 426426,
+          "poster": "/dtIIyQyALk57ko5bjac7hi01YQ.jpg",
+          "original_title": "Roma",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Cronos",
+          "year": 1993,
+          "tmdbId": 11655,
+          "poster": "/nlY7rRCPpVAjWXHu75PkSIhITdD.jpg",
+          "original_title": "Cronos",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Cronos"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La invención de Cronos"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Japón",
+          "year": 2002,
+          "tmdbId": 36211,
+          "poster": "/dvLPpPzRhwHx32wNbtglIUWQFhq.jpg",
+          "original_title": "Japón",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Japón"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Silent Light",
+          "year": 2007,
+          "tmdbId": 2012,
+          "poster": "/cxYo82e0JT5u7an0VRF9J8h6V5B.jpg",
+          "original_title": "Luz silenciosa",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Silent Light"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Güeros",
+          "year": 2014,
+          "tmdbId": 256057,
+          "poster": "/7JRxlC4CjaKeLN57mDK52uvkmIv.jpg",
+          "original_title": "Güeros",
+          "original_language": "es",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": ""
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Güeros"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nueva-ola-tailandesa",
+      "from": 1997,
+      "to": null,
+      "countries": [
+        "TH"
+      ],
+      "directors": [
+        "Pen-Ek Ratanaruang",
+        "Wisit Sasanatieng",
+        "Nonzee Nimibutr",
+        "Apichatpong Weerasethakul"
+      ],
+      "name": {
+        "es": "Nueva ola tailandesa",
+        "en": "Thai New Wave",
+        "gl": "Nova onda tailandesa",
+        "eu": "Thailandiako olatu berria",
+        "ca": "Nova onada tailandesa"
+      },
+      "blurb": {
+        "es": "Tras la crisis de 1997, publicistas y videoclipistas reinventaron el cine tailandés con fantasmas, westerns de colores imposibles y selvas que sueñan. Apichatpong se llevó la Palma de Oro.",
+        "en": "After the 1997 crisis, ad and music-video directors reinvented Thai cinema with ghosts, westerns in impossible colours and dreaming jungles. Apichatpong took the Palme d’Or.",
+        "gl": "Tras a crise de 1997, publicistas e realizadores de videoclips reinventaron o cine tailandés con pantasmas, westerns de cores imposibles e selvas que soñan. Apichatpong levou a Palma de Ouro.",
+        "eu": "1997ko krisiaren ondoren, publizistek eta bideoklip-egileek Thailandiako zinema berrasmatu zuten mamuekin, kolore ezinezkoko westernekin eta amets egiten duten oihanekin. Apichatpongek Urrezko Palma irabazi zuen.",
+        "ca": "Després de la crisi del 1997, publicistes i realitzadors de videoclips van reinventar el cinema tailandès amb fantasmes, westerns de colors impossibles i selves que somien. Apichatpong es va endur la Palma d’Or."
+      },
+      "films": [
+        {
+          "title": "Tears of the Black Tiger",
+          "year": 2000,
+          "tmdbId": 2805,
+          "poster": "/pxoefU7hlNkhdVZe1DxOiYLCCjj.jpg",
+          "original_title": "ฟ้าทะลายโจร",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Tears of the Black Tiger"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Las lágrimas del Tigre Negro"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Last Life in the Universe",
+          "year": 2003,
+          "tmdbId": 11606,
+          "poster": "/pN6e9bMNfFNsIJZqb924KKu8lq4.jpg",
+          "original_title": "เรื่องรัก น้อยนิด มหาศาล",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Last Life in the Universe"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Vidas truncadas"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "La última vida en el universo"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Tropical Malady",
+          "year": 2004,
+          "tmdbId": 11534,
+          "poster": "/9WJ8ZSZp2NC7jSvweFLskldpzzg.jpg",
+          "original_title": "สัตว์ประหลาด",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Tropical Malady"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Tropical Malady"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Uncle Boonmee Who Can Recall His Past Lives",
+          "year": 2010,
+          "tmdbId": 38368,
+          "poster": "/kPFkC9EBvllCIuDTR7A0DSEK6gJ.jpg",
+          "original_title": "ลุงบุญมีระลึกชาติ",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Uncle Boonmee Who Can Recall His Past Lives"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Tío Boonmee recuerda sus vidas pasadas"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "L'oncle Boonmee recorda les seves vides anteriors"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": ""
+              }
+            }
+          ]
+        },
+        {
+          "title": "Dang Bireley's and Young Gangsters",
+          "year": 1997,
+          "tmdbId": 39904,
+          "poster": "/nwoHNb4fAG1zDKl1NIKXzqG0jYg.jpg",
+          "original_title": "2499 อันธพาลครองเมือง",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Dang Bireley's and Young Gangsters"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Nang Nak",
+          "year": 1999,
+          "tmdbId": 44108,
+          "poster": "/gEPxY5GEgo6vUWuJhTpvruhovRD.jpg",
+          "original_title": "นางนาก",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Nang Nak"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Nang nak"
+              }
+            },
+            {
+              "iso_639_1": "ca",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Nang Nak"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Blissfully Yours",
+          "year": 2002,
+          "tmdbId": 47046,
+          "poster": "/eVKGlfX57Yz9VTLGYCIdrbnGQvp.jpg",
+          "original_title": "สุดเสน่หา",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Blissfully Yours"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Blissfully Yours"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "MX",
+              "data": {
+                "title": "Blissfully Yours"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Syndromes and a Century",
+          "year": 2006,
+          "tmdbId": 27904,
+          "poster": "/1XUMd93PRMUkCtE2NWn0zQb1NC6.jpg",
+          "original_title": "แสงศตวรรษ",
+          "original_language": "th",
+          "translations": [
+            {
+              "iso_639_1": "en",
+              "iso_3166_1": "US",
+              "data": {
+                "title": "Syndromes and a Century"
+              }
+            },
+            {
+              "iso_639_1": "es",
+              "iso_3166_1": "ES",
+              "data": {
+                "title": "Síndromes y un siglo"
               }
             }
           ]

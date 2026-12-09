@@ -84,6 +84,7 @@ const ROOT_ROUTES: ReadonlySet<string> = new Set(['404', 'offline', 'robots.txt'
  */
 const API_ROUTES: ReadonlySet<string> = new Set([
   'admin',
+  'atlas',
   'awards',
   'auth',
   'avatar',

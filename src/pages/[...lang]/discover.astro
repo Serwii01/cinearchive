@@ -17,6 +17,7 @@ import {
 import { GENRES, genreName } from '../../data/genres';
 import { COUNTRIES, WATCH_REGIONS, countryName } from '../../data/countries';
 import { LANGUAGES } from '../../data/languages';
+import { regionName, isIsoCountry } from '../../lib/countrynames';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -37,7 +38,12 @@ const exclude = [...new Set(sp.getAll('exclude').map(Number))].filter(
 const genreMode = sp.get('mode') === 'or' ? 'or' : 'and';
 
 const decade = Number(sp.get('decade')) || null;
-const country = countryCodes.has(sp.get('country') ?? '') ? sp.get('country') : null;
+// Cualquier país, no solo los de la lista: el atlas enlaza aquí desde todos
+// los países del mapa (Palestina, Mongolia…). Los de fuera de la lista se
+// añaden al desplegable y bajan el suelo de votos, que si no los deja vacíos.
+const countryParam = sp.get('country');
+const country = isIsoCountry(countryParam) ? countryParam : null;
+const smallCountry = !!country && !countryCodes.has(country);
 const olang = langCodes.has(sp.get('olang') ?? '') ? sp.get('olang') : null;
 
 const clampNum = (v: string | null, min: number, max: number): number | null => {
@@ -104,6 +110,7 @@ try {
       originalLanguage: olang ?? undefined,
       minRating: minRating ?? undefined,
       minVotes: minVotes ?? undefined,
+      voteFloor: smallCountry ? (sort === 'vote_average.desc' ? 20 : 3) : undefined,
       runtimeGte: runtimeGte ?? undefined,
       runtimeLte: runtimeLte ?? undefined,
       watchRegion: watchRegion ?? undefined,
@@ -156,7 +163,7 @@ if (yearFrom != null || yearTo != null) {
     ],
   });
 }
-if (country) active.push({ label: countryName(country, lang), drop: [['country', country]] });
+if (country) active.push({ label: smallCountry ? regionName(country, lang) : countryName(country, lang), drop: [['country', country]] });
 if (olang) active.push({ label: langLabel(olang), drop: [['olang', olang]] });
 if (minRating != null) active.push({ label: `★ ${minRating}+`, drop: [['rating', String(minRating)]] });
 if (minVotes != null) {
@@ -352,6 +359,7 @@ for (let p = Math.max(1, page - 2); p <= Math.min(results.totalPages, page + 2);
             <span class="label">{t('discover.country')}</span>
             <select name="country" class={selectCls}>
               <option value="">{t('discover.all')}</option>
+              {smallCountry && <option value={country} selected>{regionName(country!, lang)}</option>}
               {COUNTRIES.map((c) => <option value={c.code} selected={country === c.code}>{c[cl]}</option>)}
             </select>
           </label>

@@ -37,6 +37,22 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-09 (atlas: todos los países, 41 cinematografías, páginas, logros y buscador)
+- Petición de Sergio: mejoras 1, 2, 3, 4 y 6 del atlas.
+- **Todos los países con tarjeta**: `scripts/build-atlas-countries.mjs` (a mano, con TMDB) genera `src/data/atlascountries.json`: las 3 películas más votadas por país de origen (descarta las que la ficha no da como de ese país o son de más de 4 países, p. ej. One Day on Earth). Se sirve estático en `/api/atlas/<lang>.json` (prerender; 'atlas' añadido a API_ROUTES) y el atlas lo pide la primera vez que se pasa por un país sin movimiento. Enlace «Todo el cine de X» a Descubrir.
+- **Descubrir acepta cualquier país** (`?country=MN`): los de fuera de la lista se añaden al desplegable y bajan el suelo de votos (`voteFloor` en discoverMovies: 3, o 20 con «mejor valoradas»).
+- **Nombres de país compartidos**: `src/lib/countrynames.ts` (`regionName`, con test), usado en atlas, páginas de movimiento, Descubrir y el JSON.
+- **41 movimientos** (+8: oro-egipcio, nuevo-cine-turco, bollywood, cine-filipino, nollywood, cine-quebequense, nuevo-cine-mexicano, nueva-ola-tailandesa) y **8 películas cada uno** (saharaui 5, egipcio 7). `fetch-movement-posters.mjs` ahora completa por id las que llevan `tmdbId` puesto a mano. Corregidos a mano: Three (1965) → 202768, Japón (Reygadas) → 36211, Omar → 187028. Sin cartel en TMDB: Cada vez que… y Saworoide.
+- **Página por movimiento**: `/atlas/<id>` (`atlas.astro` pasó a `atlas/index.astro` y hay `atlas/[id].astro`, prerender): todas las películas, cineastas, «Verlo en el mapa», «Más cine de X» y «En la misma época». ItemList + migas en JSON-LD; entra sola en el sitemap. En el atlas, cada ficha enseña 4 y enlaza a «Ver las N películas».
+- **Tu vuelta al mundo** en «Tu mapa»: `achievements()` en atlasmath (test en atlasachievements.test.ts), metas 10/25/50/100/150 países, barras por continente (`k` en worldcountries.json, de Natural Earth CONTINENT) e insignia de los seis continentes. El resumen cuenta ya solo países del mapa.
+- **Buscador de países** encima del mapa (datalist, sin tildes): centra el país en el móvil y abre su tarjeta. Los países sin movimiento llevan tabindex -1 (los alcanza el buscador sin meter 175 paradas en el tabulador).
+- Pendiente si se quiere: texto largo propio para cada movimiento (ahora la página usa la entradilla).
+
+### 2026-12-09 (atlas: Palestina y Sáhara Occidental)
+- Petición de Sergio: que se vean en el atlas. Los dos ya tenían forma, pero Palestina a escala 110m era solo Cisjordania (1×4 px). `scripts/build-worldcountries.mjs` toma Palestina de Natural Earth 50m (con Gaza) y le pone `p: 1`: atlas.astro la pinta como grupo forma + punto (r 3), y el resaltado copia el grupo entero (cloneNode(true)). El resto del mapa queda idéntico.
+- Nombres fijos en atlas.astro (`NOMBRES`): «Palestina» (ICU decía «Territorios Palestinos») y «Sáhara Occidental» en los 5 idiomas, además de Hong Kong.
+- Y con películas (petición de Sergio): dos entradas nuevas en `src/data/movements.json` (33 en total), `cine-palestino` (PS, 1968–hoy: Wedding in Galilee, Divine Intervention, Paradise Now, No Other Land) y `cine-saharaui` (EH, 2003–hoy: Hijos de las nubes, Wilaya, Life Is Waiting, 3 Stolen Cameras). Ids y carteles con `fetch-movement-posters.mjs`; «Omar» (2013) salió mal en la búsqueda y se quitó para dejar 4 por entrada, como las demás.
+
 ### 2026-12-09 (todos los correos activados)
 - Decisión de Sergio (opción B): todos los correos encendidos por defecto, avisando bien. `alerts_email`, `follow_email` y `forum_email` pasan a `default true` (migración 0034_correos_activados) y las tareas de correo (streamjob, personjob, followmail, forummail) usan leftJoin + coalesce(..., true): sin fila de preferencias, el correo va. news_email y releases_email ya lo estaban.
 - Aviso al crear la cuenta (register.astro, y en login para quien entra con Google/GitHub): qué correos llegan y cómo quitarlos (`auth.emailsNotice`, `auth.emailsNoticeSocial`, `auth.emailsMore`, 5 idiomas). Política de privacidad: apartado «Correos que te enviamos» (base: relación con el servicio e interés legítimo, art. 21.2 LSSI, con baja en cada envío), Resend ya no «solo transaccional», fecha 9-12-2026.

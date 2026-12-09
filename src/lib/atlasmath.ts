@@ -65,3 +65,47 @@ export function mineLevel(n: number): 0 | 1 | 2 | 3 | 4 {
   if (n < 15) return 3;
   return 4;
 }
+
+/* ---------- «Tu vuelta al mundo»: logros de «tu mapa» ---------- */
+
+export const CONTINENTS = ['EU', 'AS', 'AF', 'NA', 'SA', 'OC'] as const;
+export type Continent = (typeof CONTINENTS)[number];
+/** Metas de países. La de 50 es el reto; las demás, escalones para no desanimar. */
+export const GOALS = [10, 25, 50, 100, 150] as const;
+
+export interface Achievements {
+  /** Países del mapa de los que has visto algo. */
+  seen: number;
+  total: number;
+  /** La siguiente meta y cuántos faltan; null si ya las tienes todas. */
+  next: { goal: number; left: number } | null;
+  goals: { n: number; done: boolean }[];
+  continents: { k: Continent; seen: number; total: number }[];
+  allContinents: boolean;
+}
+
+/**
+ * Logros a partir de lo visto (país → películas) y del continente de cada país
+ * del mapa ('' si no cuenta para ninguno). Solo cuentan los países que están en
+ * el mapa: TMDB guarda también la Unión Soviética o Yugoslavia, que no se pueden
+ * pintar ni señalar.
+ */
+export function achievements(seenBy: Record<string, number>, continentOf: Record<string, string>): Achievements {
+  const isos = Object.keys(continentOf);
+  const has = (iso: string) => (seenBy[iso] ?? 0) > 0;
+  const seen = isos.filter(has).length;
+  const goals = GOALS.filter((n) => n <= isos.length).map((n) => ({ n, done: seen >= n }));
+  const pending = goals.find((g) => !g.done);
+  const continents = CONTINENTS.map((k) => {
+    const own = isos.filter((iso) => continentOf[iso] === k);
+    return { k, seen: own.filter(has).length, total: own.length };
+  });
+  return {
+    seen,
+    total: isos.length,
+    next: pending ? { goal: pending.n, left: pending.n - seen } : null,
+    goals,
+    continents,
+    allContinents: continents.every((c) => c.total === 0 || c.seen > 0),
+  };
+}

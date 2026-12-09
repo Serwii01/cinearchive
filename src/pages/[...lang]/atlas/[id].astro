@@ -1,0 +1,171 @@
+---
+// Una página por movimiento del atlas: todas sus películas (en el atlas solo
+// caben cuatro), sus cineastas, sus países y lo que pasaba a la vez en otras
+// partes. Estática: sale entera del JSON de movimientos.
+export const prerender = true;
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getMovements } from '../../../lib/movements';
+import { posterUrl } from '../../../lib/tmdb';
+import { posterSet } from '../../../lib/posters';
+import { regionName } from '../../../lib/countrynames';
+import { itemListLd, breadcrumbLd } from '../../../lib/seo';
+import { useTranslations, localizePath, normalizeLang, languages, defaultLang, type Lang } from '../../../i18n/ui';
+import data from '../../../data/movements.json';
+
+export function getStaticPaths() {
+  return (Object.keys(languages) as Lang[]).flatMap((lang) =>
+    data.items.map((m) => ({ params: { lang: lang === defaultLang ? undefined : lang, id: m.id } })),
+  );
+}
+
+const lang = normalizeLang(Astro.params.lang);
+const t = useTranslations(lang);
+const movements = getMovements(lang);
+const m = movements.find((x) => x.id === Astro.params.id)!;
+
+const years = (x: { from: number; to: number | null }) => `${x.from}–${x.to ?? t('atlas.now')}`;
+const countryName = (iso: string) => regionName(iso, lang);
+const discoverHref = (iso: string) => `${localizePath(lang, 'discover')}?country=${iso}&sort=vote_count.desc`;
+
+// «En la misma época»: los que se cruzan en el tiempo, del más solapado al menos.
+const now = new Date().getFullYear();
+const overlap = (x: { from: number; to: number | null }) =>
+  Math.min(m.to ?? now, x.to ?? now) - Math.max(m.from, x.from);
+const sameTime = movements
+  .filter((x) => x.id !== m.id && overlap(x) >= 0)
+  .sort((a, b) => overlap(b) - overlap(a))
+  .slice(0, 6);
+
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const abs = (path: string) => new URL(localizePath(lang, path), Astro.site).href;
+const jsonLd = [
+  itemListLd({ name: m.name, items: m.films.map((f) => ({ name: f.title, url: abs(f.path) })) }),
+  breadcrumbLd([
+    { name: t('atlas.title'), url: abs('atlas') },
+    { name: m.name, url },
+  ]),
+];
+const cover = posterUrl(m.films[0]?.poster ?? null, 'w500') ?? undefined;
+---
+
+<BaseLayout title={`${m.name} · ${t('atlas.title')}`} description={m.blurb} image={cover} jsonLd={jsonLd}>
+  <section class="frame py-8 md:py-12">
+    <a href={localizePath(lang, 'atlas')} class="label no-underline hover:text-ink">← {t('atlas.title')}</a>
+
+    <header class="mt-6 grid gap-8 border-b border-ink pb-8 md:grid-cols-12">
+      <div class="md:col-span-8">
+        <span class="label">{years(m)} · {m.countries.map(countryName).join(' · ')}</span>
+        <h1 class="mt-3 text-display-mobile md:text-display-lg">{m.name}</h1>
+        <p class="mt-4 max-w-2xl text-body-lg text-charcoal">{m.blurb}</p>
+        <p class="mt-5 font-mono text-meta-data text-muted"><span class="text-ink">{t('atlas.directors')}:</span> {m.directors.join(' · ')}</p>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <a href={`${localizePath(lang, 'atlas')}#mv-${m.id}`} class="label border border-ink bg-ochre px-3 py-1.5 text-on-accent no-underline">{t('atlas.mvOnMap')} →</a>
+          {m.countries.map((iso) => (
+            <a href={discoverHref(iso)} class="label border border-ink px-3 py-1.5 no-underline hover:bg-ink hover:text-white">{t('atlas.mvCountry').replace('{country}', countryName(iso))} →</a>
+          ))}
+        </div>
+      </div>
+      {/* Los cuatro carteles de la ficha del atlas, en abanico. */}
+      <div class="mv-hero hidden md:col-span-4 md:block" aria-hidden="true">
+        {m.films.slice(0, 4).map((f, i) => {
+          const src = posterUrl(f.poster, 'w342');
+          return src ? <img src={src} srcset={posterSet(src)} sizes="160px" alt="" class={`p${i}`} decoding="async" /> : null;
+        })}
+      </div>
+    </header>
+
+    <div class="mt-10 flex items-end justify-between border-b border-ink pb-3">
+      <h2 class="text-headline-lg text-ink">{t('atlas.mvFilmsTitle')}</h2>
+      <span class="label">{m.films.length}</span>
+    </div>
+    <ol class="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4">
+      {m.films.map((f) => {
+        const src = posterUrl(f.poster, 'w342');
+        return (
+          <li>
+            <a href={localizePath(lang, f.path)} class="mv-tile group block no-underline">
+              <div class="aspect-[2/3] overflow-hidden border border-ink bg-charcoal">
+                {src ? (
+                  <img src={src} srcset={posterSet(src)} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 30vw, 45vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+                ) : (
+                  <span class="flex h-full items-center justify-center p-3 text-center font-display text-white">{f.title}</span>
+                )}
+              </div>
+              <p class="mt-2 font-display text-[1.15rem] leading-tight text-ink group-hover:underline">{f.title}</p>
+              <p class="font-mono text-meta-data text-muted">{f.year}</p>
+            </a>
+          </li>
+        );
+      })}
+    </ol>
+
+    {sameTime.length > 0 && (
+      <section class="mt-14">
+        <h2 class="border-b border-ink pb-3 text-headline-lg text-ink">{t('atlas.mvSameTime')}</h2>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {sameTime.map((x) => (
+            <li>
+              <a href={localizePath(lang, `atlas/${x.id}`)} class="mv-film label inline-block border border-ink px-2 py-1 no-underline">
+                {x.name} <span class="text-muted">{years(x)} · {x.countries.map(countryName).join(' · ')}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </section>
+</BaseLayout>
+
+<style>
+  .mv-hero {
+    position: relative;
+    height: 15rem;
+  }
+  .mv-hero img {
+    position: absolute;
+    bottom: 0;
+    width: 42%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border: 1px solid var(--c-ink);
+    background: var(--c-charcoal);
+    transform-origin: 50% 100%;
+  }
+  .mv-hero .p0 {
+    left: 0;
+    transform: rotate(-8deg);
+  }
+  .mv-hero .p1 {
+    left: 19%;
+    transform: rotate(-3deg) translateY(-8px);
+  }
+  .mv-hero .p2 {
+    left: 38%;
+    transform: rotate(3deg) translateY(-4px);
+  }
+  .mv-hero .p3 {
+    left: 57%;
+    transform: rotate(8deg);
+  }
+  .mv-tile img {
+    transition: transform 0.35s ease;
+  }
+  .mv-tile:hover img {
+    transform: scale(1.04);
+  }
+  .mv-film {
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .mv-film:hover {
+    background: var(--c-ink);
+    color: var(--c-white);
+  }
+  .mv-film:hover span {
+    color: inherit;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mv-tile img {
+      transition: none;
+    }
+  }
+</style>

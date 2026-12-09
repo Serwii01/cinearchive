@@ -15,11 +15,31 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson';
+const SRC_50M = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson';
 const WIDTH = 1000;
+
+// Países que a 110m salen mal y se toman de la escala 50m: Palestina es solo
+// Cisjordania (1×4 px, sin Gaza). Decisión de Sergio (9-12-2026): Palestina y
+// el Sáhara Occidental tienen que verse en el atlas.
+const DE_50M = ['PS'];
+// Países tan pequeños que, además de su forma, llevan un punto encima para que
+// se vean y se puedan señalar (`p: 1` en el JSON).
+const CON_PUNTO = ['PS'];
 
 // Territorios que en 110m no tienen polígono pero sí cinematografía propia:
 // se dibujan como un punto en el mapa.
-const DOTS = [{ iso: 'HK', lon: 114.17, lat: 22.32 }];
+const DOTS = [{ iso: 'HK', lon: 114.17, lat: 22.32, k: 'AS' }];
+
+// Continente de cada país (`k`), para los logros de «tu mapa». Los «mares»
+// (las Tierras Australes francesas) no cuentan para ninguno.
+const CONTINENTES = {
+  Europe: 'EU',
+  Asia: 'AS',
+  Africa: 'AF',
+  'North America': 'NA',
+  'South America': 'SA',
+  Oceania: 'OC',
+};
 
 // Equal Earth (Šavrič, Patterson y Jenny, 2018): áreas reales y un contorno que
 // se reconoce, sin el estiramiento de los polos de la equirectangular.
@@ -49,7 +69,12 @@ function ringCentroid(pts) {
 async function main() {
   const res = await fetch(SRC, { signal: AbortSignal.timeout(60_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const features = (await res.json()).features.filter((f) => f.properties.ISO_A2_EH !== 'AQ');
+  let features = (await res.json()).features.filter((f) => f.properties.ISO_A2_EH !== 'AQ');
+  const res50 = await fetch(SRC_50M, { signal: AbortSignal.timeout(120_000) });
+  if (!res50.ok) throw new Error(`50m: HTTP ${res50.status}`);
+  const finos = (await res50.json()).features.filter((f) => DE_50M.includes(f.properties.ISO_A2_EH));
+  if (finos.length !== DE_50M.length) throw new Error(`50m: faltan países de ${DE_50M.join(', ')}`);
+  features = [...features.filter((f) => !DE_50M.includes(f.properties.ISO_A2_EH)), ...finos];
 
   // Primera pasada: límites de lo proyectado para encuadrar el lienzo.
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
@@ -86,16 +111,17 @@ async function main() {
         if (k === 0) { const c = ringCentroid(pts); if (c.area > best.area) best = c; }
       });
     }
-    countries.push({ iso, d, c: [r1(best.x), r1(best.y)] });
+    const k = CONTINENTES[f.properties.CONTINENT];
+    countries.push({ iso, d, c: [r1(best.x), r1(best.y)], ...(k ? { k } : {}), ...(CON_PUNTO.includes(iso) ? { p: 1 } : {}) });
   }
   for (const dot of DOTS) {
     const [x, y] = P(dot.lon, dot.lat);
-    countries.push({ iso: dot.iso, d: '', c: [r1(x), r1(y)] });
+    countries.push({ iso: dot.iso, d: '', c: [r1(x), r1(y)], k: dot.k });
   }
   countries.sort((a, b) => a.iso.localeCompare(b.iso));
 
   const out = {
-    note: 'Países de Natural Earth 110m (sin la Antártida) en Equal Earth; d vacío = territorio que se dibuja como punto.',
+    note: 'Países de Natural Earth 110m (Palestina de 50m; sin la Antártida) en Equal Earth; d vacío = territorio que se dibuja como punto; p = forma con un punto encima; k = continente.',
     w: WIDTH,
     h: Math.round((maxY - minY) * s),
     countries,

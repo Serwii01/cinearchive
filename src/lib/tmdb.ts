@@ -713,6 +713,8 @@ export interface DiscoverParams {
   originalLanguage?: string; // ISO 639-1 (idioma original)
   minRating?: number; // vote_average.gte (0-10)
   minVotes?: number; // vote_count.gte
+  /** Suelo de votos propio. Un país pequeño (Palestina, Mongolia) no llega a 50 votos en casi nada. */
+  voteFloor?: number;
   runtimeGte?: number; // duración mínima (minutos)
   runtimeLte?: number; // duración máxima (minutos)
   /** Filtro "dónde ver": ids de plataforma (TMDB/JustWatch). Exige watchRegion. */
@@ -744,7 +746,7 @@ const MONETIZATION: Record<WatchType, string> = {
 export async function discoverMovies(opts: DiscoverParams, locale: string): Promise<DiscoverResult> {
   // Suelo de votos: evita que "mejor valoradas" devuelva 10/10 con un puñado de
   // votos. El usuario puede elevarlo (minVotes) pero no bajarlo de ese suelo.
-  const voteFloor = opts.sort === 'vote_average.desc' ? 300 : 50;
+  const voteFloor = opts.voteFloor ?? (opts.sort === 'vote_average.desc' ? 300 : 50);
   const params: Record<string, string> = {
     language: toTmdbLang(locale),
     sort_by: opts.sort ?? 'popularity.desc',

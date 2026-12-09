@@ -1,11 +1,13 @@
 ---
 export const prerender = true;
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getMovements, decadesOf, movementsByCountry } from '../../lib/movements';
-import { posterUrl } from '../../lib/tmdb';
-import { posterSet } from '../../lib/posters';
-import world from '../../data/worldcountries.json';
-import { useTranslations, localizePath, langStaticPaths, normalizeLang } from '../../i18n/ui';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getMovements, decadesOf, movementsByCountry } from '../../../lib/movements';
+import { posterUrl } from '../../../lib/tmdb';
+import { posterSet } from '../../../lib/posters';
+import world from '../../../data/worldcountries.json';
+import { useTranslations, localizePath, langStaticPaths, normalizeLang } from '../../../i18n/ui';
+import { regionName } from '../../../lib/countrynames';
+import { CONTINENTS } from '../../../lib/atlasmath';
 
 export const getStaticPaths = langStaticPaths;
 
@@ -17,16 +19,24 @@ const decades = decadesOf(movements);
 const firstYear = Math.min(...movements.map((m) => m.from));
 const byCountry = movementsByCountry(movements);
 
-// Nombres de país del propio Node (ICU), en los cinco idiomas. El de Hong Kong
-// llega como «RAE de Hong Kong (China)»: demasiado largo para una tarjeta.
-const regionNames = new Intl.DisplayNames([lang], { type: 'region' });
-const countryName = (iso: string) => (iso === 'HK' ? 'Hong Kong' : regionNames.of(iso) ?? iso);
+const countryName = (iso: string) => regionName(iso, lang);
 const years = (m: { from: number; to: number | null }) => `${m.from}–${m.to ?? t('atlas.now')}`;
 const poster = (path: string | null) => posterUrl(path, 'w342');
+const mvHref = (id: string) => localizePath(lang, `atlas/${id}`);
+// «Todo el cine de…»: Descubrir filtrado por país de origen, lo más votado primero.
+const discoverHref = (iso: string) => `${localizePath(lang, 'discover')}?country=${iso}&sort=vote_count.desc`;
 
 // Orden de aparición de los países con movimiento, para la cascada de entrada.
 const glowOrder = new Map([...byCountry.keys()].map((iso, i) => [iso, i]));
 const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(localizePath(lang, 'atlas'))}`;
+
+// Todos los países del mapa por nombre, para el buscador (los diminutos, como
+// Palestina o Luxemburgo, cuestan de tocar en el móvil).
+const collator = new Intl.Collator(lang);
+const searchable = world.countries
+  .filter((c) => c.iso)
+  .map((c) => ({ iso: c.iso, name: countryName(c.iso) }))
+  .sort((a, b) => collator.compare(a.name, b.name));
 ---
 
 <BaseLayout title={t('atlas.title')} description={t('atlas.intro')}>
@@ -50,6 +60,15 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
       data-t-here-n={t('atlas.mineHereN')}
       data-t-summary={t('atlas.mineSummary')}
       data-t-summary-one={t('atlas.mineSummaryOne')}
+      data-t-top-here={t('atlas.topHere')}
+      data-t-all-from={t('atlas.allFrom')}
+      data-t-no-films={t('atlas.noFilms')}
+      data-t-search-none={t('atlas.searchNone')}
+      data-t-ach-countries={t('atlas.achCountries')}
+      data-t-ach-next={t('atlas.achNext')}
+      data-t-ach-all={t('atlas.achAll')}
+      data-t-ach-goal={t('atlas.achGoal')}
+      data-discover={localizePath(lang, 'discover')}
     >
       {/* Barra: vista (movimientos / tu mapa) y épocas */}
       <div class="flex flex-col gap-4 border-b border-ink pb-4 lg:flex-row lg:items-center lg:justify-between">
@@ -63,9 +82,28 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
         </div>
       </div>
 
-      <p id="atlas-status" class="mt-4 font-mono text-meta-data text-muted" aria-live="polite">
-        {t('atlas.countAll').replace('{n}', String(movements.length)).replace('{from}', String(firstYear))}
-      </p>
+      <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p id="atlas-status" class="font-mono text-meta-data text-muted" aria-live="polite">
+          {t('atlas.countAll').replace('{n}', String(movements.length)).replace('{from}', String(firstYear))}
+        </p>
+        <form id="atlas-find" class="flex items-stretch border border-ink bg-surface sm:w-72" role="search">
+          <label for="atlas-find-q" class="sr-only">{t('atlas.search')}</label>
+          <input
+            id="atlas-find-q"
+            name="q"
+            type="search"
+            list="atlas-names"
+            autocomplete="off"
+            placeholder={t('atlas.searchPlaceholder')}
+            class="min-w-0 flex-1 bg-transparent px-3 py-1.5 font-mono text-[0.8rem] text-ink placeholder:text-muted focus:outline-none"
+          />
+          <button type="submit" class="border-l border-ink px-3 font-mono text-[0.75rem] uppercase tracking-[0.06em] hover:bg-ink hover:text-white">{t('atlas.search')}</button>
+          <datalist id="atlas-names">
+            {searchable.map((c) => <option value={c.name} data-iso={c.iso} />)}
+          </datalist>
+        </form>
+      </div>
+      <p id="atlas-find-msg" class="mt-2 font-mono text-meta-data text-error" aria-live="polite" hidden>{t('atlas.searchNone')}</p>
 
       {/* Mapa */}
       <div id="atlas-map" class="atlas-map relative mt-3 border border-ink bg-surface">
@@ -75,16 +113,28 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
             {world.countries.map((c) => {
               const mvs = c.iso ? byCountry.get(c.iso) : undefined;
               const name = c.iso ? countryName(c.iso) : '';
+              // Todos los países abren tarjeta; solo los de movimiento entran en
+              // el orden del tabulador (175 paradas serían un muro). Los demás
+              // llevan tabindex -1 para que el buscador pueda llevar el foco.
               const attrs = {
                 class: `atlas-c${mvs ? ' is-mv is-on' : ''}`,
                 'data-iso': c.iso || undefined,
                 'data-name': name || undefined,
+                'data-k': ('k' in c ? c.k : undefined) || undefined,
                 'data-mv': mvs?.map((m) => m.id).join(' '),
                 style: mvs ? `--i:${glowOrder.get(c.iso)}` : undefined,
-                tabindex: mvs ? 0 : undefined,
-                role: mvs ? 'button' : undefined,
-                'aria-label': mvs ? `${name}: ${mvs.map((m) => m.name).join(', ')}` : undefined,
+                tabindex: c.iso ? (mvs ? 0 : -1) : undefined,
+                role: c.iso ? 'button' : undefined,
+                'aria-label': mvs ? `${name}: ${mvs.map((m) => m.name).join(', ')}` : name || undefined,
               };
+              // `p`: país diminuto (Palestina) que lleva además un punto para verse y señalarse.
+              if (c.d && 'p' in c)
+                return (
+                  <g {...attrs}>
+                    <path d={c.d} />
+                    <circle cx={c.c[0]} cy={c.c[1]} r="3" />
+                  </g>
+                );
               return c.d ? <path d={c.d} {...attrs} /> : <circle cx={c.c[0]} cy={c.c[1]} r="4" {...attrs} />;
             })}
           </g>
@@ -114,6 +164,32 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
         </div>
         <div data-mine="ok" hidden>
           <p id="atlas-mine-summary" class="font-display text-headline-md"></p>
+          {/* Tu vuelta al mundo: metas de países y continentes */}
+          <div class="mt-5 grid gap-6 border-t border-ink pt-4 md:grid-cols-2">
+            <div>
+              <p class="label">{t('atlas.achTitle')}</p>
+              <p id="ach-count" class="mt-2 font-mono text-meta-data text-charcoal"></p>
+              <div class="ach-bar mt-2" aria-hidden="true"><span id="ach-fill"></span></div>
+              <p id="ach-next" class="mt-2 text-body-md text-charcoal"></p>
+              <p class="label mt-4">{t('atlas.achGoals')}</p>
+              <ul id="ach-goals" class="mt-2 flex flex-wrap gap-1.5"></ul>
+            </div>
+            <div>
+              <p class="label">{t('atlas.achContinents')}</p>
+              <ul class="mt-2 flex flex-col gap-2">
+                {CONTINENTS.map((k) => (
+                  <li data-ach-k={k}>
+                    <div class="flex justify-between gap-2 font-mono text-meta-data text-charcoal">
+                      <span>{t(`atlas.c${k}` as 'atlas.cEU')}</span>
+                      <span data-ach-n></span>
+                    </div>
+                    <div class="ach-bar mt-1" aria-hidden="true"><span></span></div>
+                  </li>
+                ))}
+              </ul>
+              <p id="ach-all" class="ach-badge is-done mt-3" hidden>{t('atlas.achAllContinents')}</p>
+            </div>
+          </div>
           <p id="atlas-mine-complete" class="mt-2 text-body-md text-charcoal" hidden>{t('atlas.mineComplete')}</p>
           <div id="atlas-mine-missing" hidden>
             <p class="label mt-3">{t('atlas.mineMissing')}</p>
@@ -136,13 +212,14 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
           <ul class="mt-3 flex flex-col gap-2">
             {mvs.map((m) => (
               <li>
-                <a href={`#mv-${m.id}`} class="atlas-card-mv group block no-underline">
+                <a href={mvHref(m.id)} class="atlas-card-mv group block no-underline">
                   <span class="block font-display text-[1.2rem] leading-tight text-ink group-hover:underline">{m.name}</span>
-                  <span class="font-mono text-meta-data text-muted">{years(m)} · {t('atlas.seeMovement')} ↓</span>
+                  <span class="font-mono text-meta-data text-muted">{years(m)} · {t('atlas.seeMovement')} →</span>
                 </a>
               </li>
             ))}
           </ul>
+          <a href={discoverHref(iso)} class="atlas-card-all label mt-3 inline-block no-underline hover:text-ink">{t('atlas.allFrom').replace('{country}', countryName(iso))} →</a>
         </template>
       ))}
 
@@ -166,16 +243,18 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
             </div>
             <div class="flex flex-1 flex-col border-t border-ink p-5">
               <p class="label">{years(m)} · {m.countries.map(countryName).join(' · ')}</p>
-              <h2 class="mt-2 font-display text-headline-md leading-tight">{m.name}</h2>
+              <h2 class="mt-2 font-display text-headline-md leading-tight"><a href={mvHref(m.id)} class="no-underline hover:underline">{m.name}</a></h2>
               <p class="mt-3 text-body-md text-charcoal">{m.blurb}</p>
               <p class="mt-4 font-mono text-meta-data text-muted"><span class="text-ink">{t('atlas.directors')}:</span> {m.directors.join(' · ')}</p>
+              {/* Aquí, las cuatro de siempre; todas, en la página del movimiento. */}
               <ul class="mt-4 flex flex-wrap gap-1.5 pt-1" aria-label={t('atlas.films')}>
-                {m.films.map((f) => (
+                {m.films.slice(0, 4).map((f) => (
                   <li>
                     <a href={localizePath(lang, f.path)} class="mv-film label inline-block border border-ink px-2 py-1 no-underline">{f.title} <span class="text-muted">{f.year}</span></a>
                   </li>
                 ))}
               </ul>
+              <a href={mvHref(m.id)} class="label mt-auto inline-block pt-4 text-ink no-underline hover:underline">{t('atlas.seeAll').replace('{n}', String(m.films.length))} →</a>
             </div>
           </li>
         ))}
@@ -295,6 +374,15 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
   circle.atlas-c.is-mv {
     stroke: var(--c-ink);
     stroke-width: 0.8;
+  }
+  /* Los países sin movimiento también abren tarjeta: se oscurecen un poco al pasar. */
+  .atlas-c[data-iso] {
+    cursor: pointer;
+    outline: none;
+  }
+  .atlas-c[data-iso]:not(.is-mv):hover,
+  .atlas-c[data-iso]:not(.is-mv):focus-visible {
+    fill-opacity: 0.3;
   }
 
   /* El país copiado encima: crece un poco y proyecta sombra dura. */
@@ -439,6 +527,36 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
     stroke-width: 1;
   }
 
+  /* ---------- Tu vuelta al mundo ---------- */
+  .ach-bar {
+    height: 0.5rem;
+    border: 1px solid var(--c-ink);
+    background: var(--c-surface);
+  }
+  .ach-bar span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--c-ochre);
+    transition: width 0.6s cubic-bezier(0.2, 0.9, 0.3, 1);
+  }
+  /* Global: las metas las crea el script. */
+  :global(.ach-badge) {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    border: 1.5px dashed var(--c-ochre-dim);
+    font-family: "Space Mono", ui-monospace, monospace;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--c-muted);
+  }
+  :global(.ach-badge.is-done) {
+    border: 1px solid var(--c-ink);
+    background: var(--c-ochre);
+    color: var(--c-on-accent);
+  }
+
   /* ---------- Fichas de movimiento ---------- */
   .mv-card {
     transition: transform 0.22s ease, box-shadow 0.22s ease, opacity 0.35s ease, filter 0.35s ease;
@@ -560,7 +678,7 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
 </style>
 
 <script>
-  import { activeIn, missingMovements, mineLevel } from '../../lib/atlasmath';
+  import { activeIn, missingMovements, mineLevel, achievements, type Achievements } from '../../../lib/atlasmath';
 
   const root = document.getElementById('atlas');
   if (root) {
@@ -619,28 +737,91 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
       const d = root!.dataset;
       return n === 0 ? d.tHere0! : n === 1 ? d.tHere1! : fill(d.tHereN!, { n });
     }
+    // Las películas de los países sin movimiento: un JSON estático por idioma,
+    // pedido una sola vez y solo cuando hace falta.
+    type CountryFilms = { name: string; n: number; films: { title: string; year: number; poster: string | null; href: string }[] };
+    let countryData: Record<string, CountryFilms> | null = null;
+    let countryLoad: Promise<void> | null = null;
+    function loadCountries(): Promise<void> {
+      countryLoad ??= fetch(`/api/atlas/${root!.dataset.lang}.json`)
+        .then((r) => (r.ok ? r.json() : {}))
+        .then((d) => {
+          countryData = d;
+        })
+        .catch(() => {
+          countryData = {};
+        });
+      return countryLoad;
+    }
+    const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls: string, text?: string) => {
+      const n = document.createElement(tag);
+      n.className = cls;
+      if (text) n.textContent = text;
+      return n;
+    };
+    // La tarjeta de un país sin movimiento: carteles, lo más visto y el enlace
+    // a todo su cine en Descubrir.
+    function countryCard(iso: string, name: string): Node[] {
+      const d = root!.dataset;
+      const out: Node[] = [make('p', 'label', name), make('p', 'atlas-card-mine mt-1 font-mono text-meta-data text-charcoal')];
+      const c = countryData?.[iso];
+      if (!countryData) return out; // aún cargando: el nombre ya orienta
+      if (!c || !c.films.length) {
+        out.push(make('p', 'mt-3 text-body-md text-charcoal', d.tNoFilms));
+        return out;
+      }
+      const posters = make('div', 'atlas-card-posters');
+      posters.setAttribute('aria-hidden', 'true');
+      c.films.slice(0, 3).forEach((f, i) => {
+        if (!f.poster) return;
+        const img = make('img', `p${i}`);
+        img.src = f.poster;
+        img.alt = '';
+        img.decoding = 'async';
+        posters.append(img);
+      });
+      const list = make('ul', 'mt-2 flex flex-col gap-1');
+      for (const f of c.films) {
+        const li = make('li', '');
+        const a = make('a', 'atlas-card-film text-body-md text-ink no-underline hover:underline', f.title);
+        a.href = f.href;
+        if (f.year) a.append(' ', make('span', 'font-mono text-meta-data text-muted', String(f.year)));
+        li.append(a);
+        list.append(li);
+      }
+      const all = make('a', 'atlas-card-all label mt-3 inline-block no-underline hover:text-ink', `${fill(d.tAllFrom!, { country: name })} →`);
+      all.href = `${d.discover}?country=${iso}&sort=vote_count.desc`;
+      out.push(posters, make('p', 'label mt-3', d.tTopHere), list, all);
+      return out;
+    }
+    // La línea «has visto N de aquí», solo en «tu mapa».
+    function fillMine(iso: string) {
+      const line = card.querySelector<HTMLElement>('.atlas-card-mine');
+      if (!line) return;
+      line.hidden = mode !== 'mine';
+      line.textContent = mode === 'mine' ? mineLine(iso) : '';
+    }
     function open(el: SVGElement) {
       const iso = el.dataset.iso!;
-      const isMv = el.classList.contains('is-mv');
-      if (mode === 'movements' && !isMv) return;
       current = el;
       const tpl = document.getElementById(`atlas-tpl-${iso}`) as HTMLTemplateElement | null;
       if (tpl) card.replaceChildren(tpl.content.cloneNode(true));
       else {
-        const p = document.createElement('p');
-        p.className = 'label';
-        p.textContent = el.dataset.name ?? iso;
-        const m = document.createElement('p');
-        m.className = 'atlas-card-mine mt-1 font-mono text-meta-data text-charcoal';
-        card.replaceChildren(p, m);
+        const name = el.dataset.name ?? iso;
+        card.replaceChildren(...countryCard(iso, name));
+        if (!countryData)
+          loadCountries().then(() => {
+            // Si sigue abierta la de este país, se rellena; si no, nada.
+            if (current !== el) return;
+            card.replaceChildren(...countryCard(iso, name));
+            fillMine(iso);
+            if (canHover) placeAt(el);
+          });
       }
-      const line = card.querySelector<HTMLElement>('.atlas-card-mine');
-      if (line) {
-        line.hidden = mode !== 'mine';
-        line.textContent = mode === 'mine' ? mineLine(iso) : '';
-      }
+      fillMine(iso);
       // Copia del país encima de los demás, con la animación de «levantarse».
-      const copy = el.cloneNode() as SVGElement;
+      // Profunda: Palestina es un grupo (forma y punto), no un path suelto.
+      const copy = el.cloneNode(true) as SVGElement;
       for (const a of ['tabindex', 'role', 'aria-label', 'style']) copy.removeAttribute(a);
       hl.replaceChildren(copy);
       card.hidden = false;
@@ -747,9 +928,12 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
         c.classList.remove('m0', 'm1', 'm2', 'm3', 'm4');
         c.classList.add(`m${mineLevel(counts[c.dataset.iso!] ?? 0)}`);
       }
-      const n = Object.keys(counts).length;
       const d = root!.dataset;
+      const ach = achievements(counts, continentOf);
+      // Solo países del mapa, para que cuadre con las metas de abajo.
+      const n = ach.seen;
       document.getElementById('atlas-mine-summary')!.textContent = n === 1 ? d.tSummaryOne! : fill(d.tSummary!, { n });
+      paintAchievements(ach);
       const missing = missingMovements(movements, counts);
       document.getElementById('atlas-mine-complete')!.hidden = missing.length > 0;
       document.getElementById('atlas-mine-missing')!.hidden = missing.length === 0;
@@ -791,5 +975,76 @@ const loginHref = `${localizePath(lang, 'login')}?next=${encodeURIComponent(loca
       }
     }
     for (const b of viewButtons) b.addEventListener('click', () => setMode(b.dataset.view as 'movements' | 'mine'));
+
+    /* ---------- Tu vuelta al mundo ---------- */
+    // País → continente, sacado del propio mapa ('' para los mares).
+    const continentOf: Record<string, string> = Object.fromEntries(countries.map((c) => [c.dataset.iso!, c.dataset.k ?? '']));
+    const pct = (a: number, b: number) => `${b ? Math.round((a / b) * 100) : 0}%`;
+    function paintAchievements(a: Achievements) {
+      const d = root!.dataset;
+      document.getElementById('ach-count')!.textContent = fill(d.tAchCountries!, { n: a.seen, total: a.total });
+      const goal = a.next?.goal ?? a.total;
+      document.getElementById('ach-fill')!.style.width = pct(a.seen, goal);
+      document.getElementById('ach-next')!.textContent = a.next ? fill(d.tAchNext!, { goal: a.next.goal, left: a.next.left }) : d.tAchAll!;
+      document.getElementById('ach-goals')!.replaceChildren(
+        ...a.goals.map((g) => {
+          const li = make('li', `ach-badge${g.done ? ' is-done' : ''}`, fill(d.tAchGoal!, { n: g.n }));
+          return li;
+        }),
+      );
+      for (const c of a.continents) {
+        const row = minePanel.querySelector<HTMLElement>(`[data-ach-k="${c.k}"]`);
+        if (!row) continue;
+        row.querySelector<HTMLElement>('[data-ach-n]')!.textContent = `${c.seen} / ${c.total}`;
+        row.querySelector<HTMLElement>('.ach-bar span')!.style.width = pct(c.seen, c.total);
+      }
+      document.getElementById('ach-all')!.hidden = !a.allContinents;
+    }
+
+    /* ---------- Buscador de países ---------- */
+    const findForm = document.getElementById('atlas-find') as HTMLFormElement;
+    const findInput = document.getElementById('atlas-find-q') as HTMLInputElement;
+    const findMsg = document.getElementById('atlas-find-msg')!;
+    const scroller = map.querySelector<HTMLElement>('.atlas-scroll')!;
+    // Sin tildes ni mayúsculas: «sahara» encuentra el Sáhara.
+    const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+    const byName = countries.map((c) => ({ el: c, name: norm(c.dataset.name ?? '') }));
+    function findCountry(q: string): SVGElement | null {
+      const n = norm(q);
+      if (!n) return null;
+      return (
+        byName.find((c) => c.name === n)?.el ??
+        byName.find((c) => c.name.startsWith(n))?.el ??
+        byName.find((c) => c.name.includes(n))?.el ??
+        null
+      );
+    }
+    function goTo(c: SVGElement) {
+      findMsg.hidden = true;
+      // En el móvil el mapa se desliza de lado: se centra el país antes de abrirlo.
+      const box = c.getBoundingClientRect();
+      const sb = scroller.getBoundingClientRect();
+      scroller.scrollLeft += box.left + box.width / 2 - (sb.left + sb.width / 2);
+      map.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      // El foco deja seguir con el teclado; la tarjeta se abre aparte, porque si
+      // el país ya tenía el foco (o la ventana no lo tiene) no salta «focus».
+      c.focus({ preventScroll: true });
+      open(c);
+      placeAt(c);
+    }
+    findForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const c = findCountry(findInput.value);
+      if (c) goTo(c);
+      else findMsg.hidden = false;
+    });
+    // Al elegir una opción de la lista, sin tener que pulsar Intro.
+    findInput.addEventListener('input', (e) => {
+      findMsg.hidden = true;
+      if ((e as InputEvent).inputType === 'insertReplacementText' || !(e as InputEvent).inputType) {
+        const exact = byName.find((c) => c.name === norm(findInput.value));
+        if (exact) goTo(exact.el);
+      }
+    });
   }
 </script>

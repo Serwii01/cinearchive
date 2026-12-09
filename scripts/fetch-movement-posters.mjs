@@ -8,7 +8,8 @@
  *   node --env-file=.env scripts/fetch-movement-posters.mjs [--force]
  *
  * Las películas que ya tienen tmdbId no se vuelven a buscar (así se respeta un id
- * corregido a mano); con --force se busca todo de nuevo. Revisa la salida: la
+ * corregido a mano: basta con poner `tmdbId` y el script completa el resto);
+ * con --force se busca todo de nuevo. Revisa la salida: la
  * búsqueda por título y año puede equivocarse con títulos muy comunes.
  */
 import { readFile, writeFile } from 'node:fs/promises';
@@ -50,9 +51,11 @@ async function main() {
   const data = JSON.parse(await readFile(file, 'utf8'));
   for (const mv of data.items) {
     for (const film of mv.films) {
-      if (film.tmdbId && !FORCE) continue;
+      // Completa: ya tiene sus datos. Con id puesto a mano y sin datos (porque la
+      // búsqueda daba otra película), se piden por ese id en vez de buscar.
+      if (film.tmdbId && film.translations && !FORCE) continue;
       try {
-        const hit = await find(film.title, film.year);
+        const hit = film.tmdbId && !FORCE ? { id: film.tmdbId } : await find(film.title, film.year);
         if (!hit) { console.warn(`✗ ${mv.id} · ${film.title} (${film.year}): sin resultados`); continue; }
         const full = await tmdb(`/movie/${hit.id}`, { append_to_response: 'translations' });
         film.tmdbId = full.id;
