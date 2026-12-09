@@ -43,7 +43,13 @@ export async function runPersonAlerts(): Promise<{ people: number; alerts: numbe
       .select({ personId: personFollows.personId })
       .from(personFollows)
       .leftJoin(personSnapshot, eq(personSnapshot.personId, personFollows.personId))
-      .where(sql`${personSnapshot.checkedAt} is null or ${personSnapshot.checkedAt} < now() - make_interval(hours => ${STALE_HOURS}::int)`)
+      // Además de las que tocan por antigüedad, las que alguien sigue sin oficio
+      // apuntado: son seguimientos de antes de la migración 0036 y sin esto
+      // tardaban hasta un día en tener foto en «Figuras» del perfil. El oficio
+      // (no la foto, que TMDB a veces no tiene) marca si ya se rellenó.
+      .where(
+        sql`${personSnapshot.checkedAt} is null or ${personSnapshot.checkedAt} < now() - make_interval(hours => ${STALE_HOURS}::int) or ${personFollows.department} is null`,
+      )
       .groupBy(personFollows.personId, personSnapshot.checkedAt)
       .orderBy(sql`${personSnapshot.checkedAt} nulls first`)
       .limit(MAX_PER_RUN);

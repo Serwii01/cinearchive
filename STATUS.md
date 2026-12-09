@@ -56,7 +56,7 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ### 2026-12-09 (figuras que sigues en el perfil; rama perfil/figuras-seguidas)
 - Perfil público (/u/<usuario>): junto a Seguidores y Siguiendo, «N Figuras» con las personas de TMDB que sigue (foto, oficio, enlace a su ficha). Mismas reglas que seguidores: el número siempre; la lista solo si `canViewActivity` (público, uno mismo o seguidor aceptado). La lista va ya en la página (máx. 100, sin API). En tu propio perfil, «Dejar de seguir» con confirmación en la fila (DELETE /api/me/person-follow).
-- `person_follows` gana `profile_path` y `department` (migración 0036). Se guardan al seguir (getPersonCached, casi siempre en caché) y personjob.ts los pone al día en cada vuelta: así se rellenan solos los que ya se seguían (en ≤ 6 h tras desplegar).
+- `person_follows` gana `profile_path` y `department` (migración 0036). Se guardan al seguir (getPersonCached, casi siempre en caché) y personjob.ts los pone al día en cada vuelta: así se rellenan solos los que ya se seguían. Corregido el 9-12 noche: la tarea solo miraba a quien llevaba 20 h sin mirar, así que los seguimientos antiguos tardaban hasta un día; ahora también entra quien tenga `department` vacío, y salen a los ~4 min de arrancar la app.
 - /notifications no cambia. Oficio con `deptLabelKey` (claves search.dept.*), test en tests/personfollow.test.ts; changelog en la 1.25.
 
 ### 2026-12-09 (atlas: Sáhara Occidental entero)
