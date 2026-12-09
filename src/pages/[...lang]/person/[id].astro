@@ -3,7 +3,7 @@ import { posterSet } from '../../../lib/posters';
 import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getPersonCached, directedFilms, actedFilms, writingFilms, productionFilms, otherCrewFilms, type FilmographyEntry } from '../../../lib/people';
-import { personIndexable } from '../../../lib/indexable';
+import { personIndexable, personaConPeso } from '../../../lib/indexable';
 import { profileUrl } from '../../../lib/tmdb';
 import { resolveBackLink } from '../../../lib/backlink';
 import { normalizeLang, locales, useTranslations, localizePath, type Lang } from '../../../i18n/ui';
@@ -121,7 +121,7 @@ const jsonLd = [
   alternateLangs={['es', 'en']}
   image={photo ?? undefined}
   jsonLd={jsonLd}
-  noindex={!personIndexable(person, directed.length + acted.length, lang)}
+  noindex={!personIndexable(person, personaConPeso(person.movie_credits), lang)}
 >
   <article class="frame py-8 md:py-12">
     <a href={back.href} data-back class="label no-underline hover:text-ink">← {back.label}</a>

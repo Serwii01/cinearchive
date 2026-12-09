@@ -14,8 +14,10 @@ export const prerender = false;
 // estáticas, así que estas páginas dinámicas (una por película cacheada) se
 // listan aquí. Se referencia desde robots.txt.
 //
-// Solo las fichas que se pueden indexar (lib/indexable.ts): las curadas y las
-// que alguien conoce (votos y sinopsis en TMDB), nunca las de adultos. Antes
+// Solo las fichas que se pueden indexar (lib/indexable.ts): las curadas, las
+// que tienen reseñas o conversaciones en el foro y las muy conocidas (MIN_VOTOS
+// votos y sinopsis en TMDB), nunca las de adultos. Debe coincidir con
+// filmIndexable: un sitemap no ofrece páginas que luego piden no indexarse. Antes
 // entraban 2.500 cualesquiera de la caché, en el orden en que las visitó un
 // bot, y Google las rastreaba para no indexarlas. Van primero las curadas,
 // luego las que más gente tiene en sus listas y luego las más votadas.
@@ -66,7 +68,14 @@ async function generar(base: URL): Promise<string> {
         and coalesce((f.tmdb->>'adult')::boolean, false) = false
         and (
           f.tmdb_id = any(${curadas})
-          or (coalesce((f.tmdb->>'vote_count')::int, 0) >= ${MIN_VOTOS} and coalesce(f.tmdb->>'overview', '') <> '')
+          or (coalesce(f.tmdb->>'overview', '') <> '' and (
+            coalesce((f.tmdb->>'vote_count')::int, 0) >= ${MIN_VOTOS}
+            -- Lo que solo está aquí: reseñas públicas y conversaciones del foro.
+            or exists (select 1 from user_films r join profile p on p.user_id = r.user_id
+                        where r.tmdb_id = f.tmdb_id and p.is_private = false
+                          and r.note is not null and length(trim(r.note)) > 0)
+            or exists (select 1 from forum_cites c where c.kind = 'film' and c.ref = f.tmdb_id::text)
+          ))
         )
       order by (f.tmdb_id = any(${curadas})) desc, coalesce(u.n, 0) desc,
                coalesce((f.tmdb->>'vote_count')::int, 0) desc

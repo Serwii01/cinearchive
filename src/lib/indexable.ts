@@ -24,10 +24,17 @@ import figures from '../data/figures.json';
 import { articles } from '../data/articles';
 import type { Lang } from '../i18n/ui';
 
-/** Votos en TMDB a partir de los cuales una película «se conoce». */
-export const MIN_VOTOS = 50;
-/** Películas que debe tener una persona con biografía para indexarse. */
-export const MIN_PELICULAS = 5;
+/**
+ * Votos en TMDB a partir de los cuales una película sin nada nuestro se ofrece
+ * igualmente: son las que la gente busca («dónde ver…»). Era 50, y con eso
+ * entraban miles de fichas que solo repiten TMDB: Search Console contaba
+ * 39.102 «rastreadas: actualmente sin indexar» y apenas impresiones en las
+ * 9.272 indexadas (diciembre de 2026). Con 1.000 quedan unas pocas miles muy
+ * buscadas; las demás entran si tienen algo propio (curadas, reseñas, foro).
+ */
+export const MIN_VOTOS = 1000;
+/** Puesto en el reparto hasta el que alguien «encabeza» una película (0 = el primero). */
+export const MAX_PUESTO = 2;
 
 /** Recoge los ids de TMDB que cuelgan de estas claves, a cualquier profundidad. */
 function recoger(nodo: unknown, out: Set<number>, claves = ['tmdbId', 'tmdbIds', 'keyFilms', 'related']): Set<number> {
@@ -68,10 +75,34 @@ export function curatedPersonIds(): Set<number> {
 export const isAdult = (m: { adult?: boolean }): boolean => m.adult === true;
 
 /** ¿Se ofrece la ficha de esta película a los buscadores? */
-export function filmIndexable(m: { id: number; adult?: boolean; vote_count?: number; overview?: string }): boolean {
+export function filmIndexable(
+  m: { id: number; adult?: boolean; vote_count?: number; overview?: string },
+  propio: { resenas?: number; hilos?: number } = {},
+): boolean {
   if (isAdult(m)) return false;
   if (curatedFilmIds().has(m.id)) return true;
-  return (m.vote_count ?? 0) >= MIN_VOTOS && !!m.overview?.trim();
+  if (!m.overview?.trim()) return false;
+  // Reseñas y conversaciones del foro son texto que solo está aquí.
+  if ((propio.resenas ?? 0) > 0 || (propio.hilos ?? 0) > 0) return true;
+  return (m.vote_count ?? 0) >= MIN_VOTOS;
+}
+
+/** ¿Cuenta esta película para dar peso a quien la dirige o la encabeza? */
+const peliConPeso = (c: { id: number; vote_count?: number }): boolean =>
+  curatedFilmIds().has(c.id) || (c.vote_count ?? 0) >= MIN_VOTOS;
+
+/**
+ * ¿Ha dirigido o encabezado el reparto de alguna película que ofrecemos? Es el
+ * mismo criterio con el que sitemap-people.xml elige a quién listar.
+ */
+export function personaConPeso(credits: {
+  cast: { id: number; vote_count?: number; order?: number }[];
+  crew: { id: number; vote_count?: number; job?: string }[];
+}): boolean {
+  return (
+    credits.crew.some((c) => c.job === 'Director' && peliConPeso(c)) ||
+    credits.cast.some((c) => (c.order ?? 99) <= MAX_PUESTO && peliConPeso(c))
+  );
 }
 
 /**
@@ -79,9 +110,11 @@ export function filmIndexable(m: { id: number; adult?: boolean; vote_count?: num
  * biografía es la castellana o la inglesa (TMDB casi no tiene otras), así que
  * serían tres copias de la misma página.
  */
-export function personIndexable(p: { id: number; adult?: boolean; biography?: string }, films: number, lang: Lang): boolean {
+export function personIndexable(p: { id: number; adult?: boolean; biography?: string }, conPeso: boolean, lang: Lang): boolean {
   if (lang === 'gl' || lang === 'eu' || lang === 'ca') return false;
   if (p.adult === true) return false;
   if (curatedPersonIds().has(p.id)) return true;
-  return !!p.biography?.trim() && films >= MIN_PELICULAS;
+  // Antes bastaban biografía y cinco películas: miles de secundarios con la
+  // biografía de TMDB y nada más. Ahora, quien dirige o encabeza algo nuestro.
+  return !!p.biography?.trim() && conPeso;
 }

@@ -525,6 +525,8 @@ export interface TmdbPersonCredit {
   vote_count?: number;
   genre_ids?: number[];
   popularity?: number;
+  /** Puesto en el reparto (0 = protagonista). Solo en los créditos de actor. */
+  order?: number;
 }
 
 export interface TmdbPerson {

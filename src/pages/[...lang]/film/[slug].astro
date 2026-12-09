@@ -335,7 +335,7 @@ const crumbsJsonLd = breadcrumbLd([
   image={socialImg ?? undefined}
   ogType="article"
   jsonLd={[movieJsonLd, crumbsJsonLd]}
-  noindex={untranslated || !filmIndexable(tmdb)}
+  noindex={untranslated || !filmIndexable(tmdb, { resenas: reseñas.filter((r) => !r.isPrivate).length, hilos: conversaciones.length })}
   alternatePaths={alternatePaths}
   alternateLangs={['es', 'en']}
 >
