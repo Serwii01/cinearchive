@@ -4,6 +4,7 @@
  * que ha visto cada persona («tu mapa»). Pura (tiene tests).
  */
 import data from '../data/movements.json';
+import textos from '../data/atlastextos.json';
 import type { Lang } from '../i18n/ui';
 import { curatedFilms, type CuratedFilm, type RawCuratedFilm } from './curated';
 
@@ -31,10 +32,19 @@ export interface Movement {
   directors: string[];
   name: string;
   blurb: string;
+  /**
+   * Texto propio, en párrafos (src/data/atlastextos.json); vacío si aún no está
+   * escrito y la página se queda con la entradilla.
+   */
+  essay: string[];
   films: MovementFilm[];
 }
 
 const RAW = data.items as RawMovement[];
+
+// Aparte del JSON de movimientos para no mezclar el texto largo con los datos
+// que rellena el script de carteles (y para que esos 300 KB no crezcan más).
+const TEXTOS = textos.items as Record<string, Partial<Record<Lang, string[]>>>;
 
 /** Los movimientos en un idioma, por orden cronológico de inicio. */
 export function getMovements(lang: Lang): Movement[] {
@@ -46,6 +56,7 @@ export function getMovements(lang: Lang): Movement[] {
     directors: m.directors,
     name: m.name[lang],
     blurb: m.blurb[lang],
+    essay: TEXTOS[m.id]?.[lang] ?? [],
     // Sin tmdbId no hay ficha a la que enlazar: fuera hasta pasar el script.
     films: curatedFilms(m.films, lang),
   })).sort((a, b) => a.from - b.from || a.name.localeCompare(b.name));

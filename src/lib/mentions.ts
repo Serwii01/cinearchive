@@ -1,6 +1,7 @@
 import { collections, collectionTitle } from './collections';
 import { dossiers, dossierCopy } from './dossiers';
 import { publishedArticles, articleCopy } from './articles';
+import { getMovements } from './movements';
 import { localizePath, type Lang } from '../i18n/ui';
 
 /**
@@ -12,10 +13,10 @@ import { localizePath, type Lang } from '../i18n/ui';
  * séptimo sello» por una búsqueda no se enteraba de que hay una colección
  * entera sobre Bergman. Esto es el enlace de vuelta.
  *
- * Es una pasada sobre tres listas cortas (20 colecciones, 2 dosieres, 15
+ * Es una pasada sobre listas cortas (41 movimientos del atlas, 20 colecciones, 2 dosieres, 15
  * artículos): no hace falta índice ni caché.
  */
-export type MentionKind = 'collection' | 'dossier' | 'article';
+export type MentionKind = 'movement' | 'collection' | 'dossier' | 'article';
 
 export interface Mention {
   kind: MentionKind;
@@ -28,6 +29,18 @@ export interface Mention {
 
 export function mentionsOf(tmdbId: number, lang: Lang): Mention[] {
   const salida: Mention[] = [];
+
+  // Primero el movimiento del atlas: dice de dónde viene la película.
+  for (const m of getMovements(lang)) {
+    if (m.films.some((f) => f.tmdbId === tmdbId)) {
+      salida.push({
+        kind: 'movement',
+        href: localizePath(lang, `atlas/${m.id}`),
+        title: m.name,
+        note: m.blurb,
+      });
+    }
+  }
 
   for (const c of collections) {
     if (c.tmdbIds.includes(tmdbId)) {

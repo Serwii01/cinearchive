@@ -1,5 +1,5 @@
 {
-  "note": "Sinopsis propias en gallego, euskera y catalán para fichas de TMDB que no las tienen (sin ellas, la ficha en ese idioma lleva noindex). Clave: id de TMDB. Solo se usan si TMDB no trae la suya. Escritas a mano: películas de Cine abierto con crítica de su época, en el cineclub o de Segundo de Chomón (estas, con su sinopsis breve).",
+  "note": "Sinopsis propias en gallego, euskera y catalán para fichas de TMDB que no las tienen (sin ellas, la ficha en ese idioma lleva noindex). Clave: id de TMDB. Solo se usan si TMDB no trae la suya. Escritas a mano: películas de Cine abierto con crítica de su época, en el cineclub o de Segundo de Chomón (estas, con su sinopsis breve); desde el 10-12-2026, todas las de Cine abierto a las que les faltaba en algún idioma en producción (solo ese idioma).",
   "items": {
     "19": {
       "gl": "Na cidade do futuro, os ricos viven en xardíns sobre rañaceos e os obreiros traballan baixo terra coidando as máquinas. O fillo do amo da cidade baixa ás profundidades, coñece a María, que predica a paz entre os dous mundos, e o seu pai encarga a un inventor unha copia robot dela.",
@@ -17,6 +17,11 @@
       "gl": "En 1905, os mariñeiros do acoirazado Potemkin, fartos dos malos tratos, rebélanse cando os obrigan a comer carne con vermes. O motín chega ao porto de Odesa, onde a poboación se pon do seu lado ata que chegan as tropas do tsar.",
       "eu": "1905ean, Potemkin gerraontziko marinelak, tratu txarrez nazkatuta, matxinatu egiten dira har-haragia jatera behartzen dituztenean. Matxinada Odesako portura iristen da, eta biztanleak haien alde jartzen dira tsarraren tropak iritsi arte."
     },
+    "653": {
+      "gl": "En 1838, o axente inmobiliario Hutter deixa a súa muller Ellen en Wisborg e viaxa a Transilvania para venderlle unha casa ao conde Orlok. O conde é un vampiro, e tras el chegan á cidade os ratos e a peste.",
+      "eu": "1838an, Hutter higiezin-agenteak Ellen emaztea Wisborgen uzten du eta Transilvaniara bidaiatzen du Orlok kondeari etxe bat saltzera. Kondea banpiroa da, eta haren atzetik arratoiak eta izurritea iristen dira hirira.",
+      "ca": "El 1838, l’agent immobiliari Hutter deixa la seva dona Ellen a Wisborg i viatja a Transsilvània per vendre una casa al comte Orlok. El comte és un vampir, i darrere seu arriben a la ciutat les rates i la pesta."
+    },
     "669": {
       "gl": "Un ano na vida de Nanook, un cazador inuit, e da súa familia no norte do Canadá: a pesca no xeo, a caza da morsa e da foca, as viaxes en trineo e a construción dun iglú antes de que caia a noite e a tormenta.",
       "eu": "Nanook ehiztari inuitaren eta haren familiaren urtebete Kanadako iparraldean: izotz gaineko arrantza, mortsa eta itsas txakurraren ehiza, lera-bidaiak eta iglu baten eraikuntza gaua eta ekaitza iritsi aurretik."
@@ -26,6 +31,10 @@
       "eu": "XIX. mendearen hasieran, mutil bat Estatu Batuetako hegoaldera itzultzen da aitaren herentzia eskatzera, bere familiak hamarkadak daramatzala beste batekin gerran jakin gabe. Trenean ezagutzen duen neska familia arerioarena da, eta horiek ezin dute hil beren etxean gonbidatua den bitartean.",
       "ca": "A principis del segle XIX, un noi torna al sud dels Estats Units per reclamar l’herència del seu pare, sense saber que la seva família fa dècades que està en guerra amb una altra. La noia que coneix al tren resulta ser de la família rival, que no el pot matar mentre sigui convidat a casa seva."
     },
+    "775": {
+      "gl": "O profesor Barbenfouillis convence a cinco colegas da Academia de Astronomía para viaxar á Lúa nun obús disparado por un canón xigante. Alí atopan cogomelos enormes, estrelas con rostro e os selenitas, que os perseguen ata que conseguen volver á Terra.",
+      "eu": "Barbenfouillis irakasleak Astronomia Akademiako bost lankide konbentzitzen ditu Ilargira bidaiatzeko, kanoi erraldoi batek jaurtitako obus batean. Han perretxiko izugarriak, aurpegidun izarrak eta selenitak aurkitzen dituzte, eta azken horiek atzetik dabiltza Lurrera itzultzea lortu arte."
+    },
     "780": {
       "gl": "As últimas horas de Xoana de Arco, presa polos ingleses en 1431: os interrogatorios dun tribunal eclesiástico que quere facela renegar, as ameazas de tortura e a súa morte na fogueira, contadas case por completo en primeiros planos.",
       "eu": "Joana Arkokoaren azken orduak, 1431n ingelesek preso hartuta: uko eginarazi nahi dion eliz auzitegi baten galdeketak, tortura-mehatxuak eta sutan hiltzea, ia osorik lehen planoetan kontatuak."
@@ -34,6 +43,11 @@
       "gl": "Un fogoneiro dun barco baixa a terra para unha soa noite e rescata da auga a unha muller que intentou suicidarse no porto de Nova York. Nunha taberna chea de mariñeiros decide casar con ela de broma, pero para ela esa voda improvisada pode ser a única saída.",
       "eu": "Itsasontzi bateko sutegizain bat gau bakar baterako jaisten da lehorrera, eta New Yorkeko portuan bere buruaz beste egin nahi izan duen emakume bat uretatik ateratzen du. Marinelez betetako taberna batean txantxetan harekin ezkontzea erabakitzen du, baina harentzat inprobisatutako ezkontza hori irtenbide bakarra izan daiteke.",
       "ca": "Un fogoner d’un vaixell baixa a terra per a una sola nit i rescata de l’aigua una dona que ha intentat suïcidar-se al port de Nova York. En una taverna plena de mariners decideix casar-s’hi de broma, però per a ella aquest casament improvisat pot ser l’única sortida."
+    },
+    "899": {
+      "gl": "No barrio londiniense de Limehouse, Lucy vive aterrada polo seu pai, un boxeador que lle bate. Un día foxe malferida e refúxiase na tenda de Cheng Huan, un chinés que chegou a Inglaterra querendo predicar a paz.",
+      "eu": "Londresko Limehouse auzoan, Lucy beldurrez bizi da bere aitarekin, jo egiten duen boxeolari batekin. Egun batean, larriki zaurituta, ihes egin eta Cheng Huanen dendan babesten da; txinatar hori bakea predikatu nahian iritsi zen Ingalaterrara.",
+      "ca": "Al barri londinenc de Limehouse, la Lucy viu aterrida pel seu pare, un boxejador que l’apallissa. Un dia fuig malferida i es refugia a la botiga de Cheng Huan, un xinès que va arribar a Anglaterra volent predicar la pau."
     },
     "939": {
       "gl": "O fillo dun cantor da sinagoga de Nova York foxe da casa porque quere cantar jazz e non salmos. Anos despois, a piques de estrear en Broadway, ten que escoller entre o seu soño e substituír ao seu pai, enfermo, na celebración máis importante do ano.",
@@ -55,6 +69,11 @@
       "gl": "Un proxeccionista que estuda para detective é acusado polo seu rival de roubar un reloxo na casa da súa noiva. Desanimado, quédase durmido na cabina e soña que entra na película que se está a proxectar, onde é Sherlock Jr., o mellor detective do mundo.",
       "eu": "Detektibe izateko ikasten ari den proiekzionista bat bere arerioak andregaiaren etxean erloju bat lapurtzea leporatzen dio. Etsita, kabinan lokartzen da eta proiektatzen ari den filmean sartzen dela amesten du, non Sherlock Jr. den, munduko detektiberik onena."
     },
+    "2963": {
+      "gl": "Os sabios do Instituto de Xeografía Incoherente emprenden unha viaxe arredor do mundo nun tren cheo de inventos. A expedición remata subindo aos Alpes, saltando ata o Sol e caendo ao fondo do mar nun submarino.",
+      "eu": "Geografia Inkoherentearen Institutuko jakintsuak munduari bira emateko bidaia bati ekiten diote, asmakizunez betetako tren batean. Espedizioa Alpeetara igotzen da, Eguzkiraino salto egiten du eta itsas hondora erortzen da itsaspeko batean.",
+      "ca": "Els savis de l’Institut de Geografia Incoherent emprenen un viatge al voltant del món en un tren ple d’invents. L’expedició acaba enfilant-se als Alps, saltant fins al Sol i caient al fons del mar en un submarí."
+    },
     "2972": {
       "gl": "Na Praga do século XVI, o emperador ordena expulsar os xudeus da cidade. Para salvar o seu pobo, o rabino Loew dálle vida a un xigante de barro, o Golem, que lle obedece cegamente ata que a criatura escapa ao seu control.",
       "eu": "XVI. mendeko Pragan, enperadoreak juduak hiritik kanporatzeko agindua ematen du. Bere herria salbatzeko, Loew errabinoak buztinezko erraldoi bati ematen dio bizia, Golemari; itsu-itsuan obeditzen dio, harik eta izakia haren kontroletik ihes egiten duen arte.",
@@ -68,6 +87,15 @@
       "gl": "O doutor Henry Jekyll, médico entregado aos pobres de Londres, inventa unha poción que separa o lado bo do malvado de cada persoa. Ao probala convértese en Edward Hyde, un ser cruel que goza do vicio, e cada vez lle custa máis volver a ser el mesmo.",
       "eu": "Henry Jekyll doktoreak, Londresko pobreei emandako medikuak, pertsona bakoitzaren alde ona gaiztotik bereizten duen edabe bat asmatzen du. Probatzean Edward Hyde bihurtzen da, bizioaz gozatzen duen izaki krudela, eta gero eta zailagoa egiten zaio bere onera itzultzea."
     },
+    "3059": {
+      "gl": "Catro historias de épocas distintas amosan como a intolerancia se repite: a caída de Babilonia, a paixón de Cristo, a matanza de San Bartolomeu en 1572 e un mozo obreiro condenado inxustamente nos Estados Unidos de 1914. Unha nai que mece un berce une os catro relatos.",
+      "eu": "Garai desberdinetako lau istoriok erakusten dute intolerantzia nola errepikatzen den: Babiloniaren erorketa, Kristoren pasioa, 1572ko San Bartolome eguneko sarraskia eta 1914ko Estatu Batuetan bidegabeki kondenatutako langile gazte bat. Sehaska bat kulunkatzen duen ama batek lotzen ditu lau kontakizunak."
+    },
+    "5698": {
+      "gl": "Unha banda de forachidos asalta unha estación, detén un tren no medio do Oeste e rouba os pasaxeiros e o vagón do correo. Mentres foxen a cabalo, os veciños da vila organízanse para darlles caza.",
+      "eu": "Legez kanpoko talde batek geltoki bat erasotzen du, tren bat Mendebaldearen erdian geldiarazten du eta bidaiariei eta posta-bagoiari lapurtzen die. Zaldiz ihes egiten duten bitartean, herriko bizilagunak antolatu egiten dira haiei ehizan egiteko.",
+      "ca": "Una colla de bandolers assalta una estació, atura un tren enmig de l’Oest i roba els passatgers i el vagó del correu. Mentre fugen a cavall, els veïns del poble s’organitzen per donar-los caça."
+    },
     "5991": {
       "gl": "O vello porteiro dun hotel de luxo vive orgulloso do seu uniforme, que o fai respectable entre os veciños. Cando o encargado o considera xa vello e o manda aos lavabos, a perda do uniforme afúndeo diante de todos.",
       "eu": "Luxuzko hotel bateko atezain zaharra harro bizi da bere uniformearekin, auzokideen artean errespetagarri egiten baitu. Arduradunak zahartzat jo eta komunetara bidaltzen duenean, uniformea galtzeak hondoratu egiten du guztien aurrean.",
@@ -76,6 +104,10 @@
     "10098": {
       "gl": "Unha nai sen recursos abandona o seu fillo recén nado nun coche de luxo, e o bebé acaba nos brazos dun vagabundo. Cinco anos despois, o vagabundo e o rapaz sobreviven xuntos con pequenas trampas pola rúa, ata que as autoridades queren separalos.",
       "eu": "Baliabiderik gabeko ama batek jaio berria den semea luxuzko auto batean uzten du, eta haurra alderrai baten besoetan amaitzen da. Bost urte geroago, alderraia eta mutikoa elkarrekin bizirauten dute kalean tranpa txikiekin, agintariek bereizi nahi dituzten arte."
+    },
+    "10513": {
+      "gl": "Uns extraterrestres resucitan os mortos dun cemiterio de California para deter os humanos antes de que fabriquen unha arma capaz de destruír o universo. Un piloto e a súa muller fanlles fronte na que adoita chamarse a peor película da historia.",
+      "eu": "Estralurtar batzuek Kaliforniako hilerri bateko hildakoak berpizten dituzte, gizakiak unibertsoa suntsitzeko gai den arma bat egin baino lehen geldiarazteko. Pilotu batek eta haren emazteak aurre egiten diete, historiako filmik txarrena deitu ohi den horretan."
     },
     "10728": {
       "gl": "O demo aposta co arcanxo que pode corromper a alma do sabio Fausto, e para gañar envía unha peste á súa cidade. Desesperado por non poder salvar a ninguén, Fausto vende a súa alma a cambio da mocidade, e o pacto arrastra consigo a inocente Margarida.",
@@ -86,9 +118,40 @@
       "eu": "Pirk kapitaina, denboran izandako istripu baten ondoren XXI. mendean galdua, etorkizuna bere erara konpontzea erabakitzen du: Lurraren kontrola hartzea. Espazio-ontzien telesailen parodia finlandiarra, guduekin, zientzia-fikziozko uniformeekin eta umore absurdo ugarirekin.",
       "ca": "El capità Pirk, perdut al segle XXI després d’un accident en el temps, decideix arreglar el futur a la seva manera: fer-se amb el control de la Terra. Paròdia finlandesa de les sèries de naus espacials, amb batalles, uniformes de ciència-ficció i molt d’humor absurd."
     },
+    "15856": {
+      "gl": "O millonario Frederick Loren ofrece dez mil dólares a cinco convidados se pasan a noite nunha casa onde se cometeron varios asasinatos. Ás doce péchanse as portas, e cada un recibe unha pistola de agasallo.",
+      "eu": "Frederick Loren milioidunak hamar mila dolar eskaintzen dizkie bost gonbidaturi hainbat hilketa gertatu diren etxe batean gaua igarotzen badute. Hamabietan ateak ixten dira, eta bakoitzak pistola bat jasotzen du opari."
+    },
+    "17058": {
+      "eu": "Christopher Cross kutxazain apala da, zoriontsu ez den ezkontza batean bizi dena, eta igandeetan margotzen du. Kitty izeneko gazte bat ezagutzen duenean, harekin maitemintzen da, eta neskak eta haren mutil-lagunak margolari ospetsua dela uste dute eta engainatzen hasten dira."
+    },
+    "18398": {
+      "eu": "Suddenly izeneko herri lasaira, Kalifornian, hiltzaile-talde bat iristen da presidentea tiroz hiltzeko, bertatik trenez igaro behar baita. Familia baten etxea hartzen dute, geltokira ematen duena, eta herriko xerifea bahituen artean geratzen da."
+    },
     "18987": {
       "gl": "No París de 1482, Quasimodo, o campaneiro xorobado de Notre Dame, vive escondido na catedral ao servizo do seu amo. A súa vida cambia cando a xitana Esmeralda se compadece del despois dunha humillación pública, e el estará disposto a todo por protexela.",
       "eu": "1482ko Parisen, Quasimodo, Notre Dameko kanpai-jotzaile konkorduna, katedralean ezkutatuta bizi da bere nagusiaren zerbitzura. Bere bizitza aldatu egiten da Esmeralda ijitoak errukia erakusten dionean jendaurreko umiliazio baten ondoren, eta hura babesteko edozer egiteko prest egongo da."
+    },
+    "18995": {
+      "eu": "Frank Bigelow kontulariak San Franciscon igarotako asteburu baten ondoren jakiten du pozoitu egin dutela eta egun gutxi geratzen zaizkiola bizitzeko. Hil aurretik nork eta zergatik hil duen jakin nahi du.",
+      "ca": "El comptable Frank Bigelow descobreix, després d’un cap de setmana a San Francisco, que l’han enverinat i que li queden pocs dies de vida. Abans de morir vol saber qui l’ha assassinat i per què."
+    },
+    "20246": {
+      "gl": "Un axente da comisión de crimes de guerra persegue Franz Kindler, un dos cerebros dos campos de exterminio nazis. Kindler vive agochado como profesor nunha tranquila vila de Connecticut e está a piques de casar coa filla dun xuíz.",
+      "eu": "Gerra-krimenen batzordeko agente batek Franz Kindler jazartzen du, sarraski-esparru naziak asmatu zituenetako bat. Kindler irakasle gisa ezkutatuta bizi da Connecticuteko herri lasai batean, eta epaile baten alabarekin ezkontzear dago."
+    },
+    "21296": {
+      "gl": "Catro ladróns enmascarados, que non se coñecen entre si, asaltan un furgón blindado. A policía detén un repartidor con antecedentes que non tivo nada que ver, e el, ao saír, viaxa a México para atopar os verdadeiros culpables.",
+      "eu": "Elkar ezagutzen ez duten lau lapur mozorrotuk furgoi blindatu bat erasotzen dute. Poliziak aurrekariak dituen banatzaile bat atxilotzen du, zerikusirik izan ez zuena, eta hark, askatzean, Mexikora bidaiatzen du benetako erruduna aurkitzeko.",
+      "ca": "Quatre lladres emmascarats, que no es coneixen entre ells, assalten un furgó blindat. La policia deté un repartidor amb antecedents que no hi ha tingut res a veure, i ell, quan surt, viatja a Mèxic per trobar els veritables culpables."
+    },
+    "22342": {
+      "gl": "O tenente Diamond leva anos obsesionado con Mr. Brown, un xefe da mafia que nunca deixa probas. A súa única saída é Susan, a moza do gánster, de quen tamén está namorado.",
+      "eu": "Diamond tenientea urteak daramatza Mr. Brownekin obsesionatuta, inoiz frogarik uzten ez duen mafia-buru batekin. Bere aukera bakarra Susan da, gangsterraren neska-laguna, eta harekin ere maiteminduta dago."
+    },
+    "22356": {
+      "gl": "Quirt Evans, un pistoleiro malferido, chega á granxa dunha familia cuáquera que o coida ata que se recupera. Mentres se namora da filla, Penelope, os vellos inimigos seguen buscándoo para axustar contas.",
+      "eu": "Quirt Evans, larriki zauritutako pistolari bat, familia kuakero baten baserrira iristen da, eta sendatu arte zaintzen dute. Alaba Penelopez maitemintzen den bitartean, etsai zaharrek bilatzen jarraitzen dute kontuak garbitzeko."
     },
     "22595": {
       "gl": "Speedy, un mozo de Nova York que non dura nun traballo porque só pensa no béisbol, axuda ao avó da súa noiva, que ten o último tranvía de cabalos da cidade. Unha compañía quere quitarllo como sexa, e Speedy terá que demostrar que o tranvía segue en servizo.",
@@ -104,14 +167,32 @@
       "eu": "Walter Paisley, beatnik kafetegi bateko zerbitzari baldarra, zerbitzatzen dituen poeta eta margolariak bezala artista izatearekin amesten du. Katu batekin istripu bat izan ondoren, igeltsuz estalita, haren «eskulturak» bat-batean ospetsu egiten du, eta miretsia izaten jarraitzeko gero eta eredu handiagoak lortu beharko ditu.",
       "ca": "Walter Paisley, un cambrer maldestre d’un cafè de beatniks, somia ser artista com els poetes i pintors que serveix. Després d’un accident amb un gat, cobert de guix, la seva «escultura» el fa famós de cop, i per continuar sent admirat haurà d’aconseguir models cada vegada més grans."
     },
+    "22733": {
+      "gl": "Nun pequeno porto italiano, un grupo de estafadores agarda o barco que os levará a África, onde pensan facerse cun terreo rico en uranio. Os acompaña un matrimonio inglés, e as mentiras da muller complican todos os plans.",
+      "eu": "Italiako portu txiki batean, iruzurgile talde bat Afrikara eramango dituen itsasontziaren zain dago; han uranioz aberatsa den lur bat eskuratzeko asmoa dute. Senar-emazte ingeles batek laguntzen ditu, eta emaztearen gezurrek plan guztiak nahasten dituzte.",
+      "ca": "En un petit port italià, un grup d’estafadors espera el vaixell que els portarà a l’Àfrica, on pensen fer-se amb un terreny ric en urani. Els acompanya un matrimoni anglès, i les mentides de la dona compliquen tots els plans."
+    },
     "23282": {
       "gl": "Uns recén casados reciben como agasallo de voda unha casa desmontable para armar eles mesmos. Un antigo pretendente da noiva cambia os números das caixas, e a casa que levantan durante a súa primeira semana xuntos sae torta, xiratoria e cada vez máis disparatada.",
       "eu": "Ezkonberri batzuek beraiek muntatzeko etxe desmuntagarri bat jasotzen dute ezkontza-opari gisa. Andregaiaren lehengo pretendente batek kutxen zenbakiak aldatzen ditu, eta elkarrekin igarotako lehen astean altxatzen duten etxea okerra, biraka dabilena eta gero eta zentzugabeagoa ateratzen da.",
       "ca": "Uns acabats de casar reben com a regal de noces una casa desmuntable per muntar-la ells mateixos. Un antic pretendent de la núvia canvia els números de les caixes, i la casa que aixequen durant la seva primera setmana junts surt torta, giratòria i cada vegada més disbaratada."
     },
+    "23342": {
+      "gl": "Dan Brady, mecánico nun taller, colle vinte dólares da caixa para levar a cear unha camareira que lle gusta. Pensa devolvelos ao día seguinte, pero cada intento de tapar o furto afúndeo máis.",
+      "eu": "Dan Brady tailer bateko mekanikariak hogei dolar hartzen ditu kutxatik gustuko duen zerbitzari bat afaltzera eramateko. Hurrengo egunean itzultzeko asmoa du, baina lapurreta estaltzeko saiakera bakoitzak gehiago hondoratzen du.",
+      "ca": "Dan Brady, mecànic d’un taller, agafa vint dòlars de la caixa per portar a sopar una cambrera que li agrada. Pensa tornar-los l’endemà, però cada intent de tapar el robatori l’enfonsa més."
+    },
     "24452": {
       "gl": "Seymour, o empregado máis desastroso dunha floraría dos barrios baixos, cría unha planta rara que atrae clientes e salva o negocio. O problema é que a planta medra sen parar e só come unha cousa: sangue humano.",
       "eu": "Seymourrek, auzo pobreko loradenda bateko langilerik hondamendizkoenak, landare arraro bat hazten du, bezeroak erakarri eta negozioa salbatzen duena. Arazoa da landarea gelditu gabe hazten dela eta gauza bakarra jaten duela: giza odola."
+    },
+    "27033": {
+      "gl": "Sam Masterson volve á cidade onde medrou e reencóntrase con Martha e Walter, os seus amigos da infancia, agora casados e poderosos. Os dous gardan dende nenos un segredo terrible e temen que Sam veña cobralo.",
+      "eu": "Sam Masterson hazi zen hirira itzultzen da eta Martha eta Walter haurtzaroko lagunak aurkitzen ditu berriro, orain ezkonduta eta boteretsu. Biek sekretu ikaragarri bat gordetzen dute txikitatik, eta beldur dira Sam hura kobratzera etorri ote den."
+    },
+    "27036": {
+      "gl": "Unha noite, alguén lanza unha bolsa chea de diñeiro ao coche descapotable do matrimonio Palmer. O marido quere entregala á policía; ela, Jane, está disposta a todo para quedar con ela.",
+      "eu": "Gau batean, norbaitek diruz betetako poltsa bat botatzen du Palmer senar-emazteen auto deskapotablera. Senarrak poliziari eman nahi dio; emazteak, Janek, edozer egiteko prest dago hura gordetzeko."
     },
     "27517": {
       "gl": "Na Inglaterra do século XVII, un rei manda desfigurar o rostro dun neno para que leve para sempre un sorriso gravado. De adulto, Gwynplaine traballa nunha compañía ambulante e quere a unha moza cega que non pode ver a súa cara, ata que a corte descobre quen é en realidade.",
@@ -127,6 +208,25 @@
       "gl": "Un vagabundo sen un centavo foxe da policía e acaba no medio da pista dun circo ambulante, onde o público morre de risa coas súas torpezas. O dono contrátao sen dicirlle que é a estrela do espectáculo, e el namórase da filla do director, que só ten ollos para o funambulista.",
       "eu": "Zentimorik gabeko alderrai bat poliziari ihesi zirkuko pista erdian amaitzen da, eta ikusleak barrez lehertzen dira haren baldarkeriekin. Jabeak kontratatu egiten du ikuskizunaren izarra dela esan gabe, eta zuzendariaren alabaz maitemintzen da, baina hark soka-dantzaria baino ez du begiko."
     },
+    "29267": {
+      "gl": "Unha parella de namorados detense nunha vila e a Morte, cansa do seu traballo, lévase o mozo. A rapaza suplícalle que llo devolva e a Morte ofrécelle tres oportunidades, en Bagdad, Venecia e a China, para salvar un amor condenado.",
+      "eu": "Maitale bikote bat herri batean gelditzen da, eta Heriotzak, bere lanaz nekatuta, mutila eramaten du. Neskak itzultzeko eskatzen dio, eta Heriotzak hiru aukera eskaintzen dizkio, Bagdaden, Venezian eta Txinan, kondenatutako maitasun bat salbatzeko.",
+      "ca": "Una parella d’enamorats s’atura en un poble i la Mort, cansada de la seva feina, s’endú el noi. La noia li suplica que l’hi torni i la Mort li ofereix tres oportunitats, a Bagdad, Venècia i la Xina, per salvar un amor condemnat."
+    },
+    "30266": {
+      "gl": "O capitán Nemo percorre os mares no submarino Nautilus, onde acolle uns náufragos dun barco de guerra. A película mestura a novela de Verne con «A illa misteriosa» e foi das primeiras en rodar baixo a auga.",
+      "eu": "Nemo kapitainak itsasoak zeharkatzen ditu Nautilus itsaspekoan, eta han gerra-ontzi bateko naufrago batzuk hartzen ditu. Filmak Verneren eleberria eta «Uharte misteriotsua» nahasten ditu, eta ur azpian filmatu zen lehenengoetako bat izan zen.",
+      "ca": "El capità Nemo recorre els mars amb el submarí Nautilus, on acull uns nàufrags d’un vaixell de guerra. La pel·lícula barreja la novel·la de Verne amb «L’illa misteriosa» i va ser de les primeres a rodar sota l’aigua."
+    },
+    "31509": {
+      "gl": "Anna Moore, unha moza pobre do campo, cae na trampa dun home rico que finxe casar con ela. Abandonada e coa vergoña ás costas, acaba traballando nunha granxa de Nova Inglaterra, onde o seu pasado volve atrapala nun inverno de xeo.",
+      "eu": "Anna Moore, landako neska txiro bat, berarekin ezkontzen dela itxuratzen duen gizon aberats baten tranpan erortzen da. Bertan behera utzita eta lotsa bizkarrean duela, Ingalaterra Berriko baserri batean lanean amaitzen du, eta han bere iraganak berriro harrapatzen du izotzezko negu batean.",
+      "ca": "Anna Moore, una noia pobra del camp, cau al parany d’un home ric que fingeix casar-s’hi. Abandonada i amb la vergonya a sobre, acaba treballant en una granja de Nova Anglaterra, on el seu passat la torna a atrapar en un hivern de glaç."
+    },
+    "31556": {
+      "gl": "Un ladrón mata un policía en Los Ángeles e desaparece. Os detectives seguen a súa pista con métodos científicos, nunha película rodada con aire de documental que remata nos sumidoiros da cidade.",
+      "eu": "Lapur batek polizia bat hiltzen du Los Angelesen eta desagertu egiten da. Detektibeek metodo zientifikoekin jarraitzen diote arrastoari, dokumental itxurarekin filmatutako film batean, hiriko estolderietan amaitzen dena."
+    },
     "32318": {
       "gl": "Un millonario mimado e a rapaza que acaba de rexeitalo quedan sós a bordo dun transatlántico á deriva, sen tripulación. Ningún dos dous sabe nin fritir un ovo, e terán que aprender a sobrevivir no barco ata chegar a unha illa pouco acolledora.",
       "eu": "Milioidun mimatu bat eta ezezkoa eman berri dion neska bakarrik geratzen dira itsasontzi transatlantiko batean, noraezean eta tripulaziorik gabe. Bietako inork ez daki arrautza bat frijitzen ere, eta ontzian bizirauten ikasi beharko dute uharte ez oso abegikor batera iritsi arte.",
@@ -140,20 +240,82 @@
       "gl": "Un mozo arruinado descobre que herdará sete millóns de dólares se se casa antes das sete da tarde do día do seu aniversario. Despois de que a súa noiva o rexeite, un anuncio no xornal fai que centos de noivas se presenten á vez dispostas a todo.",
       "eu": "Hondatutako mutil batek jakingo du zazpi milioi dolar jasoko dituela bere urtebetetze-eguneko arratsaldeko zazpiak baino lehen ezkontzen bada. Andregaiak ezetz esan ondoren, egunkariko iragarki batek ehunka emaztegai aldi berean agertzea eragiten du, edozertarako prest."
     },
+    "35139": {
+      "gl": "Uns extraterrestres chegan á Terra para criar os gargons, uns monstros que se alimentan doutras especies. Un deles, Derek, négase a aceptar o plan e foxe para avisar os humanos.",
+      "eu": "Estralurtar batzuk Lurrera iristen dira gargonak hazteko, beste espezie batzuez elikatzen diren munstroak. Haietako batek, Derekek, ez du plana onartzen eta ihes egiten du gizakiei abisatzeko.",
+      "ca": "Uns extraterrestres arriben a la Terra per criar els gargons, uns monstres que s’alimenten d’altres espècies. Un d’ells, Derek, es nega a acceptar el pla i fuig per avisar els humans."
+    },
+    "38742": {
+      "gl": "Para casar coa filla do alcalde, Buster ten que facerse home de negocios. Unha cadea de malentendidos déixao cun carro de mobles no medio dun desfile da policía, e acaba perseguido por todos os axentes da cidade.",
+      "eu": "Alkatearen alabarekin ezkontzeko, Busterrek negozio-gizon bihurtu behar du. Gaizki-ulertu kate batek altzariz betetako gurdi batekin uzten du poliziaren desfile baten erdian, eta hiriko agente guztiak atzetik dituela amaitzen du."
+    },
+    "41462": {
+      "gl": "Dous amigos marchan de pesca a México e recollen un autoestopista na estrada. É un asasino fuxido que os obriga, a punta de pistola, a levalo cara ao sur a través do deserto.",
+      "eu": "Bi lagun Mexikora doaz arrantzara eta autostopista bat hartzen dute errepidean. Ihes egindako hiltzaile bat da, eta pistolarekin mehatxatuta behartzen ditu hegoalderantz eramatera basamortuan zehar."
+    },
+    "42511": {
+      "gl": "Na Francia de antes da Revolución, Henriette viaxa a París coa súa irmá adoptiva Louise, que é cega, para buscarlle unha cura. Separadas pola forza, Louise cae en mans dunha familia de mendigos e Henriette na loita entre aristócratas e revolucionarios.",
+      "eu": "Iraultza aurreko Frantzian, Henriette Parisera doa bere ahizpa adoptatu Louiserekin, itsua denarekin, sendabide bat bilatzera. Indarrez bananduta, Louise eskale-familia baten eskuetan erortzen da eta Henriette aristokraten eta iraultzaileen arteko borrokan.",
+      "ca": "A la França d’abans de la Revolució, l’Henriette viatja a París amb la seva germana adoptiva Louise, que és cega, per buscar-li una cura. Separades per la força, la Louise cau en mans d’una família de captaires i l’Henriette, en la lluita entre aristòcrates i revolucionaris."
+    },
+    "42641": {
+      "eu": "Amy Jolly kabaret-abeslaria Marokora iristen da iragan bat atzean utzita, eta Atzerritarren Legioko soldadu bat, Tom Brown, ezagutzen du. La Bessière gizon aberatsak dena eskaintzen dio, baina berak soldaduarekin dauka burua."
+    },
     "42657": {
       "gl": "Na California colonial, Don Diego Vega fai de mozo preguiceiro e afectado para que ninguén sospeite de que é o Zorro, o xinete enmascarado que defende os labregos dos abusos do gobernador. Mentres, a moza á que corteixa desprécao como Diego e admírao como Zorro.",
       "eu": "Kalifornia kolonialean, Don Diego Vegak mutil alfer eta harroarena egiten du inork susma ez dezan bera dela Zorro, nekazariak gobernadorearen gehiegikerietatik babesten dituen zaldun maskaraduna. Bitartean, gorteiatzen duen neskak Diego gisa mespretxatzen du eta Zorro gisa miresten.",
       "ca": "A la Califòrnia colonial, Don Diego Vega fa de noi gandul i afectat perquè ningú no sospiti que és el Zorro, el genet emmascarat que defensa els pagesos dels abusos del governador. Mentrestant, la noia que festeja el menysprea com a Diego i l’admira com a Zorro."
+    },
+    "43353": {
+      "gl": "Ro-Man, un extraterrestre con corpo de gorila e casco de mergullo, exterminou a humanidade agás unha familia que se agocha entre as rochas. Ten ordes de acabar con eles, pero namórase da filla maior.",
+      "eu": "Ro-Manek, gorila-gorputza eta urpekari-kaskoa dituen estralurtar batek, gizateria suntsitu du, harkaitzen artean ezkutatzen den familia bat izan ezik. Haiekin amaitzeko aginduak ditu, baina alaba zaharrenarekin maitemintzen da.",
+      "ca": "Ro-Man, un extraterrestre amb cos de goril·la i casc d’escafandre, ha exterminat la humanitat excepte una família que s’amaga entre les roques. Té ordres d’acabar amb ells, però s’enamora de la filla gran."
+    },
+    "47653": {
+      "gl": "Charlot cruza o océano nun barco cheo de inmigrantes camiño dos Estados Unidos e alí coñece unha moza que viaxa coa súa nai. Xa en terra, sen un peso, volve atopala nun restaurante onde pagar a conta convértese nun problema.",
+      "eu": "Charlotek ozeanoa zeharkatzen du Estatu Batuetara doan etorkinez betetako itsasontzi batean, eta han amarekin bidaiatzen duen neska bat ezagutzen du. Lurrean, txakur txikirik gabe, jatetxe batean aurkitzen du berriro, eta kontua ordaintzea arazo bihurtzen da.",
+      "ca": "Charlot travessa l’oceà en un vaixell ple d’immigrants camí dels Estats Units i allà coneix una noia que viatja amb la seva mare. Ja a terra, sense un cèntim, la torna a trobar en un restaurant on pagar el compte es converteix en un problema."
     },
     "52679": {
       "gl": "En Hollywood, un vello inmigrante ruso con tremor nas mans é contratado como extra para facer de xeneral nunha película sobre a revolución. O director recoñéceo: anos atrás, ese home era un gran duque do exército do tsar, e os dous teñen contas pendentes.",
       "eu": "Hollywooden, eskuetan dardara duen errusiar etorkin zahar bat figurante gisa kontratatzen dute iraultzari buruzko film batean jenerala izateko. Zuzendariak ezagutzen du: urte batzuk lehenago gizon hori tsarraren armadako duke handi bat zen, eta biek kontuak dituzte konpontzeko.",
       "ca": "A Hollywood, un vell immigrant rus amb tremolor a les mans és contractat com a extra per fer de general en una pel·lícula sobre la revolució. El director el reconeix: anys enrere, aquest home era un gran duc de l’exèrcit del tsar, i tots dos tenen comptes pendents."
     },
+    "57283": {
+      "gl": "Entre o documental e a ficción, Benjamin Christensen percorre a historia da bruxaría: as crenzas da Idade Media, os xuízos da Inquisición e as torturas para arrincar confesións. Remata preguntándose se as bruxas de entón non serían as enfermas de nervios de hoxe.",
+      "eu": "Dokumentalaren eta fikzioaren artean, Benjamin Christensenek sorginkeriaren historia aztertzen du: Erdi Aroko sinesmenak, Inkisizioaren epaiketak eta aitorpenak ateratzeko torturak. Garai hartako sorginak gaur egungo nerbio-gaixoak ote ziren galdetuz amaitzen du.",
+      "ca": "Entre el documental i la ficció, Benjamin Christensen recorre la història de la bruixeria: les creences de l’edat mitjana, els judicis de la Inquisició i les tortures per arrencar confessions. Acaba preguntant-se si les bruixes d’aleshores no serien les malaltes de nervis d’avui."
+    },
+    "57575": {
+      "eu": "Gerra ondoren Parisen dagoen idazle estatubatuar batek, Charles Willsek, Helen ezagutzen du garaipenaren festan, eta harekin ezkontzen da. Urteak igaro ahala, porrot literarioak, edariak eta jelosiak harreman hori suntsitzen dute."
+    },
+    "58129": {
+      "gl": "Na noite de fin de ano, tres borrachos lembran unha lenda: o último pecador que morre ao dar as doce terá que conducir durante un ano o carro da Morte. Un deles, David Holm, morre ás doce, e o cocheiro faino repasar a vida que destrozou.",
+      "eu": "Urtezahar gauean, hiru mozkorrek kondaira bat gogoratzen dute: hamabietan hiltzen den azken bekatariak urtebetez gidatu beharko du Heriotzaren gurdia. Haietako bat, David Holm, hamabietan hiltzen da, eta gurdizainak suntsitu zuen bizitza berrikustera behartzen du."
+    },
+    "71066": {
+      "gl": "O conde de Huntingdon marcha ás Cruzadas co rei Ricardo Corazón de León mentres o príncipe Xoán se fai co poder en Inglaterra. Ao saber das inxustizas que sofre o pobo, volve en segredo e convértese en Robin Hood, o proscrito do bosque de Sherwood.",
+      "eu": "Huntingdongo kondea Gurutzadetara doa Rikardo Lehoi Bihotza erregearekin, eta bitartean Joan printzeak boterea hartzen du Ingalaterran. Herriak jasaten dituen bidegabekeriak jakitean, ezkutuan itzultzen da eta Robin Hood bihurtzen da, Sherwoodeko basoko legez kanpokoa.",
+      "ca": "El comte de Huntingdon marxa a les Croades amb el rei Ricard Cor de Lleó mentre el príncep Joan s’apodera del poder a Anglaterra. Quan s’assabenta de les injustícies que pateix el poble, torna en secret i es converteix en Robin Hood, el proscrit del bosc de Sherwood."
+    },
+    "84270": {
+      "gl": "A noite de Nadal, o avaro Ebenezer Scrooge recibe a visita do espírito do seu socio Marley e dos tres espíritos do Nadal. O que lle amosan do seu pasado, do seu presente e do seu futuro cámbialle o corazón.",
+      "eu": "Gabon gauean, Ebenezer Scrooge zekenak bere bazkide Marleyren izpirituaren eta Gabonetako hiru izpirituen bisita jasotzen du. Bere iraganaz, orainaz eta etorkizunaz erakusten diotenak bihotza aldatzen dio.",
+      "ca": "La nit de Nadal, l’avar Ebenezer Scrooge rep la visita de l’esperit del seu soci Marley i dels tres esperits del Nadal. El que li mostren del seu passat, del seu present i del seu futur li canvia el cor."
+    },
+    "100246": {
+      "gl": "Nun restaurante, o debuxante Winsor McCay aposta cos seus colegas que é quen de dar vida a un dinosauro. Gertie sae da súa cova, baila, chora cando a rifan e bebe un lago enteiro nun dos primeiros debuxos animados con personalidade propia.",
+      "eu": "Jatetxe batean, Winsor McCay marrazkilariak bere lankideekin apustu egiten du dinosauro bati bizia emateko gai dela. Gertie bere haitzulotik irteten da, dantza egiten du, errieta egiten diotenean negar egiten du eta laku oso bat edaten du, nortasun propioa duten lehen marrazki bizidunetako batean.",
+      "ca": "En un restaurant, el dibuixant Winsor McCay aposta amb els seus col·legues que és capaç de donar vida a un dinosaure. La Gertie surt de la seva cova, balla, plora quan la renyen i es beu un llac sencer en un dels primers dibuixos animats amb personalitat pròpia."
+    },
     "143634": {
       "gl": "Unha parella aloxase nun hotel onde todo funciona só, do cepillo ás maletas, ata que a electricidade se volve tola: maxia do aragonés Segundo de Chomón.",
       "eu": "Bikote bat hotel batean hartzen du ostatu, non dena bakarrik dabilen, eskuilatik maletetaraino, elektrizitatea erotu arte: Segundo de Chomón aragoiarraren magia.",
       "ca": "Una parella s’allotja en un hotel on tot funciona sol, del raspall a les maletes, fins que l’electricitat es torna boja: màgia de l’aragonès Segundo de Chomón."
+    },
+    "147624": {
+      "gl": "Trixie escoita que a súa irmá maior, enferma de tuberculose, morrerá cando caia a última folla da árbore. A pequena decide atar as follas ás pólas para que non caian, e alí a atopa un médico que traballa nunha cura.",
+      "eu": "Trixiek entzuten du tuberkulosia duen bere ahizpa nagusia zuhaitzeko azken hostoa erortzen denean hilko dela. Txikiak hostoak adarretara lotzea erabakitzen du eroriko ez daitezen, eta han aurkitzen du sendabide bat ikertzen ari den mediku batek."
     },
     "150396": {
       "gl": "Nunha gruta, un mago demoníaco con caveira fai aparecer mulleres que arden e flotan, ata que un espírito do ben lle fai fronte. Chomón e Ferdinand Zecca para Pathé, coa cor pintada con modelo.",
@@ -184,6 +346,9 @@
       "gl": "O fillo dunha familia rica de Barcelona pon un anuncio buscando esposa e acaba fuxindo dunha ducia de pretendentas: unha das primeiras comedias de Segundo de Chomón, rodada na súa cidade.",
       "eu": "Bartzelonako familia aberats bateko semeak emazte bila iragarki bat jartzen du eta dozena bat pretendenteri ihesi amaitzen du: Segundo de Chomónen lehen komedietako bat, bere hirian filmatua.",
       "ca": "El fill d’una família rica de Barcelona posa un anunci buscant esposa i acaba fugint d’una dotzena de pretendents: una de les primeres comèdies de Segundo de Chomón, rodada a la seva ciutat."
+    },
+    "891761": {
+      "ca": "Un grup d’adolescents se’n va de festa a un bosc anglès i topa amb uns follets diminuts que hi viuen. Quan no respecten el bosc, els follets s’hi tornen."
     },
     "1631640": {
       "gl": "O demo sobe á Terra nun ascensor máxico, disfrázase e sementa o caos por París: liortas cun cocheiro, cun sarxento de policía e cun camareiro, ata que volve ao inferno.",

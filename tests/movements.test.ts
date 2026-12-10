@@ -11,6 +11,7 @@ import {
 } from '../src/lib/movements';
 import world from '../src/data/worldcountries.json';
 import data from '../src/data/movements.json';
+import textos from '../src/data/atlastextos.json';
 
 describe('movimientos del atlas', () => {
   const es = getMovements('es');
@@ -46,7 +47,29 @@ describe('movimientos del atlas', () => {
     expect(nv('en')).toBe('The 400 Blows');
     expect(nv('es')).not.toBe('The 400 Blows');
   });
+
+  it('los textos propios: de un movimiento que existe, en los cinco idiomas y con los mismos párrafos', () => {
+    const ids = new Set(data.items.map((m) => m.id));
+    for (const [id, t] of Object.entries(textos.items as Record<string, Record<string, string[]>>)) {
+      expect(ids.has(id), id).toBe(true);
+      const largo = t.es.length;
+      expect(largo, id).toBeGreaterThan(0);
+      for (const l of ['es', 'en', 'gl', 'eu', 'ca']) {
+        expect(t[l]?.length, `${id} · ${l}`).toBe(largo);
+        for (const p of t[l]) expect(p.trim().length, `${id} · ${l}`).toBeGreaterThan(80);
+      }
+    }
+  });
+
+  it('el texto propio sale en su idioma, y vacío si no está escrito', () => {
+    const expr = (lang: 'es' | 'en') => getMovements(lang).find((m) => m.id === 'expresionismo-aleman')!.essay;
+    expect(expr('es')[0]).toMatch(/Caligari/);
+    expect(expr('en')[0]).toMatch(/^In February 1920/);
+    const sinTexto = es.find((m) => !(m.id in textos.items))!;
+    expect(sinTexto.essay).toEqual([]);
+  });
 });
+
 
 describe('décadas', () => {
   it('decadeOf redondea hacia abajo', () => {

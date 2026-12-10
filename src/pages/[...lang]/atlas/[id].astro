@@ -74,6 +74,14 @@ const cover = posterUrl(m.films[0]?.poster ?? null, 'w500') ?? undefined;
       </div>
     </header>
 
+    {/* El texto propio, cuando está escrito: sin él la página era una lista de
+        carteles con dos líneas, poco para quien llega buscando el movimiento. */}
+    {m.essay.length > 0 && (
+      <div class="mt-10 max-w-3xl space-y-5 text-body-lg text-charcoal">
+        {m.essay.map((p) => <p>{p}</p>)}
+      </div>
+    )}
+
     <div class="mt-10 flex items-end justify-between border-b border-ink pb-3">
       <h2 class="text-headline-lg text-ink">{t('atlas.mvFilmsTitle')}</h2>
       <span class="label">{m.films.length}</span>

@@ -6,13 +6,15 @@ import { pdFilms, pdCopyInfo } from '../src/lib/pdfilms';
 const items = (data as { items: Record<string, Record<string, string>> }).items;
 
 describe('sinopsis.json', () => {
-  it('cada entrada es de una película de Cine abierto y trae gallego y euskera (catalán solo si TMDB no lo tiene)', () => {
+  it('cada entrada es de una película de Cine abierto y trae, al menos, el idioma que TMDB no tiene', () => {
     const deCine = new Set(pdFilms.map((f) => String(f.tmdbId)));
     for (const [id, s] of Object.entries(items)) {
       expect(deCine.has(id), `${id} no es de Cine abierto`).toBe(true);
-      for (const l of ['gl', 'eu']) expect(s[l]?.length, `${id}.${l}`).toBeGreaterThan(80);
+      // Solo se escribe el idioma que le falta a TMDB en producción: puede ser uno solo.
+      expect(Object.keys(s).length, id).toBeGreaterThan(0);
       for (const [l, v] of Object.entries(s)) {
         expect(['gl', 'eu', 'ca']).toContain(l);
+        expect(v.length, `${id}.${l} demasiado corta`).toBeGreaterThan(80);
         expect(v.length, `${id}.${l} demasiado larga`).toBeLessThan(600);
       }
     }

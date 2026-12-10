@@ -878,7 +878,7 @@ const crumbsJsonLd = breadcrumbLd([
             <li class="bg-surface">
               <a href={m.href} class="group flex h-full flex-col p-5 no-underline transition-colors hover:bg-film-white">
                 <span class="label">
-                  {m.kind === 'collection' ? t('nav.collections') : m.kind === 'dossier' ? t('dossiers.title') : t('articles.short')}
+                  {m.kind === 'movement' ? t('atlas.title') : m.kind === 'collection' ? t('nav.collections') : m.kind === 'dossier' ? t('dossiers.title') : t('articles.short')}
                 </span>
                 <span class="mt-2 font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">{m.title}</span>
                 {m.note && <span class="mt-2 line-clamp-2 text-body-md text-charcoal">{m.note}</span>}
