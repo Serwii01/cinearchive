@@ -4221,6 +4221,7 @@
     },
     {
       "id": "santa-claus-conquers-the-martians-1964",
+      "ia": "SantaClausConquerstheMartians1964",
       "title": "Santa Claus Conquers the Martians",
       "original_title": "Santa Claus Conquers the Martians",
       "director": "Nicholas Webster",
@@ -4240,10 +4241,10 @@
       "sound": true,
       "cineclub": false,
       "tmdbId": 32307,
-      "published": "2020-05-15",
+      "published": "2011-08-10",
       "copy": {
         "minutes": 81,
-        "height": 1080
+        "height": 480
       },
       "titles": {
         "es": "Santa Claus conquista a los marcianos",
