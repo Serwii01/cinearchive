@@ -14,6 +14,7 @@ import { formatBytes, formatDuration, formatNum, formatPct, pct, SIN_DATO } from
 import { listBadges, badgesForUsers, badgeClasses, BADGE_COLORS, BADGE_NAME_MAX, BADGE_DESC_MAX } from '../../lib/badges';
 import Badges from '../../components/Badges.astro';
 import { pendingReportCount } from '../../lib/forummod';
+import { estadoEstrenos, fechaLarga } from '../../lib/estrenosmail';
 
 // El middleware garantiza que solo entran cuentas de ADMIN_EMAILS.
 const lang = normalizeLang(Astro.params.lang);
@@ -38,6 +39,8 @@ const [users, filmCounts, fc, uf, extras, vitals, dbStats, crecimiento, activida
 
 // Cuentas que se quedaron a medias (se registraron y no confirmaron el correo).
 const [sinConfirmar] = await db.select({ c: count() }).from(user).where(eq(user.emailVerified, false));
+// El correo de estrenos sale solo los domingos: aquí se ve el próximo antes de que salga.
+const estrenos = await estadoEstrenos();
 
 const caches = listCaches();
 const [allBadges, badgesByUser] = await Promise.all([listBadges(), badgesForUsers(users.map((u) => u.id))]);
@@ -441,6 +444,23 @@ const denunciasForo = await pendingReportCount().catch(() => 0);
           <span data-news-editor-out class="font-mono text-meta-data text-muted" aria-live="polite"></span>
         </div>
       </form>
+    </div>
+
+    {/* ================= CORREO DE ESTRENOS (sale solo los domingos) ================= */}
+    <h3 class="mt-8 font-display text-headline-md text-ink">{t('admin.relTitle')}</h3>
+    <p class="mt-1 font-mono text-meta-data text-muted">{t('admin.relNote')}</p>
+    <div id="releases-mail" class="mt-3 border border-ink bg-surface p-4" data-l-ok={t('admin.emailTestOk')} data-l-fail={t('admin.emailTestFail')} data-l-empty={t('admin.relEmpty')}>
+      <p class="font-display text-headline-md text-ink">
+        {t('admin.relNext').replace('{domingo}', fechaLarga(estrenos.numero.hoy, lang)).replace('{viernes}', fechaLarga(estrenos.numero.viernes, lang))}
+      </p>
+      <p class="mt-1 font-mono text-meta-data text-muted">
+        {t('admin.newsSent')} {formatNum(estrenos.enviados, nf)} · {t('admin.newsPending')} {formatNum(estrenos.pendientes, nf)}
+      </p>
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        <a href={`/api/admin/estrenos?preview=${lang}`} target="_blank" rel="noopener" class="label border border-ink px-3 py-2 no-underline transition-colors hover:bg-ink hover:text-background">{t('admin.newsPreview')} ↗&#xFE0E;</a>
+        <button type="button" data-rel-test class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-background">{t('admin.newsTest')}</button>
+      </div>
+      <p data-rel-out class="mt-2 min-h-[1.25rem] font-mono text-meta-data text-muted" aria-live="polite"></p>
     </div>
 
     {/* ================= FUENTES EXTERNAS ================= */}
@@ -894,6 +914,24 @@ const denunciasForo = await pendingReportCount().catch(() => 0);
       if (mailOut) mailOut.textContent = r.ok && j.ok ? `${L.mailOk} → ${j.to ?? ''}` : L.mailFail;
     } catch {
       if (mailOut) mailOut.textContent = L.mailFail;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  // Correo de estrenos: la prueba va siempre a la dirección del administrador que lo pulsa.
+  const rel = document.getElementById('releases-mail');
+  rel?.querySelector('[data-rel-test]')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget as HTMLButtonElement;
+    const out = rel.querySelector<HTMLElement>('[data-rel-out]')!;
+    btn.disabled = true;
+    out.textContent = L.working;
+    try {
+      const r = await fetch('/api/admin/estrenos', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'test', lang: document.documentElement.lang }) });
+      const j = (await r.json().catch(() => ({}))) as { ok?: boolean; to?: string; error?: string };
+      out.textContent = r.ok && j.ok ? `${rel.dataset.lOk} → ${j.to ?? ''}` : j.error === 'vacio' ? rel.dataset.lEmpty! : rel.dataset.lFail!;
+    } catch {
+      out.textContent = rel.dataset.lFail!;
     } finally {
       btn.disabled = false;
     }

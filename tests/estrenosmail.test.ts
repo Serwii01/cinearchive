@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { enMadrid, numeroQueToca, partesDelCorreo, fechaLarga, MAX_PELICULAS } from '../src/lib/estrenosmail';
+import { enMadrid, numeroQueToca, proximoNumero, partesDelCorreo, fechaLarga, MAX_PELICULAS } from '../src/lib/estrenosmail';
 import type { ReleaseFilm } from '../src/lib/releases';
 
 describe('cuándo toca el correo de estrenos', () => {
@@ -18,6 +18,24 @@ describe('cuándo toca el correo de estrenos', () => {
     expect(numeroQueToca(new Date('2026-12-13T16:59:00Z'))).toBeNull(); // 17:59 en Madrid
     expect(numeroQueToca(new Date('2026-12-13T22:00:00Z'))).toBeNull(); // 23:00
     expect(numeroQueToca(new Date('2026-12-12T17:30:00Z'))).toBeNull(); // sábado
+  });
+});
+
+describe('el próximo número (vista previa y prueba de /admin)', () => {
+  it('entre semana, el del domingo que viene', () => {
+    // 10-12-2026 es jueves.
+    expect(proximoNumero(new Date('2026-12-10T10:00:00Z'))).toEqual({ id: 'estrenos-2026-12-18', hoy: '2026-12-13', viernes: '2026-12-18' });
+  });
+
+  it('el domingo, el de ese día hasta las 23:00; después, el del domingo siguiente', () => {
+    expect(proximoNumero(new Date('2026-12-13T09:00:00Z'))!.hoy).toBe('2026-12-13');
+    expect(proximoNumero(new Date('2026-12-13T21:59:00Z'))!.hoy).toBe('2026-12-13'); // 22:59
+    expect(proximoNumero(new Date('2026-12-13T22:00:00Z'))).toEqual({ id: 'estrenos-2026-12-25', hoy: '2026-12-20', viernes: '2026-12-25' });
+  });
+
+  it('coincide con el que se envía de verdad', () => {
+    const t = new Date('2026-12-13T17:30:00Z');
+    expect(proximoNumero(t)).toEqual(numeroQueToca(t));
   });
 });
 

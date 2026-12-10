@@ -33,7 +33,7 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Probar el correo por seguidor nuevo en producción (casilla en Preferencias y que otra cuenta te siga): en local no hay Resend.
 - [ ] Primera sesión real del cineclub: viernes 20 nov 22:00 («El circo»); comprobar vídeo (media-src en Caddy), sincronía y chat con varias personas.
 - [ ] Crónicas con fotos del Festival de Sevilla si Ana Gómez Collado pasa más (campo photos, fotos a 3600/1800/900 px).
-- [ ] Probar el correo de estrenos antes del domingo 13-12 (18:00): enviar una prueba al admin y revisarlo en Gmail y en el móvil
+- [ ] Probar el correo de estrenos antes del domingo 13-12 (18:00): en /admin, recuadro «Estrenos de los domingos» bajo Correos → «Ver el correo» y «Enviarme una prueba»; revisarlo en Gmail y en el móvil.
 - [ ] Revisar en el móvil lo añadido estas semanas (foro, notificaciones, estrenos, atlas)
 - [ ] Persona: el lugar de nacimiento viene de TMDB en inglés («Rimini, Emilia-Romagna, Italy»); valorar traducir al menos el país.
 - [ ] Rejillas `.ruled` con la última fila incompleta dejan una celda vacía cerrada (es a propósito, ver global.css); si molesta, decidir caso por caso (p. ej. /games con 5 juegos en 3 columnas).
@@ -41,6 +41,9 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Programar también películas, libros y revistas los jueves. (1) Campo opcional `alta` (YYYY-MM-DD) en pdfilms.json, library.json y en el JSON de revistas. (2) Filtro por fecha como `publishedArticles` en listado, ficha (404 antes de su día), portada, buscador, sitemap y cineclub. (3) Pasar cinema/library/archive de `prerender = true` a servidor con caché corta (mirar la carga en el VPS). (4) Tests y calendario. Antes, preguntar a Sergio cuántas piezas de cada tipo salen por jueves.
 
 ## Última sesión
+
+### 2026-12-10 tarde (prueba del correo de estrenos)
+- /admin tenía prueba para el boletín pero no para el correo de estrenos. Añadido bajo Correos el recuadro «Estrenos de los domingos»: próximo envío (domingo y viernes de los estrenos), enviados/pendientes, «Ver el correo» (`GET /api/admin/estrenos?preview=<idioma>`) y «Enviarme una prueba» (POST, solo al admin, no se apunta en newsletter_sends). lib/estrenosmail: `proximoNumero` (pura, con tests), `estadoEstrenos`, `vistaPreviaEstrenos`, `pruebaEstrenos`; el envío real usa el mismo montaje. En local (la cuenta de pruebas no es admin, así que sin /admin): el del 13-12 sale con 5 estrenos del viernes 18 (Vengadores: Doomsday, Dune: Parte tres…), en es y eu. Tests 854 y build OK.
 
 ### 2026-12-10 madrugada (Search Console y recorte de fichas para buscadores)
 - Search Console (la propiedad es la de prefijo `https://cinearchive.es/`, no la de dominio): 28 días con 63 impresiones y 25 clics, todos de «cine archive»/«cinearchive». Indexación del 4-12: 9.272 indexadas sin impresiones (fichas raras, muchas gl/eu/ca de antes del noindex), 39.102 «rastreadas: sin indexar», 1.842 bloqueadas por robots, 1.767 redirecciones, 994 noindex. *El viaje a la Luna* en Cine abierto no está en Google: canónica con barra (lo arregla 8becee5) y ningún sitemap la listaba. Enviado `sitemap-index.xml` el 9-12 (al principio «No se ha podido obtener»; desde fuera responde 200, revisar el jueves).

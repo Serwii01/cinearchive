@@ -50,11 +50,14 @@ export function enMadrid(now: Date): { fecha: string; dow: number; hora: number 
   return { fecha: `${p.year}-${p.month}-${p.day}`, dow: dias.indexOf(p.weekday), hora: Number(p.hour) };
 }
 
+/** Un número: su id, el domingo en que sale y el viernes de los estrenos que cuenta. */
+export type Numero = { id: string; hoy: string; viernes: string };
+
 /**
  * Si ahora toca enviar, el número de este domingo («estrenos-<viernes>», con
  * el viernes de los estrenos que cuenta); si no, null.
  */
-export function numeroQueToca(now: Date): { id: string; hoy: string; viernes: string } | null {
+export function numeroQueToca(now: Date): Numero | null {
   const m = enMadrid(now);
   if (m.dow !== 0 || m.hora < HORA || m.hora >= HORA_TOPE) return null;
   const viernes = addDays(m.fecha, 5);
@@ -151,7 +154,37 @@ export function partesDelCorreo(films: ReleaseFilm[], viernes: string, lang: Lan
   };
 }
 
+/**
+ * El próximo número: el de este domingo si aún no han dado las 23:00; si no,
+ * el del domingo siguiente. Para la vista previa y la prueba de /admin, que
+ * se miran cualquier día de la semana. Pura.
+ */
+export function proximoNumero(now: Date): Numero {
+  const m = enMadrid(now);
+  let domingo = addDays(m.fecha, (7 - m.dow) % 7);
+  if (m.dow === 0 && m.hora >= HORA_TOPE) domingo = addDays(domingo, 7);
+  const viernes = addDays(domingo, 5);
+  return { id: `estrenos-${viernes}`, hoy: domingo, viernes };
+}
+
 /* ------------------------------- envío ------------------------------- */
+
+const SITIO = () => process.env.SITE_URL || 'https://cinearchive.es';
+
+/** El texto de un número en un idioma; null si esa semana no hay estrenos (pasa en agosto o en Navidad). */
+async function partesDe(lang: Lang, numero: Numero, base: string): Promise<NewsletterParts | null> {
+  const cartelera = await getCartelera(lang, numero.hoy);
+  return cartelera.nextWeek.length ? partesDelCorreo(cartelera.nextWeek, numero.viernes, lang, base) : null;
+}
+
+/** El correo de una persona: el mismo texto con su enlace de baja. */
+function montar(lang: Lang, p: NewsletterParts, userId: string, base: string) {
+  return {
+    ...newsletterEmail(lang, p, unsubscribeUrl(userId, lang, base, 'estrenos'), new URL(localizePath(lang, 'account'), base).href, 'releases'),
+    replyTo: REPLY_TO,
+    headers: { 'List-Unsubscribe': `<${oneClickUrl(userId, base, 'estrenos')}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
+  };
+}
 
 interface Destinatario {
   id: string;
@@ -173,11 +206,37 @@ async function pendientes(numero: string): Promise<Destinatario[]> {
     );
 }
 
+/** Para /admin: el próximo número, a cuántos les falta y a cuántos les ha llegado. */
+export async function estadoEstrenos(now = new Date()): Promise<{ numero: Numero; pendientes: number; enviados: number }> {
+  const numero = proximoNumero(now);
+  const [faltan, [hechos]] = await Promise.all([
+    pendientes(numero.id),
+    db.select({ c: sql<number>`count(*)::int` }).from(newsletterSends).where(eq(newsletterSends.issue, numero.id)),
+  ]);
+  return { numero, pendientes: faltan.length, enviados: hechos?.c ?? 0 };
+}
+
+/** El correo del próximo número tal como le llegará a `userId`; null si esa semana no hay estrenos. */
+export async function vistaPreviaEstrenos(lang: Lang, userId: string, now = new Date(), base = SITIO()) {
+  const p = await partesDe(lang, proximoNumero(now), base);
+  return p ? montar(lang, p, userId, base) : null;
+}
+
+/**
+ * Manda el próximo número al administrador (nunca a otra dirección). No se
+ * apunta en newsletter_sends: el domingo le llegará también el de verdad.
+ */
+export async function pruebaEstrenos(to: { id: string; email: string }, lang: Lang, now = new Date(), base = SITIO()): Promise<'ok' | 'vacio' | 'error'> {
+  const correo = await vistaPreviaEstrenos(lang, to.id, now, base);
+  if (!correo) return 'vacio';
+  return (await sendEmail({ to: to.email, ...correo }).catch(() => false)) ? 'ok' : 'error';
+}
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 let enMarcha = false;
 
 /** Envía el número de este domingo a quien le falte. Devuelve cuántos salieron. */
-export async function enviarEstrenos(now = new Date(), base = process.env.SITE_URL || 'https://cinearchive.es'): Promise<number> {
+export async function enviarEstrenos(now = new Date(), base = SITIO()): Promise<number> {
   const toca = numeroQueToca(now);
   if (!toca || enMarcha || !emailConfigured()) return 0;
   enMarcha = true;
@@ -188,11 +247,7 @@ export async function enviarEstrenos(now = new Date(), base = process.env.SITE_U
     // Una cartelera por idioma (los títulos cambian), pedida una sola vez.
     const porIdioma = new Map<Lang, NewsletterParts | null>();
     const partes = async (lang: Lang) => {
-      if (!porIdioma.has(lang)) {
-        const cartelera = await getCartelera(lang, toca.hoy);
-        // Sin estrenos esa semana (pasa en agosto o en Navidad), no se manda nada.
-        porIdioma.set(lang, cartelera.nextWeek.length ? partesDelCorreo(cartelera.nextWeek, toca.viernes, lang, base) : null);
-      }
+      if (!porIdioma.has(lang)) porIdioma.set(lang, await partesDe(lang, toca, base));
       return porIdioma.get(lang)!;
     };
 
@@ -201,13 +256,7 @@ export async function enviarEstrenos(now = new Date(), base = process.env.SITE_U
       const lang = normalizeLang(d.locale ?? undefined);
       const p = await partes(lang);
       if (!p) continue;
-      const correo = newsletterEmail(lang, p, unsubscribeUrl(d.id, lang, base, 'estrenos'), new URL(localizePath(lang, 'account'), base).href, 'releases');
-      const ok = await sendEmail({
-        to: d.email,
-        ...correo,
-        replyTo: REPLY_TO,
-        headers: { 'List-Unsubscribe': `<${oneClickUrl(d.id, base, 'estrenos')}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
-      }).catch(() => false);
+      const ok = await sendEmail({ to: d.email, ...montar(lang, p, d.id, base) }).catch(() => false);
       if (ok) {
         enviados++;
         await db.insert(newsletterSends).values({ issue: toca.id, userId: d.id }).onConflictDoNothing();
