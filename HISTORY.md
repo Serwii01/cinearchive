@@ -2,6 +2,44 @@
 
 > Sesiones antiguas de STATUS.md, de más reciente a más antigua. No hace falta leerlo al retomar.
 
+### 2026-12-09 noche, tarde (revisión de la web en producción y cinco arreglos)
+- Revisadas en producción ~70 páginas (5 idiomas), 800 imágenes, 1.200 enlaces, móvil, accesibilidad, cabeceras, sitemaps y APIs: nada roto. Ojo al repetirlo: un rastreo rápido agota el tope de Caddy (240/min por IP, cuenta también las imágenes) y salen 429 que no son fallos.
+- Arreglado: `/dossiers/` entra en la caché compartida (httpcache.ts; antes 2,5–3 s en frío); `/search` lleva noindex; canónica, hreflang y sitemap-0 sin barra final y Caddy redirige `/x/` → `/x` (301, GET/HEAD, fuera /api, conserva la consulta); `/api/soundtrack` da 404 (cacheado un día) si TMDB no conoce la película (getFilm añade el motivo de TMDB a su error); `/sitemap.xml` redirige a `sitemap-index.xml`, que ahora lista también editorial, films y people (`customSitemaps`).
+- Quedan de la revisión (no hechas): `/cinema` carga 196 portadas (~5,6 MB al bajar entera) y el HTML de /atlas, /archive y /cinema pesa 300–430 KB: paginar o cargar por tandas; sacar `/_astro/*` y las imágenes del tope de Caddy (varias personas tras una IP podrían llegar a él); etiquetas mono < 12 px en móvil; los sitemaps de películas y personas topan en 5.000 y 6.000.
+
+### 2026-12-09 noche (banda sonora y figuras, probadas y en main)
+- Probado en casa con `npm run dev` y la BD local (migración 0036 aplicada): Origen y Parásitos encuentran el álbum y cambian a directos Apple Music + Deezer / Apple Music + Discogs (sin DISCOGS_TOKEN); la petición sale solo al bajar a «Datos curiosos» (IntersectionObserver). Perfil /u/pruebadiario: «2 Figuras» y la ventana con foto y «Dirección». Sin probar: «Dejar de seguir» desde el propio perfil (pide sesión). 833 tests en verde.
+- Rama musica/banda-sonora juntada en main (fast-forward) y quitado el relevo del instituto.
+- DISCOGS_TOKEN en el VPS: el primero se pegó dos veces (80 caracteres, 401); arreglado. `scripts/vps/probar-musica.sh` comprueba desde el contenedor que Apple, Deezer y Discogs responden y la longitud del token: los tres dan 200. Apple funciona desde el VPS; lo que faltaba era caché: con Discogs fallando ninguna respuesta se guardaba y el cupo de iTunes (9/min) se gastaba. Mirar mañana cuántas fichas tienen Apple directo.
+- La banda sonora sale de «Datos curiosos» (allí queda solo el compositor) y tiene recuadro propio bajo «Dónde ver» (en móvil, justo después). Primero con un vinilo SVG (descartado: «feo»); queda con las piezas de la web: barra negra, portada real del disco, «Álbum» en Garamond, casillas con regla (Música, Intérpretes si no son el compositor, Publicado, Sello, Cortes, Duración; la última se estira si falta una), lista de cortes plegable, cajitas con el cuadro de la leyenda del mapa (ocre = directo) y al pie leyenda + «Disco identificado con… Ficha del disco: …».
+- /api/soundtrack da `ficha` (portada, fecha, sello, intérpretes, cortes, duración) de Deezer → Apple → Discogs (`fichaDisco`, conversores puros con tests) y `fuentes`. La ficha pide `&v=2` porque el navegador guarda la respuesta un día. CSP de Caddy: img-src de cdn-images/e-cdns-images.dzcdn.net, *.mzstatic.com e i.discogs.com; privacidad (5 idiomas) lo explica.
+- Figuras del perfil sin foto: la tarea de personas solo miraba a quien llevaba 20 h sin mirar; ahora entra también quien tenga `department` vacío (en minutos tras arrancar).
+- CRM: pegar en la terminal ya no repite el texto (adminscinearchive 623b84a).
+- Ojo en local: `npm run dev` guarda las páginas en caché; tras tocar un .astro hay que reiniciarlo para ver el cambio.
+
+### 2026-12-09 (banda sonora en la ficha; rama musica/banda-sonora, sale de perfil/figuras-seguidas)
+- En «Música» de Datos curiosos: «Escuchar: Spotify · Apple Music · Deezer · YouTube Music» y «El disco: Discogs · Rate Your Music». La ficha pinta enlaces de búsqueda y el navegador pide /api/soundtrack al llegar (como premios) y cambia los que tengan álbum por enlaces directos, con «Banda sonora: <álbum>». Sin compositor y antes de 1930, no sale.
+- lib/soundtrack.ts, por capas: 1) Wikidata P406 → Spotify P2205, Apple P2281, Deezer P2723, YouTube Music P4300, Discogs P1954, RYM P8392; 2) lo que falte: Discogs (con DISCOGS_TOKEN, género Stage & Screen/estilo Soundtrack), Deezer e iTunes (sin clave), con el título original latino, el inglés y el de la web (dos consultas por sitio como mucho); 3) búsquedas. Solo vale un álbum si `coincide` (título de la película + compositor o «soundtrack»/género, sin remezclas ni discos anteriores). Caché en memoria 7 días; si una fuente falla o no hay cupo, no se guarda.
+- Probado en vivo: Origen, Parásitos, Amélie, Up, Chihiro, Totoro, Cinema Paradiso, El imperio contraataca y El laberinto del fauno con enlaces directos; El espíritu de la colmena (también un grupo de música) bien descartada; Pulp Fiction sin Deezer/Apple (no está en la tienda española).
+- Descartados: RYM/Sonemic sin API (403 y sus condiciones lo prohíben: solo enlaces), Odesli cerró su API pública, Spotify exige clave y limita apps nuevas, MusicBrainz no da enlaces de streaming.
+
+### 2026-12-09 (figuras que sigues en el perfil; rama perfil/figuras-seguidas)
+- Perfil público (/u/<usuario>): junto a Seguidores y Siguiendo, «N Figuras» con las personas de TMDB que sigue (foto, oficio, enlace a su ficha). Mismas reglas que seguidores: el número siempre; la lista solo si `canViewActivity` (público, uno mismo o seguidor aceptado). La lista va ya en la página (máx. 100, sin API). En tu propio perfil, «Dejar de seguir» con confirmación en la fila (DELETE /api/me/person-follow).
+- `person_follows` gana `profile_path` y `department` (migración 0036). Se guardan al seguir (getPersonCached, casi siempre en caché) y personjob.ts los pone al día en cada vuelta: así se rellenan solos los que ya se seguían. Corregido el 9-12 noche: la tarea solo miraba a quien llevaba 20 h sin mirar, así que los seguimientos antiguos tardaban hasta un día; ahora también entra quien tenga `department` vacío, y salen a los ~4 min de arrancar la app.
+- /notifications no cambia. Oficio con `deptLabelKey` (claves search.dept.*), test en tests/personfollow.test.ts; changelog en la 1.25.
+
+### 2026-12-09 (atlas: Sáhara Occidental entero)
+- Natural Earth da las fronteras «de hecho»: Marruecos llegaba hasta Mauritania y el Sáhara Occidental era solo la franja al este del muro. `saharaEntero()` en `scripts/build-worldcountries.mjs` le pasa a EH la parte de Marruecos al sur de 27° 40′ (frontera internacional, como la ONU). Regenerado `worldcountries.json`.
+- Atlas: Palestina y Sáhara Occidental en el mapa, con su cine; el Sáhara se dibuja entero (frontera de 27° 40′), no solo la franja al este del muro
+- Atlas con 41 cinematografías (8 nuevas) de 8 películas cada una, página propia por movimiento en /atlas/<id>, cualquier país enseña sus 3 películas más vistas y enlaza a Descubrir (que ya acepta cualquier país)
+- Buscador de países sobre el mapa y «tu vuelta al mundo» en Tu mapa: metas de países, barras por continente e insignia de los seis
+- Fichas de persona con premios y candidaturas de Wikidata (código compartido con la ficha de película en lib/ui/premios.ts)
+- Commits 54ca0e6, 48be5af y a3f7c17, subidos a main
+
+### 2026-12-09 (premios en la ficha de persona)
+- La ficha de persona pinta sus premios y candidaturas (Wikidata, `/api/awards?person=<id>`), entre la biografía y la filmografía, con la obra cuando Wikidata la da. Si no hay nada, la sección desaparece.
+- El código del navegador que los pinta pasó de la ficha de película a `src/lib/ui/premios.ts` (`cargaPremios`) y lo usan las dos fichas.
+
 ### 2026-12-09 (atlas: todos los países, 41 cinematografías, páginas, logros y buscador)
 - Petición de Sergio: mejoras 1, 2, 3, 4 y 6 del atlas.
 - **Todos los países con tarjeta**: `scripts/build-atlas-countries.mjs` (a mano, con TMDB) genera `src/data/atlascountries.json`: las 3 películas más votadas por país de origen (descarta las que la ficha no da como de ese país o son de más de 4 países, p. ej. One Day on Earth). Se sirve estático en `/api/atlas/<lang>.json` (prerender; 'atlas' añadido a API_ROUTES) y el atlas lo pide la primera vez que se pasa por un país sin movimiento. Enlace «Todo el cine de X» a Descubrir.
