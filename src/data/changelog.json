@@ -1,6 +1,6 @@
 [
   {
-    "version": "1.25",
+    "version": "1.20",
     "date": "2026-12-08",
     "title": {
       "es": "La web en el móvil, rehecha, y dónde ver cada película a la vista",
@@ -128,17 +128,31 @@
     }
   },
   {
-    "version": "1.24",
+    "version": "1.19",
     "date": "2026-11-17",
     "title": {
-      "es": "Cine abierto: qué copia ves, el contexto del cineclub y Segundo de Chomón",
-      "en": "Open Cinema: which copy you are watching, film club context and Segundo de Chomón",
-      "gl": "Cine aberto: que copia ves, o contexto do cineclube e Segundo de Chomón",
-      "eu": "Zinema irekia: zein kopia ikusten duzun, zineklubaren testuingurua eta Segundo de Chomón",
-      "ca": "Cinema obert: quina còpia veus, el context del cineclub i Segundo de Chomón"
+      "es": "Un foro de verdad, la crítica de su época, notas más fiables y más cine abierto",
+      "en": "A proper forum, what the critics said at the time, more reliable scores and more Open Cinema",
+      "gl": "Un foro de verdade, a crítica da súa época, notas máis fiables e máis cine aberto",
+      "eu": "Benetako foroa, bere garaiko kritika, nota fidagarriagoak eta zinema ireki gehiago",
+      "ca": "Un fòrum de debò, la crítica de la seva època, notes més fiables i més cinema obert"
     },
     "changes": {
       "es": [
+        "En el foro ya puedes responder a un mensaje concreto, no solo al hilo: la respuesta queda debajo, cada una dice a quién contesta y las ramas se pliegan para no perderse.",
+        "Cita lo que hay en la web: con «Citar del archivo» buscas películas (también las de Cine abierto), revistas de la hemeroteca, libros, artículos, dosieres y colecciones, y salen en el mensaje como una tarjeta con su portada y su enlace. También puedes citar un trozo de otro mensaje y ver cómo quedará antes de publicar.",
+        "Vota los hilos y las respuestas que te gusten. Las respuestas se ordenan por votos, antiguas o recientes, y los hilos por actividad, nuevos o más votados.",
+        "Cuando alguien responde a tu hilo o a un mensaje tuyo, te avisa Notificaciones.",
+        "El foro se lee mejor: sin cajas, con una línea por conversación y la hora en pequeño («hace 20 min»).",
+        "Edita tus mensajes (queda la marca «editado»), tapa lo que destripe una película con el botón Spoiler y nombra a alguien con @: le llega un aviso.",
+        "Sigue los hilos que te interesan y verás «3 nuevas» en la lista y la marca «Nuevo» en lo que no habías leído. Si quieres, también por correo (en tu cuenta, Preferencias).",
+        "Cada película (también las de Cine abierto) enseña las conversaciones del foro que hablan de ella, con un botón para abrir una nueva con la cita puesta. Y el buscador tiene pestaña de Foro.",
+        "Si un mensaje no debería estar ahí, «Denunciar»: lo revisamos nosotros.",
+        "Treinta películas de Cine abierto, de Jekyll y Caligari a Metrópolis y Juana de Arco, enseñan lo que escribió de ellas la prensa de cine de su estreno: el fragmento original de Photoplay, Film Daily, Motion Picture News o el National Board of Review, con una nota en tu idioma y el enlace a la página escaneada.",
+        "Se ve en la ficha de Cine abierto y en la ficha completa de la película. Hay sorpresas: a Photoplay La quimera del oro le supo a poco, despachó El cantor de jazz en cuatro líneas («Jolson no es actor de cine») y a Film Daily le sobraban dos rollos de La ley de la hospitalidad.",
+        "Los números de la hemeroteca que reseñan alguna película lo dicen, con enlace a la película para verla entera.",
+        "Las notas de IMDb, Rotten Tomatoes y Metacritic dependen de un servicio con un número de consultas al día que se agotaba, y muchas fichas se quedaban solo con la de TMDB. Ahora se gastan mucho menos: las películas que ese servicio no tiene ya no se le vuelven a preguntar, y si se acaban las consultas se espera un rato en vez de seguir insistiendo.",
+        "Las notas nuevas se piden al abrir una ficha con la sesión iniciada. Sin cuenta se siguen viendo las que ya estén guardadas.",
         "Cada película de Cine abierto dice cuánto dura la copia que vas a ver y con qué calidad de imagen, y avisa cuando es bastante más corta que la película: la de Caligari dura 51 minutos y el original unos 76.",
         "Las diez películas del cineclub hasta Navidad tienen un texto de contexto: cómo se hicieron, qué pasó en su estreno y por qué importan.",
         "Cuarenta y dos fichas de películas clásicas tienen ya sinopsis en gallego, en euskera y, donde faltaba, en catalán.",
@@ -150,6 +164,20 @@
         "Más archivo: seis libros de 1899 a 1922 en la biblioteca, 30 términos nuevos en el glosario, seis colecciones (la comedia muda, Kubrick, cine británico, documental, cine indio y cine francés clásico), cuatro movimientos en el atlas (la nueva ola japonesa, la ola negra yugoslava, la Escuela de Barcelona y el mumblecore), quince cineastas en Figuras, cinco revistas académicas y 38 efemérides."
       ],
       "en": [
+        "In the forum you can now reply to a specific message, not just the thread: the reply sits underneath it, each one says who it answers, and branches fold away so you don’t get lost.",
+        "Cite what’s on the site: “Cite from the archive” searches films (including Open Cinema), magazines, books, articles, dossiers and collections, and shows them in your message as a card with cover and link. You can also quote part of another message and preview yours before posting.",
+        "Upvote the threads and replies you like. Replies can be sorted by votes, oldest or newest, and threads by activity, new or top.",
+        "When someone replies to your thread or to one of your messages, you’ll see it in Notifications.",
+        "The forum is easier to read: no boxes, one line per conversation and small times (“20 min ago”).",
+        "Edit your messages (they show “edited”), hide what spoils a film with the Spoiler button and mention someone with @ so they get a notification.",
+        "Follow the threads you care about and you’ll see “3 new” in the list and a “New” mark on what you hadn’t read. You can also get it by email (in your account, Preferences).",
+        "Every film (Open Cinema ones too) shows the forum conversations about it, with a button to start a new one with the film already cited. And search has a Forum tab.",
+        "If a message shouldn’t be there, use “Report”: we’ll review it.",
+        "Thirty Open Cinema films, from Jekyll and Caligari to Metropolis and Joan of Arc, now show what the film press wrote about them on release: the original passage from Photoplay, Film Daily, Motion Picture News or the National Board of Review, with a note in your language and a link to the scanned page.",
+        "It appears on the Open Cinema page and on the film’s full page. There are surprises: Photoplay found The Gold Rush wanting and dismissed The Jazz Singer in four lines (‘Jolson is no movie actor’), and Film Daily wanted two reels cut from Our Hospitality.",
+        "Archive issues that review one of these films now say so, with a link to watch the whole film.",
+        "IMDb, Rotten Tomatoes and Metacritic scores come from a service with a daily limit that kept running out, leaving many pages with only the TMDB score. Now far fewer requests are used: films that service doesn’t have are no longer asked for again, and when the limit is reached the site waits a while instead of insisting.",
+        "New scores are fetched when a page is opened while signed in. Without an account you still see the ones already saved.",
         "Every Open Cinema film now says how long the copy you are about to watch runs and its picture quality, and warns when it is much shorter than the film: Caligari’s runs 51 minutes against about 76 for the original.",
         "The ten film club titles up to Christmas have a context text: how they were made, what happened when they came out and why they matter.",
         "Forty-two classic film pages now have synopses in Galician, Basque and, where it was missing, Catalan.",
@@ -161,6 +189,20 @@
         "More archive: six books from 1899 to 1922 in the library, 30 new glossary terms, six collections (silent comedy, Kubrick, British cinema, documentary, Indian cinema and classic French cinema), four movements in the atlas (the Japanese New Wave, the Yugoslav Black Wave, the Barcelona School and mumblecore), fifteen filmmakers in Figures, five academic journals and 38 anniversaries."
       ],
       "gl": [
+        "No foro xa podes responder a unha mensaxe concreta, non só ao fío: a resposta queda debaixo, cada unha di a quen contesta e as pólas préganse para non perderse.",
+        "Cita o que hai na web: con «Citar do arquivo» buscas películas (tamén as de Cine aberto), revistas da hemeroteca, libros, artigos, dosieres e coleccións, e saen na mensaxe como unha tarxeta coa súa portada e a súa ligazón. Tamén podes citar un anaco doutra mensaxe e ver como quedará antes de publicar.",
+        "Vota os fíos e as respostas que che gusten. As respostas ordénanse por votos, antigas ou recentes, e os fíos por actividade, novos ou máis votados.",
+        "Cando alguén responde ao teu fío ou a unha mensaxe túa, avísate Notificacións.",
+        "O foro lese mellor: sen caixas, cunha liña por conversa e a hora en pequeno («hai 20 min»).",
+        "Edita as túas mensaxes (queda a marca «editado»), tapa o que destripe unha película co botón Spoiler e nomea a alguén con @: chégalle un aviso.",
+        "Segue os fíos que che interesan e verás «3 novas» na lista e a marca «Novo» no que non liras. Se queres, tamén por correo (na túa conta, Preferencias).",
+        "Cada película (tamén as de Cine aberto) amosa as conversas do foro que falan dela, cun botón para abrir unha nova coa cita posta. E o buscador ten lapela de Foro.",
+        "Se unha mensaxe non debería estar aí, «Denunciar»: revisámola nós.",
+        "Trinta películas de Cine aberto, de Jekyll e Caligari a Metrópolis e Xoana de Arco, amosan o que escribiu delas a prensa de cine da súa estrea: o fragmento orixinal de Photoplay, Film Daily, Motion Picture News ou o National Board of Review, cunha nota no teu idioma e a ligazón á páxina escaneada.",
+        "Vese na ficha de Cine aberto e na ficha completa da película. Hai sorpresas: a Photoplay A quimera do ouro soubolle a pouco, despachou O cantor de jazz en catro liñas («Jolson non é actor de cine») e a Film Daily sobrábanlle dous rolos de A lei da hospitalidade.",
+        "Os números da hemeroteca que recensionan algunha película dino, con ligazón á película para vela enteira.",
+        "As notas de IMDb, Rotten Tomatoes e Metacritic dependen dun servizo cun número de consultas ao día que se esgotaba, e moitas fichas quedaban só coa de TMDB. Agora gástanse moitas menos: as películas que ese servizo non ten xa non se lle volven preguntar, e se se acaban as consultas espérase un anaco en vez de seguir insistindo.",
+        "As notas novas pídense ao abrir unha ficha coa sesión iniciada. Sen conta seguen véndose as que xa estean gardadas.",
         "Cada película de Cine aberto di canto dura a copia que vas ver e con que calidade de imaxe, e avisa cando é bastante máis curta que a película: a de Caligari dura 51 minutos e o orixinal uns 76.",
         "As dez películas do cineclube ata o Nadal teñen un texto de contexto: como se fixeron, que pasou na súa estrea e por que importan.",
         "Corenta e dúas fichas de películas clásicas teñen xa sinopse en galego, en éuscaro e, onde faltaba, en catalán.",
@@ -172,6 +214,20 @@
         "Máis arquivo: seis libros de 1899 a 1922 na biblioteca, 30 termos novos no glosario, seis coleccións (a comedia muda, Kubrick, cine británico, documental, cine indio e cine francés clásico), catro movementos no atlas (a nova onda xaponesa, a onda negra iugoslava, a Escola de Barcelona e o mumblecore), quince cineastas en Figuras, cinco revistas académicas e 38 efemérides."
       ],
       "eu": [
+        "Foroan mezu jakin bati erantzun diezaiokezu orain, ez hariari bakarrik: erantzuna haren azpian geratzen da, bakoitzak nori erantzuten dion esaten du, eta adarrak tolestu egiten dira ez galtzeko.",
+        "Aipatu webean dagoena: «Artxibotik aipatu» botoiarekin filmak (Zinema irekikoak ere), aldizkariak, liburuak, artikuluak, dosierrak eta bildumak bilatzen dituzu, eta mezuan txartel gisa agertzen dira, azala eta estekarekin. Beste mezu baten zati bat ere aipa dezakezu, eta argitaratu aurretik nola geratuko den ikusi.",
+        "Bozkatu gustuko dituzun hariak eta erantzunak. Erantzunak botoen, zaharrenen edo berrienen arabera ordenatzen dira, eta hariak jardueraren, berrien edo bozkatuenen arabera.",
+        "Norbaitek zure hariari edo zure mezu bati erantzuten dionean, Jakinarazpenetan ikusiko duzu.",
+        "Foroa hobeto irakurtzen da: kutxarik gabe, elkarrizketa bakoitzeko lerro batekin eta ordua txiki («duela 20 min»).",
+        "Editatu zure mezuak («editatua» marka geratzen da), ezkutatu film baten amaiera Spoiler botoiarekin eta aipatu norbait @ bidez: abisu bat jasoko du.",
+        "Jarraitu interesatzen zaizkizun hariak eta zerrendan «3 berri» eta irakurri gabekoan «Berria» marka ikusiko dituzu. Nahi baduzu, posta bidez ere bai (zure kontuan, Hobespenak).",
+        "Film bakoitzak (Zinema irekikoak ere) bere inguruko foroko elkarrizketak erakusten ditu, eta botoi bat aipua jarrita berri bat irekitzeko. Bilatzaileak Foroa fitxa du.",
+        "Mezu batek hor egon behar ez badu, «Salatu»: guk berrikusiko dugu.",
+        "Zinema irekiko hogeita hamar filmek, Jekyll eta Caligaritik Metropolis eta Joana Arkokoraino, estreinatu zirenean zinema-prentsak haiei buruz idatzi zuena erakusten dute: Photoplay, Film Daily, Motion Picture News edo National Board of Review-eko jatorrizko pasartea, zure hizkuntzako ohar batekin eta eskaneatutako orrialderako estekarekin.",
+        "Zinema irekiko fitxan eta filmaren fitxa osoan ikusten da. Badira ezustekoak: Photoplayri gutxi iruditu zitzaion The Gold Rush, eta lau lerrotan bota zuen The Jazz Singer («Jolson ez da zinema-aktorea»); Film Dailyk bi bobina kentzea nahi zuen Our Hospitality-tik.",
+        "Film horietakoren bat aztertzen duten hemerotekako zenbakiek hala diote orain, filma osorik ikusteko estekarekin.",
+        "IMDb, Rotten Tomatoes eta Metacritic-eko notak eguneko kontsulta-kopuru mugatua duen zerbitzu batetik datoz; agortu egiten zen, eta fitxa askok TMDBrena besterik ez zuten. Orain askoz gutxiago gastatzen dira: zerbitzu horrek ez dituen filmak ez zaizkio berriro galdetzen, eta kontsultak amaitzen badira, denbora batez itxaroten da tematu beharrean.",
+        "Nota berriak saioa hasita fitxa bat irekitzean eskatzen dira. Konturik gabe, gordeta daudenak ikusten jarraitzen dira.",
         "Zinema irekiko film bakoitzak esaten du ikusiko duzun kopiak zenbat irauten duen eta zer irudi-kalitate duen, eta ohartarazten du filma baino askoz laburragoa denean: Caligarirenak 51 minutu irauten du, eta jatorrizkoak 76 inguru.",
         "Zineklubeko hamar filmek, Gabonetara artekoek, testuinguru-testu bat dute: nola egin ziren, estreinatzean zer gertatu zen eta zergatik diren garrantzitsuak.",
         "Film klasikoen berrogeita bi fitxak badute jada laburpena galegoz, euskaraz eta, falta zen tokian, katalanez.",
@@ -183,6 +239,20 @@
         "Artxibo gehiago: 1899tik 1922ra arteko sei liburu liburutegian, 30 termino berri glosarioan, sei bilduma (komedia mutua, Kubrick, britainiar zinema, dokumentala, Indiako zinema eta Frantziako zinema klasikoa), lau mugimendu atlasean (Japoniako olatu berria, Jugoslaviako olatu beltza, Bartzelonako eskola eta mumblecorea), hamabost zinemagile Figurak atalean, bost aldizkari akademiko eta 38 efemeride."
       ],
       "ca": [
+        "Al fòrum ja pots respondre a un missatge concret, no només al fil: la resposta queda a sota, cadascuna diu a qui contesta i les branques es pleguen per no perdre’s.",
+        "Cita el que hi ha al web: amb «Citar de l’arxiu» cerques pel·lícules (també les de Cinema obert), revistes de l’hemeroteca, llibres, articles, dossiers i col·leccions, i surten al missatge com una targeta amb la portada i l’enllaç. També pots citar un tros d’un altre missatge i veure com quedarà abans de publicar.",
+        "Vota els fils i les respostes que t’agradin. Les respostes s’ordenen per vots, antigues o recents, i els fils per activitat, nous o més votats.",
+        "Quan algú respon al teu fil o a un missatge teu, t’avisa Notificacions.",
+        "El fòrum es llegeix millor: sense caixes, amb una línia per conversa i l’hora en petit («fa 20 min»).",
+        "Edita els teus missatges (queda la marca «editat»), tapa el que destripi una pel·lícula amb el botó Espòiler i anomena algú amb @: li arriba un avís.",
+        "Segueix els fils que t’interessen i veuràs «3 noves» a la llista i la marca «Nou» al que no havies llegit. Si vols, també per correu (al teu compte, Preferències).",
+        "Cada pel·lícula (també les de Cinema obert) mostra les converses del fòrum que en parlen, amb un botó per obrir-ne una de nova amb la cita posada. I el cercador té pestanya de Fòrum.",
+        "Si un missatge no hauria de ser-hi, «Denunciar»: el revisarem nosaltres.",
+        "Trenta pel·lícules de Cinema obert, de Jekyll i Caligari a Metropolis i Joana d’Arc, mostren el que en va escriure la premsa de cinema de la seva estrena: el fragment original de Photoplay, Film Daily, Motion Picture News o el National Board of Review, amb una nota en el teu idioma i l’enllaç a la pàgina escanejada.",
+        "Es veu a la fitxa de Cinema obert i a la fitxa completa de la pel·lícula. Hi ha sorpreses: a Photoplay La febre de l’or li va saber a poc, va despatxar El cantor de jazz en quatre línies («Jolson no és actor de cinema») i a Film Daily li sobraven dues bobines de La llei de l’hospitalitat.",
+        "Els números de l’hemeroteca que ressenyen alguna pel·lícula ho diuen, amb enllaç a la pel·lícula per veure-la sencera.",
+        "Les notes d’IMDb, Rotten Tomatoes i Metacritic depenen d’un servei amb un nombre de consultes al dia que s’esgotava, i moltes fitxes es quedaven només amb la de TMDB. Ara se’n gasten moltes menys: les pel·lícules que aquest servei no té ja no se li tornen a preguntar, i si s’acaben les consultes s’espera una estona en lloc de continuar insistint.",
+        "Les notes noves es demanen en obrir una fitxa amb la sessió iniciada. Sense compte es continuen veient les que ja estiguin desades.",
         "Cada pel·lícula de Cinema obert diu quant dura la còpia que veuràs i amb quina qualitat d’imatge, i avisa quan és força més curta que la pel·lícula: la de Caligari dura 51 minuts i l’original uns 76.",
         "Les deu pel·lícules del cineclub fins a Nadal tenen un text de context: com es van fer, què va passar a l’estrena i per què importen.",
         "Quaranta-dues fitxes de pel·lícules clàssiques ja tenen sinopsi en gallec, en basc i, on faltava, en català.",
@@ -196,146 +266,7 @@
     }
   },
   {
-    "version": "1.23",
-    "date": "2026-11-17",
-    "title": {
-      "es": "Notas de IMDb, Rotten Tomatoes y Metacritic más fiables",
-      "en": "More reliable IMDb, Rotten Tomatoes and Metacritic scores",
-      "gl": "Notas de IMDb, Rotten Tomatoes e Metacritic máis fiables",
-      "eu": "IMDb, Rotten Tomatoes eta Metacritic-eko nota fidagarriagoak",
-      "ca": "Notes d’IMDb, Rotten Tomatoes i Metacritic més fiables"
-    },
-    "changes": {
-      "es": [
-        "Las notas de IMDb, Rotten Tomatoes y Metacritic dependen de un servicio con un número de consultas al día que se agotaba, y muchas fichas se quedaban solo con la de TMDB. Ahora se gastan mucho menos: las películas que ese servicio no tiene ya no se le vuelven a preguntar, y si se acaban las consultas se espera un rato en vez de seguir insistiendo.",
-        "Las notas nuevas se piden al abrir una ficha con la sesión iniciada. Sin cuenta se siguen viendo las que ya estén guardadas."
-      ],
-      "en": [
-        "IMDb, Rotten Tomatoes and Metacritic scores come from a service with a daily limit that kept running out, leaving many pages with only the TMDB score. Now far fewer requests are used: films that service doesn’t have are no longer asked for again, and when the limit is reached the site waits a while instead of insisting.",
-        "New scores are fetched when a page is opened while signed in. Without an account you still see the ones already saved."
-      ],
-      "gl": [
-        "As notas de IMDb, Rotten Tomatoes e Metacritic dependen dun servizo cun número de consultas ao día que se esgotaba, e moitas fichas quedaban só coa de TMDB. Agora gástanse moitas menos: as películas que ese servizo non ten xa non se lle volven preguntar, e se se acaban as consultas espérase un anaco en vez de seguir insistindo.",
-        "As notas novas pídense ao abrir unha ficha coa sesión iniciada. Sen conta seguen véndose as que xa estean gardadas."
-      ],
-      "eu": [
-        "IMDb, Rotten Tomatoes eta Metacritic-eko notak eguneko kontsulta-kopuru mugatua duen zerbitzu batetik datoz; agortu egiten zen, eta fitxa askok TMDBrena besterik ez zuten. Orain askoz gutxiago gastatzen dira: zerbitzu horrek ez dituen filmak ez zaizkio berriro galdetzen, eta kontsultak amaitzen badira, denbora batez itxaroten da tematu beharrean.",
-        "Nota berriak saioa hasita fitxa bat irekitzean eskatzen dira. Konturik gabe, gordeta daudenak ikusten jarraitzen dira."
-      ],
-      "ca": [
-        "Les notes d’IMDb, Rotten Tomatoes i Metacritic depenen d’un servei amb un nombre de consultes al dia que s’esgotava, i moltes fitxes es quedaven només amb la de TMDB. Ara se’n gasten moltes menys: les pel·lícules que aquest servei no té ja no se li tornen a preguntar, i si s’acaben les consultes s’espera una estona en lloc de continuar insistint.",
-        "Les notes noves es demanen en obrir una fitxa amb la sessió iniciada. Sense compte es continuen veient les que ja estiguin desades."
-      ]
-    }
-  },
-  {
-    "version": "1.22",
-    "date": "2026-11-17",
-    "title": {
-      "es": "La crítica de su época: lo que dijo la prensa cuando se estrenaron",
-      "en": "What the critics said at the time: the press on release day",
-      "gl": "A crítica da súa época: o que dixo a prensa cando se estrearon",
-      "eu": "Bere garaiko kritika: prentsak estreinatu zirenean esan zuena",
-      "ca": "La crítica de la seva època: el que va dir la premsa quan es van estrenar"
-    },
-    "changes": {
-      "es": [
-        "Treinta películas de Cine abierto, de Jekyll y Caligari a Metrópolis y Juana de Arco, enseñan lo que escribió de ellas la prensa de cine de su estreno: el fragmento original de Photoplay, Film Daily, Motion Picture News o el National Board of Review, con una nota en tu idioma y el enlace a la página escaneada.",
-        "Se ve en la ficha de Cine abierto y en la ficha completa de la película. Hay sorpresas: a Photoplay La quimera del oro le supo a poco, despachó El cantor de jazz en cuatro líneas («Jolson no es actor de cine») y a Film Daily le sobraban dos rollos de La ley de la hospitalidad.",
-        "Los números de la hemeroteca que reseñan alguna película lo dicen, con enlace a la película para verla entera."
-      ],
-      "en": [
-        "Thirty Open Cinema films, from Jekyll and Caligari to Metropolis and Joan of Arc, now show what the film press wrote about them on release: the original passage from Photoplay, Film Daily, Motion Picture News or the National Board of Review, with a note in your language and a link to the scanned page.",
-        "It appears on the Open Cinema page and on the film’s full page. There are surprises: Photoplay found The Gold Rush wanting and dismissed The Jazz Singer in four lines (‘Jolson is no movie actor’), and Film Daily wanted two reels cut from Our Hospitality.",
-        "Archive issues that review one of these films now say so, with a link to watch the whole film."
-      ],
-      "gl": [
-        "Trinta películas de Cine aberto, de Jekyll e Caligari a Metrópolis e Xoana de Arco, amosan o que escribiu delas a prensa de cine da súa estrea: o fragmento orixinal de Photoplay, Film Daily, Motion Picture News ou o National Board of Review, cunha nota no teu idioma e a ligazón á páxina escaneada.",
-        "Vese na ficha de Cine aberto e na ficha completa da película. Hai sorpresas: a Photoplay A quimera do ouro soubolle a pouco, despachou O cantor de jazz en catro liñas («Jolson non é actor de cine») e a Film Daily sobrábanlle dous rolos de A lei da hospitalidade.",
-        "Os números da hemeroteca que recensionan algunha película dino, con ligazón á película para vela enteira."
-      ],
-      "eu": [
-        "Zinema irekiko hogeita hamar filmek, Jekyll eta Caligaritik Metropolis eta Joana Arkokoraino, estreinatu zirenean zinema-prentsak haiei buruz idatzi zuena erakusten dute: Photoplay, Film Daily, Motion Picture News edo National Board of Review-eko jatorrizko pasartea, zure hizkuntzako ohar batekin eta eskaneatutako orrialderako estekarekin.",
-        "Zinema irekiko fitxan eta filmaren fitxa osoan ikusten da. Badira ezustekoak: Photoplayri gutxi iruditu zitzaion The Gold Rush, eta lau lerrotan bota zuen The Jazz Singer («Jolson ez da zinema-aktorea»); Film Dailyk bi bobina kentzea nahi zuen Our Hospitality-tik.",
-        "Film horietakoren bat aztertzen duten hemerotekako zenbakiek hala diote orain, filma osorik ikusteko estekarekin."
-      ],
-      "ca": [
-        "Trenta pel·lícules de Cinema obert, de Jekyll i Caligari a Metropolis i Joana d’Arc, mostren el que en va escriure la premsa de cinema de la seva estrena: el fragment original de Photoplay, Film Daily, Motion Picture News o el National Board of Review, amb una nota en el teu idioma i l’enllaç a la pàgina escanejada.",
-        "Es veu a la fitxa de Cinema obert i a la fitxa completa de la pel·lícula. Hi ha sorpreses: a Photoplay La febre de l’or li va saber a poc, va despatxar El cantor de jazz en quatre línies («Jolson no és actor de cinema») i a Film Daily li sobraven dues bobines de La llei de l’hospitalitat.",
-        "Els números de l’hemeroteca que ressenyen alguna pel·lícula ho diuen, amb enllaç a la pel·lícula per veure-la sencera."
-      ]
-    }
-  },
-  {
-    "version": "1.21",
-    "date": "2026-11-17",
-    "title": {
-      "es": "Un foro de verdad: respuestas a cada mensaje, citas del archivo y votos",
-      "en": "A proper forum: reply to any message, cite the archive and vote",
-      "gl": "Un foro de verdade: respostas a cada mensaxe, citas do arquivo e votos",
-      "eu": "Benetako foroa: mezu bakoitzari erantzunak, artxiboko aipuak eta botoak",
-      "ca": "Un fòrum de debò: respostes a cada missatge, cites de l’arxiu i vots"
-    },
-    "changes": {
-      "es": [
-        "En el foro ya puedes responder a un mensaje concreto, no solo al hilo: la respuesta queda debajo, cada una dice a quién contesta y las ramas se pliegan para no perderse.",
-        "Cita lo que hay en la web: con «Citar del archivo» buscas películas (también las de Cine abierto), revistas de la hemeroteca, libros, artículos, dosieres y colecciones, y salen en el mensaje como una tarjeta con su portada y su enlace. También puedes citar un trozo de otro mensaje y ver cómo quedará antes de publicar.",
-        "Vota los hilos y las respuestas que te gusten. Las respuestas se ordenan por votos, antiguas o recientes, y los hilos por actividad, nuevos o más votados.",
-        "Cuando alguien responde a tu hilo o a un mensaje tuyo, te avisa Notificaciones.",
-        "El foro se lee mejor: sin cajas, con una línea por conversación y la hora en pequeño («hace 20 min»).",
-        "Edita tus mensajes (queda la marca «editado»), tapa lo que destripe una película con el botón Spoiler y nombra a alguien con @: le llega un aviso.",
-        "Sigue los hilos que te interesan y verás «3 nuevas» en la lista y la marca «Nuevo» en lo que no habías leído. Si quieres, también por correo (en tu cuenta, Preferencias).",
-        "Cada película (también las de Cine abierto) enseña las conversaciones del foro que hablan de ella, con un botón para abrir una nueva con la cita puesta. Y el buscador tiene pestaña de Foro.",
-        "Si un mensaje no debería estar ahí, «Denunciar»: lo revisamos nosotros."
-      ],
-      "en": [
-        "In the forum you can now reply to a specific message, not just the thread: the reply sits underneath it, each one says who it answers, and branches fold away so you don’t get lost.",
-        "Cite what’s on the site: “Cite from the archive” searches films (including Open Cinema), magazines, books, articles, dossiers and collections, and shows them in your message as a card with cover and link. You can also quote part of another message and preview yours before posting.",
-        "Upvote the threads and replies you like. Replies can be sorted by votes, oldest or newest, and threads by activity, new or top.",
-        "When someone replies to your thread or to one of your messages, you’ll see it in Notifications.",
-        "The forum is easier to read: no boxes, one line per conversation and small times (“20 min ago”).",
-        "Edit your messages (they show “edited”), hide what spoils a film with the Spoiler button and mention someone with @ so they get a notification.",
-        "Follow the threads you care about and you’ll see “3 new” in the list and a “New” mark on what you hadn’t read. You can also get it by email (in your account, Preferences).",
-        "Every film (Open Cinema ones too) shows the forum conversations about it, with a button to start a new one with the film already cited. And search has a Forum tab.",
-        "If a message shouldn’t be there, use “Report”: we’ll review it."
-      ],
-      "gl": [
-        "No foro xa podes responder a unha mensaxe concreta, non só ao fío: a resposta queda debaixo, cada unha di a quen contesta e as pólas préganse para non perderse.",
-        "Cita o que hai na web: con «Citar do arquivo» buscas películas (tamén as de Cine aberto), revistas da hemeroteca, libros, artigos, dosieres e coleccións, e saen na mensaxe como unha tarxeta coa súa portada e a súa ligazón. Tamén podes citar un anaco doutra mensaxe e ver como quedará antes de publicar.",
-        "Vota os fíos e as respostas que che gusten. As respostas ordénanse por votos, antigas ou recentes, e os fíos por actividade, novos ou máis votados.",
-        "Cando alguén responde ao teu fío ou a unha mensaxe túa, avísate Notificacións.",
-        "O foro lese mellor: sen caixas, cunha liña por conversa e a hora en pequeno («hai 20 min»).",
-        "Edita as túas mensaxes (queda a marca «editado»), tapa o que destripe unha película co botón Spoiler e nomea a alguén con @: chégalle un aviso.",
-        "Segue os fíos que che interesan e verás «3 novas» na lista e a marca «Novo» no que non liras. Se queres, tamén por correo (na túa conta, Preferencias).",
-        "Cada película (tamén as de Cine aberto) amosa as conversas do foro que falan dela, cun botón para abrir unha nova coa cita posta. E o buscador ten lapela de Foro.",
-        "Se unha mensaxe non debería estar aí, «Denunciar»: revisámola nós."
-      ],
-      "eu": [
-        "Foroan mezu jakin bati erantzun diezaiokezu orain, ez hariari bakarrik: erantzuna haren azpian geratzen da, bakoitzak nori erantzuten dion esaten du, eta adarrak tolestu egiten dira ez galtzeko.",
-        "Aipatu webean dagoena: «Artxibotik aipatu» botoiarekin filmak (Zinema irekikoak ere), aldizkariak, liburuak, artikuluak, dosierrak eta bildumak bilatzen dituzu, eta mezuan txartel gisa agertzen dira, azala eta estekarekin. Beste mezu baten zati bat ere aipa dezakezu, eta argitaratu aurretik nola geratuko den ikusi.",
-        "Bozkatu gustuko dituzun hariak eta erantzunak. Erantzunak botoen, zaharrenen edo berrienen arabera ordenatzen dira, eta hariak jardueraren, berrien edo bozkatuenen arabera.",
-        "Norbaitek zure hariari edo zure mezu bati erantzuten dionean, Jakinarazpenetan ikusiko duzu.",
-        "Foroa hobeto irakurtzen da: kutxarik gabe, elkarrizketa bakoitzeko lerro batekin eta ordua txiki («duela 20 min»).",
-        "Editatu zure mezuak («editatua» marka geratzen da), ezkutatu film baten amaiera Spoiler botoiarekin eta aipatu norbait @ bidez: abisu bat jasoko du.",
-        "Jarraitu interesatzen zaizkizun hariak eta zerrendan «3 berri» eta irakurri gabekoan «Berria» marka ikusiko dituzu. Nahi baduzu, posta bidez ere bai (zure kontuan, Hobespenak).",
-        "Film bakoitzak (Zinema irekikoak ere) bere inguruko foroko elkarrizketak erakusten ditu, eta botoi bat aipua jarrita berri bat irekitzeko. Bilatzaileak Foroa fitxa du.",
-        "Mezu batek hor egon behar ez badu, «Salatu»: guk berrikusiko dugu."
-      ],
-      "ca": [
-        "Al fòrum ja pots respondre a un missatge concret, no només al fil: la resposta queda a sota, cadascuna diu a qui contesta i les branques es pleguen per no perdre’s.",
-        "Cita el que hi ha al web: amb «Citar de l’arxiu» cerques pel·lícules (també les de Cinema obert), revistes de l’hemeroteca, llibres, articles, dossiers i col·leccions, i surten al missatge com una targeta amb la portada i l’enllaç. També pots citar un tros d’un altre missatge i veure com quedarà abans de publicar.",
-        "Vota els fils i les respostes que t’agradin. Les respostes s’ordenen per vots, antigues o recents, i els fils per activitat, nous o més votats.",
-        "Quan algú respon al teu fil o a un missatge teu, t’avisa Notificacions.",
-        "El fòrum es llegeix millor: sense caixes, amb una línia per conversa i l’hora en petit («fa 20 min»).",
-        "Edita els teus missatges (queda la marca «editat»), tapa el que destripi una pel·lícula amb el botó Espòiler i anomena algú amb @: li arriba un avís.",
-        "Segueix els fils que t’interessen i veuràs «3 noves» a la llista i la marca «Nou» al que no havies llegit. Si vols, també per correu (al teu compte, Preferències).",
-        "Cada pel·lícula (també les de Cinema obert) mostra les converses del fòrum que en parlen, amb un botó per obrir-ne una de nova amb la cita posada. I el cercador té pestanya de Fòrum.",
-        "Si un missatge no hauria de ser-hi, «Denunciar»: el revisarem nosaltres."
-      ]
-    }
-  },
-  {
-    "version": "1.20",
+    "version": "1.18",
     "date": "2026-11-07",
     "title": {
       "es": "Foro y cineclub, juegos de cine y reseñas de la comunidad",
@@ -498,7 +429,7 @@
     }
   },
   {
-    "version": "1.19",
+    "version": "1.17",
     "date": "2026-11-02",
     "title": {
       "es": "Un Atlas nuevo y tu propio mapa del cine",
@@ -561,7 +492,7 @@
     }
   },
   {
-    "version": "1.18",
+    "version": "1.16",
     "date": "2026-10-31",
     "title": {
       "es": "Estrenos, una web más rápida y «volver» sin bucles",
@@ -634,7 +565,7 @@
     }
   },
   {
-    "version": "1.17",
+    "version": "1.15",
     "date": "2026-10-29",
     "title": {
       "es": "Tu reto del año, la actividad de quienes sigues y avisos de plataformas",
@@ -707,7 +638,7 @@
     }
   },
   {
-    "version": "1.16",
+    "version": "1.14",
     "date": "2026-10-27",
     "title": {
       "es": "Tu diario de cine, Letterboxd y tu año en cine",
@@ -780,7 +711,7 @@
     }
   },
   {
-    "version": "1.15",
+    "version": "1.13",
     "date": "2026-10-25",
     "title": {
       "es": "Una web mejor ordenada y recomendaciones más finas",
@@ -838,7 +769,7 @@
     }
   },
   {
-    "version": "1.14",
+    "version": "1.12",
     "date": "2026-10-22",
     "title": {
       "es": "La web se instala como aplicación",
@@ -876,7 +807,7 @@
     }
   },
   {
-    "version": "1.13",
+    "version": "1.11",
     "date": "2026-10-20",
     "title": {
       "es": "Once artículos nuevos y contador de visitas",
@@ -909,101 +840,55 @@
     }
   },
   {
-    "version": "1.12.1",
+    "version": "1.10",
     "date": "2026-10-01",
     "title": {
-      "es": "Artículo: el palmarés de San Sebastián",
-      "en": "Article: the San Sebastián winners",
-      "gl": "Artigo: o palmarés de San Sebastián",
-      "eu": "Artikulua: Zinemaldiaren palmaresa",
-      "ca": "Article: el palmarès de Sant Sebastià"
-    },
-    "changes": {
-      "es": [
-        "Nuevo artículo sobre el Festival de San Sebastián 2026: la Concha de Oro para la que probablemente sea la última película de Mike Leigh, el resto del palmarés y los dos premios del público, que fueron para «La bola negra» y para «NAZA», el documental sobre los algoritmos que eligen objetivos en Gaza."
-      ],
-      "en": [
-        "New article on the 2026 San Sebastián Film Festival: the Golden Shell for what is probably Mike Leigh’s last film, the rest of the winners and the two audience awards, which went to “La bola negra” and to “NAZA”, the documentary about the algorithms that pick targets in Gaza."
-      ],
-      "gl": [
-        "Novo artigo sobre o Festival de San Sebastián 2026: a Concha de Ouro para a que probablemente sexa a última película de Mike Leigh, o resto do palmarés e os dous premios do público, que foron para «La bola negra» e para «NAZA», o documental sobre os algoritmos que escollen obxectivos en Gaza."
-      ],
-      "eu": [
-        "Artikulu berria 2026ko Zinemaldiari buruz: Urrezko Maskorra Mike Leighen azkena izango den filmarentzat, gainerako palmaresa eta publikoaren bi sariak, «La bola negra»rentzat eta «NAZA»rentzat izan zirenak, Gazan helburuak aukeratzen dituzten algoritmoei buruzko dokumentala."
-      ],
-      "ca": [
-        "Nou article sobre el Festival de Sant Sebastià 2026: la Conquilla d’Or per a la que probablement sigui l’última pel·lícula de Mike Leigh, la resta del palmarès i els dos premis del públic, que van ser per a «La bola negra» i per a «NAZA», el documental sobre els algoritmes que trien objectius a Gaza."
-      ]
-    }
-  },
-  {
-    "version": "1.12",
-    "date": "2026-10-01",
-    "title": {
-      "es": "Cuentas confirmadas por correo",
-      "en": "Accounts confirmed by email",
-      "gl": "Contas confirmadas por correo",
-      "eu": "Kontuak posta bidez berretsita",
-      "ca": "Comptes confirmats per correu"
+      "es": "Cuentas confirmadas por correo y dos artículos: «La bola negra» y el palmarés de San Sebastián",
+      "en": "Accounts confirmed by email and two articles: “La bola negra” and the San Sebastián winners",
+      "gl": "Contas confirmadas por correo e dous artigos: «La bola negra» e o palmarés de San Sebastián",
+      "eu": "Kontuak posta bidez berretsita eta bi artikulu: «La bola negra» eta Zinemaldiaren palmaresa",
+      "ca": "Comptes confirmats per correu i dos articles: «La bola negra» i el palmarès de Sant Sebastià"
     },
     "changes": {
       "es": [
         "Al crear una cuenta hay que confirmar el correo: llega un enlace y, hasta pulsarlo, la cuenta no entra. Así no se pueden registrar direcciones que no son de quien las escribe. Las cuentas que ya existían siguen funcionando igual.",
         "La recuperación de contraseña vuelve a funcionar: pedía el enlace a una dirección que ya no existía, decía «te hemos enviado un correo» y no enviaba nada. Ahora sale de verdad, caduca en una hora y solo sirve una vez.",
-        "Los correos de la web (confirmar la cuenta, cambiar la contraseña) van maquetados como el sitio y escritos en el idioma desde el que se piden."
+        "Los correos de la web (confirmar la cuenta, cambiar la contraseña) van maquetados como el sitio y escritos en el idioma desde el que se piden.",
+        "Nuevo artículo de Cine Archive sobre «La bola negra», de Los Javis: por qué la eligió la Academia como candidata española al Oscar internacional, la obra de Lorca de la que parte, el premio de Cannes, los premios del público de Toronto y San Sebastián, su estreno en España y el calendario hasta las nominaciones. Con cifras, cabecera y las cuatro películas enlazadas a sus fichas.",
+        "Nuevo artículo sobre el Festival de San Sebastián 2026: la Concha de Oro para la que probablemente sea la última película de Mike Leigh, el resto del palmarés y los dos premios del público, que fueron para «La bola negra» y para «NAZA», el documental sobre los algoritmos que eligen objetivos en Gaza."
       ],
       "en": [
         "Creating an account now requires confirming your email: a link arrives and until you press it the account cannot sign in. Addresses that are not yours can no longer be registered. Existing accounts are unaffected.",
         "Password recovery works again: it asked a route that no longer existed, said “we have sent you an email” and sent nothing. Now it really goes out, expires in an hour and works only once.",
-        "The site’s emails (confirm account, change password) are laid out like the site and written in the language they were requested from."
+        "The site’s emails (confirm account, change password) are laid out like the site and written in the language they were requested from.",
+        "New Cine Archive article on “La bola negra”, by Los Javis: why the Academy chose it as Spain’s candidate for the International Feature Oscar, the Lorca play it starts from, the Cannes prize, the audience awards in Toronto and San Sebastián, its release in Spain and the calendar up to the nominations. With key figures, header image and the four films linked to their pages.",
+        "New article on the 2026 San Sebastián Film Festival: the Golden Shell for what is probably Mike Leigh’s last film, the rest of the winners and the two audience awards, which went to “La bola negra” and to “NAZA”, the documentary about the algorithms that pick targets in Gaza."
       ],
       "gl": [
         "Ao crear unha conta hai que confirmar o correo: chega unha ligazón e, ata premela, a conta non entra. Así non se poden rexistrar enderezos que non son de quen os escribe. As contas que xa existían seguen igual.",
         "A recuperación de contrasinal volve funcionar: pedía a ligazón a un enderezo que xa non existía, dicía «enviámosche un correo» e non enviaba nada. Agora sae de verdade, caduca nunha hora e só serve unha vez.",
-        "Os correos da web (confirmar a conta, cambiar o contrasinal) van maquetados coma o sitio e escritos no idioma desde o que se piden."
+        "Os correos da web (confirmar a conta, cambiar o contrasinal) van maquetados coma o sitio e escritos no idioma desde o que se piden.",
+        "Novo artigo de Cine Archive sobre «La bola negra», de Los Javis: por que a elixiu a Academia como candidata española ao Oscar internacional, a obra de Lorca da que parte, o premio de Cannes, os premios do público de Toronto e San Sebastián, a súa estrea en España e o calendario ata as nominacións. Con cifras, cabeceira e as catro películas ligadas ás súas fichas.",
+        "Novo artigo sobre o Festival de San Sebastián 2026: a Concha de Ouro para a que probablemente sexa a última película de Mike Leigh, o resto do palmarés e os dous premios do público, que foron para «La bola negra» e para «NAZA», o documental sobre os algoritmos que escollen obxectivos en Gaza."
       ],
       "eu": [
         "Kontu bat sortzean helbide elektronikoa berretsi behar da: esteka bat iristen da eta, sakatu arte, kontuak ezin du sartu. Horrela ezin dira norberarenak ez diren helbideak erregistratu. Lehendik zeuden kontuek berdin jarraitzen dute.",
         "Pasahitza berreskuratzeko aukerak berriro funtzionatzen du: jada existitzen ez zen helbide bati eskatzen zion esteka, «mezu bat bidali dizugu» esaten zuen eta ez zuen ezer bidaltzen. Orain benetan ateratzen da, ordubetean iraungitzen da eta behin bakarrik balio du.",
-        "Webaren mezuak (kontua berretsi, pasahitza aldatu) webgunearen itxurarekin daude maketatuta eta eskatu diren hizkuntzan idatzita."
+        "Webaren mezuak (kontua berretsi, pasahitza aldatu) webgunearen itxurarekin daude maketatuta eta eskatu diren hizkuntzan idatzita.",
+        "Cine Archiveren artikulu berria «La bola negra»ri buruz, Los Javisena: zergatik aukeratu zuen Akademiak nazioarteko Oscarrerako Espainiako hautagai gisa, abiapuntu duen Lorcaren obra, Cannesko saria, Torontoko eta Donostiako publikoaren sariak, Espainiako estreinaldia eta izendapenetarainoko egutegia. Zifrekin, goiburuarekin eta lau filmak beren fitxetara lotuta.",
+        "Artikulu berria 2026ko Zinemaldiari buruz: Urrezko Maskorra Mike Leighen azkena izango den filmarentzat, gainerako palmaresa eta publikoaren bi sariak, «La bola negra»rentzat eta «NAZA»rentzat izan zirenak, Gazan helburuak aukeratzen dituzten algoritmoei buruzko dokumentala."
       ],
       "ca": [
         "En crear un compte cal confirmar el correu: arriba un enllaç i, fins que no el premis, el compte no entra. Així no es poden registrar adreces que no són de qui les escriu. Els comptes que ja existien continuen igual.",
         "La recuperació de contrasenya torna a funcionar: demanava l’enllaç a una adreça que ja no existia, deia «t’hem enviat un correu» i no enviava res. Ara surt de debò, caduca al cap d’una hora i només serveix una vegada.",
-        "Els correus del web (confirmar el compte, canviar la contrasenya) van maquetats com el lloc i escrits en l’idioma des del qual es demanen."
+        "Els correus del web (confirmar el compte, canviar la contrasenya) van maquetats com el lloc i escrits en l’idioma des del qual es demanen.",
+        "Nou article de Cine Archive sobre «La bola negra», de Los Javis: per què l’Acadèmia la va triar com a candidata espanyola a l’Oscar internacional, l’obra de Lorca de què parteix, el premi de Canes, els premis del públic de Toronto i Sant Sebastià, la seva estrena a Espanya i el calendari fins a les nominacions. Amb xifres, capçalera i les quatre pel·lícules enllaçades a les seves fitxes.",
+        "Nou article sobre el Festival de Sant Sebastià 2026: la Conquilla d’Or per a la que probablement sigui l’última pel·lícula de Mike Leigh, la resta del palmarès i els dos premis del públic, que van ser per a «La bola negra» i per a «NAZA», el documental sobre els algoritmes que trien objectius a Gaza."
       ]
     }
   },
   {
-    "version": "1.11.1",
-    "date": "2026-10-01",
-    "title": {
-      "es": "Artículo: «La bola negra», candidata al Oscar",
-      "en": "Article: “La bola negra”, Oscar candidate",
-      "gl": "Artigo: «La bola negra», candidata ao Oscar",
-      "eu": "Artikulua: «La bola negra», Oscarrerako hautagaia",
-      "ca": "Article: «La bola negra», candidata a l’Oscar"
-    },
-    "changes": {
-      "es": [
-        "Nuevo artículo de Cine Archive sobre «La bola negra», de Los Javis: por qué la eligió la Academia como candidata española al Oscar internacional, la obra de Lorca de la que parte, el premio de Cannes, los premios del público de Toronto y San Sebastián, su estreno en España y el calendario hasta las nominaciones. Con cifras, cabecera y las cuatro películas enlazadas a sus fichas."
-      ],
-      "en": [
-        "New Cine Archive article on “La bola negra”, by Los Javis: why the Academy chose it as Spain’s candidate for the International Feature Oscar, the Lorca play it starts from, the Cannes prize, the audience awards in Toronto and San Sebastián, its release in Spain and the calendar up to the nominations. With key figures, header image and the four films linked to their pages."
-      ],
-      "gl": [
-        "Novo artigo de Cine Archive sobre «La bola negra», de Los Javis: por que a elixiu a Academia como candidata española ao Oscar internacional, a obra de Lorca da que parte, o premio de Cannes, os premios do público de Toronto e San Sebastián, a súa estrea en España e o calendario ata as nominacións. Con cifras, cabeceira e as catro películas ligadas ás súas fichas."
-      ],
-      "eu": [
-        "Cine Archiveren artikulu berria «La bola negra»ri buruz, Los Javisena: zergatik aukeratu zuen Akademiak nazioarteko Oscarrerako Espainiako hautagai gisa, abiapuntu duen Lorcaren obra, Cannesko saria, Torontoko eta Donostiako publikoaren sariak, Espainiako estreinaldia eta izendapenetarainoko egutegia. Zifrekin, goiburuarekin eta lau filmak beren fitxetara lotuta."
-      ],
-      "ca": [
-        "Nou article de Cine Archive sobre «La bola negra», de Los Javis: per què l’Acadèmia la va triar com a candidata espanyola a l’Oscar internacional, l’obra de Lorca de què parteix, el premi de Canes, els premis del públic de Toronto i Sant Sebastià, la seva estrena a Espanya i el calendari fins a les nominacions. Amb xifres, capçalera i les quatre pel·lícules enllaçades a les seves fitxes."
-      ]
-    }
-  },
-  {
-    "version": "1.11",
+    "version": "1.9",
     "date": "2026-09-16",
     "title": {
       "es": "Portada con carrusel de novedades",
@@ -1036,113 +921,67 @@
     }
   },
   {
-    "version": "1.10",
+    "version": "1.8",
     "date": "2026-09-15",
     "title": {
-      "es": "Etiquetas de usuario y artículos de Cine Archive",
-      "en": "User badges and Cine Archive articles",
-      "gl": "Etiquetas de usuario e artigos de Cine Archive",
-      "eu": "Erabiltzaile-etiketak eta Cine Archive-ren artikuluak",
-      "ca": "Etiquetes d’usuari i articles de Cine Archive"
-    },
-    "changes": {
-      "es": [
-        "Etiquetas junto al nombre de usuario —«Fundador», «Crítica invitada», lo que decida la casa—, visibles en el perfil público, en las reseñas y en la cuenta. Se crean y se asignan desde el panel de administración, con tres estilos y una descripción opcional que sale al pasar el ratón.",
-        "Artículos de Cine Archive: piezas de actualidad firmadas por la casa, con fecha, fuentes y películas enlazadas, al pie de la portada. Los dos primeros: los Emmy 2026 y el año de Robert Pattinson."
-      ],
-      "en": [
-        "Badges next to the user name —“Founder”, “Guest critic”, whatever the house decides—, visible on the public profile, on reviews and in the account. Created and assigned from the admin panel, with three styles and an optional description shown on hover.",
-        "Cine Archive articles: current pieces signed by the house, dated, sourced and linked to their films, at the foot of the front page. The first two: the 2026 Emmys and Robert Pattinson’s year."
-      ],
-      "gl": [
-        "Etiquetas xunto ao nome de usuario —«Fundador», «Crítica invitada», o que decida a casa—, visibles no perfil público, nas reseñas e na conta. Créanse e asígnanse desde o panel de administración, con tres estilos e unha descrición opcional que sae ao pasar o rato.",
-        "Artigos de Cine Archive: pezas de actualidade asinadas pola casa, con data, fontes e películas ligadas, ao pé da portada. Os dous primeiros: os Emmy 2026 e o ano de Robert Pattinson."
-      ],
-      "eu": [
-        "Etiketak erabiltzaile-izenaren ondoan —«Sortzailea», «Kritikari gonbidatua», etxeak erabakitzen duena—, profil publikoan, kritiketan eta kontuan ikusgai. Administrazio-paneletik sortzen eta esleitzen dira, hiru estilorekin eta sagua gainean jartzean agertzen den aukerako deskribapen batekin.",
-        "Cine Archive-ren artikuluak: etxeak sinatutako gaurkotasuneko piezak, datarekin, iturriekin eta filmetara estekatuta, hasierako orriaren oinean. Lehen biak: 2026ko Emmyak eta Robert Pattinsonen urtea."
-      ],
-      "ca": [
-        "Etiquetes al costat del nom d’usuari —«Fundador», «Crítica convidada», el que decideixi la casa—, visibles al perfil públic, a les ressenyes i al compte. Es creen i s’assignen des del panell d’administració, amb tres estils i una descripció opcional que surt en passar el ratolí.",
-        "Articles de Cine Archive: peces d’actualitat signades per la casa, amb data, fonts i pel·lícules enllaçades, al peu de la portada. Els dos primers: els Emmy 2026 i l’any de Robert Pattinson."
-      ]
-    }
-  },
-  {
-    "version": "1.9",
-    "date": "2026-09-15",
-    "title": {
-      "es": "«Para ti» explica cada recomendación, y la cuenta se ordena",
-      "en": "“For you” explains every pick, and the account page gets in order",
-      "gl": "«Para ti» explica cada recomendación, e a conta ordénase",
-      "eu": "«Zuretzat»-ek gomendio bakoitza azaltzen du, eta kontua ordenatzen da",
-      "ca": "«Per a tu» explica cada recomanació, i el compte s’ordena"
+      "es": "«Para ti» explica cada recomendación, la cuenta se ordena, etiquetas de usuario y artículos de Cine Archive",
+      "en": "“For you” explains every pick, the account page gets in order, user badges and Cine Archive articles",
+      "gl": "«Para ti» explica cada recomendación, a conta ordénase, etiquetas de usuario e artigos de Cine Archive",
+      "eu": "«Zuretzat»-ek gomendio bakoitza azaltzen du, kontua ordenatzen da, erabiltzaile-etiketak eta Cine Archive-ren artikuluak",
+      "ca": "«Per a tu» explica cada recomanació, el compte s’ordena, etiquetes d’usuari i articles de Cine Archive"
     },
     "changes": {
       "es": [
         "Recomendaciones repartidas por motivo: cada director favorito, cada película que valoraste alto y cada género favorito aporta las suyas por turnos, en vez de que un solo género lo copara todo. Y cada cartel dice por qué está ahí: «Porque viste El padrino», «Porque te gusta Agnès Varda», «Género favorito · Terror».",
         "Los directores favoritos se eligen ahora con un buscador, de una lista con foto y películas conocidas. Antes se escribían a mano, y «Ozu» a secas se interpretaba como una actriz.",
         "Los directores recomendados salen de su filmografía como directores, no de cualquier crédito: se acabaron los guiones y producciones ajenas colándose por el nombre.",
-        "Mi cuenta, rehecha para pantallas grandes: quién eres y tu actividad a la izquierda, fijos al hacer scroll; perfil, preferencias y solicitudes a la derecha en paneles. Los géneros aparecen traducidos también en gallego, euskera y catalán."
-      ],
-      "en": [
-        "Recommendations are now shared out by reason: every favourite director, every film you rated highly and every favourite genre contributes its picks in turn, instead of a single genre taking over. And every poster says why it is there: “Because you watched The Godfather”, “Because you like Agnès Varda”, “Favourite genre · Horror”.",
-        "Favourite directors are now chosen with a search box, from a list with photo and known films. Before they were typed by hand, and plain “Ozu” was taken for an actress.",
-        "Recommended directors come from their filmography as directors, not from any credit: no more other people’s scripts and productions sneaking in by name.",
-        "My account, rebuilt for large screens: who you are and your activity on the left, pinned while scrolling; profile, preferences and requests on the right as panels. Genres now show translated in Galician, Basque and Catalan too."
-      ],
-      "gl": [
-        "Recomendacións repartidas por motivo: cada director favorito, cada película que valoraches alto e cada xénero favorito achega as súas por quendas, en vez de que un só xénero o copase todo. E cada cartel di por que está aí: «Porque viches O padriño», «Porque che gusta Agnès Varda», «Xénero favorito · Terror».",
-        "Os directores favoritos escóllense agora cun buscador, dunha lista con foto e películas coñecidas. Antes escribíanse a man, e «Ozu» a secas interpretábase como unha actriz.",
-        "Os directores recomendados saen da súa filmografía como directores, non de calquera crédito: acabáronse os guións e producións alleas coándose polo nome.",
-        "A miña conta, refeita para pantallas grandes: quen es e a túa actividade á esquerda, fixos ao facer scroll; perfil, preferencias e solicitudes á dereita en paneis. Os xéneros aparecen traducidos tamén en galego, éuscaro e catalán."
-      ],
-      "eu": [
-        "Gomendioak arrazoiaren arabera banatuta: gogoko zuzendari bakoitzak, altu baloratu zenuen film bakoitzak eta gogoko genero bakoitzak bereak ekartzen ditu txandaka, genero bakar batek dena hartu beharrean. Eta kartel bakoitzak esaten du zergatik dagoen hor: «Aitabitxia ikusi zenuelako», «Agnès Varda gustatzen zaizulako», «Genero gogokoa · Beldurra».",
-        "Gogoko zuzendariak bilatzaile batekin aukeratzen dira orain, argazkia eta film ezagunak dituen zerrenda batetik. Lehen eskuz idazten ziren, eta «Ozu» hutsa aktore bat bezala hartzen zen.",
-        "Gomendatutako zuzendariak zuzendari gisa duten filmografiatik datoz, ez edozein kreditutik: amaitu dira besteen gidoiak eta ekoizpenak izenagatik sartzea.",
-        "Nire kontua, pantaila handietarako berregina: nor zaren eta zure jarduera ezkerrean, scroll egitean finko; profila, hobespenak eta eskaerak eskuinean paneletan. Generoak galegoz, euskaraz eta katalanez ere itzulita agertzen dira."
-      ],
-      "ca": [
-        "Recomanacions repartides per motiu: cada director preferit, cada pel·lícula que vas valorar alt i cada gènere preferit aporta les seves per torns, en lloc que un sol gènere ho acapari tot. I cada cartell diu per què hi és: «Perquè vas veure El padrí», «Perquè t’agrada Agnès Varda», «Gènere preferit · Terror».",
-        "Els directors preferits es trien ara amb un cercador, d’una llista amb foto i pel·lícules conegudes. Abans s’escrivien a mà, i «Ozu» a seques s’interpretava com una actriu.",
-        "Els directors recomanats surten de la seva filmografia com a directors, no de qualsevol crèdit: s’han acabat els guions i produccions alienes colant-se pel nom.",
-        "El meu compte, refet per a pantalles grans: qui ets i la teva activitat a l’esquerra, fixos en fer scroll; perfil, preferències i sol·licituds a la dreta en panells. Els gèneres apareixen traduïts també en gallec, basc i català."
-      ]
-    }
-  },
-  {
-    "version": "1.8.1",
-    "date": "2026-09-15",
-    "title": {
-      "es": "La base de datos adelgaza",
-      "en": "The database slims down",
-      "gl": "A base de datos adelgaza",
-      "eu": "Datu-basea argaltzen da",
-      "ca": "La base de dades s’aprima"
-    },
-    "changes": {
-      "es": [
+        "Mi cuenta, rehecha para pantallas grandes: quién eres y tu actividad a la izquierda, fijos al hacer scroll; perfil, preferencias y solicitudes a la derecha en paneles. Los géneros aparecen traducidos también en gallego, euskera y catalán.",
+        "Etiquetas junto al nombre de usuario —«Fundador», «Crítica invitada», lo que decida la casa—, visibles en el perfil público, en las reseñas y en la cuenta. Se crean y se asignan desde el panel de administración, con tres estilos y una descripción opcional que sale al pasar el ratón.",
+        "Artículos de Cine Archive: piezas de actualidad firmadas por la casa, con fecha, fuentes y películas enlazadas, al pie de la portada. Los dos primeros: los Emmy 2026 y el año de Robert Pattinson.",
         "Las fichas de película se guardan podadas: solo lo que la web enseña (reparto corto, director, similares recortados) en vez de la respuesta entera de TMDB. La caché ocupa cuatro veces menos y las fichas se leen más rápido; no se pierde ningún dato visible.",
         "Se retiran los restos de Watchmode, que dejó de usarse en la 1.6: una tabla y dos columnas vacías.",
         "Rotación de los registros de los contenedores en el servidor, que crecían sin límite."
       ],
       "en": [
+        "Recommendations are now shared out by reason: every favourite director, every film you rated highly and every favourite genre contributes its picks in turn, instead of a single genre taking over. And every poster says why it is there: “Because you watched The Godfather”, “Because you like Agnès Varda”, “Favourite genre · Horror”.",
+        "Favourite directors are now chosen with a search box, from a list with photo and known films. Before they were typed by hand, and plain “Ozu” was taken for an actress.",
+        "Recommended directors come from their filmography as directors, not from any credit: no more other people’s scripts and productions sneaking in by name.",
+        "My account, rebuilt for large screens: who you are and your activity on the left, pinned while scrolling; profile, preferences and requests on the right as panels. Genres now show translated in Galician, Basque and Catalan too.",
+        "Badges next to the user name —“Founder”, “Guest critic”, whatever the house decides—, visible on the public profile, on reviews and in the account. Created and assigned from the admin panel, with three styles and an optional description shown on hover.",
+        "Cine Archive articles: current pieces signed by the house, dated, sourced and linked to their films, at the foot of the front page. The first two: the 2026 Emmys and Robert Pattinson’s year.",
         "Film entries are now stored trimmed: only what the site shows (short cast, director, trimmed similar films) instead of the whole TMDB response. The cache takes four times less space and entries load faster; no visible data is lost.",
         "The remains of Watchmode, unused since 1.6, are removed: one table and two empty columns.",
         "Container logs on the server now rotate instead of growing without limit."
       ],
       "gl": [
+        "Recomendacións repartidas por motivo: cada director favorito, cada película que valoraches alto e cada xénero favorito achega as súas por quendas, en vez de que un só xénero o copase todo. E cada cartel di por que está aí: «Porque viches O padriño», «Porque che gusta Agnès Varda», «Xénero favorito · Terror».",
+        "Os directores favoritos escóllense agora cun buscador, dunha lista con foto e películas coñecidas. Antes escribíanse a man, e «Ozu» a secas interpretábase como unha actriz.",
+        "Os directores recomendados saen da súa filmografía como directores, non de calquera crédito: acabáronse os guións e producións alleas coándose polo nome.",
+        "A miña conta, refeita para pantallas grandes: quen es e a túa actividade á esquerda, fixos ao facer scroll; perfil, preferencias e solicitudes á dereita en paneis. Os xéneros aparecen traducidos tamén en galego, éuscaro e catalán.",
+        "Etiquetas xunto ao nome de usuario —«Fundador», «Crítica invitada», o que decida a casa—, visibles no perfil público, nas reseñas e na conta. Créanse e asígnanse desde o panel de administración, con tres estilos e unha descrición opcional que sae ao pasar o rato.",
+        "Artigos de Cine Archive: pezas de actualidade asinadas pola casa, con data, fontes e películas ligadas, ao pé da portada. Os dous primeiros: os Emmy 2026 e o ano de Robert Pattinson.",
         "As fichas de película gárdanse podadas: só o que a web ensina (reparto curto, director, similares recortados) en vez da resposta enteira de TMDB. A caché ocupa catro veces menos e as fichas lense máis rápido; non se perde ningún dato visible.",
         "Retíranse os restos de Watchmode, que deixou de usarse na 1.6: unha táboa e dúas columnas baleiras.",
         "Rotación dos rexistros dos contedores no servidor, que medraban sen límite."
       ],
       "eu": [
+        "Gomendioak arrazoiaren arabera banatuta: gogoko zuzendari bakoitzak, altu baloratu zenuen film bakoitzak eta gogoko genero bakoitzak bereak ekartzen ditu txandaka, genero bakar batek dena hartu beharrean. Eta kartel bakoitzak esaten du zergatik dagoen hor: «Aitabitxia ikusi zenuelako», «Agnès Varda gustatzen zaizulako», «Genero gogokoa · Beldurra».",
+        "Gogoko zuzendariak bilatzaile batekin aukeratzen dira orain, argazkia eta film ezagunak dituen zerrenda batetik. Lehen eskuz idazten ziren, eta «Ozu» hutsa aktore bat bezala hartzen zen.",
+        "Gomendatutako zuzendariak zuzendari gisa duten filmografiatik datoz, ez edozein kreditutik: amaitu dira besteen gidoiak eta ekoizpenak izenagatik sartzea.",
+        "Nire kontua, pantaila handietarako berregina: nor zaren eta zure jarduera ezkerrean, scroll egitean finko; profila, hobespenak eta eskaerak eskuinean paneletan. Generoak galegoz, euskaraz eta katalanez ere itzulita agertzen dira.",
+        "Etiketak erabiltzaile-izenaren ondoan —«Sortzailea», «Kritikari gonbidatua», etxeak erabakitzen duena—, profil publikoan, kritiketan eta kontuan ikusgai. Administrazio-paneletik sortzen eta esleitzen dira, hiru estilorekin eta sagua gainean jartzean agertzen den aukerako deskribapen batekin.",
+        "Cine Archive-ren artikuluak: etxeak sinatutako gaurkotasuneko piezak, datarekin, iturriekin eta filmetara estekatuta, hasierako orriaren oinean. Lehen biak: 2026ko Emmyak eta Robert Pattinsonen urtea.",
         "Filmen fitxak inausita gordetzen dira: webguneak erakusten duena bakarrik (aktore-zerrenda laburra, zuzendaria, antzeko moztuak), TMDBren erantzun osoaren ordez. Cacheak lau aldiz leku gutxiago hartzen du eta fitxak azkarrago irakurtzen dira; ez da datu ikusgairik galtzen.",
         "1.6tik erabiltzen ez zen Watchmoderen hondarrak kentzen dira: taula bat eta bi zutabe huts.",
         "Zerbitzariko edukiontzien erregistroen errotazioa, mugarik gabe hazten baitziren."
       ],
       "ca": [
+        "Recomanacions repartides per motiu: cada director preferit, cada pel·lícula que vas valorar alt i cada gènere preferit aporta les seves per torns, en lloc que un sol gènere ho acapari tot. I cada cartell diu per què hi és: «Perquè vas veure El padrí», «Perquè t’agrada Agnès Varda», «Gènere preferit · Terror».",
+        "Els directors preferits es trien ara amb un cercador, d’una llista amb foto i pel·lícules conegudes. Abans s’escrivien a mà, i «Ozu» a seques s’interpretava com una actriu.",
+        "Els directors recomanats surten de la seva filmografia com a directors, no de qualsevol crèdit: s’han acabat els guions i produccions alienes colant-se pel nom.",
+        "El meu compte, refet per a pantalles grans: qui ets i la teva activitat a l’esquerra, fixos en fer scroll; perfil, preferències i sol·licituds a la dreta en panells. Els gèneres apareixen traduïts també en gallec, basc i català.",
+        "Etiquetes al costat del nom d’usuari —«Fundador», «Crítica convidada», el que decideixi la casa—, visibles al perfil públic, a les ressenyes i al compte. Es creen i s’assignen des del panell d’administració, amb tres estils i una descripció opcional que surt en passar el ratolí.",
+        "Articles de Cine Archive: peces d’actualitat signades per la casa, amb data, fonts i pel·lícules enllaçades, al peu de la portada. Els dos primers: els Emmy 2026 i l’any de Robert Pattinson.",
         "Les fitxes de pel·lícula es desen podades: només el que el web mostra (repartiment curt, director, similars retallats) en lloc de la resposta sencera de TMDB. La memòria cau ocupa quatre vegades menys i les fitxes es llegeixen més ràpid; no es perd cap dada visible.",
         "Es retiren les restes de Watchmode, que va deixar d’usar-se a la 1.6: una taula i dues columnes buides.",
         "Rotació dels registres dels contenidors al servidor, que creixien sense límit."
@@ -1150,7 +989,7 @@
     }
   },
   {
-    "version": "1.8",
+    "version": "1.7",
     "date": "2026-09-14",
     "title": {
       "es": "La hemeroteca y el cine abierto crecen",
@@ -1188,52 +1027,14 @@
     }
   },
   {
-    "version": "1.7",
-    "date": "2026-09-08",
-    "title": {
-      "es": "Dosieres especiales: cine palestino y cine saharaui",
-      "en": "Special dossiers: Palestinian and Sahrawi cinema",
-      "gl": "Dosieres especiais: cine palestino e cine saharauí",
-      "eu": "Dosier bereziak: zinema palestinarra eta saharauia",
-      "ca": "Dossiers especials: cinema palestí i cinema sahrauí"
-    },
-    "changes": {
-      "es": [
-        "Nueva sección en portada, entre «Encuentra tu cine» y los dosieres: los dosieres especiales, piezas de fondo sobre una cinematografía concreta y las condiciones en las que existe.",
-        "Los dos primeros: cine palestino —de la Unidad de Cine Palestino de 1968 al archivo saqueado en Beirut— y cine saharaui, con FiSahara y la escuela de cine de los campamentos de Tinduf.",
-        "Cada dosier trae cronología, festival, fuentes citadas y una selección de películas comentada que enlaza con sus fichas. Todo escrito entero en los cinco idiomas."
-      ],
-      "en": [
-        "A new section on the front page, between “Find your cinema” and the dossiers: the special dossiers, in-depth pieces on a particular cinema and the conditions it exists in.",
-        "The first two: Palestinian cinema —from the 1968 Palestine Film Unit to the archive looted in Beirut— and Sahrawi cinema, with FiSahara and the film school in the Tindouf camps.",
-        "Each dossier brings a chronology, a festival, cited sources and an annotated selection of films linking to their pages. All of it written in full in the five languages."
-      ],
-      "gl": [
-        "Nova sección na portada, entre «Atopa o teu cine» e os dosieres: os dosieres especiais, pezas de fondo sobre unha cinematografía concreta e as condicións nas que existe.",
-        "Os dous primeiros: cine palestino —da Unidade de Cine Palestino de 1968 ao arquivo saqueado en Beirut— e cine saharauí, con FiSahara e a escola de cine dos campamentos de Tinduf.",
-        "Cada dosier trae cronoloxía, festival, fontes citadas e unha selección de películas comentada que enlaza coas súas fichas. Todo escrito enteiro nos cinco idiomas."
-      ],
-      "eu": [
-        "Atal berria hasierako orrian, «Aurkitu zure zinema» eta dosierren artean: dosier bereziak, zinematografia jakin bati eta existitzeko dituen baldintzei buruzko sakoneko lanak.",
-        "Lehen biak: zinema palestinarra —1968ko Palestinako Zinema Unitatetik Beiruten lapurtutako artxiboraino— eta zinema saharauia, FiSaharekin eta Tindufeko esparruetako zinema-eskolarekin.",
-        "Dosier bakoitzak kronologia, jaialdia, aipatutako iturriak eta iruzkindutako film-hautaketa bat dakartza, filmen fitxetara estekatuta. Dena osorik idatzita bost hizkuntzetan."
-      ],
-      "ca": [
-        "Nova secció a la portada, entre «Troba el teu cinema» i els dossiers: els dossiers especials, peces de fons sobre una cinematografia concreta i les condicions en què existeix.",
-        "Els dos primers: cinema palestí —de la Unitat de Cinema Palestí del 1968 a l’arxiu saquejat a Beirut— i cinema sahrauí, amb FiSahara i l’escola de cinema dels campaments de Tinduf.",
-        "Cada dossier porta cronologia, festival, fonts citades i una selecció de pel·lícules comentada que enllaça amb les seves fitxes. Tot escrit sencer en els cinc idiomes."
-      ]
-    }
-  },
-  {
     "version": "1.6",
     "date": "2026-09-08",
     "title": {
-      "es": "Dónde ver, mapas de rodaje y la web sin /es",
-      "en": "Where to watch, filming maps and the site without /es",
-      "gl": "Onde ver, mapas de rodaxe e a web sen /es",
-      "eu": "Non ikusi, filmaketa-mapak eta webgunea /es gabe",
-      "ca": "On veure, mapes de rodatge i el web sense /es"
+      "es": "Dónde ver, mapas de rodaje, la web sin /es y los dosieres especiales de cine palestino y saharaui",
+      "en": "Where to watch, filming maps, the site without /es and special dossiers on Palestinian and Sahrawi cinema",
+      "gl": "Onde ver, mapas de rodaxe, a web sen /es e os dosieres especiais de cine palestino e saharauí",
+      "eu": "Non ikusi, filmaketa-mapak, webgunea /es gabe eta zinema palestinar eta saharauiari buruzko dosier bereziak",
+      "ca": "On veure, mapes de rodatge, el web sense /es i els dossiers especials de cinema palestí i sahrauí"
     },
     "changes": {
       "es": [
@@ -1244,7 +1045,10 @@
         "Cada ficha puede traer un mapa con las localizaciones de rodaje, distinguiendo el punto exacto de la ciudad aproximada. Los datos vienen de Wikidata y no siempre existen.",
         "Encuentra tu cine: «usar mi ubicación» ya funciona, el mapa tiene la estética del sitio, cada sala lleva su «cómo llegar» y aparecen salas que antes faltaban, como Multicines Los Arcos en Sevilla.",
         "Cine Archive se puede instalar en el móvil como una aplicación, y estrena canal RSS de novedades.",
-        "Las páginas públicas se guardan en caché: cargan bastante más rápido y el archivo aguanta mejor las visitas."
+        "Las páginas públicas se guardan en caché: cargan bastante más rápido y el archivo aguanta mejor las visitas.",
+        "Nueva sección en portada, entre «Encuentra tu cine» y los dosieres: los dosieres especiales, piezas de fondo sobre una cinematografía concreta y las condiciones en las que existe.",
+        "Los dos primeros: cine palestino —de la Unidad de Cine Palestino de 1968 al archivo saqueado en Beirut— y cine saharaui, con FiSahara y la escuela de cine de los campamentos de Tinduf.",
+        "Cada dosier trae cronología, festival, fuentes citadas y una selección de películas comentada que enlaza con sus fichas. Todo escrito entero en los cinco idiomas."
       ],
       "en": [
         "The site drops the “/es”: the home page is now plain cinearchive.es and Spanish addresses carry no prefix. The other languages keep theirs (/en, /gl, /eu, /ca) and old links still work.",
@@ -1254,7 +1058,10 @@
         "Film pages can now show a map of the shooting locations, telling an exact spot apart from an approximate city. The data comes from Wikidata and is not always there.",
         "Find your cinema: “use my location” works now, the map follows the site’s own look, every venue has directions, and venues that used to be missing show up, such as Multicines Los Arcos in Seville.",
         "Cine Archive can be installed on your phone as an app, and there is now an RSS feed of what’s new.",
-        "Public pages are cached: they load noticeably faster and the archive copes better with visitors."
+        "Public pages are cached: they load noticeably faster and the archive copes better with visitors.",
+        "A new section on the front page, between “Find your cinema” and the dossiers: the special dossiers, in-depth pieces on a particular cinema and the conditions it exists in.",
+        "The first two: Palestinian cinema —from the 1968 Palestine Film Unit to the archive looted in Beirut— and Sahrawi cinema, with FiSahara and the film school in the Tindouf camps.",
+        "Each dossier brings a chronology, a festival, cited sources and an annotated selection of films linking to their pages. All of it written in full in the five languages."
       ],
       "gl": [
         "A web perde o «/es»: a portada é agora cinearchive.es a secas e os enderezos en castelán van sen prefixo. Os demais idiomas conservan o seu (/en, /gl, /eu, /ca) e as ligazóns antigas seguen funcionando.",
@@ -1264,7 +1071,10 @@
         "Cada ficha pode traer un mapa coas localizacións de rodaxe, distinguindo o punto exacto da cidade aproximada. Os datos veñen de Wikidata e non sempre existen.",
         "Atopa o teu cine: «usar a miña localización» xa funciona, o mapa ten a estética do sitio, cada sala leva o seu «como chegar» e aparecen salas que antes faltaban, como Multicines Los Arcos en Sevilla.",
         "Cine Archive pódese instalar no móbil como unha aplicación, e estrea canle RSS de novidades.",
-        "As páxinas públicas gárdanse na caché: cargan bastante máis rápido e o arquivo aguanta mellor as visitas."
+        "As páxinas públicas gárdanse na caché: cargan bastante máis rápido e o arquivo aguanta mellor as visitas.",
+        "Nova sección na portada, entre «Atopa o teu cine» e os dosieres: os dosieres especiais, pezas de fondo sobre unha cinematografía concreta e as condicións nas que existe.",
+        "Os dous primeiros: cine palestino —da Unidade de Cine Palestino de 1968 ao arquivo saqueado en Beirut— e cine saharauí, con FiSahara e a escola de cine dos campamentos de Tinduf.",
+        "Cada dosier trae cronoloxía, festival, fontes citadas e unha selección de películas comentada que enlaza coas súas fichas. Todo escrito enteiro nos cinco idiomas."
       ],
       "eu": [
         "Webguneak «/es» galtzen du: hasiera-orria cinearchive.es hutsa da orain, eta gaztelaniazko helbideek ez dute aurrizkirik. Gainerako hizkuntzek berea gordetzen dute (/en, /gl, /eu, /ca) eta esteka zaharrek funtzionatzen jarraitzen dute.",
@@ -1274,7 +1084,10 @@
         "Fitxa bakoitzak filmaketa-kokalekuen mapa bat ekar dezake, puntu zehatza hiri hurbildutik bereizita. Datuak Wikidatatik datoz eta ez daude beti.",
         "Aurkitu zure zinema: «erabili nire kokapena» dagoeneko badabil, mapak webgunearen estetika du, areto bakoitzak bere «nola iritsi» darama eta lehen falta ziren aretoak agertzen dira, Sevillako Multicines Los Arcos kasu.",
         "Cine Archive mugikorrean aplikazio gisa instala daiteke, eta berritasunen RSS kanala estreinatzen du.",
-        "Orri publikoak katxean gordetzen dira: askoz azkarrago kargatzen dira eta artxiboak hobeto eusten die bisitei."
+        "Orri publikoak katxean gordetzen dira: askoz azkarrago kargatzen dira eta artxiboak hobeto eusten die bisitei.",
+        "Atal berria hasierako orrian, «Aurkitu zure zinema» eta dosierren artean: dosier bereziak, zinematografia jakin bati eta existitzeko dituen baldintzei buruzko sakoneko lanak.",
+        "Lehen biak: zinema palestinarra —1968ko Palestinako Zinema Unitatetik Beiruten lapurtutako artxiboraino— eta zinema saharauia, FiSaharekin eta Tindufeko esparruetako zinema-eskolarekin.",
+        "Dosier bakoitzak kronologia, jaialdia, aipatutako iturriak eta iruzkindutako film-hautaketa bat dakartza, filmen fitxetara estekatuta. Dena osorik idatzita bost hizkuntzetan."
       ],
       "ca": [
         "El web perd el «/es»: la portada és ara cinearchive.es a seques i les adreces en castellà van sense prefix. Els altres idiomes conserven el seu (/en, /gl, /eu, /ca) i els enllaços antics segueixen funcionant.",
@@ -1284,7 +1097,10 @@
         "Cada fitxa pot portar un mapa amb les localitzacions de rodatge, distingint el punt exacte de la ciutat aproximada. Les dades vénen de Wikidata i no sempre hi són.",
         "Troba el teu cinema: «fer servir la meva ubicació» ja funciona, el mapa té l’estètica del lloc, cada sala porta el seu «com arribar-hi» i apareixen sales que abans faltaven, com Multicines Los Arcos a Sevilla.",
         "Cine Archive es pot instal·lar al mòbil com una aplicació, i estrena canal RSS de novetats.",
-        "Les pàgines públiques es desen a la memòria cau: carreguen bastant més ràpid i l’arxiu aguanta millor les visites."
+        "Les pàgines públiques es desen a la memòria cau: carreguen bastant més ràpid i l’arxiu aguanta millor les visites.",
+        "Nova secció a la portada, entre «Troba el teu cinema» i els dossiers: els dossiers especials, peces de fons sobre una cinematografia concreta i les condicions en què existeix.",
+        "Els dos primers: cinema palestí —de la Unitat de Cinema Palestí del 1968 a l’arxiu saquejat a Beirut— i cinema sahrauí, amb FiSahara i l’escola de cinema dels campaments de Tinduf.",
+        "Cada dossier porta cronologia, festival, fonts citades i una selecció de pel·lícules comentada que enllaça amb les seves fitxes. Tot escrit sencer en els cinc idiomes."
       ]
     }
   },
