@@ -39,8 +39,9 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Revisar en el móvil lo añadido estas semanas (foro, notificaciones, estrenos, atlas)
 - [ ] Persona: el lugar de nacimiento viene de TMDB en inglés («Rimini, Emilia-Romagna, Italy»); valorar traducir al menos el país.
 - [ ] Rejillas `.ruled` con la última fila incompleta dejan una celda vacía cerrada (es a propósito, ver global.css); si molesta, decidir caso por caso (p. ej. /games con 5 juegos en 3 columnas).
-- [ ] Atlas: faltan textos propios para 32 movimientos (src/data/atlastextos.json; el test exige los 5 idiomas con los mismos párrafos). Siguientes: Hollywood clásico, edad de oro japonesa y mexicana, nueva ola japonesa y checoslovaca, nuevo cine alemán, iraní y coreano.
 - [ ] La crítica de su época, años 30-40 que no salieron: Sin novedad en el frente, Marruecos, El ángel azul, Al servicio de las damas, Detour, Barba Azul (la búsqueda no dio reseña: probar Variety y Motion Picture Daily con --desde/--hasta).
+- [ ] Programar también películas, libros y revistas los jueves. (1) Campo opcional `alta` (YYYY-MM-DD) en pdfilms.json, library.json y en el JSON de revistas. (2) Filtro por fecha como `publishedArticles` en listado, ficha (404 antes de su día), portada, buscador, sitemap y cineclub. (3) Pasar cinema/library/archive de `prerender = true` a servidor con caché corta (mirar la carga en el VPS). (4) Tests y calendario. Antes, preguntar a Sergio cuántas piezas de cada tipo salen por jueves.
+- [ ] Subir los textos de los 32 movimientos del atlas y la v1.21 del changelog (commit pendiente desde el 10-12; tests y build en verde).
 
 ## Última sesión
 
@@ -57,6 +58,11 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - La crítica de su época: 7 nuevas (37 en total), de 1930 a 1945, todas leídas en el escaneo: La gran jornada (Film Daily 5-10-1930, portada), La reina de Nueva York (Motion Picture Herald 27-11-1937), Los viajes de Gulliver (Film Daily 18-12-1939), Luna nueva (Photoplay abril 1940), Juan Nadie (Film Daily 13-3-1941), Superman: The Mechanical Monsters (Film Daily 19-12-1941) y Perversidad (Film Daily 21-12-1945). Método: la lista de candidatos del script casi nunca trae la reseña; se busca con inside.php en los números de Film Daily/Photoplay/MPH que da Lantern y se filtran fragmentos con «Director», «Cast», «Reviewed»…
 - Sinopsis gl/eu/ca: se miró en producción qué fichas de Cine abierto llevan noindex en gl/eu/ca (= TMDB sin sinopsis en ese idioma): 38 películas, 89 sinopsis escritas solo en el idioma que falta (sinopsis.json pasa de 42 a 80 entradas; el test ya admite entradas con un solo idioma).
 - Banda sonora: el enlace de Rate Your Music ya no lleva a un single (b969dae, subido). Discogs ya responde en producción (9 de 10 películas probadas).
+- Atlas: los 41 movimientos ya tienen su texto propio (3 párrafos, 5 idiomas, src/data/atlastextos.json). Hoy se escribieron los 32 que faltaban. El test exige ahora texto en todos: un movimiento nuevo en movements.json debe llevar el suyo.
+- Changelog v1.21 (10-12-2026): textos del atlas y enlace desde las fichas, 7 críticas de época, sinopsis gl/eu/ca, carruseles del móvil y enlace de Rate Your Music.
+- Prueba registrada (ok): npm test
+- Prueba registrada (ok): npm run build
+- Programar el jueves: hoy solo se programan artículos (src/data/programados, filtro por fecha en cada petición). Las películas, los libros y las revistas no tienen fecha de salida y sus páginas se generan en el build, así que aparecen en cuanto se despliegan. Propuesta a Sergio: campo `alta` opcional y páginas en servidor con caché corta. Falta que diga qué sale cada jueves aparte del artículo.
 
 ### 2026-12-09 noche, más tarde (SEO)
 - Visitas (panel del CRM): el 99 % «directo» es casi todo robots (/foro igual en los cinco idiomas; EE. UU. y China por delante de España). De buscadores, el índice de Bing (bing, duckduckgo, yahoo, ecosia) trae más que Google, y chatgpt.com es la primera web que enlaza.

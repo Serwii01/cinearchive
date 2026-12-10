@@ -61,12 +61,12 @@ describe('movimientos del atlas', () => {
     }
   });
 
-  it('el texto propio sale en su idioma, y vacío si no está escrito', () => {
+  it('cada movimiento tiene su texto y sale en su idioma', () => {
     const expr = (lang: 'es' | 'en') => getMovements(lang).find((m) => m.id === 'expresionismo-aleman')!.essay;
     expect(expr('es')[0]).toMatch(/Caligari/);
     expect(expr('en')[0]).toMatch(/^In February 1920/);
-    const sinTexto = es.find((m) => !(m.id in textos.items))!;
-    expect(sinTexto.essay).toEqual([]);
+    // Los 41 están escritos: uno nuevo en movements.json sin su texto se queda con la entradilla sola.
+    for (const m of es) expect(m.essay.length, m.id).toBeGreaterThan(0);
   });
 });
 

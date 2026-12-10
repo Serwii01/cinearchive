@@ -1,5 +1,58 @@
 [
   {
+    "version": "1.21",
+    "date": "2026-12-10",
+    "title": {
+      "es": "El atlas cuenta la historia de cada movimiento",
+      "en": "The atlas tells the story of every movement",
+      "gl": "O atlas conta a historia de cada movemento",
+      "eu": "Atlasak mugimendu bakoitzaren historia kontatzen du",
+      "ca": "L’atles explica la història de cada moviment"
+    },
+    "changes": {
+      "es": [
+        "Los 41 movimientos del atlas tienen ahora su historia contada en tres párrafos: de dónde salen, quién los hizo y cómo acabaron.",
+        "En cada película, «En Cine Archive» te lleva primero al movimiento del atlas al que pertenece.",
+        "La crítica de su época suma siete reseñas de 1930 a 1945, copiadas de las revistas de entonces: «La gran jornada», «La reina de Nueva York», «Los viajes de Gulliver», «Luna nueva», «Juan Nadie», un corto de Superman y «Perversidad».",
+        "Treinta y ocho películas de Cine abierto que no tenían sinopsis en gallego, euskera o catalán ya la tienen.",
+        "En el móvil, las filas que se deslizan de la portada y de las fichas ya no se descuadran y todas sus tarjetas miden lo mismo.",
+        "Banda sonora: el enlace a Rate Your Music lleva al disco de la película y no a una canción suelta."
+      ],
+      "en": [
+        "All 41 movements in the atlas now have their story told in three paragraphs: where they came from, who made them and how they ended.",
+        "On every film, «In Cine Archive» now takes you first to the atlas movement it belongs to.",
+        "Contemporary reviews gain seven pieces from 1930 to 1945, copied from the magazines of the time: \"The Big Trail\", \"Nothing Sacred\", \"Gulliver's Travels\", \"His Girl Friday\", \"Meet John Doe\", a Superman short and \"Scarlet Street\".",
+        "Thirty-eight Open Cinema films that had no synopsis in Galician, Basque or Catalan now have one.",
+        "On mobile, the sliding rows on the home page and film pages no longer fall out of line and all their cards are the same size.",
+        "Soundtrack: the Rate Your Music link goes to the film's album and not to a single song."
+      ],
+      "gl": [
+        "Os 41 movementos do atlas teñen agora a súa historia contada en tres parágrafos: de onde saen, quen os fixo e como remataron.",
+        "En cada película, «En Cine Archive» lévate primeiro ao movemento do atlas ao que pertence.",
+        "A crítica da súa época suma sete recensións de 1930 a 1945, copiadas das revistas de entón: «La gran jornada», «La reina de Nueva York», «As viaxes de Gulliver», «Luna nueva», «Juan Nadie», unha curta de Superman e «Perversidad».",
+        "Trinta e oito películas de Cine aberto que non tiñan sinopse en galego, éuscaro ou catalán xa a teñen.",
+        "No móbil, as filas que se desprazan na portada e nas fichas xa non se descadran e todas as súas tarxetas miden o mesmo.",
+        "Banda sonora: a ligazón a Rate Your Music leva ao disco da película e non a unha canción solta."
+      ],
+      "eu": [
+        "Atlaseko 41 mugimenduek beren historia dute orain hiru paragrafotan kontatuta: nondik datozen, nork egin zituen eta nola amaitu ziren.",
+        "Film bakoitzean, «Cine Archive-n» atalak lehenik eta behin dagokion atlaseko mugimendura eramaten zaitu.",
+        "Bere garaiko kritikak zazpi kritika gehitzen ditu, 1930etik 1945era, garai hartako aldizkarietatik kopiatuak: «The Big Trail», «Nothing Sacred», «Gulliverren bidaiak», «His Girl Friday», «Meet John Doe», Supermanen film labur bat eta «Scarlet Street».",
+        "Zinema irekiko hogeita hamazortzi filmek, galegoz, euskaraz edo katalanez sinopsirik ez zutenek, badute orain.",
+        "Mugikorrean, azaleko eta fitxetako errenkada irristakorrak ez dira jada desorekatzen, eta haien txartel guztiek neurri bera dute.",
+        "Soinu-banda: Rate Your Music-eko estekak filmaren diskora eramaten du, eta ez abesti solte batera."
+      ],
+      "ca": [
+        "Els 41 moviments de l’atles tenen ara la seva història explicada en tres paràgrafs: d’on surten, qui els va fer i com van acabar.",
+        "A cada pel·lícula, «A Cine Archive» et porta primer al moviment de l’atles al qual pertany.",
+        "La crítica de la seva època suma set crítiques de 1930 a 1945, copiades de les revistes d’aleshores: «La gran jornada», «La reina de Nueva York», «Els viatges de Gulliver», «Luna nueva», «Juan Nadie», un curt de Superman i «Perversidad».",
+        "Trenta-vuit pel·lícules de Cinema obert que no tenien sinopsi en gallec, basc o català ja en tenen.",
+        "Al mòbil, les files que es llisquen de la portada i de les fitxes ja no es desquadren i totes les seves targetes fan el mateix.",
+        "Banda sonora: l’enllaç a Rate Your Music porta al disc de la pel·lícula i no a una cançó solta."
+      ]
+    }
+  },
+  {
     "version": "1.20",
     "date": "2026-12-08",
     "title": {
