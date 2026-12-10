@@ -11,6 +11,7 @@ import { filmSlug } from '../../../lib/slug';
 import { figures } from '../../../lib/figures';
 import { personLd, breadcrumbLd } from '../../../lib/seo';
 import { deptLabelKey } from '../../../lib/personfollow';
+import { lugarDeNacimiento } from '../../../lib/birthplace';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -92,10 +93,13 @@ const back = resolveBackLink(Astro.request.headers.get('referer'), lang, t, [
 const fmtDate = (s: string | null) =>
   s ? new Intl.DateTimeFormat(locales[lang], { dateStyle: 'long' }).format(new Date(s)) : null;
 
+// TMDB lo da en inglés; el país, al menos, en el idioma de la página.
+const lugar = lugarDeNacimiento(person.place_of_birth, lang);
+
 const facts = [
   { label: t('person.born'), value: fmtDate(person.birthday) },
   { label: t('person.died'), value: fmtDate(person.deathday) },
-  { label: t('person.place'), value: person.place_of_birth },
+  { label: t('person.place'), value: lugar },
 ].filter((f) => f.value);
 
 // SEO: datos estructurados de persona, con el nombre original como alternativo.
@@ -109,7 +113,7 @@ const jsonLd = [
     description: person.biography?.slice(0, 300) || null,
     birthDate: person.birthday,
     deathDate: person.deathday,
-    birthPlace: person.place_of_birth,
+    birthPlace: lugar,
   }),
   breadcrumbLd([
     { name: t('nav.films'), url: new URL(localizePath(lang, 'films'), Astro.site).href },
