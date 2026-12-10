@@ -37,11 +37,16 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Revisar en el móvil lo añadido estas semanas (foro, notificaciones, estrenos, atlas)
 - [ ] Rejillas `.ruled` con la última fila incompleta dejan una celda vacía cerrada (es a propósito, ver global.css); si molesta, decidir caso por caso (p. ej. /games con 5 juegos en 3 columnas).
 - [ ] Programar también películas, libros y revistas los jueves. (1) Campo opcional `alta` (YYYY-MM-DD) en pdfilms.json, library.json y en el JSON de revistas. (2) Filtro por fecha como `publishedArticles` en listado, ficha (404 antes de su día), portada, buscador, sitemap y cineclub. (3) Pasar cinema/library/archive de `prerender = true` a servidor con caché corta (mirar la carga en el VPS). (4) Tests y calendario. Antes, preguntar a Sergio cuántas piezas de cada tipo salen por jueves.
+- [ ] Fechas de «La crítica de su época» en euskera: salen como «1928(E)KO AZAROAREN 11(A)» (formato de Intl); darles forma natural
 
 ## Última sesión
 
 ### 2026-12-10 tarde (prueba del correo de estrenos)
 - /admin tenía prueba para el boletín pero no para el correo de estrenos. Añadido bajo Correos el recuadro «Estrenos de los domingos»: próximo envío (domingo y viernes de los estrenos), enviados/pendientes, «Ver el correo» (`GET /api/admin/estrenos?preview=<idioma>`) y «Enviarme una prueba» (POST, solo al admin, no se apunta en newsletter_sends). lib/estrenosmail: `proximoNumero` (pura, con tests), `estadoEstrenos`, `vistaPreviaEstrenos`, `pruebaEstrenos`; el envío real usa el mismo montaje. En local (la cuenta de pruebas no es admin, así que sin /admin): el del 13-12 sale con 5 estrenos del viernes 18 (Vengadores: Doomsday, Dune: Parte tres…), en es y eu. Tests 854 y build OK.
+- Admin: caja «Estrenos de los domingos» con vista previa y envío de prueba del correo automático (6c2d0ac)
+- Personas: país de nacimiento traducido a los 5 idiomas, también países históricos (7791a79)
+- Cine abierto: repaso de Internet Archive; Santa Claus conquista a los marcianos pasa a una copia sin cuenta (3cfd1f2)
+- La crítica de su época: 15 reseñas nuevas leídas en el escaneo, 52 en total (213e21a, 331ee54)
 
 ### 2026-12-10 madrugada (Search Console y recorte de fichas para buscadores)
 - Search Console (la propiedad es la de prefijo `https://cinearchive.es/`, no la de dominio): 28 días con 63 impresiones y 25 clics, todos de «cine archive»/«cinearchive». Indexación del 4-12: 9.272 indexadas sin impresiones (fichas raras, muchas gl/eu/ca de antes del noindex), 39.102 «rastreadas: sin indexar», 1.842 bloqueadas por robots, 1.767 redirecciones, 994 noindex. *El viaje a la Luna* en Cine abierto no está en Google: canónica con barra (lo arregla 8becee5) y ningún sitemap la listaba. Enviado `sitemap-index.xml` el 9-12 (al principio «No se ha podido obtener»; desde fuera responde 200, revisar el jueves).
@@ -62,12 +67,6 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - Prueba registrada (ok): npm test
 - Prueba registrada (ok): npm run build
 - Programar el jueves: hoy solo se programan artículos (src/data/programados, filtro por fecha en cada petición). Las películas, los libros y las revistas no tienen fecha de salida y sus páginas se generan en el build, así que aparecen en cuanto se despliegan. Propuesta a Sergio: campo `alta` opcional y páginas en servidor con caché corta. Falta que diga qué sale cada jueves aparte del artículo.
-
-### 2026-12-09 noche, más tarde (SEO)
-- Visitas (panel del CRM): el 99 % «directo» es casi todo robots (/foro igual en los cinco idiomas; EE. UU. y China por delante de España). De buscadores, el índice de Bing (bing, duckduckgo, yahoo, ecosia) trae más que Google, y chatgpt.com es la primera web que enlaza.
-- Hecho: el VideoObject de Cine abierto sale también suelto (`pdVideoObjectLd`, mismo `@id`); `max-image-preview:large` en todas las páginas indexables; las descripciones se limpian y recortan a ~160 en BaseLayout (`metaDescription` en lib/seo.ts); `countryName` da el país en gallego/euskera/catalán (antes «en ES»); personas con título «Nombre: películas, biografía y dónde verlas»; fichas y personas solo anuncian hreflang es/en (gl/eu/ca ya llevaban noindex sin texto propio, como el sitemap); IndexNow (lib/indexnow.ts): clave en /indexnow-key.txt (INDEXNOW_KEY o hash de BETTER_AUTH_SECRET), aviso al abrir un hilo y una vuelta cada 6 h por los artículos del día.
-- Pendiente de Sergio: Bing Webmaster Tools (importar desde Search Console), filtrar robots en Umami y entrar en Google en el panel del navegador para mirar Search Console (rendimiento, páginas no indexadas, sitemaps).
-- Ideas para después: hemeroteca y biblioteca con resumen y enlaces (hoy cada número tiene un solo enlace interno); paginar /cinema.
 
 ## Decisiones
 - **films_cache con tope** (7 nov): 20.000 películas sin dueño como mucho; las de usuarios no se borran nunca. Las copias de seguridad no llevan sus datos.
