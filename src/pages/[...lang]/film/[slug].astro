@@ -99,7 +99,9 @@ if (slugParam !== canonicalSlug) {
 }
 const dir = director(tmdb);
 const dirPerson = directorPerson(tmdb);
-const dirExtra = [tmdb.runtime ? `${tmdb.runtime} min` : null, tmdb.production_countries[0]?.name].filter(Boolean).join(' · ');
+// TMDB da el nombre del país en inglés («United States»): se traduce por su código.
+const paisCode = tmdb.production_countries[0]?.iso_3166_1;
+const dirExtra = [tmdb.runtime ? `${tmdb.runtime} min` : null, paisCode ? countryName(paisCode, lang) : null].filter(Boolean).join(' · ');
 const menciones = mentionsOf(tmdb.id, lang);
 
 // La saga («Transformers», «El Padrino»…): el resto de entregas bajo «Dónde
@@ -531,7 +533,7 @@ const crumbsJsonLd = breadcrumbLd([
         {facts.length > 0 && (
           <section class="mt-10">
             <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('film.facts')}</h2>
-            <dl class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
+            <dl class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 sm:[&>:last-child:nth-child(odd)]:col-span-2">
               {facts.map((f) => (
                 <div class="bg-surface p-3">
                   <dt class="label">{f.label}</dt>

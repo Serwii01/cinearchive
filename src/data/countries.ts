@@ -29,11 +29,12 @@ export const COUNTRIES: Country[] = [
 /**
  * Nombre del país en el idioma de la página. Castellano e inglés salen de la
  * tabla; gallego, euskera y catalán, de Intl (antes caían en el código: «en
- * ES» en la descripción de cada ficha).
+ * ES» en la descripción de cada ficha). Un país que no está en la tabla
+ * también sale de Intl, para que la ficha de una película polaca no diga «PL».
  */
 export const countryName = (code: string, lang: string): string => {
   const fila = COUNTRIES.find((c) => c.code === code);
-  if (lang === 'es' || lang === 'en') return fila?.[lang] ?? code;
+  if ((lang === 'es' || lang === 'en') && fila) return fila[lang];
   try {
     return new Intl.DisplayNames([lang], { type: 'region' }).of(code) ?? fila?.es ?? code;
   } catch {

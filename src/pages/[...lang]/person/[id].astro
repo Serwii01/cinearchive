@@ -10,6 +10,7 @@ import { normalizeLang, locales, useTranslations, localizePath, type Lang } from
 import { filmSlug } from '../../../lib/slug';
 import { figures } from '../../../lib/figures';
 import { personLd, breadcrumbLd } from '../../../lib/seo';
+import { deptLabelKey } from '../../../lib/personfollow';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -58,6 +59,8 @@ const jobT = (j: string) => {
 };
 const cargos = (role: string) => role.split(' · ').map(jobT).join(' · ');
 const POR_PAGINA = 20;
+// TMDB da el oficio en inglés («Directing»): la etiqueta sale de ui.ts.
+const deptKey = deptLabelKey(person.known_for_department ?? null);
 // Quien dirige encabeza con su dirección; el resto, con su faceta interpretativa.
 const isDirector = person.known_for_department === 'Directing' || directed.length >= 3;
 const sections: { label: string; films: FilmographyEntry[]; crew: boolean }[] = [
@@ -152,7 +155,7 @@ const jsonLd = [
 
       <div class="max-md:contents md:col-span-9">
        <div class="max-md:order-1">
-        {person.known_for_department && <span class="label">{person.known_for_department}</span>}
+        {deptKey && <span class="label">{t(deptKey)}</span>}
         <h1 class="mt-2 text-display-mobile md:text-display-lg">{person.name}</h1>
         {person.original_name && <p class="mt-2 font-mono text-body-md text-muted" lang="und">{person.original_name}</p>}
         <div class="mt-3 flex flex-wrap items-center gap-2">

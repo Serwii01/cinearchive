@@ -38,14 +38,16 @@ const casillas = casillasDeNotas({
 });
 
 // Clases enteras (no interpoladas) para que Tailwind las genere. En móvil van
-// de dos en dos y, si son impares, una casilla vacía cierra la rejilla.
+// de dos en dos y, si son impares, la última ocupa la fila entera: con una
+// casilla vacía al lado, una ficha con solo la nota de TMDB parecía que había
+// perdido la otra. Va por CSS porque el script quita las casillas que no llegan.
 const cols = ['', 'sm:grid-cols-1', 'sm:grid-cols-2', 'sm:grid-cols-3', 'sm:grid-cols-4'][casillas.length];
 const src = pendiente ? `/api/films/${tmdbId}/notes?lang=${lang}` : undefined;
 ---
 
 {
   casillas.length > 0 && (
-    <div id="notas" data-src={src} aria-busy={pendiente ? 'true' : undefined} class:list={['mt-8 grid ruled grid-cols-2 border border-ink', cols]}>
+    <div id="notas" data-src={src} aria-busy={pendiente ? 'true' : undefined} class:list={['mt-8 grid ruled grid-cols-2 border border-ink max-sm:[&>:last-child:nth-child(odd)]:col-span-2', cols]}>
       {casillas.map((c) => (
         <div class="bg-film-white p-3">
           <span class="label">{c.label}</span>
@@ -53,7 +55,6 @@ const src = pendiente ? `/api/films/${tmdbId}/notes?lang=${lang}` : undefined;
           {c.sub && <p class="font-mono text-meta-data text-muted">{c.sub}</p>}
         </div>
       ))}
-      {casillas.length % 2 === 1 && <div class="bg-film-white sm:hidden" aria-hidden="true" />}
     </div>
   )
 }

@@ -145,6 +145,42 @@
   }
 
   /*
+   * La misma cuadrícula hecha carrusel en el móvil (portada, reparto…). El
+   * ::after va pegado a la caja que desliza y se queda en el primer tramo: al
+   * deslizar, las tarjetas siguientes salían sin filete arriba ni abajo. Aquí el
+   * marco lo pone el borde de la propia caja, que no se mueve, y las celdas
+   * pierden el inferior para no duplicarlo. Además, `h-full` en las tarjetas
+   * (que en la cuadrícula iguala la fila) impedía estirarlas en flex, y cada una
+   * acababa a una altura distinta.
+   */
+  @media not all and (min-width: 768px) {
+    .ruled.ruled[class~='max-md:overflow-x-auto'] {
+      border-width: 1px 0 1px 1px;
+      border-color: var(--rule, var(--c-ink));
+    }
+    .ruled.ruled[class~='max-md:overflow-x-auto']::after {
+      content: none;
+    }
+    .ruled.ruled[class~='max-md:overflow-x-auto'] > * {
+      height: auto;
+      border-bottom-width: 0;
+    }
+  }
+  @media not all and (min-width: 640px) {
+    .ruled.ruled[class~='max-sm:overflow-x-auto'] {
+      border-width: 1px 0 1px 1px;
+      border-color: var(--rule, var(--c-ink));
+    }
+    .ruled.ruled[class~='max-sm:overflow-x-auto']::after {
+      content: none;
+    }
+    .ruled.ruled[class~='max-sm:overflow-x-auto'] > * {
+      height: auto;
+      border-bottom-width: 0;
+    }
+  }
+
+  /*
    * Lo mismo para una cuadrícula metida en una caja que ya tiene borde (la
    * saga en la ficha, los resultados del buscador de TMDB): solo filetes ENTRE
    * celdas. Cada celda pinta el superior y el izquierdo, y la cuadrícula se

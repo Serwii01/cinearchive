@@ -15,7 +15,7 @@ const typeLabel = t(item.type === 'magazine' ? 'archive.type.magazine' : 'archiv
 ---
 
 <article class="group flex h-full flex-col bg-surface">
-  <a href={href} class="flex h-full flex-col no-underline">
+  <a href={href} class="flex h-full flex-1 flex-col no-underline">
     <div class="flex items-center justify-between border-b border-ink px-3 py-2">
       <span class="label">{typeLabel}</span>
       <span class="font-mono text-meta-data text-muted">{item.year}</span>

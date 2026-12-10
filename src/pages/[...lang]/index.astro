@@ -276,7 +276,7 @@ const homeJsonLd = [
               <img src={bookCoverUrl(b.id)} alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-top" />
             </div>
             <div class="p-3">
-              <h3 class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">{b.title}</h3>
+              <h3 class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted max-md:line-clamp-3">{b.title}</h3>
               <p class="mt-1 font-mono text-meta-data text-muted">{b.author} · {b.year}</p>
             </div>
           </a>
@@ -353,7 +353,7 @@ const homeJsonLd = [
             <div class="p-5">
               <span class="label">{c.tmdbIds.length} {t('collections.films')}</span>
               <h3 class="mt-2 font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">{collectionTitle(c, lang)}</h3>
-              <p class="mt-2 text-body-md text-charcoal">{collectionBlurb(c, lang)}</p>
+              <p class="mt-2 text-body-md text-charcoal max-md:line-clamp-4">{collectionBlurb(c, lang)}</p>
             </div>
           </a>
         ))

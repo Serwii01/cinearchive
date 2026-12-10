@@ -55,17 +55,20 @@ const juegos = [
       <p class="mt-5 max-w-2xl text-body-lg text-charcoal">{t('games.intro')} {t('games.endlessDesc')}</p>
     </header>
 
+    {/* Cada tarjeta reparte sus filas (rótulo, título, texto, «Jugar», modos) con
+        las de la cuadrícula (subgrid): así «Jugar» y las barras de modos caen a la
+        misma altura en toda la fila, aunque Fotograma tenga tres modos y el resto uno. */}
     <ul class="mt-10 grid ruled grid-cols-1 border border-ink md:grid-cols-2 lg:grid-cols-3">
       {juegos.map((j) => (
-        <li class="flex flex-col bg-surface">
-          <a href={j.href} class="group flex flex-1 flex-col gap-3 p-6 no-underline transition-colors hover:bg-ink hover:text-white">
+        <li class="flex flex-col bg-surface md:row-span-5 md:grid md:grid-rows-subgrid">
+          <a href={j.href} class="group flex flex-1 flex-col gap-3 p-6 md:row-span-4 md:grid md:grid-rows-subgrid no-underline transition-colors hover:bg-ink hover:text-white">
             <span class="label group-hover:text-white">{j.kicker}</span>
             <span class="font-display text-headline-lg leading-tight">{j.title}</span>
             <span class="text-body-md text-charcoal group-hover:text-white">{j.desc}</span>
             <span class="label mt-auto pt-4 group-hover:text-white">{t('games.play')} →</span>
           </a>
           {j.modos.length > 0 && (
-            <ul class="border-t border-ink">
+            <ul class="border-t border-ink md:self-end">
               {j.modos.map((m, i) => (
                 <li class:list={[i > 0 && 'border-t border-ink/30']}>
                   <a href={m.href} class="label flex items-center justify-between gap-3 px-6 py-3 no-underline transition-colors hover:bg-ink hover:text-white">
