@@ -97,6 +97,17 @@ describe('deWikidata', () => {
     expect(b.disco.rym).toBe('https://rateyourmusic.com/release/album/javier_navarrete/le_labyrinthe_de_pan/');
   });
 
+  it('no mezcla los ids de dos discos: se queda con el que tiene más enlaces y nunca con un single en RYM', () => {
+    const b = deWikidata([
+      { album: { value: 'Q1' }, albumLabel: { value: 'The Power of Love' }, rym: { value: 'single/huey_lewis_and_the_news/the_power_of_love___bad_is_bad' } },
+      { album: { value: 'Q2' }, albumLabel: { value: 'Back to the Future: Music from the Motion Picture Soundtrack' }, discogs: { value: '74169' }, deezer: { value: '1234' } },
+    ]);
+    expect(b.album).toBe('Back to the Future: Music from the Motion Picture Soundtrack');
+    expect(b.disco.discogs).toBe('https://www.discogs.com/master/74169');
+    expect(b.disco.rym).toBeUndefined();
+    expect(b.escuchar.deezer).toBe('https://www.deezer.com/album/1234');
+  });
+
   it('ignora ids con mala forma y etiquetas que son un Q-id', () => {
     const b = deWikidata([{ albumLabel: { value: 'Q123' }, spotify: { value: 'no-vale' }, deezer: { value: 'abc' } }]);
     expect(b).toEqual({ album: null, escuchar: {}, disco: {} });

@@ -214,6 +214,7 @@ export function titulosDeBusqueda(
 const dosTitulos = (p: PeliculaBso) => p.titulos.slice(0, 2);
 
 export interface FilaWikidata {
+  album?: { value: string };
   albumLabel?: { value: string };
   spotify?: { value: string };
   apple?: { value: string };
@@ -223,10 +224,28 @@ export interface FilaWikidata {
   rym?: { value: string };
 }
 
-/** Las filas de Wikidata (una por combinación de ids) → enlaces. Pura. */
+/**
+ * Las filas de Wikidata (una por combinación de ids) → enlaces. Pura.
+ *
+ * Una película puede tener varios discos en P406: el álbum y algún single (en
+ * «Regreso al futuro», «The Power of Love»). Mezclar sus ids daba un enlace de
+ * Rate Your Music al single junto a los del álbum. Así que se agrupa por disco
+ * y solo se usan los ids del que tiene más enlaces; los de un single en Rate
+ * Your Music no se toman nunca, porque la ficha habla del disco.
+ */
 export function deWikidata(filas: FilaWikidata[]): BandaSonora {
   const out: BandaSonora = { album: null, escuchar: {}, disco: {} };
+  const grupos = new Map<string, FilaWikidata[]>();
   for (const f of filas) {
+    const clave = f.album?.value ?? '';
+    grupos.set(clave, [...(grupos.get(clave) ?? []), f]);
+  }
+  const campos = ['spotify', 'apple', 'deezer', 'ytpl', 'discogs', 'rym'] as const;
+  const enlaces = (g: FilaWikidata[]) => campos.filter((c) => g.some((f) => f[c]?.value)).length;
+  let elegido: FilaWikidata[] = [];
+  for (const g of grupos.values()) if (enlaces(g) > enlaces(elegido)) elegido = g;
+  if (!elegido.length) elegido = [...grupos.values()][0] ?? [];
+  for (const f of elegido) {
     const label = f.albumLabel?.value;
     if (!out.album && label && !/^Q\d+$/.test(label)) out.album = label;
     const v = (x?: { value: string }) => x?.value?.trim() || null;
@@ -236,7 +255,7 @@ export function deWikidata(filas: FilaWikidata[]): BandaSonora {
     if (dz && !out.escuchar.deezer && /^\d+$/.test(dz)) out.escuchar.deezer = `https://www.deezer.com/album/${dz}`;
     if (yt && !out.escuchar.youtube && /^[\w-]+$/.test(yt)) out.escuchar.youtube = `https://music.youtube.com/playlist?list=${yt}`;
     if (dc && !out.disco.discogs && /^\d+$/.test(dc)) out.disco.discogs = `https://www.discogs.com/master/${dc}`;
-    if (ry && !out.disco.rym && /^[\w\-/%.]+$/u.test(ry)) out.disco.rym = `https://rateyourmusic.com/release/${ry.replace(/^\/+|\/+$/g, '')}/`;
+    if (ry && !out.disco.rym && !/^single\//.test(ry) && /^[\w\-/%.]+$/u.test(ry)) out.disco.rym = `https://rateyourmusic.com/release/${ry.replace(/^\/+|\/+$/g, '')}/`;
   }
   return out;
 }
@@ -382,7 +401,7 @@ async function getJson<T>(url: string, headers: Record<string, string> = {}, ms 
 }
 
 async function wikidata(imdb: string): Promise<BandaSonora | null> {
-  const query = `SELECT ?albumLabel ?spotify ?apple ?deezer ?ytpl ?discogs ?rym WHERE {
+  const query = `SELECT ?album ?albumLabel ?spotify ?apple ?deezer ?ytpl ?discogs ?rym WHERE {
     ?film wdt:P345 "${imdb}"; wdt:P406 ?album.
     OPTIONAL { ?album wdt:P2205 ?spotify. }
     OPTIONAL { ?album wdt:P2281 ?apple. }
