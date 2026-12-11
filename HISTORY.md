@@ -2,6 +2,26 @@
 
 > Sesiones antiguas de STATUS.md, de más reciente a más antigua. No hace falta leerlo al retomar.
 
+### 2026-12-11 noche (cuatro mejoras)
+- Programar altas: campo opcional `alta` en películas de Cine abierto, libros y revistas (lib/alta.ts: `listaDelDia` filtra por el día de Madrid y se recalcula al cambiar el día, sin tocar los 22 sitios que leen el catálogo). Cine abierto (índice, fichas, décadas, tipos), fichas de biblioteca y de hemeroteca pasan de prerender a servidor con caché de 1 h (httpcache) y entran en sitemap-editorial.xml (sitemap-0 baja de 1.905 a 335 URL). Probado con El viento a 2099: 404, fuera de la lista y del sitemap.
+- Banda sonora: botón de 30 s en cada corte. De Deezer se guarda el id del corte y /api/soundtrack/muestra redirige a una URL fresca (la suya caduca en horas); la de Apple va directa. media-src del Caddyfile: *.dzcdn.net y audio-ssl.itunes.apple.com. Un solo <audio>, preload none. Comprobado con Origen.
+- Juegos con cuenta: tabla game_results (migración 0037), lib/partidas.ts (cifras, rachas, 8 insignias calculadas, clasificación de 7 días con la gente que sigues: aciertos de Fotograma, Reparto y Cronología, a igualdad menos intentos), /api/me/games (sin sesión, 204), lib/ui/partida.ts lo llaman los 5 juegos al acabar el reto diario (Nota: mejor racha del día). Sección «Con tu cuenta» en /games. Probado en local con la cuenta de pruebas.
+- La crítica de su época en castellano: Cine-Mundial sobre Amanecer (nov. 1927), El navegante (ene. 1925), El Golem (ago. 1921), El hombre mosca (may. 1923, Reilly), El circo (mar. 1928, tibia), Metrópolis (may. 1927, «un retroceso cinematográfico»), Robin de los bosques (dic. 1922) y El jorobado de Notre Dame (nov. 1923). 60 en total.
+- Changelog: ampliada la 1.21 con lo de hoy.
+- Subidas a main las cuatro mejoras del 11-12 (fragmentos de banda sonora, juegos con cuenta, altas programadas, crítica en castellano) y los arreglos (fechas en euskera, búsqueda, taquilla): commits eac43f6 y 1fd7607, CI en verde
+- La crítica de su época: 8 reseñas de Cine-Mundial en castellano (60 en total), entre ellas «Metrópolis» como «un retroceso cinematográfico»
+- Sergio puso a cero los contadores de Postgres (consultas.sh reset) el 11-12
+
+### 2026-12-11 (revisión en producción)
+- Revisión en producción con la sesión de Sergio: portada, buscador, fichas (sin saltos, notas de OMDb), Cine abierto, 11 juegos, cuenta, notificaciones y /admin; en móvil (375 px) seis páginas sin desbordes. Todo bien.
+- El VPS seguía en 45cb489: nada del 10-12 tarde estaba publicado. Desplegado desde el CRM (pestaña Desplegar, Autodeploy) a 2eb7922 y comprobado: críticas nuevas, Santa Claus con la copia sin cuenta, país de Fellini en castellano y caja de estrenos en /admin (domingo 13-12, 59 cuentas pendientes, vista previa con 5 estrenos).
+- Ficha: la taquilla de EE. UU. (OMDb) salía como «$60,481,243»; ahora con el formato del idioma (`parseUsd` en lib/format.ts, tests/format.test.ts).
+- Visto y dejado: Fotograma baja el fondo en tamaño original a propósito (se amplía hasta 5×); Overpass no respondía en «Fuentes externas» (servicio externo); aciertos de caché de Postgres al 64 %.
+- Fechas en euskera: ICU escribía «1928(e)ko azaroaren 11(a)» o «azaroa 11(a), igandea». Nuevo lib/fechas.ts: `fechaFmt` (como Intl.DateTimeFormat, con el sufijo del año según cómo se lee: 1928ko, 1921eko, 1945eko, y el día de la semana delante) en todos los sitios que pintan fechas, también en el navegador; y `declinaNumeros` para los textos de ui.ts con «{year}(e)an» o «{date}(e)tik» (2026an, 11tik). Los «{user}(e)k» se quedan: no se sabe cómo acaba un nombre.
+- Buscador: «kubrick» abría Películas con documentales que llevan su nombre. Ahora abre Personas si la búsqueda es el apellido o el nombre completo de alguien conocido que dobla en popularidad a sus homónimos (lib/personadestacada.ts; /api/search/people devuelve popularity y votes). «lynch» y «rocky» siguen en Películas.
+- Postgres (consultas.sh desde la Terminal del CRM): lo que más pesa son las consultas de los sitemaps de películas y personas (17 y 16 s de media, recorren el JSON de films_cache), pero ya van con memoria de 6 h desde el 8-12 y los contadores son acumulados de antes. El 64 % de aciertos también es acumulado. No se pudieron poner a cero los contadores (permiso denegado).
+- El error «An unknown error occurred when fetching the script» es del navegador integrado de Claude (no admite service workers); en Chrome el service worker está activo.
+
 ### 2026-12-10 tarde (prueba del correo de estrenos)
 - /admin tenía prueba para el boletín pero no para el correo de estrenos. Añadido bajo Correos el recuadro «Estrenos de los domingos»: próximo envío (domingo y viernes de los estrenos), enviados/pendientes, «Ver el correo» (`GET /api/admin/estrenos?preview=<idioma>`) y «Enviarme una prueba» (POST, solo al admin, no se apunta en newsletter_sends). lib/estrenosmail: `proximoNumero` (pura, con tests), `estadoEstrenos`, `vistaPreviaEstrenos`, `pruebaEstrenos`; el envío real usa el mismo montaje. En local (la cuenta de pruebas no es admin, así que sin /admin): el del 13-12 sale con 5 estrenos del viernes 18 (Vengadores: Doomsday, Dune: Parte tres…), en es y eu. Tests 854 y build OK.
 - Admin: caja «Estrenos de los domingos» con vista previa y envío de prueba del correo automático (6c2d0ac)

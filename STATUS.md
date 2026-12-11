@@ -6,7 +6,6 @@
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.19 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
-- [ ] Altas de los jueves (2 películas, 2 libros y 2 revistas): preparadas las del 17-12 (¡Armas al hombro!, Impacto; My Wonderful Visit de Chaplin, Behind the Screen de Goldwyn; Cine-Mundial 1927 y 1923) y las del 24-12 (La batalla del Somme, Big Business; How I Filmed the War de Malins, Breaking into the Movies de Emerson y Loos; Cine-Mundial 1928 y 1921). Falta preparar desde el 31-12, con el artículo de cada jueves (src/data/programados/, hasta el 18-02). Candidatos: Cine-Mundial 1925 (10unse) y 1917 (02unse); libros de Robert Grau (theatreofscience00graurich), Ernest Dench (makingmovies00dencrich) y «Charlie Chaplin’s Own Story» (charliechaplinso00chap, 1916). El 17-12 por la mañana, mirar la portada y la barra amarilla en producción.
 - [ ] Juegos con cuenta: tras desplegar (migración 0037), jugar un reto con sesión y mirar «Con tu cuenta» en /games. Antes no se guardaba nada en la cuenta: las cifras empiezan de cero.
 - [ ] Postgres: contadores a cero el 11-12-2026 (`consultas.sh reset`); hacia el 14-12 mirar `consultas.sh` y los aciertos de caché a los dos o tres días. Si los sitemaps siguen arriba, columnas generadas en films_cache (adult, vote_count, con sinopsis) para no leer el JSON entero.
 - [ ] Foro sembrado el 9-12 (los 10 hilos de @cinearchive): responder desde tu cuenta a quien escriba en ellos los primeros días.
@@ -38,6 +37,8 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Probar el correo de estrenos antes del domingo 13-12 (18:00): en /admin, recuadro «Estrenos de los domingos» bajo Correos → «Ver el correo» y «Enviarme una prueba»; revisarlo en Gmail y en el móvil.
 - [ ] Revisar en el móvil lo añadido estas semanas (foro, notificaciones, estrenos, atlas)
 - [ ] Rejillas `.ruled` con la última fila incompleta dejan una celda vacía cerrada (es a propósito, ver global.css); si molesta, decidir caso por caso (p. ej. /games con 5 juegos en 3 columnas).
+- [ ] Jueves 17-12: comprobar en producción que las seis altas salen primero en portada con «Novedad» y en la barra amarilla
+- [ ] Repasar con sesión la responsividad de las páginas privadas (cuenta, diario, estadísticas, listas), que no se revisaron
 
 ## Última sesión
 
@@ -46,31 +47,15 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - Ficha de película y de persona: eran 12 columnas con huecos de 48 px; a 768 px «Dónde ver» se quedaba en 190 px y se montaba sobre la ficha, y la foto de persona en 130 px. Ahora dos columnas con mínimo (15rem / 13rem).
 - Cuadrículas (global.css): el hueco de una última fila a medias se ve rayado (casilla vacía), las celdas parten palabras largas y los títulos de revistas y libros siguen al ancho de su tarjeta (`.ajusta-titulo`, cqi). Columnas que dividen bien: estanterías de Cine abierto a 12, filmografías de 30 en 30, Descubrir y búsqueda a 2/4/5, colecciones según su número, hemeroteca de portada a 4, y el último elemento se estira en juegos, glosario, «Qué hay» y menciones.
 - Ojo: un comentario {/* */} dentro de un ternario del marcado rompe la página (Descubrir dio 404 un rato en local).
+- Altas de los jueves a 2 películas + 2 libros + 2 revistas y artículo; tandas del 17-12 y 24-12 preparadas; marca «Novedad» en portada y barra amarilla (lib/novedades.ts, lib/teletipo.ts, /api/teletipo)
+- Revisión de responsividad en ~50 páginas a 375/768/1024/1440: fichas de película y persona a dos columnas con mínimo (antes «Dónde ver» se montaba sobre la ficha en tableta)
+- Cuadrículas sin huecos: estanterías de 12, filmografías de 30, Descubrir/búsqueda 2/4/5, colecciones según número; última fila a medias rayada; títulos de tarjeta ajustados con cqi (.ajusta-titulo)
+- Commit be5936f subido, CI en verde y desplegado por SSH; comprobado en producción (teletipo, ficha nueva, Descubrir, alta del 17 aún oculta)
 
 ### 2026-12-11 (altas de los jueves)
 - Lo nuevo de la semana va primero: lib/novedades.ts (lo que entró en los últimos 7 días, por `alta` o `added`) ordena la portada (películas, libros, hemeroteca) con la marca «Novedad», y lib/teletipo.ts abre la barra amarilla con el artículo y la tanda del jueves. En las páginas prerenderizadas la barra se pone al día en el navegador con /api/teletipo.
 - Preparadas las altas del 17-12 y el 24-12 (2 películas, 2 libros y 2 revistas cada una), con portadas revisadas a mano (Cine-Mundial 1923 y 1927 y Chaplin llevaban tapa de tela). Comprobado en local adelantando tres al día de hoy y devolviéndolas a su fecha.
 - Kansas City Confidential y The Big Combo ya estaban como «El cuarto hombre» y «Agente especial»: buscar por tmdbId, no por título.
-
-### 2026-12-11 noche (cuatro mejoras)
-- Programar altas: campo opcional `alta` en películas de Cine abierto, libros y revistas (lib/alta.ts: `listaDelDia` filtra por el día de Madrid y se recalcula al cambiar el día, sin tocar los 22 sitios que leen el catálogo). Cine abierto (índice, fichas, décadas, tipos), fichas de biblioteca y de hemeroteca pasan de prerender a servidor con caché de 1 h (httpcache) y entran en sitemap-editorial.xml (sitemap-0 baja de 1.905 a 335 URL). Probado con El viento a 2099: 404, fuera de la lista y del sitemap.
-- Banda sonora: botón de 30 s en cada corte. De Deezer se guarda el id del corte y /api/soundtrack/muestra redirige a una URL fresca (la suya caduca en horas); la de Apple va directa. media-src del Caddyfile: *.dzcdn.net y audio-ssl.itunes.apple.com. Un solo <audio>, preload none. Comprobado con Origen.
-- Juegos con cuenta: tabla game_results (migración 0037), lib/partidas.ts (cifras, rachas, 8 insignias calculadas, clasificación de 7 días con la gente que sigues: aciertos de Fotograma, Reparto y Cronología, a igualdad menos intentos), /api/me/games (sin sesión, 204), lib/ui/partida.ts lo llaman los 5 juegos al acabar el reto diario (Nota: mejor racha del día). Sección «Con tu cuenta» en /games. Probado en local con la cuenta de pruebas.
-- La crítica de su época en castellano: Cine-Mundial sobre Amanecer (nov. 1927), El navegante (ene. 1925), El Golem (ago. 1921), El hombre mosca (may. 1923, Reilly), El circo (mar. 1928, tibia), Metrópolis (may. 1927, «un retroceso cinematográfico»), Robin de los bosques (dic. 1922) y El jorobado de Notre Dame (nov. 1923). 60 en total.
-- Changelog: ampliada la 1.21 con lo de hoy.
-- Subidas a main las cuatro mejoras del 11-12 (fragmentos de banda sonora, juegos con cuenta, altas programadas, crítica en castellano) y los arreglos (fechas en euskera, búsqueda, taquilla): commits eac43f6 y 1fd7607, CI en verde
-- La crítica de su época: 8 reseñas de Cine-Mundial en castellano (60 en total), entre ellas «Metrópolis» como «un retroceso cinematográfico»
-- Sergio puso a cero los contadores de Postgres (consultas.sh reset) el 11-12
-
-### 2026-12-11 (revisión en producción)
-- Revisión en producción con la sesión de Sergio: portada, buscador, fichas (sin saltos, notas de OMDb), Cine abierto, 11 juegos, cuenta, notificaciones y /admin; en móvil (375 px) seis páginas sin desbordes. Todo bien.
-- El VPS seguía en 45cb489: nada del 10-12 tarde estaba publicado. Desplegado desde el CRM (pestaña Desplegar, Autodeploy) a 2eb7922 y comprobado: críticas nuevas, Santa Claus con la copia sin cuenta, país de Fellini en castellano y caja de estrenos en /admin (domingo 13-12, 59 cuentas pendientes, vista previa con 5 estrenos).
-- Ficha: la taquilla de EE. UU. (OMDb) salía como «$60,481,243»; ahora con el formato del idioma (`parseUsd` en lib/format.ts, tests/format.test.ts).
-- Visto y dejado: Fotograma baja el fondo en tamaño original a propósito (se amplía hasta 5×); Overpass no respondía en «Fuentes externas» (servicio externo); aciertos de caché de Postgres al 64 %.
-- Fechas en euskera: ICU escribía «1928(e)ko azaroaren 11(a)» o «azaroa 11(a), igandea». Nuevo lib/fechas.ts: `fechaFmt` (como Intl.DateTimeFormat, con el sufijo del año según cómo se lee: 1928ko, 1921eko, 1945eko, y el día de la semana delante) en todos los sitios que pintan fechas, también en el navegador; y `declinaNumeros` para los textos de ui.ts con «{year}(e)an» o «{date}(e)tik» (2026an, 11tik). Los «{user}(e)k» se quedan: no se sabe cómo acaba un nombre.
-- Buscador: «kubrick» abría Películas con documentales que llevan su nombre. Ahora abre Personas si la búsqueda es el apellido o el nombre completo de alguien conocido que dobla en popularidad a sus homónimos (lib/personadestacada.ts; /api/search/people devuelve popularity y votes). «lynch» y «rocky» siguen en Películas.
-- Postgres (consultas.sh desde la Terminal del CRM): lo que más pesa son las consultas de los sitemaps de películas y personas (17 y 16 s de media, recorren el JSON de films_cache), pero ya van con memoria de 6 h desde el 8-12 y los contadores son acumulados de antes. El 64 % de aciertos también es acumulado. No se pudieron poner a cero los contadores (permiso denegado).
-- El error «An unknown error occurred when fetching the script» es del navegador integrado de Claude (no admite service workers); en Chrome el service worker está activo.
 
 ## Decisiones
 - **films_cache con tope** (7 nov): 20.000 películas sin dueño como mucho; las de usuarios no se borran nunca. Las copias de seguridad no llevan sus datos.
@@ -101,6 +86,7 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - **Probar en local en este equipo** (17 nov): Node 22.12 no vale para Astro 7 ni hay Docker; se usa Node 22.23.5 portátil (npm node-win-x64) y Postgres 16 portátil (embedded-postgres, puerto 5433, base en UTC), ambos fuera del repo.
 - El atlas sigue las fronteras de la ONU, no las de hecho: Palestina y el Sáhara Occidental tienen forma propia y el Sáhara se ve entero (decisión de Sergio, 9-12-2026)
 - Changelog renumerado seguido (Sergio no quiere huecos): la versión actual pasa de 1.25 a 1.20. Las versiones de HISTORY.md anteriores al 10-12 usan la numeración vieja. Los lectores del RSS verán una vez como nuevas las entradas renumeradas (el guid lleva el número).
+- Cuadrículas: columnas que dividan el número fijo de elementos; nada de md:grid-cols-12 con huecos grandes (anotado en CLAUDE.md)
 
 ## Problemas conocidos
 - Margen de RAM y conexiones muy justo en el VPS: cualquier servicio nuevo tiene que caber en lo que queda.
