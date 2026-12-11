@@ -50,7 +50,18 @@ export interface Corte {
   titulo: string;
   /** Segundos. */
   dur: number | null;
+  /**
+   * Fragmento de 30 s para escucharlo en la ficha. De Deezer se guarda el id
+   * del corte y no la URL: la suya caduca en horas y la ficha se guarda días;
+   * /api/soundtrack/muestra pide una fresca al pulsar. La de Apple no caduca.
+   */
+  dz?: number;
+  muestra?: string;
 }
+
+/** Solo fragmentos de los servidores que admite la CSP (media-src del Caddyfile). */
+export const MUESTRA_APPLE = /^https:\/\/audio-ssl\.itunes\.apple\.com\/[^\s"'<>]+\.m4a$/;
+export const MUESTRA_DEEZER = /^https:\/\/cdn[st]-preview(-[a-z0-9])?\.dzcdn\.net\/[^\s"'<>]+$/;
 
 /**
  * Lo que se sabe del disco, para la web de archivo: portada, fecha, sello,
@@ -294,7 +305,7 @@ export interface AlbumDeezer {
   duration?: number;
   contributors?: { name?: string; role?: string }[];
   artist?: { name?: string };
-  tracks?: { data?: { title?: string; duration?: number }[] };
+  tracks?: { data?: { id?: number; title?: string; duration?: number; preview?: string }[] };
 }
 
 /** Respuesta de api.deezer.com/album/<id> → ficha. Pura. */
@@ -302,7 +313,13 @@ export function deDeezer(a: AlbumDeezer): FichaDisco {
   const cortes = (a.tracks?.data ?? [])
     .filter((t) => texto(t.title))
     .slice(0, MAX_CORTES)
-    .map((t, i) => ({ n: i + 1, titulo: texto(t.title)!, dur: typeof t.duration === 'number' && t.duration > 0 ? t.duration : null }));
+    .map((t, i) => ({
+      n: i + 1,
+      titulo: texto(t.title)!,
+      dur: typeof t.duration === 'number' && t.duration > 0 ? t.duration : null,
+      // Sin fragmento (preview vacío), sin botón: Deezer no lo da de todo.
+      ...(Number.isSafeInteger(t.id) && t.id! > 0 && t.preview ? { dz: t.id } : {}),
+    }));
   const principales = (a.contributors ?? []).filter((c) => c.role === 'Main').map((c) => texto(c.name));
   return {
     portada: portadaValida(a.cover_medium) ? a.cover_medium : null,
@@ -324,6 +341,7 @@ export interface FilaItunes {
   trackNumber?: number;
   discNumber?: number;
   trackTimeMillis?: number;
+  previewUrl?: string;
 }
 
 /**
@@ -342,6 +360,7 @@ export function deItunes(filas: FilaItunes[]): FichaDisco | null {
     n: i + 1,
     titulo: texto(c.trackName)!,
     dur: c.trackTimeMillis ? Math.round(c.trackTimeMillis / 1000) : null,
+    ...(c.previewUrl && MUESTRA_APPLE.test(c.previewUrl) ? { muestra: c.previewUrl } : {}),
   }));
   // La portada a 300 px (Apple la sirve al tamaño que se pida en la URL).
   const portada = album.artworkUrl100?.replace(/\/100x100bb\.(jpg|png)$/, '/300x300bb.$1');
@@ -552,4 +571,15 @@ async function fichaDisco(b: BandaSonora): Promise<FichaDisco | null | undefined
     return deDiscogs(m);
   }
   return null;
+}
+
+/**
+ * La URL del fragmento de un corte de Deezer, recién pedida (caduca en horas).
+ * null si Deezer no responde, no lo tiene o no es de su servidor de fragmentos.
+ */
+export async function muestraDeezer(id: number): Promise<string | null> {
+  if (!Number.isSafeInteger(id) || id <= 0) return null;
+  if (!rateLimit('bso:deezer', 40, 5_000)) return null;
+  const t = await getJson<{ preview?: string }>(`https://api.deezer.com/track/${id}`);
+  return t?.preview && MUESTRA_DEEZER.test(t.preview) ? t.preview : null;
 }

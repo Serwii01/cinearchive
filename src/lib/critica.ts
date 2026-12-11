@@ -1,7 +1,8 @@
 import data from '../data/critica.json';
-import { pdFilms } from './pdfilms';
+import { pdFilms, todasPdFilms } from './pdfilms';
 import { periodicals } from './periodicals';
 import type { Lang } from '../i18n/ui';
+import { fechaFmt } from './fechas';
 
 /**
  * «La crítica de su época»: lo que dijo la prensa de una película de Cine
@@ -77,7 +78,7 @@ export function fechaCritica(fecha: string, lang: Lang): string {
   const [y, m, d] = fecha.split('-').map(Number);
   const opts: Intl.DateTimeFormatOptions = d ? { day: 'numeric', month: 'long', year: 'numeric' } : { month: 'long', year: 'numeric' };
   try {
-    return new Intl.DateTimeFormat(lang, { ...opts, timeZone: 'UTC' }).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
+    return fechaFmt(lang, { ...opts, timeZone: 'UTC' }).format(new Date(Date.UTC(y, (m || 1) - 1, d || 1)));
   } catch {
     return fecha;
   }
@@ -86,7 +87,7 @@ export function fechaCritica(fecha: string, lang: Lang): string {
 /** Errores de los datos (los usa el test): mejor fallar en la CI que enseñar una cita rota. */
 export function problemas(list: Critica[] = criticas): string[] {
   const out: string[] = [];
-  const ids = new Set(pdFilms.map((f) => f.id));
+  const ids = new Set(todasPdFilms.map((f) => f.id));
   const vistas = new Set<string>();
   for (const c of list) {
     const k = `${c.film} · ${c.ia}`;

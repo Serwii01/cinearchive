@@ -1,3 +1,4 @@
+import { fechaFmt } from './fechas';
 /**
  * Formateo de cifras para el panel de administración.
  *
@@ -87,6 +88,18 @@ export function formatUsd(n: number | null | undefined, locale: string): string 
   return n && n > 0 ? numberFormat(locale, { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(n) : null;
 }
 
+/**
+ * Cifra en dólares de OMDb («$60,481,243») a número, para pintarla con
+ * formatUsd como las de TMDB: si no, la taquilla salía al estilo inglés entre
+ * cifras en formato español. null si no es una cifra limpia.
+ */
+export function parseUsd(v: string | null | undefined): number | null {
+  const m = v?.trim().match(/^\$\s?(\d{1,3}(?:,\d{3})*|\d+)$/);
+  if (!m) return null;
+  const n = Number(m[1].replace(/,/g, ''));
+  return n > 0 ? n : null;
+}
+
 /** Entero con separador de miles. */
 export function formatNum(n: number | null | undefined, locale = 'es-ES'): string {
   if (n == null || !Number.isFinite(n)) return SIN_DATO;
@@ -119,5 +132,5 @@ export function timeAgo(fecha: Date, locale: string, ahora = Date.now()): string
   if (abs < 3600) return rtf.format(Math.round(seg / 60), 'minute');
   if (abs < 86400) return rtf.format(Math.round(seg / 3600), 'hour');
   if (abs < 30 * 86400) return rtf.format(Math.round(seg / 86400), 'day');
-  return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', year: 'numeric' }).format(fecha);
+  return fechaFmt(locale, { day: 'numeric', month: 'short', year: 'numeric' }).format(fecha);
 }

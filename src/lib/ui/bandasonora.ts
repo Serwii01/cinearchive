@@ -1,3 +1,4 @@
+import { fechaFmt } from '../fechas';
 /**
  * Banda sonora en la ficha de película (lib/soundtrack.ts). La ficha ya trae
  * el compositor y enlaces de BÚSQUEDA en cada sitio, que funcionan sin esperar
@@ -12,7 +13,7 @@
  * El bloque lleva `data-src` y `data-t` (textos y `locale`); cada enlace,
  * `data-bso-k` (spotify, apple, deezer, youtube, discogs, rym) y `data-name`.
  */
-type Corte = { n: number; titulo: string; dur: number | null };
+type Corte = { n: number; titulo: string; dur: number | null; dz?: number; muestra?: string };
 type Ficha = {
   portada: string | null;
   fecha: string | null;
@@ -37,8 +38,75 @@ type Textos = {
   dataFrom: string;
   notFound: string;
   and: string;
+  play?: string;
+  stop?: string;
   composers?: string[];
 };
+
+// Los fragmentos de Apple van directos; los de Deezer, por /api/soundtrack/muestra.
+const MUESTRA_APPLE = /^https:\/\/audio-ssl\.itunes\.apple\.com\//;
+
+/** Triángulo (escuchar) o cuadrado (parar), en SVG: sin emojis ni fuentes de iconos. */
+function icono(parar: boolean): SVGSVGElement {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 10 10');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('class', 'h-2.5 w-2.5 fill-current');
+  const forma = document.createElementNS(ns, parar ? 'rect' : 'path');
+  if (parar) {
+    forma.setAttribute('x', '1');
+    forma.setAttribute('y', '1');
+    forma.setAttribute('width', '8');
+    forma.setAttribute('height', '8');
+  } else forma.setAttribute('d', 'M2 1 L9 5 L2 9 Z');
+  svg.append(forma);
+  return svg;
+}
+
+/**
+ * Un solo <audio> para toda la lista: al pulsar otro corte, el anterior se
+ * para. El audio no se pide hasta pulsar (preload none): nada sale hacia
+ * Deezer ni Apple por solo abrir la ficha.
+ */
+function reproductor(T: Textos) {
+  let audio: HTMLAudioElement | null = null;
+  let activo: { boton: HTMLButtonElement; titulo: string } | null = null;
+  const marca = (boton: HTMLButtonElement, titulo: string, sonando: boolean) => {
+    boton.replaceChildren(icono(sonando));
+    boton.setAttribute('aria-pressed', String(sonando));
+    boton.setAttribute('aria-label', (sonando ? T.stop : T.play)?.replace('{s}', titulo) ?? titulo);
+  };
+  const para = () => {
+    audio?.pause();
+    if (activo) marca(activo.boton, activo.titulo, false);
+    activo = null;
+  };
+  return (c: Corte): HTMLButtonElement | null => {
+    const src = c.dz ? `/api/soundtrack/muestra?dz=${c.dz}` : c.muestra && MUESTRA_APPLE.test(c.muestra) ? c.muestra : null;
+    if (!src || !T.play) return null;
+    const boton = document.createElement('button');
+    boton.type = 'button';
+    boton.className = 'flex h-5 w-5 items-center justify-center border border-ink text-ink hover:bg-ink hover:text-background';
+    marca(boton, c.titulo, false);
+    boton.addEventListener('click', () => {
+      const era = activo?.boton === boton;
+      para();
+      if (era) return;
+      if (!audio) {
+        audio = new Audio();
+        audio.preload = 'none';
+        audio.addEventListener('ended', para);
+        audio.addEventListener('error', para);
+      }
+      audio.src = src;
+      activo = { boton, titulo: c.titulo };
+      marca(boton, c.titulo, true);
+      audio.play().catch(para);
+    });
+    return boton;
+  };
+}
 
 const NOMBRES: Record<string, string> = { wikidata: 'Wikidata', deezer: 'Deezer', apple: 'Apple Music', discogs: 'Discogs' };
 // Solo enlaces https a los sitios esperados y portadas de los servidores que admite la CSP.
@@ -59,7 +127,7 @@ const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, 
 function fecha(f: string, locale: string): string {
   if (/^\d{4}$/.test(f)) return f;
   const d = new Date(`${f}T12:00:00Z`);
-  return Number.isNaN(d.getTime()) ? f.slice(0, 4) : new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(d);
+  return Number.isNaN(d.getTime()) ? f.slice(0, 4) : fechaFmt(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(d);
 }
 
 export function cargaBandaSonora(bloque: HTMLElement | null): void {
@@ -125,9 +193,12 @@ export function cargaBandaSonora(bloque: HTMLElement | null): void {
       const plegable = $<HTMLDetailsElement>('[data-bso-lista]');
       const ol = plegable?.querySelector('ol');
       if (plegable && ol && n) {
+        const boton = reproductor(T);
+        const conMuestras = f.cortes.some((c) => c.dz || c.muestra);
         const filas = f.cortes.map((c) => {
           const li = document.createElement('li');
-          li.className = 'grid grid-cols-[2.25rem_1fr_auto] gap-2 py-1';
+          li.className = `grid ${conMuestras ? 'grid-cols-[1.25rem_2rem_1fr_auto]' : 'grid-cols-[2.25rem_1fr_auto]'} items-center gap-2 py-1`;
+          if (conMuestras) li.append(boton(c) ?? document.createElement('span'));
           const num = document.createElement('span');
           num.className = 'text-muted';
           num.textContent = String(c.n).padStart(2, '0');

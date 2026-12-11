@@ -209,3 +209,40 @@ describe('ficha del disco', () => {
     expect(idDe(undefined, 'album')).toBeNull();
   });
 });
+
+// ------------------------------------------------- fragmentos de 30 s
+import { MUESTRA_APPLE, MUESTRA_DEEZER } from '../src/lib/soundtrack';
+
+describe('fragmentos de 30 s', () => {
+  it('de Deezer guarda el id del corte (su URL caduca), y solo si hay fragmento', () => {
+    const f = deDeezer({
+      tracks: {
+        data: [
+          { id: 3135556, title: 'Con', duration: 30, preview: 'https://cdnt-preview.dzcdn.net/api/1/1/x.mp3?hdnea=exp=1' },
+          { id: 3135557, title: 'Sin', duration: 30, preview: '' },
+        ],
+      },
+    });
+    expect(f.cortes[0]).toMatchObject({ dz: 3135556 });
+    expect(f.cortes[0]).not.toHaveProperty('muestra');
+    expect(f.cortes[1]).not.toHaveProperty('dz');
+  });
+
+  it('de Apple guarda la URL, solo si es de su servidor de fragmentos', () => {
+    const buena = 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/x/mzaf_1.plus.aac.p.m4a';
+    const f = deItunes([
+      { wrapperType: 'collection', artistName: 'X' },
+      { wrapperType: 'track', trackName: 'A', trackNumber: 1, previewUrl: buena },
+      { wrapperType: 'track', trackName: 'B', trackNumber: 2, previewUrl: 'https://malo.example/x.m4a' },
+    ])!;
+    expect(f.cortes[0].muestra).toBe(buena);
+    expect(f.cortes[1]).not.toHaveProperty('muestra');
+  });
+
+  it('las URL de fragmento aceptadas caben en la CSP del Caddyfile', () => {
+    expect(MUESTRA_DEEZER.test('https://cdnt-preview.dzcdn.net/api/1/1/6/a/x.mp3?hdnea=exp=1~hmac=ab')).toBe(true);
+    expect(MUESTRA_DEEZER.test('https://cdns-preview-d.dzcdn.net/stream/c-x-5.mp3')).toBe(true);
+    expect(MUESTRA_DEEZER.test('https://dzcdn.net.malo.example/x.mp3')).toBe(false);
+    expect(MUESTRA_APPLE.test('http://audio-ssl.itunes.apple.com/x.m4a')).toBe(false);
+  });
+});

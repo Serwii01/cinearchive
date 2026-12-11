@@ -151,6 +151,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
 <script>
   import { attemptsBoxes, MAX_ATTEMPTS, ZOOM_LEVELS, SEEN_MAX, type TitleEntry } from '../../lib/games';
   import { guessBox } from '../../lib/ui/guessbox';
+  import { apuntaPartida } from '../../lib/ui/partida';
   import { encuadra } from '../../lib/ui/encuadre';
 
   type Hint = { k: string; v: string };
@@ -273,6 +274,8 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
       } else s.streak = 0;
       if (!endless) s.last = puzzle.day!;
       guarda(statsKey, s);
+      // Intentos gastados: el acierto cuenta como uno.
+      if (!endless) apuntaPartida('fotograma', puzzle.day, state.solved, Math.min(MAX_ATTEMPTS, fallos() + (state.solved ? 1 : 0)));
     }
 
     async function post(body: object) {

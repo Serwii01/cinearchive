@@ -45,6 +45,9 @@ const juegos = [
   },
   { kicker: t('games.endlessTab'), title: t('games.nota'), desc: t('games.notaDesc'), href: localizePath(lang, 'games/nota'), modos: [] },
 ];
+
+// «Con tu cuenta» (lib/ui/mispartidas.ts): oculto hasta saber que hay sesión.
+const textosCuenta = Object.fromEntries((["games.average","games.best","games.fotograma","games.reparto","games.cronologia","games.anyo","games.nota","games.winPct","games.tries","games.you","games.badge.debut","games.badgeDesc.debut","games.badge.semana","games.badgeDesc.semana","games.badge.primera","games.badgeDesc.primera","games.badge.ojo","games.badgeDesc.ojo","games.badge.reparto","games.badgeDesc.reparto","games.badge.cronista","games.badgeDesc.cronista","games.badge.anyo","games.badgeDesc.anyo","games.badge.nota","games.badgeDesc.nota"] as const).map((k) => [k, t(k)]));
 ---
 
 <BaseLayout title={t('games.title')} description={t('games.intro')}>
@@ -82,5 +85,41 @@ const juegos = [
       ))}
     </ul>
     <p class="mt-6 max-w-3xl font-mono text-meta-data text-muted">{t('games.credit')}</p>
+
+    <section class="mt-12 border border-ink" data-mis-partidas data-lang={lang} data-perfil={localizePath(lang, 'u/__')} data-t={JSON.stringify(textosCuenta)} hidden>
+      <header class="border-b border-ink bg-ink px-5 py-3">
+        <h2 class="label text-background">{t('games.account')}</h2>
+      </header>
+      <div class="grid gap-8 p-5 lg:grid-cols-2">
+        <div>
+          <p class="max-w-xl text-body-md text-charcoal">{t('games.accountIntro')}</p>
+          <table class="mt-4 w-full font-mono text-meta-data">
+            <thead>
+              <tr class="text-muted">
+                <th class="pb-2 text-left font-normal">{t('games.game')}</th>
+                <th class="pb-2 pr-3 text-right font-normal">{t('games.played')}</th>
+                <th class="pb-2 pr-3 text-right font-normal">{t('games.winPct')}</th>
+                <th class="pb-2 pr-3 text-right font-normal">{t('games.streak')} · {t('games.maxStreak')}</th>
+              </tr>
+            </thead>
+            <tbody data-cifras></tbody>
+          </table>
+        </div>
+        <div>
+          <h3 class="label">{t('games.ranking')}</h3>
+          <p class="mt-2 font-mono text-meta-data text-muted">{t('games.rankingHelp')}</p>
+          <ol class="mt-3 font-mono text-meta-data" data-ranking></ol>
+          <p class="mt-3 text-body-md text-charcoal" data-solo hidden>{t('games.rankingAlone')}</p>
+        </div>
+      </div>
+      <div class="border-t border-ink p-5">
+        <h3 class="label">{t('games.badges')}</h3>
+        <ul class="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4" data-insignias></ul>
+      </div>
+    </section>
   </section>
+  <script>
+    import { misPartidas } from '../../../lib/ui/mispartidas';
+    misPartidas(document.querySelector<HTMLElement>('[data-mis-partidas]'));
+  </script>
 </BaseLayout>

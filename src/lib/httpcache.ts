@@ -26,6 +26,9 @@ const CACHE_EXACT = new Map<string, number>([
   ['/cines', 1800], // el buscador de salas resuelve en cliente contra /api/cinemas
   ['/estrenos', 1800], // la cartelera cambia una vez por semana
   ['/articles', 600], // SSR para que los programados salgan en su fecha
+  // Cine abierto: en el servidor por las altas programadas de los
+  // jueves (lib/alta.ts). Una hora: lo que tarda, como mucho, en verse el alta.
+  ['/cinema', 3600],
 ]);
 
 /** Prefijos públicos SSR cacheables (fichas y dosieres: cambian muy poco). */
@@ -36,6 +39,11 @@ const CACHE_PREFIX: [string, number][] = [
   // Los dosieres faltaban y cada visita los generaba de nuevo (hasta 3 s la
   // primera vez, por las fichas de TMDB que reúnen).
   ['/dossiers/', 3600],
+  // Antes prerenderizadas; ahora en el servidor por las altas programadas.
+  // Una hora: lo que tarda, como mucho, en verse el alta del jueves.
+  ['/cinema/', 3600],
+  ['/library/', 3600],
+  ['/archive/', 3600],
 ];
 
 /**

@@ -131,9 +131,11 @@ analitica.{$DOMAIN} {
 		# tercero con permiso para ejecutar código, y es nuestro.
 		# media-src: el cineclub reproduce el MP4 de Internet Archive en un <video>
 		# propio (el incrustado no se puede llevar al segundo de los demás).
+		# También los fragmentos de 30 s de la banda sonora (Deezer y Apple), en un
+		# <audio> propio: solo el archivo, sin reproductores ni cookies de terceros.
 		# img-src de Deezer, Apple (mzstatic) y Discogs: portadas de la banda
 		# sonora en la ficha (lib/soundtrack.ts las filtra a estos servidores).
-		Content-Security-Policy "default-src 'self'; img-src 'self' https://image.tmdb.org https://archive.org https://*.archive.org https://*.tile.openstreetmap.org https://cdn-images.dzcdn.net https://e-cdns-images.dzcdn.net https://*.mzstatic.com https://i.discogs.com data:; script-src 'self' https://analitica.{$DOMAIN}; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://analitica.{$DOMAIN}; media-src 'self' https://archive.org https://*.archive.org; frame-src https://archive.org https://*.archive.org https://www.youtube-nocookie.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+		Content-Security-Policy "default-src 'self'; img-src 'self' https://image.tmdb.org https://archive.org https://*.archive.org https://*.tile.openstreetmap.org https://cdn-images.dzcdn.net https://e-cdns-images.dzcdn.net https://*.mzstatic.com https://i.discogs.com data:; script-src 'self' https://analitica.{$DOMAIN}; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://analitica.{$DOMAIN}; media-src 'self' https://archive.org https://*.archive.org https://*.dzcdn.net https://audio-ssl.itunes.apple.com; frame-src https://archive.org https://*.archive.org https://www.youtube-nocookie.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
 		-Server
 	}
 

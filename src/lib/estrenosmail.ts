@@ -29,6 +29,7 @@ import { genreName } from '../data/genres';
 import { filmSlug } from './slug';
 import { emailConfigured } from './email';
 import { defaultLang, localizePath, normalizeLang, type Lang } from '../i18n/ui';
+import { fechaFmt } from './fechas';
 
 const ZONA = 'Europe/Madrid';
 const HORA = 18;
@@ -126,7 +127,7 @@ const LOCALE: Record<Lang, string> = { es: 'es-ES', en: 'en-GB', gl: 'gl-ES', eu
 
 /** «viernes, 11 de diciembre» en el idioma de cada cual. */
 export function fechaLarga(iso: string, lang: Lang): string {
-  return new Intl.DateTimeFormat(LOCALE[lang] ?? 'es-ES', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
+  return fechaFmt(LOCALE[lang] ?? 'es-ES', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
 }
 
 /** El correo de una semana en un idioma (sin la baja, que es de cada persona). Pura. */

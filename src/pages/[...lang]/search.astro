@@ -124,6 +124,7 @@ const tabClass =
 <script>
   import { filmSlug } from '../../lib/slug';
   import { LOCK_SVG } from '../../lib/ui/icons';
+  import { personaDestacada } from '../../lib/personadestacada';
 
   type Tab = 'films' | 'people' | 'archive' | 'forum' | 'users';
   const ORDEN: Tab[] = ['films', 'people', 'archive', 'forum', 'users'];
@@ -195,7 +196,7 @@ const tabClass =
           })
           .join('')}</div>`;
 
-  type Person = { id: number; name: string; department: string | null; knownFor: string[]; photo: string | null; photoSrcset?: string | null };
+  type Person = { id: number; name: string; department: string | null; knownFor: string[]; photo: string | null; photoSrcset?: string | null; popularity?: number; votes?: number };
   const iniciales = (n: string) => esc((n || '?').trim().split(/\s+/).slice(0, 2).map((w) => w[0]?.toUpperCase() ?? '').join(''));
   const htmlPeople = (rows: Person[]) =>
     !rows.length
@@ -341,8 +342,14 @@ const tabClass =
     );
     if (signal.aborted) return;
 
-    // Sin elección: la primera pestaña con algo (usuarios solo con sesión).
+    // Sin elección: «Personas» si se busca a alguien conocido por su apellido
+    // («kubrick»); si no, la primera pestaña con algo (usuarios solo con sesión).
     if (!elegida) {
+      const gente = (await fuentes.people.catch(() => [])) as Person[];
+      if (personaDestacada(q, gente)) {
+        mostrar('people');
+        return;
+      }
       const i = cuentas.findIndex((n, j) => n > 0 && (ORDEN[j] !== 'users' || loggedIn));
       mostrar(i >= 0 ? ORDEN[i] : 'films');
     }

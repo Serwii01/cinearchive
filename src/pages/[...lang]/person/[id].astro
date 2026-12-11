@@ -12,6 +12,7 @@ import { figures } from '../../../lib/figures';
 import { personLd, breadcrumbLd } from '../../../lib/seo';
 import { deptLabelKey } from '../../../lib/personfollow';
 import { lugarDeNacimiento } from '../../../lib/birthplace';
+import { fechaFmt } from '../../../lib/fechas';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -91,7 +92,7 @@ const back = resolveBackLink(Astro.request.headers.get('referer'), lang, t, [
 ]);
 
 const fmtDate = (s: string | null) =>
-  s ? new Intl.DateTimeFormat(locales[lang], { dateStyle: 'long' }).format(new Date(s)) : null;
+  s ? fechaFmt(locales[lang], { dateStyle: 'long' }).format(new Date(s)) : null;
 
 // TMDB lo da en inglés; el país, al menos, en el idioma de la página.
 const lugar = lugarDeNacimiento(person.place_of_birth, lang);

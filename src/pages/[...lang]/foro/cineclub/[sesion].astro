@@ -1,4 +1,5 @@
 ---
+import { fechaFmt } from '../../../../lib/fechas';
 /**
  * La sala de una sesión del cineclub: la película a la vez para todos y el
  * chat al lado.
@@ -35,7 +36,7 @@ const video = await getIaVideo(pdIaId(sesion.film));
 const duracion = video?.length ?? sesion.film.runtime * 60;
 const titulo = pdTitle(sesion.film, lang);
 const conPerfil = viewer ? !!(await getMyProfile(viewer.id)) : false;
-const cuando = new Intl.DateTimeFormat(locales[lang], { timeZone: 'Europe/Madrid', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(sesion.startsAt));
+const cuando = fechaFmt(locales[lang], { timeZone: 'Europe/Madrid', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(sesion.startsAt));
 const intro = sesion.intro?.[lang] ?? sesion.intro?.es ?? null;
 const i18n = {
   startsIn: t('forum.startsIn'),
@@ -120,6 +121,7 @@ const i18n = {
     </div>
   </section>
 
+  import { fechaFmt } from '../../../../lib/fechas';
   <script>
     import { driftSeconds, DERIVA_MAX } from '../../../../lib/cineclubsync';
 
@@ -202,7 +204,7 @@ const i18n = {
       const lista = sala.querySelector<HTMLOListElement>('[data-chat]')!;
       const aviso = sala.querySelector<HTMLElement>('[data-chat-msg]')!;
       let ultimo = 0;
-      const hora = new Intl.DateTimeFormat(document.documentElement.lang || 'es', { hour: '2-digit', minute: '2-digit' });
+      const hora = fechaFmt(document.documentElement.lang || 'es', { hour: '2-digit', minute: '2-digit' });
       async function trae() {
         try {
           const r = await fetch(`/api/forum/cineclub/${key}?after=${ultimo}`, { cache: 'no-store' });

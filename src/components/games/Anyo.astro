@@ -92,6 +92,7 @@ const ritmos = [
 </section>
 
 <script>
+  import { apuntaPartida } from '../../lib/ui/partida';
   type Card = { key: number; title: string; poster: string; director: string | null };
   type Respuesta = { guess: number; year: number; points: number };
   type State = { answers: (Respuesta | null)[] };
@@ -223,6 +224,7 @@ const ritmos = [
       s.best = Math.max(s.best, total());
       if (!endless) s.last = set!.day!;
       guarda(statsKey, s);
+      if (!endless) apuntaPartida('anyo', set!.day, true, total());
     }
 
     async function responde(i: number, guess: number) {

@@ -1,4 +1,5 @@
 ---
+import { fechaFmt, declinaNumeros } from '../../lib/fechas';
 /**
  * Cartelera: estrenos en los cines de España esta semana, el próximo viernes
  * y el mes siguiente, y lo que sigue en cartel. La lógica está en
@@ -29,13 +30,13 @@ try {
 }
 
 const longDate = (iso: string) =>
-  new Intl.DateTimeFormat(locales[lang], { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
+  fechaFmt(locales[lang], { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
 const shortDate = (iso: string) =>
-  new Intl.DateTimeFormat(locales[lang], { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
+  fechaFmt(locales[lang], { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
 
 const sections: { id: string; title: string; sub: string; films: ReleaseFilm[] }[] = cartelera
   ? [
-      { id: 'esta-semana', title: t('releases.thisWeek'), sub: t('releases.since').replace('{date}', longDate(cartelera.windows.thisWeek.from)), films: cartelera.thisWeek },
+      { id: 'esta-semana', title: t('releases.thisWeek'), sub: declinaNumeros(t('releases.since').replace('{date}', longDate(cartelera.windows.thisWeek.from))), films: cartelera.thisWeek },
       { id: 'proximo-viernes', title: t('releases.nextWeek'), sub: longDate(cartelera.windows.nextWeek.from), films: cartelera.nextWeek },
       { id: 'mas-adelante', title: t('releases.later'), sub: t('releases.laterSub'), films: cartelera.later },
       { id: 'en-cartel', title: t('releases.nowPlaying'), sub: t('releases.nowPlayingSub'), films: cartelera.nowPlaying },

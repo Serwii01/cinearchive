@@ -32,6 +32,10 @@ export const GET: APIRoute = async ({ request, url }) => {
         name: latin.get(p.id) ?? p.name,
         department: p.known_for_department,
         knownFor: p.known_for,
+        // Para que el buscador abra «Personas» cuando se busca a alguien
+        // conocido por su apellido (lib/personadestacada.ts).
+        popularity: p.popularity,
+        votes: p.known_for_votes,
         photo: profileUrl(p.profile_path, 'w185'),
         // Con srcset: a 185 px se veían blandas en pantallas de alta resolución.
         photoSrcset: profileSrcset(p.profile_path),

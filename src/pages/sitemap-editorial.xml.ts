@@ -3,6 +3,9 @@ import { locales, localizePath, type Lang } from '../i18n/ui';
 import { publishedArticles } from '../lib/articles';
 import { dossiers } from '../lib/dossiers';
 import { collections } from '../lib/collections';
+import { pdFilms, pdDecades, pdKinds, pdDecadePath, pdKindPath } from '../lib/pdfilms';
+import { books } from '../lib/library';
+import { periodicals } from '../lib/periodicals';
 import { localizedEntries, urlset, xmlResponse, type SitemapUrl } from '../lib/sitemap';
 
 export const prerender = false;
@@ -34,6 +37,15 @@ export const GET: APIRoute = ({ site }) => {
     ...publishedArticles().flatMap((a) => entradas(`articles/${a.slug}`, new Date(`${a.date}T09:00:00Z`))),
     ...dossiers.flatMap((d) => entradas(`dossiers/${d.slug}`)),
     ...collections.flatMap((c) => entradas(`collections/${c.slug}`)),
+    // Cine abierto, biblioteca y hemeroteca se prerenderizaban y las listaba
+    // sitemap-0; ahora van en el servidor por las altas programadas
+    // (lib/alta.ts), y con ellas, solo las que ya han salido.
+    ...entradas('cinema'),
+    ...pdDecades().flatMap((d) => entradas(pdDecadePath(d))),
+    ...pdKinds().flatMap((k) => entradas(pdKindPath(k))),
+    ...pdFilms.flatMap((f) => entradas(`cinema/${f.id}`)),
+    ...books.flatMap((b) => entradas(`library/${b.id}`)),
+    ...periodicals.flatMap((p) => entradas(`archive/${p.id}`)),
   ];
   return xmlResponse(urlset(urls));
 };

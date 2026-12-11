@@ -1,4 +1,5 @@
 ---
+import { fechaFmt } from '../../lib/fechas';
 export const prerender = true;
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { locales, useTranslations, localizePath, langStaticPaths, normalizeLang, type Lang } from '../../i18n/ui';
@@ -9,7 +10,7 @@ export const getStaticPaths = langStaticPaths;
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
 
-const dateFmt = new Intl.DateTimeFormat(locales[lang], {
+const dateFmt = fechaFmt(locales[lang], {
   year: 'numeric',
   month: 'long',
   day: 'numeric',

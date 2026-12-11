@@ -59,6 +59,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
 </viewings-panel>
 
 <script>
+  import { fechaFmt } from '../lib/fechas';
   class ViewingsPanel extends HTMLElement {
     connectedCallback() {
       const d = this.dataset;
@@ -70,7 +71,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
       const lang = document.documentElement.lang || 'es';
 
       const fmt = (iso: string) =>
-        new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(
+        fechaFmt(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(
           new Date(`${iso}T12:00:00Z`),
         );
       const again = this.querySelector<HTMLFormElement>('[data-again]')!;

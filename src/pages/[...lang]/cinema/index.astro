@@ -1,12 +1,12 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: las altas programadas (lib/alta.ts) salen su
+// día sin desplegar. La caché de páginas (httpcache) evita rehacerla en cada visita.
+export const prerender = false;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CinemaCard from '../../../components/CinemaCard.astro';
 import CinemaGroupNav from '../../../components/CinemaGroupNav.astro';
 import { pdFilms, pdIsShort, pdTitle, PD_TAGS, type PdFilm } from '../../../lib/pdfilms';
-import { useTranslations, localizePath, langStaticPaths, normalizeLang } from '../../../i18n/ui';
-
-export const getStaticPaths = langStaticPaths;
+import { useTranslations, localizePath, normalizeLang } from '../../../i18n/ui';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);

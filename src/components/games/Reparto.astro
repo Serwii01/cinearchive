@@ -142,6 +142,7 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
 <script>
   import { attemptsBoxes, MAX_ATTEMPTS, SEEN_MAX, type TitleEntry } from '../../lib/games';
   import { guessBox } from '../../lib/ui/guessbox';
+  import { apuntaPartida } from '../../lib/ui/partida';
   import { encuadra } from '../../lib/ui/encuadre';
 
   type Puzzle = { day?: number; seed?: number; cast: string[]; photos?: (string | null)[] };
@@ -256,6 +257,8 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
       } else s.streak = 0;
       if (!endless) s.last = puzzle!.day!;
       guarda(statsKey, s);
+      // Intentos gastados: el acierto cuenta como uno.
+      if (!endless) apuntaPartida('reparto', puzzle!.day, state.solved, Math.min(MAX_ATTEMPTS, fallos() + (state.solved ? 1 : 0)));
     }
 
     async function post(body: object) {

@@ -1,23 +1,20 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: las altas programadas (lib/alta.ts) salen su
+// día sin desplegar. La caché de páginas (httpcache) evita rehacerla en cada visita.
+export const prerender = false;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { books, bookEmbedUrl, bookIaUrl, bookCoverUrl, type Book } from '../../../lib/library';
 import { bookLd, breadcrumbLd } from '../../../lib/seo';
-import { localizedField, useTranslations, localizePath, langStaticPaths, normalizeLang, type Lang } from '../../../i18n/ui';
-
-export function getStaticPaths() {
-  const paths: { params: { lang: string | undefined; id: string }; props: { item: Book } }[] = [];
-  for (const { params } of langStaticPaths()) {
-    for (const item of books) {
-      paths.push({ params: { ...params, id: item.id }, props: { item } });
-    }
-  }
-  return paths;
-}
+import { localizedField, useTranslations, localizePath, normalizeLang, type Lang } from '../../../i18n/ui';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
-const { item } = Astro.props as { item: Book };
+const found: Book | undefined = books.find((b) => b.id === Astro.params.id);
+if (!found) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
+}
+const item: Book = found;
 
 const blurb = localizedField(item, 'blurb', lang);
 

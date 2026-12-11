@@ -230,6 +230,7 @@ const ld = target.isPrivate
   </section>
 
   <script>
+    import { fechaFmt } from '../../../../../lib/fechas';
     import { shareStoryImage } from '../../../../../lib/ui/share';
     import { nextRating, starFill, starParts } from '../../../../../lib/stars';
     const shareBtn = document.getElementById('share-story') as HTMLButtonElement | null;
@@ -291,7 +292,7 @@ const ld = target.isPrivate
         const viewDate = byId('view-date') as HTMLTimeElement | null;
         if (viewDate && fecha) {
           viewDate.dateTime = fecha;
-          viewDate.textContent = new Intl.DateTimeFormat(document.documentElement.lang || 'es', {
+          viewDate.textContent = fechaFmt(document.documentElement.lang || 'es', {
             year: 'numeric', month: 'long', day: 'numeric',
           }).format(new Date(`${fecha}T12:00:00Z`));
         }

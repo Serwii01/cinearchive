@@ -260,6 +260,13 @@
       "when": 1796822503475,
       "tag": "0036_figuras_seguidas",
       "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1796948655262,
+      "tag": "0037_resultados_juegos",
+      "breakpoints": true
     }
   ]
 }

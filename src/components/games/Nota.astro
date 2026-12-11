@@ -59,6 +59,7 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
 </section>
 
 <script>
+  import { apuntaPartida } from '../../lib/ui/partida';
   type Card = { id: number; title: string; year: number; poster: string; director: string | null };
 
   const root = document.querySelector<HTMLElement>('[data-nota]');
@@ -173,6 +174,8 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
           msg.textContent = '';
         } else {
           msg.textContent = T['games.incorrect'];
+          // Fin de la partida: la mejor racha del día se guarda en la cuenta.
+          apuntaPartida('nota', undefined, racha > 0, racha);
           try {
             if (racha > best()) localStorage.setItem(BEST, String(racha));
           } catch {

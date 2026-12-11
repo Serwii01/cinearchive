@@ -850,3 +850,31 @@ export const newsletterIssues = pgTable('newsletter_issues', {
   createdAt: timestamp('created_at').notNull().defaultNow(),
   updatedAt: timestamp('updated_at').notNull().defaultNow(),
 });
+
+/**
+ * Resultado de cada reto diario de los juegos, con cuenta (lib/partidas.ts).
+ * Uno por persona, juego y día: cuenta el primero, como en el navegador. De
+ * aquí salen las cifras, las insignias y la clasificación con la gente que se
+ * sigue, en /games. Sin cuenta, todo sigue en el navegador como siempre.
+ */
+export const gameResults = pgTable(
+  'game_results',
+  {
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id, { onDelete: 'cascade' }),
+    /** fotograma, reparto, cronologia, anyo o nota. */
+    game: text('game').notNull(),
+    /** Número de reto (lib/games.ts, dayNumber). */
+    day: integer('day').notNull(),
+    solved: boolean('solved').notNull(),
+    /** Intentos (fotograma, reparto, cronología), puntos (año) o racha (nota). */
+    score: integer('score').notNull(),
+    createdAt: timestamp('created_at').notNull().defaultNow(),
+  },
+  (t) => ({
+    pk: primaryKey({ columns: [t.userId, t.game, t.day] }),
+    // La clasificación lee los últimos días de varias personas a la vez.
+    dayIdx: index('game_results_day_idx').on(t.day),
+  }),
+);

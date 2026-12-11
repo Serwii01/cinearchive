@@ -1,17 +1,17 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: las altas programadas (lib/alta.ts) salen su
+// día sin desplegar. La caché de páginas (httpcache) evita rehacerla en cada visita.
+export const prerender = false;
 import CinemaGroup from '../../../../components/CinemaGroup.astro';
 import { pdDecades, pdDecade, pdFilms } from '../../../../lib/pdfilms';
-import { langStaticPaths, normalizeLang } from '../../../../i18n/ui';
+import { normalizeLang } from '../../../../i18n/ui';
 
-// Una página por década con películas suficientes (ver pdDecades) y por idioma.
-export function getStaticPaths() {
-  return langStaticPaths().flatMap(({ params }) =>
-    pdDecades().map((decade) => ({ params: { ...params, decade: String(decade) }, props: { decade } })),
-  );
+// Una página por década con películas suficientes (ver pdDecades).
+const decade = Number(Astro.params.decade);
+if (!pdDecades().includes(decade)) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
 }
-
-const { decade } = Astro.props as { decade: number };
 ---
 
 <CinemaGroup lang={normalizeLang(Astro.params.lang)} actual={{ decade }} films={pdFilms.filter((f) => pdDecade(f) === decade)} />

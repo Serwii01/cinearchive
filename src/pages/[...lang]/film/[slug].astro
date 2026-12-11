@@ -44,7 +44,7 @@ import {
   type WatchType,
 } from '../../../lib/tmdb';
 import { genreName } from '../../../data/genres';
-import { formatUsd } from '../../../lib/format';
+import { formatUsd, parseUsd } from '../../../lib/format';
 import { WATCH_REGIONS, countryName } from '../../../data/countries';
 import { db } from '../../../db/client';
 import { userFilms } from '../../../db/schema';
@@ -279,7 +279,7 @@ const facts: { label: string; value: string | null | false | undefined; composer
   { label: t('film.budget'), value: fmtMoney(tmdb.budget) },
   { label: t('film.revenue'), value: fmtMoney(tmdb.revenue) },
   { label: t('film.profit'), value: profitVal != null ? fmtMoney(profitVal) : null },
-  { label: t('film.boxOffice'), value: cleanOmdb(omdb?.BoxOffice) },
+  { label: t('film.boxOffice'), value: fmtMoney(parseUsd(omdb?.BoxOffice) ?? undefined) ?? cleanOmdb(omdb?.BoxOffice) },
   { label: t('film.awards'), value: cleanOmdb(omdb?.Awards) && translateAwards(cleanOmdb(omdb?.Awards)!, lang) },
   { label: t('film.companies'), value: companies.length > 0 ? companies.join(', ') : null },
 ].filter((f) => f.value);
@@ -731,7 +731,7 @@ const crumbsJsonLd = breadcrumbLd([
           <section
             class="border border-ink"
             data-bso
-            data-src={`/api/soundtrack?tmdb=${tmdbId}&v=2`}
+            data-src={`/api/soundtrack?tmdb=${tmdbId}&v=3`}
             data-t={JSON.stringify({
               locale: locales[lang],
               open: t('film.bsoOpen'),
@@ -740,6 +740,8 @@ const crumbsJsonLd = breadcrumbLd([
               dataFrom: t('film.bsoDataFrom'),
               notFound: t('film.bsoNotFound'),
               and: t('film.bsoAnd'),
+              play: t('film.bsoPlay'),
+              stop: t('film.bsoStop'),
               composers: composers.map((c) => c.name),
             })}
           >

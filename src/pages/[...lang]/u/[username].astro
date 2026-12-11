@@ -1,4 +1,5 @@
 ---
+import { declinaNumeros } from '../../../lib/fechas';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Stars from '../../../components/Stars.astro';
 import PosterGrid from '../../../components/PosterGrid.astro';
@@ -308,7 +309,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
         <ul class="mt-10 grid ruled grid-cols-2 border border-ink sm:grid-cols-4">
           {[
             { value: seenTotal, label: t('profile.statSeen') },
-            { value: yearViewings, label: t('profile.statYear').replace('{year}', String(thisYear)) },
+            { value: yearViewings, label: declinaNumeros(t('profile.statYear').replace('{year}', String(thisYear))) },
             { value: reviewsTotal, label: t('profile.reviews') },
             { value: lists.length, label: t('profile.publicLists') },
           ].map((st) => (

@@ -1,5 +1,6 @@
 import data from '../data/ephemerides.json';
 import { localizedField, locales, type Lang } from '../i18n/ui';
+import { fechaFmt } from './fechas';
 
 /** Efeméride del cine. Campos gl/eu/ca opcionales (reserva a es). */
 export interface Ephemeris {
@@ -21,7 +22,7 @@ export const ephemerisText = (e: Ephemeris, lang: Lang) => localizedField(e, 'te
 /** Fecha formateada del evento, p. ej. "13 de agosto de 1899" / "13 August 1899". */
 export function ephemerisDate(e: Ephemeris, lang: Lang): string {
   const d = new Date(Date.UTC(e.year, e.month - 1, e.day));
-  return new Intl.DateTimeFormat(locales[lang], {
+  return fechaFmt(locales[lang], {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -35,7 +36,7 @@ export function ephemerisDate(e: Ephemeris, lang: Lang): string {
  * parecía una fecha pasada y no se entendía que era dentro de unos días.
  */
 export function ephemerisDay(e: Ephemeris, lang: Lang): string {
-  return new Intl.DateTimeFormat(locales[lang], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
+  return fechaFmt(locales[lang], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
     new Date(Date.UTC(2000, e.month - 1, e.day)),
   );
 }

@@ -1,15 +1,17 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: las altas programadas (lib/alta.ts) salen su
+// día sin desplegar. La caché de páginas (httpcache) evita rehacerla en cada visita.
+export const prerender = false;
 import CinemaGroup from '../../../../components/CinemaGroup.astro';
 import { pdKinds, pdByKind, type PdKind } from '../../../../lib/pdfilms';
-import { langStaticPaths, normalizeLang } from '../../../../i18n/ui';
+import { normalizeLang } from '../../../../i18n/ui';
 
-// Una página por tipo con películas suficientes (ver pdKinds) y por idioma.
-export function getStaticPaths() {
-  return langStaticPaths().flatMap(({ params }) => pdKinds().map((kind) => ({ params: { ...params, kind }, props: { kind } })));
+// Una página por tipo con películas suficientes (ver pdKinds).
+const kind = Astro.params.kind as PdKind;
+if (!pdKinds().includes(kind)) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
 }
-
-const { kind } = Astro.props as { kind: PdKind };
 ---
 
 <CinemaGroup lang={normalizeLang(Astro.params.lang)} actual={{ kind }} films={pdByKind(kind)} />

@@ -1,5 +1,7 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: las altas programadas (lib/alta.ts) salen su
+// día sin desplegar. La caché de páginas (httpcache) evita rehacerla en cada visita.
+export const prerender = false;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CinemaCard from '../../../components/CinemaCard.astro';
 import ForumAbout from '../../../components/forum/ForumAbout.astro';
@@ -21,23 +23,18 @@ import {
   pdCopyInfo,
   type PdFilm,
 } from '../../../lib/pdfilms';
-import { localizedField, useTranslations, localizePath, langStaticPaths, normalizeLang } from '../../../i18n/ui';
+import { localizedField, useTranslations, localizePath, normalizeLang } from '../../../i18n/ui';
 import { breadcrumbLd } from '../../../lib/seo';
-
-export function getStaticPaths() {
-  const paths: { params: { lang: string | undefined; id: string }; props: { item: PdFilm } }[] = [];
-  for (const { params } of langStaticPaths()) {
-    for (const item of pdFilms) {
-      paths.push({ params: { ...params, id: item.id }, props: { item } });
-    }
-  }
-  return paths;
-}
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
 const tTag = (tag: string) => t(`cinema.tag.${tag}` as Parameters<typeof t>[0]);
-const { item } = Astro.props as { item: PdFilm };
+const found: PdFilm | undefined = pdFilms.find((f) => f.id === Astro.params.id);
+if (!found) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
+}
+const item: PdFilm = found;
 
 const blurb = localizedField(item, 'blurb', lang);
 const meta = [item.director, item.country, item.year, `${item.runtime}′`].filter(Boolean).join(' · ');

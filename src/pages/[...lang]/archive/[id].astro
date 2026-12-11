@@ -1,25 +1,22 @@
 ---
-export const prerender = true;
+// En el servidor, no al compilar: las altas programadas (lib/alta.ts) salen su
+// día sin desplegar. La caché de páginas (httpcache) evita rehacerla en cada visita.
+export const prerender = false;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { periodicals, embedUrl, iaUrl, coverUrl, type Periodical } from '../../../lib/periodicals';
 import { publicationIssueLd, breadcrumbLd } from '../../../lib/seo';
 import { criticasEnNumero, paginaUrl } from '../../../lib/critica';
 import { pdFilms, pdTitle } from '../../../lib/pdfilms';
-import { localizedField, useTranslations, localizePath, langStaticPaths, normalizeLang, type Lang } from '../../../i18n/ui';
-
-export function getStaticPaths() {
-  const paths: { params: { lang: string | undefined; id: string }; props: { item: Periodical } }[] = [];
-  for (const { params } of langStaticPaths()) {
-    for (const item of periodicals) {
-      paths.push({ params: { ...params, id: item.id }, props: { item } });
-    }
-  }
-  return paths;
-}
+import { localizedField, useTranslations, localizePath, normalizeLang, type Lang } from '../../../i18n/ui';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
-const { item } = Astro.props as { item: Periodical };
+const found: Periodical | undefined = periodicals.find((p) => p.id === Astro.params.id);
+if (!found) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
+}
+const item: Periodical = found;
 
 const blurb = localizedField(item, 'blurb', lang);
 const typeLabel = t(item.type === 'magazine' ? 'archive.type.magazine' : 'archive.type.newspaper');

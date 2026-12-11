@@ -85,6 +85,7 @@ const ritmos = [
 
 <script>
   import { CHRONO_ATTEMPTS } from '../../lib/games';
+  import { apuntaPartida } from '../../lib/ui/partida';
 
   type Card = { key: number; title: string; poster: string; director: string | null };
   type State = { order: number[]; attempts: boolean[][]; solved: boolean; done: boolean; years?: number[] };
@@ -315,6 +316,7 @@ const ritmos = [
           state.years = d.years;
           // Al terminar se enseña el orden correcto, con los años.
           if (d.years) state.order = [...state.order].sort((a, b) => d.years![a] - d.years![b]);
+          if (!endless && 'day' in ref) apuntaPartida('cronologia', ref.day, d.solved, state.attempts.length);
           if (endless) {
             const rr = lee(RACHA, { streak: 0, best: 0 });
             rr.streak = d.solved ? rr.streak + 1 : 0;

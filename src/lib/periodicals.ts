@@ -1,7 +1,8 @@
 import data from '../data/periodicals.json';
+import { listaDelDia, type ConAlta } from './alta';
 import journalsData from '../data/journals.json';
 
-export interface Periodical {
+export interface Periodical extends ConAlta {
   id: string;
   title: string;
   issue: string;
@@ -18,7 +19,7 @@ export interface Periodical {
   blurb_en: string;
 }
 
-export const periodicals = data.items as Periodical[];
+export const periodicals = listaDelDia(data.items as Periodical[]);
 
 /**
  * Los números para la portada y el teletipo: primero los últimos en entrar,

@@ -1,7 +1,8 @@
 import data from '../data/library.json';
+import { listaDelDia, type ConAlta } from './alta';
 
 /** Texto de cine en dominio público alojado en Internet Archive. */
-export interface Book {
+export interface Book extends ConAlta {
   id: string;
   title: string;
   author: string;
@@ -13,7 +14,7 @@ export interface Book {
   cover?: 'title';
 }
 
-export const books = data.items as Book[];
+export const books = listaDelDia(data.items as Book[]);
 
 export const bookById = (id: string): Book | undefined => books.find((b) => b.id === id);
 

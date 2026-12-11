@@ -376,6 +376,8 @@ export interface TmdbPersonHit {
   popularity: number;
   /** Títulos por los que TMDB lo conoce; sirven para que el usuario distinga homónimos. */
   known_for: string[];
+  /** Votos de la más vista de esas películas: si es alguien conocido o un homónimo. */
+  known_for_votes: number;
 }
 
 /**
@@ -396,7 +398,7 @@ export async function searchPeople(query: string, locale: string, limit = 8, pri
       known_for_department?: string | null;
       profile_path?: string | null;
       popularity?: number;
-      known_for?: { title?: string; name?: string }[];
+      known_for?: { title?: string; name?: string; vote_count?: number }[];
     }[];
   }>('/search/person', { query, language: toTmdbLang(locale), include_adult: 'false', page: '1' });
   const rank = (d: string | null | undefined) => (!primeroDireccion ? 0 : d === 'Directing' ? 2 : d === 'Writing' ? 1 : 0);
@@ -408,6 +410,7 @@ export async function searchPeople(query: string, locale: string, limit = 8, pri
       profile_path: p.profile_path ?? null,
       popularity: p.popularity ?? 0,
       known_for: (p.known_for ?? []).map((k) => k.title ?? k.name ?? '').filter(Boolean).slice(0, 3),
+      known_for_votes: Math.max(0, ...(p.known_for ?? []).map((k) => k.vote_count ?? 0)),
     }))
     .sort((a, b) => rank(b.known_for_department) - rank(a.known_for_department) || b.popularity - a.popularity)
     .slice(0, limit);

@@ -1,4 +1,5 @@
 import data from '../data/pdfilms.json';
+import { listaDelDia, publicado, type ConAlta } from './alta';
 import { filmSlug } from './slug';
 
 export type PdLicense = 'pd' | 'cc0' | 'cc-by' | 'cc-by-sa' | 'cc-by-nd' | 'cc-by-nc' | 'cc-by-nc-sa' | 'cc-by-nc-nd';
@@ -29,7 +30,7 @@ export type PdTag = (typeof PD_TAGS)[number];
 export const PD_SHORT_MAX = 40;
 
 /** Película de dominio público alojada en Internet Archive. */
-export interface PdFilm {
+export interface PdFilm extends ConAlta {
   /** Identificador en Internet Archive (también es la URL de la ficha). */
   id: string;
   /**
@@ -113,7 +114,10 @@ export function pdCopyInfo(f: Pick<PdFilm, 'copy' | 'runtime'>): { minutes: numb
   return { minutes, quality, shorter: f.runtime > 0 && minutes < f.runtime * 0.9 };
 }
 
-export const pdFilms = data.items as PdFilm[];
+/** Todas, también las programadas: solo para comprobar los datos. */
+export const todasPdFilms = data.items as PdFilm[];
+/** Las que ya han salido (ver lib/alta.ts): la que usa la web. */
+export const pdFilms = listaDelDia(todasPdFilms);
 
 export const pdFilmById = (id: string): PdFilm | undefined => pdFilms.find((f) => f.id === id);
 
@@ -131,9 +135,14 @@ export function pdTitle(f: PdFilm, lang: string): string {
 export const pdSearchText = (f: PdFilm): string =>
   [...new Set([f.title, f.original_title, ...Object.values(f.titles ?? {})])].join(' ') + ` ${f.director}`;
 
-const porTmdb = new Map(pdFilms.filter((f) => f.tmdbId).map((f) => [f.tmdbId!, f]));
+// El índice por TMDB es de todas; la comprobación de la fecha va en la búsqueda,
+// para que una película programada no aparezca en su ficha de TMDB antes de su día.
+const porTmdb = new Map(todasPdFilms.filter((f) => f.tmdbId).map((f) => [f.tmdbId!, f]));
 /** La de Cine abierto que corresponde a una ficha de TMDB, si se puede ver entera aquí. */
-export const pdFilmByTmdbId = (tmdbId: number): PdFilm | undefined => porTmdb.get(tmdbId);
+export const pdFilmByTmdbId = (tmdbId: number): PdFilm | undefined => {
+  const f = porTmdb.get(tmdbId);
+  return f && publicado(f) ? f : undefined;
+};
 
 /**
  * Texto de la insignia de licencia. Dominio público (y CC0, que es su

@@ -1,4 +1,5 @@
 ---
+import { fechaFmt, declinaNumeros } from '../lib/fechas';
 /**
  * El cuerpo de «Tu año en cine». Lo comparten la página privada (/year/2026)
  * y la pública del perfil (/u/<usuario>/year/2026).
@@ -27,14 +28,14 @@ const t = useTranslations(lang);
 const nf = new Intl.NumberFormat(lang);
 // Sin el año: dentro de «Tu 2026 en cine» repetirlo en cada fecha sobra.
 const day = (iso: string) =>
-  new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
+  fechaFmt(lang, { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
 const monthName = (m: number) =>
-  new Intl.DateTimeFormat(lang, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, m, 15)));
+  fechaFmt(lang, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, m, 15)));
 const monthShort = (m: number) =>
-  new Intl.DateTimeFormat(lang, { month: 'narrow', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, m, 15)));
+  fechaFmt(lang, { month: 'narrow', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, m, 15)));
 const weekdayName = (i: number) =>
   // 3 de enero de 2000 fue lunes.
-  new Intl.DateTimeFormat(lang, { weekday: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, 0, 3 + i)));
+  fechaFmt(lang, { weekday: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2000, 0, 3 + i)));
 const href = (id: number) => localizePath(lang, `film/${filmSlug(id, briefs.get(id)?.title)}`);
 const maxMonth = Math.max(1, ...r.byMonth);
 // Los resúmenes traen el cartel a 185 px, pensado para miniaturas; aquí se ven
@@ -110,7 +111,7 @@ const big = [
         {r.streak && r.streak.days > 1 && (
           <div>
             <dt class="label">{t('year.streak')}</dt>
-            <dd class="mt-1 text-body-lg text-ink">{fill(t('year.streakDays'), { n: r.streak.days, from: day(r.streak.from), to: day(r.streak.to) })}</dd>
+            <dd class="mt-1 text-body-lg text-ink">{declinaNumeros(fill(t('year.streakDays'), { n: r.streak.days, from: day(r.streak.from), to: day(r.streak.to) }))}</dd>
           </div>
         )}
         {topWeekday != null && (
