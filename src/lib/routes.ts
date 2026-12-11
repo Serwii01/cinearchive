@@ -101,6 +101,7 @@ const API_ROUTES: ReadonlySet<string> = new Set([
   'places',
   'search',
   'soundtrack',
+  'teletipo',
   'users',
   'visits',
 ]);

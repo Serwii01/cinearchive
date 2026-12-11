@@ -20,9 +20,11 @@ const tags = PD_TAGS.filter((tag) => items.some((i) => i.tags.includes(tag)));
 
 // Filas para empezar: lo imprescindible, el terror clásico (el tipo que más se
 // busca aquí), los grandes mudos que no están ya arriba y cortos para un rato.
-const fila = (lista: PdFilm[], n = 8) => lista.slice(0, n);
+// Doce por fila: caben justas en 2, 3, 4 y 6 columnas. Con ocho, en tableta
+// (3 columnas) y en pantalla grande (6) la última fila quedaba a medias.
+const fila = (lista: PdFilm[], n = 12) => lista.slice(0, n);
 const filas: { titulo: string; films: PdFilm[] }[] = [
-  { titulo: t('cinema.rowEssential'), films: items.filter((f) => f.essential) },
+  { titulo: t('cinema.rowEssential'), films: fila(items.filter((f) => f.essential)) },
   { titulo: t('cinema.rowHorror'), films: fila(items.filter((f) => f.tags.includes('horror') && f.year < 1970 && !f.essential)) },
   { titulo: t('cinema.rowSilent'), films: fila(items.filter((f) => !f.sound && !f.essential && !pdIsShort(f) && f.year >= 1920).reverse()) },
   { titulo: t('cinema.rowShorts'), films: fila(items.filter((f) => pdIsShort(f) && !f.essential).reverse()) },

@@ -6,7 +6,7 @@
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.19 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
-- [ ] Altas programadas (hecho el mecanismo el 11-12, sin ninguna puesta): preguntar a Sergio cuántas piezas por jueves y poner `"alta": "AAAA-MM-DD"` a las nuevas de pdfilms.json, library.json o periodicals.json. Tarda como mucho una hora en verse (caché de /cinema/, /library/, /archive/).
+- [ ] Altas de los jueves (2 películas, 2 libros y 2 revistas): preparadas las del 17-12 (¡Armas al hombro!, Impacto; My Wonderful Visit de Chaplin, Behind the Screen de Goldwyn; Cine-Mundial 1927 y 1923) y las del 24-12 (La batalla del Somme, Big Business; How I Filmed the War de Malins, Breaking into the Movies de Emerson y Loos; Cine-Mundial 1928 y 1921). Falta preparar desde el 31-12, con el artículo de cada jueves (src/data/programados/, hasta el 18-02). Candidatos: Cine-Mundial 1925 (10unse) y 1917 (02unse); libros de Robert Grau (theatreofscience00graurich), Ernest Dench (makingmovies00dencrich) y «Charlie Chaplin’s Own Story» (charliechaplinso00chap, 1916). El 17-12 por la mañana, mirar la portada y la barra amarilla en producción.
 - [ ] Juegos con cuenta: tras desplegar (migración 0037), jugar un reto con sesión y mirar «Con tu cuenta» en /games. Antes no se guardaba nada en la cuenta: las cifras empiezan de cero.
 - [ ] Postgres: contadores a cero el 11-12-2026 (`consultas.sh reset`); hacia el 14-12 mirar `consultas.sh` y los aciertos de caché a los dos o tres días. Si los sitemaps siguen arriba, columnas generadas en films_cache (adult, vote_count, con sinopsis) para no leer el JSON entero.
 - [ ] Foro sembrado el 9-12 (los 10 hilos de @cinearchive): responder desde tu cuenta a quien escriba en ellos los primeros días.
@@ -40,6 +40,17 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Rejillas `.ruled` con la última fila incompleta dejan una celda vacía cerrada (es a propósito, ver global.css); si molesta, decidir caso por caso (p. ej. /games con 5 juegos en 3 columnas).
 
 ## Última sesión
+
+### 2026-12-11 (responsividad y cuadrículas)
+- Revisión de 50 páginas a 375, 768, 1024 y 1440 px (desbordes, textos que se salen, últimas filas a medias). Ninguna desbordaba en horizontal.
+- Ficha de película y de persona: eran 12 columnas con huecos de 48 px; a 768 px «Dónde ver» se quedaba en 190 px y se montaba sobre la ficha, y la foto de persona en 130 px. Ahora dos columnas con mínimo (15rem / 13rem).
+- Cuadrículas (global.css): el hueco de una última fila a medias se ve rayado (casilla vacía), las celdas parten palabras largas y los títulos de revistas y libros siguen al ancho de su tarjeta (`.ajusta-titulo`, cqi). Columnas que dividen bien: estanterías de Cine abierto a 12, filmografías de 30 en 30, Descubrir y búsqueda a 2/4/5, colecciones según su número, hemeroteca de portada a 4, y el último elemento se estira en juegos, glosario, «Qué hay» y menciones.
+- Ojo: un comentario {/* */} dentro de un ternario del marcado rompe la página (Descubrir dio 404 un rato en local).
+
+### 2026-12-11 (altas de los jueves)
+- Lo nuevo de la semana va primero: lib/novedades.ts (lo que entró en los últimos 7 días, por `alta` o `added`) ordena la portada (películas, libros, hemeroteca) con la marca «Novedad», y lib/teletipo.ts abre la barra amarilla con el artículo y la tanda del jueves. En las páginas prerenderizadas la barra se pone al día en el navegador con /api/teletipo.
+- Preparadas las altas del 17-12 y el 24-12 (2 películas, 2 libros y 2 revistas cada una), con portadas revisadas a mano (Cine-Mundial 1923 y 1927 y Chaplin llevaban tapa de tela). Comprobado en local adelantando tres al día de hoy y devolviéndolas a su fecha.
+- Kansas City Confidential y The Big Combo ya estaban como «El cuarto hombre» y «Agente especial»: buscar por tmdbId, no por título.
 
 ### 2026-12-11 noche (cuatro mejoras)
 - Programar altas: campo opcional `alta` en películas de Cine abierto, libros y revistas (lib/alta.ts: `listaDelDia` filtra por el día de Madrid y se recalcula al cambiar el día, sin tocar los 22 sitios que leen el catálogo). Cine abierto (índice, fichas, décadas, tipos), fichas de biblioteca y de hemeroteca pasan de prerender a servidor con caché de 1 h (httpcache) y entran en sitemap-editorial.xml (sitemap-0 baja de 1.905 a 335 URL). Probado con El viento a 2099: 404, fuera de la lista y del sitemap.

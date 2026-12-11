@@ -95,7 +95,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
         <input id="lib-filter" type="search" autocomplete="off" placeholder={t('archive.searchLib')} aria-label={t('archive.searchLib')} class="mt-4 w-full max-w-xs border border-ink bg-white px-3 py-2 font-mono text-meta-data text-ink placeholder:text-muted focus:bg-film-white focus:outline-none" />
         <div id="lib-grid" class="mt-6 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4">
           {libItems.map((b) => (
-            <article class="group flex h-full flex-col bg-surface" data-search={`${b.title} ${b.author}`.toLowerCase()}>
+            <article class="ajusta-titulo group flex h-full flex-col bg-surface" data-search={`${b.title} ${b.author}`.toLowerCase()}>
               <a href={localizePath(lang, `library/${b.id}`)} class="flex h-full flex-col no-underline">
                 <div class="flex items-center justify-between border-b border-ink px-3 py-2"><span class="label">{t('cinema.publicDomain')}</span><span class="font-mono text-meta-data text-muted">{b.year}</span></div>
                 <div class="aspect-[3/4] overflow-hidden border-b border-ink bg-charcoal">

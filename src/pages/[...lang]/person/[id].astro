@@ -60,7 +60,9 @@ const jobT = (j: string) => {
   return v && v !== k ? v : j;
 };
 const cargos = (role: string) => role.split(' · ').map(jobT).join(' · ');
-const POR_PAGINA = 20;
+// 30 por página: se reparten sin hueco en las 3 columnas del móvil y la
+// tableta y en las 5 del escritorio (con 20, en 3 columnas sobraban dos).
+const POR_PAGINA = 30;
 // TMDB da el oficio en inglés («Directing»): la etiqueta sale de ui.ts.
 const deptKey = deptLabelKey(person.known_for_department ?? null);
 // Quien dirige encabeza con su dirección; el resto, con su faceta interpretativa.
@@ -137,8 +139,11 @@ const jsonLd = [
     {/* En el móvil, como en la ficha de película: primero el nombre, luego la
         foto pequeña con los datos al lado, y después la biografía y las
         películas. La foto a todo el ancho se comía la primera pantalla. */}
-    <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-12">
-      <div class="w-full max-md:order-2 max-md:flex max-md:items-start max-md:gap-4 md:col-span-3">
+    {/* Dos columnas con la de la foto de ancho fijo. Antes eran 12 columnas con
+        huecos de 48 px: en una tableta (768 px) los 11 huecos se comían casi
+        todo el ancho y la foto y los datos quedaban en una tira de 130 px. */}
+    <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-[13rem_minmax(0,1fr)] lg:grid-cols-[minmax(15rem,1fr)_minmax(0,3fr)] lg:gap-12">
+      <div class="w-full max-md:order-2 max-md:flex max-md:items-start max-md:gap-4">
         <div class="border border-ink bg-charcoal max-md:w-28 max-md:shrink-0">
           {photo ? (
             <img src={photo} alt={person.name} width="421" height="632" decoding="async" class="w-full" />
@@ -158,7 +163,7 @@ const jsonLd = [
         )}
       </div>
 
-      <div class="max-md:contents md:col-span-9">
+      <div class="max-md:contents">
        <div class="max-md:order-1">
         {deptKey && <span class="label">{t(deptKey)}</span>}
         <h1 class="mt-2 text-display-mobile md:text-display-lg">{person.name}</h1>
@@ -301,7 +306,7 @@ const jsonLd = [
       const items = [...lista.children] as HTMLElement[];
       const pager = paginador({
         items,
-        porPagina: Number(sec.dataset.per) || 20,
+        porPagina: Number(sec.dataset.per) || 30,
         nav: sec.querySelector<HTMLElement>('[data-paginas]')!,
         T: JSON.parse(sec.dataset.pager || '{}'),
         arriba: sec,

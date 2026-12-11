@@ -175,12 +175,14 @@ const tabClass =
   }
 
   /* ------------------------------ Pintores ------------------------------ */
+  // Películas y personas llegan de 20 en 20 (TMDB): 2, 4 y 5 columnas las
+  // reparten sin hueco; con 3 y 6 la última fila quedaba a medias.
 
   type Film = { tmdbId: number; title: string; originalTitle?: string; year: number | null; poster: string | null; posterSrcset?: string | null };
   const htmlFilms = (rows: Film[]) =>
     !rows.length
       ? vacio()
-      : `<div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-6">${rows
+      : `<div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-4 lg:grid-cols-5">${rows
           .map((r) => {
             const meta = [r.originalTitle && r.originalTitle !== r.title ? esc(r.originalTitle) : '', r.year ?? ''].filter(Boolean).join(' · ');
             const img = r.poster
@@ -201,7 +203,7 @@ const tabClass =
   const htmlPeople = (rows: Person[]) =>
     !rows.length
       ? vacio()
-      : `<div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-6">${rows
+      : `<div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-4 lg:grid-cols-5">${rows
           .map((p) => {
             const foto = p.photo
               ? `<img src="${esc(p.photo)}" ${p.photoSrcset ? `srcset="${esc(p.photoSrcset)}"` : ''} sizes="(min-width:1024px) 16vw, (min-width:640px) 33vw, 50vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />`

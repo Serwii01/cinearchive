@@ -1,5 +1,6 @@
 import data from '../data/periodicals.json';
 import { listaDelDia, type ConAlta } from './alta';
+import { entrada } from './novedades';
 import journalsData from '../data/journals.json';
 
 export interface Periodical extends ConAlta {
@@ -31,7 +32,8 @@ export const periodicals = listaDelDia(data.items as Periodical[]);
 export function recentIssues(n: number, list: Periodical[] = periodicals): Periodical[] {
   const sorted = list
     .slice()
-    .sort((a, b) => (b.added ?? '').localeCompare(a.added ?? '') || b.year - a.year || a.title.localeCompare(b.title));
+    // Por el día en que entró: el alta programada cuenta como entrada (lib/novedades.ts).
+    .sort((a, b) => entrada(b).localeCompare(entrada(a)) || b.year - a.year || a.title.localeCompare(b.title));
   const seen = new Set<string>();
   const out: Periodical[] = [];
   for (const p of sorted) {

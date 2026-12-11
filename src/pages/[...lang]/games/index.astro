@@ -61,7 +61,9 @@ const textosCuenta = Object.fromEntries((["games.average","games.best","games.fo
     {/* Cada tarjeta reparte sus filas (rótulo, título, texto, «Jugar», modos) con
         las de la cuadrícula (subgrid): así «Jugar» y las barras de modos caen a la
         misma altura en toda la fila, aunque Fotograma tenga tres modos y el resto uno. */}
-    <ul class="mt-10 grid ruled grid-cols-1 border border-ink md:grid-cols-2 lg:grid-cols-3">
+    {/* Si la última fila no se llena, el último juego se estira hasta el final
+        (son cinco: en 2 columnas sobra uno; en 3, dos). */}
+    <ul class="mt-10 grid ruled grid-cols-1 border border-ink md:grid-cols-2 lg:grid-cols-3 md:max-lg:[&>:last-child:nth-child(odd)]:col-span-2 lg:[&>:last-child:nth-child(3n+1)]:col-span-3 lg:[&>:last-child:nth-child(3n+2)]:col-span-2">
       {juegos.map((j) => (
         <li class="flex flex-col bg-surface md:row-span-5 md:grid md:grid-rows-subgrid">
           <a href={j.href} class="group flex flex-1 flex-col gap-3 p-6 md:row-span-4 md:grid md:grid-rows-subgrid no-underline transition-colors hover:bg-ink hover:text-white">

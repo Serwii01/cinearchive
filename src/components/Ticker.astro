@@ -1,44 +1,23 @@
 ---
 import { getLangFromUrl, useTranslations, type Lang } from '../i18n/ui';
-import { recentIssues } from '../lib/periodicals';
-import { pdFilms, pdTitle } from '../lib/pdfilms';
-import { books } from '../lib/library';
-import { collections, collectionTitle } from '../lib/collections';
+import { teletipo } from '../lib/teletipo';
 
 const lang: Lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-// Selección repartida de un conjunto, para variedad sin azar en cada carga.
-const sample = <T,>(arr: T[], n: number): T[] => {
-  if (arr.length <= n) return arr.slice();
-  const step = arr.length / n;
-  return Array.from({ length: n }, (_, i) => arr[Math.floor(i * step)]);
-};
-
-// Mezcla "novedades" de varias secciones para el teletipo.
-const periodicalItems = recentIssues(4).map((p) => `${p.title} (${p.year})`);
-const cinemaItems = sample(pdFilms, 4).map((f) => `${pdTitle(f, lang)} (${f.year})`);
-const bookItems = sample(books, 3).map((b) => b.title);
-const collectionItems = collections.slice(0, 3).map((c) => collectionTitle(c, lang));
-
-// Intercala los tipos para que el teletipo no agrupe por sección.
-const pools = [periodicalItems, cinemaItems, bookItems, collectionItems];
-const mixed: string[] = [];
-for (let i = 0; mixed.length < 14; i++) {
-  let added = false;
-  for (const pool of pools) {
-    if (pool[i]) {
-      mixed.push(pool[i]);
-      added = true;
-    }
-  }
-  if (!added) break;
-}
-
-const items = mixed.length ? mixed : [t('site.tagline')];
+// Lo que sale lo decide lib/teletipo.ts: primero la tanda del jueves.
+const lista = teletipo(lang);
+const items = lista.length ? lista : [t('site.tagline')];
+// En una página prerenderizada la barra es la del día de compilar; un script
+// la pone al día (lib/ui/teletipo.ts). En las del servidor ya sale al día.
+const estatica = Astro.isPrerendered;
 ---
 
-<div class="border-b border-ink bg-ochre text-on-accent">
+<div
+  class="border-b border-ink bg-ochre text-on-accent"
+  data-teletipo={estatica ? lang : undefined}
+  data-items={estatica ? items.join('\n') : undefined}
+>
   <div class="flex items-stretch overflow-hidden">
     <span class="label flex shrink-0 items-center border-r border-ink bg-ink px-3 py-2 text-background">
       {t('ticker.label')}
@@ -61,6 +40,15 @@ const items = mixed.length ? mixed : [t('site.tagline')];
     </div>
   </div>
 </div>
+
+{
+  estatica && (
+    <script>
+      import { teletipoAlDia } from '../lib/ui/teletipo';
+      teletipoAlDia(document.querySelector<HTMLElement>('[data-teletipo]'));
+    </script>
+  )
+}
 
 <style>
   .marquee__track {

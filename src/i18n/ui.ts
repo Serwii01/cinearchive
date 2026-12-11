@@ -399,6 +399,7 @@ export const ui = {
     'archive.currentCredit':
       'Enlaces a revistas de acceso abierto; el contenido se aloja en el sitio de cada publicación.',
     'home.latestIssues': 'Novedades en la hemeroteca',
+    'home.new': 'Novedad',
     'home.carousel': 'Novedades',
     'home.readManifesto': 'Leer el manifiesto',
     'about.title': 'Manifiesto',
@@ -1901,6 +1902,7 @@ export const ui = {
     'archive.currentCredit':
       'Links to open-access journals; content is hosted on each publication’s own site.',
     'home.latestIssues': 'New in the archive',
+    'home.new': 'New',
     'home.carousel': 'What’s new',
     'home.readManifesto': 'Read the manifesto',
     'about.title': 'Manifesto',
@@ -3403,6 +3405,7 @@ export const ui = {
     'archive.currentCredit':
       'Ligazóns a revistas de acceso aberto; o contido alóxase no sitio de cada publicación.',
     'home.latestIssues': 'Novidades na hemeroteca',
+    'home.new': 'Novidade',
     'home.carousel': 'Novidades',
     'home.readManifesto': 'Ler o manifesto',
     'about.title': 'Manifesto',
@@ -4905,6 +4908,7 @@ export const ui = {
     'archive.currentCredit':
       'Sarbide irekiko aldizkarietarako estekak; edukia argitalpen bakoitzaren webgunean dago.',
     'home.latestIssues': 'Berriak hemerotekan',
+    'home.new': 'Berria',
     'home.carousel': 'Berriak',
     'home.readManifesto': 'Irakurri manifestua',
     'about.title': 'Manifestua',
@@ -6407,6 +6411,7 @@ export const ui = {
     'archive.currentCredit':
       'Enllaços a revistes d’accés obert; el contingut s’allotja al lloc de cada publicació.',
     'home.latestIssues': 'Novetats a l’hemeroteca',
+    'home.new': 'Novetat',
     'home.carousel': 'Novetats',
     'home.readManifesto': 'Llegir el manifest',
     'about.title': 'Manifest',

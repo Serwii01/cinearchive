@@ -353,7 +353,11 @@ const crumbsJsonLd = breadcrumbLd([
         y deja un pozo en blanco entre las listas y «Dónde ver». Fijando la
         primera a `auto`, la fila 1 mide lo que mide el póster y la segunda se
         queda con el resto. */}
-    <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-12 md:grid-rows-[auto_1fr]">
+    {/* Columna del póster con ancho mínimo (15rem) y la ficha con el doble.
+        Eran 12 columnas con huecos de 48 px: a 768 px los once huecos sumaban
+        528 px, la columna de «Dónde ver» se quedaba en 190 px y las plataformas
+        se montaban encima de la ficha. */}
+    <div class="mt-6 grid grid-cols-1 gap-8 md:grid-cols-[minmax(15rem,1fr)_minmax(0,2fr)] md:grid-rows-[auto_1fr] lg:gap-12">
       <!-- Póster + controles -->
       {/* En móvil el póster va pequeño: a ancho completo se comía la primera
           pantalla entera y el título no aparecía hasta bajar. Los controles
@@ -361,7 +365,7 @@ const crumbsJsonLd = breadcrumbLd([
       {/* En móvil el orden lo ponen las clases order-*: cabecera (título y
           «Disponible en»), botones, resto de la ficha y «Dónde ver». El póster
           grande solo en escritorio: en móvil va uno pequeño junto al título. */}
-      <div class="w-full max-md:order-2 md:col-span-4 md:col-start-1 md:row-start-1">
+      <div class="w-full max-md:order-2 md:col-start-1 md:row-start-1">
         <div class="hidden w-full border border-ink bg-charcoal md:block">
           {poster ? (
             <img
@@ -407,7 +411,7 @@ const crumbsJsonLd = breadcrumbLd([
            del póster sin que la columna derecha se parta. -->
       {/* max-md:contents: en móvil esta columna desaparece como caja y sus dos
           partes (cabecera y resto) se ordenan junto a los botones y «Dónde ver». */}
-      <div class="max-md:contents md:col-span-8 md:col-start-5 md:row-start-1 md:row-span-2">
+      <div class="max-md:contents md:col-start-2 md:row-start-1 md:row-span-2">
        <div class="max-md:order-1">
         <div class="flex items-start gap-4 md:block">
           {poster && (
@@ -643,7 +647,7 @@ const crumbsJsonLd = breadcrumbLd([
           cae aquí mismo, justo donde estaba. */}
       {/* self-start: sin él, la columna se estira a lo alto de toda la fila
           y el recuadro queda kilométrico y medio vacío. */}
-      <div class="flex flex-col gap-8 max-md:order-4 md:col-span-4 md:col-start-1 md:row-start-2 md:self-start">
+      <div class="flex flex-col gap-8 max-md:order-4 md:col-start-1 md:row-start-2 md:self-start">
         <section
           id="watch-section"
           data-mine={JSON.stringify(mine)}
@@ -669,8 +673,8 @@ const crumbsJsonLd = breadcrumbLd([
               <p class="px-3 py-4 font-mono text-meta-data text-muted">{t('film.noSources')}</p>
             ) : (
               watchGroups.map((g) => (
-                <div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3 last:border-b-0 sm:flex-row sm:items-center">
-                  <span class="label shrink-0 sm:w-32">{g.label}</span>
+                <div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3 last:border-b-0 sm:max-md:flex-row sm:max-md:items-center">
+                  <span class="label shrink-0 sm:max-md:w-32">{g.label}</span>
                   <ul class="flex flex-wrap gap-2">
                     {g.items.map((pr) => (
                       <li class="flex items-center gap-2 border border-ink px-2 py-1">
@@ -875,7 +879,7 @@ const crumbsJsonLd = breadcrumbLd([
     {menciones.length > 0 && (
       <section class="mt-14">
         <h2 class="border-b border-ink pb-3 text-headline-lg text-ink">{t('film.mentions')}</h2>
-        <ul class="mt-6 grid ruled grid-cols-1 border border-ink md:grid-cols-2">
+        <ul class="mt-6 grid ruled grid-cols-1 border border-ink md:grid-cols-2 md:[&>:last-child:nth-child(odd)]:col-span-2">
           {menciones.map((m) => (
             <li class="bg-surface">
               <a href={m.href} class="group flex h-full flex-col p-5 no-underline transition-colors hover:bg-film-white">
@@ -987,7 +991,7 @@ const crumbsJsonLd = breadcrumbLd([
                 return `<li class="flex items-center gap-2 border border-ink px-2 py-1">${logo}<span class="font-mono text-meta-data text-ink">${escape(p.name)}</span></li>`;
               })
               .join('');
-            html += `<div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3 last:border-b-0 sm:flex-row sm:items-center"><span class="label shrink-0 sm:w-32">${escape(labels[type] || type)}</span><ul class="flex flex-wrap gap-2">${chips}</ul></div>`;
+            html += `<div class="flex flex-col gap-2 border-b border-outline-variant px-3 py-3 last:border-b-0 sm:max-md:flex-row sm:max-md:items-center"><span class="label shrink-0 sm:max-md:w-32">${escape(labels[type] || type)}</span><ul class="flex flex-wrap gap-2">${chips}</ul></div>`;
           }
           groups.innerHTML = html;
         }

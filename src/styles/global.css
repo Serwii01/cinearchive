@@ -127,6 +127,25 @@
   .ruled.ruled {
     position: relative;
     border-width: 0;
+    /* Cuando la última fila no se llena (8 películas en 3 columnas, una
+       filmografía de 20…), el hueco salía como un bloque en blanco que parecía
+       un fallo de carga. Ahora se ve rayado, como una casilla vacía del
+       archivo (el mismo rayado que las citas sin imagen del foro). Las celdas
+       llevan el fondo de la página para taparlo; una celda con su propio
+       fondo (bg-ochre, bg-ink…) lo conserva, porque las utilidades van
+       después. */
+    background-image: repeating-linear-gradient(45deg, var(--c-outline-variant) 0 1px, transparent 1px 7px);
+  }
+  .ruled > * {
+    background-color: var(--c-background);
+    /* Una palabra larga («Cinematography», un título alemán) se salía de una
+       celda estrecha y se metía en la de al lado: ahora se parte. */
+    overflow-wrap: break-word;
+  }
+  /* Y en los títulos, por sílabas y con guion («Cinemato-grapher»), no con la
+     última letra sola en la línea de abajo. */
+  .ruled > * :is(h2, h3, h4) {
+    hyphens: auto;
   }
   .ruled.ruled::after {
     content: '';
@@ -194,6 +213,22 @@
   .ruled-inner > * {
     border-top: 1px solid var(--c-ink);
     border-left: 1px solid var(--c-ink);
+  }
+
+  /*
+   * Tarjeta cuyo título sigue a su propio ancho, no al de la pantalla (revistas
+   * y libros). Con el tamaño general, que crece con la ventana, en cuatro
+   * columnas a 1024 px «Cinematographer» o «Photoplaywrights» no cabían en sus
+   * 200 px y se partían con una letra sola abajo. 11cqi deja entrar una
+   * palabra de 16 letras; el tope es el tamaño de siempre.
+   */
+  .ajusta-titulo {
+    container-type: inline-size;
+  }
+  @supports (font-size: 1cqi) {
+    .ajusta-titulo h3 {
+      font-size: clamp(1rem, 11cqi, 2rem);
+    }
   }
 
   /* Marco general de página: márgenes "art-book" y ancho máximo. */

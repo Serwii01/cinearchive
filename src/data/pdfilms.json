@@ -4952,6 +4952,129 @@
         "minutes": 4,
         "height": 1080
       }
+    },
+    {
+      "id": "shoulder-arms-1918-charlie-chaplin-short",
+      "title": "Shoulder Arms",
+      "original_title": "Shoulder Arms",
+      "director": "Charles Chaplin",
+      "year": 1918,
+      "country": "EE. UU.",
+      "runtime": 36,
+      "lang": "en",
+      "blurb_es": "Charlot se alista y acaba en las trincheras de Francia, disfrazado de árbol para cruzar las líneas alemanas. Se estrenó tres semanas antes del armisticio de 1918 y fue el mayor éxito de Chaplin hasta entonces.",
+      "blurb_en": "Charlie enlists and ends up in the trenches of France, disguised as a tree to slip across the German lines. It opened three weeks before the 1918 armistice and was Chaplin’s biggest hit to date.",
+      "blurb_gl": "Charlot alístase e remata nas trincheiras de Francia, disfrazado de árbore para cruzar as liñas alemás. Estreouse tres semanas antes do armisticio de 1918 e foi o maior éxito de Chaplin ata entón.",
+      "blurb_eu": "Charlot armadan sartzen da eta Frantziako lubakietan amaitzen du, zuhaitzez mozorrotuta Alemaniako lerroak zeharkatzeko. 1918ko armistizioa baino hiru aste lehenago estreinatu zen, eta ordura arteko Chaplinen arrakastarik handiena izan zen.",
+      "blurb_ca": "Charlot s’allista i acaba a les trinxeres de França, disfressat d’arbre per creuar les línies alemanyes. Es va estrenar tres setmanes abans de l’armistici del 1918 i va ser el major èxit de Chaplin fins aleshores.",
+      "tags": [
+        "comedy"
+      ],
+      "sound": false,
+      "tmdbId": 53423,
+      "alta": "2026-12-17",
+      "titles": {
+        "es": "¡Armas al hombro!",
+        "en": "Shoulder Arms"
+      },
+      "copy": {
+        "minutes": 37,
+        "height": 720
+      },
+      "published": "2026-03-06"
+    },
+    {
+      "id": "Impact_1949",
+      "title": "Impact",
+      "original_title": "Impact",
+      "director": "Arthur Lubin",
+      "year": 1949,
+      "country": "EE. UU.",
+      "runtime": 111,
+      "lang": "en",
+      "blurb_es": "Un empresario de San Francisco sobrevive al plan de su mujer y el amante de ella para matarlo. Dado por muerto, empieza otra vida en un pueblo de Idaho, hasta que lo acusan de su propio asesinato.",
+      "blurb_en": "A San Francisco businessman survives a plot by his wife and her lover to kill him. Presumed dead, he starts a new life in an Idaho town, until he is charged with his own murder.",
+      "blurb_gl": "Un empresario de San Francisco sobrevive ao plan da súa muller e o amante dela para matalo. Dado por morto, comeza outra vida nunha vila de Idaho, ata que o acusan do seu propio asasinato.",
+      "blurb_eu": "San Franciscoko enpresaburu batek bizirik irauten dio emazteak eta haren maitaleak hura hiltzeko egindako planari. Hiltzat emanda, beste bizitza bat hasten du Idahoko herri batean, bere hilketa propioaz akusatzen duten arte.",
+      "blurb_ca": "Un empresari de San Francisco sobreviu al pla de la seva dona i l’amant d’ella per matar-lo. Donat per mort, comença una altra vida en un poble d’Idaho, fins que l’acusen del seu propi assassinat.",
+      "tags": [
+        "noir",
+        "thriller"
+      ],
+      "sound": true,
+      "cineclub": false,
+      "tmdbId": 25503,
+      "alta": "2026-12-17",
+      "titles": {
+        "es": "Impacto",
+        "en": "Impact"
+      },
+      "copy": {
+        "minutes": 111,
+        "height": 480
+      },
+      "published": "2011-05-31"
+    },
+    {
+      "id": "TheBattleOfTheSomme1916Film",
+      "title": "The Battle of the Somme",
+      "original_title": "The Battle of the Somme",
+      "director": "Geoffrey Malins, John McDowell",
+      "year": 1916,
+      "country": "Reino Unido",
+      "runtime": 74,
+      "lang": "en",
+      "blurb_es": "Los preparativos y el primer día de la batalla del Somme, filmados en el frente por dos operadores británicos. En 1916 la vieron unos veinte millones de personas, muchas buscando en la pantalla a los suyos.",
+      "blurb_en": "The build-up and first day of the Battle of the Somme, filmed at the front by two British cameramen. In 1916 some twenty million people saw it, many looking for their own on the screen.",
+      "blurb_gl": "Os preparativos e o primeiro día da batalla do Somme, filmados na fronte por dous operadores británicos. En 1916 viuna arredor de vinte millóns de persoas, moitas buscando na pantalla os seus.",
+      "blurb_eu": "Sommeko guduaren prestaketak eta lehen eguna, bi kameralari britainiarrek frontean filmatuak. 1916an hogei bat milioi lagunek ikusi zuten, asko pantailan beren senideen bila.",
+      "blurb_ca": "Els preparatius i el primer dia de la batalla del Somme, filmats al front per dos operadors britànics. El 1916 la van veure uns vint milions de persones, moltes buscant els seus a la pantalla.",
+      "tags": [
+        "documentary"
+      ],
+      "sound": false,
+      "cineclub": false,
+      "tmdbId": 42970,
+      "alta": "2026-12-24",
+      "titles": {
+        "es": "La batalla del Somme",
+        "en": "The Battle of the Somme"
+      },
+      "copy": {
+        "minutes": 73,
+        "height": 360
+      },
+      "published": "2018-12-14"
+    },
+    {
+      "id": "big-business_1929",
+      "title": "Big Business",
+      "original_title": "Big Business",
+      "director": "James W. Horne",
+      "year": 1929,
+      "country": "EE. UU.",
+      "runtime": 19,
+      "lang": "en",
+      "blurb_es": "Laurel y Hardy venden árboles de Navidad puerta a puerta bajo el sol de California. Un cliente que no quiere comprar y una discusión que nadie sabe parar acaban con su casa y con el coche de ellos.",
+      "blurb_en": "Laurel and Hardy sell Christmas trees door to door under the California sun. One customer who won’t buy and a quarrel no one can stop end with his house and their car.",
+      "blurb_gl": "Laurel e Hardy venden árbores de Nadal porta a porta baixo o sol de California. Un cliente que non quere mercar e unha discusión que ninguén sabe parar acaban coa súa casa e co coche deles.",
+      "blurb_eu": "Laurelek eta Hardyk Gabonetako zuhaitzak saltzen dituzte atez ate Kaliforniako eguzkipean. Erosi nahi ez duen bezero batek eta inork gelditzen ez dakien eztabaida batek haren etxearekin eta haien autoarekin amaitzen dute.",
+      "blurb_ca": "Laurel i Hardy venen arbres de Nadal porta a porta sota el sol de Califòrnia. Un client que no vol comprar i una discussió que ningú no sap aturar acaben amb la seva casa i amb el cotxe d’ells.",
+      "tags": [
+        "comedy"
+      ],
+      "sound": false,
+      "tmdbId": 48649,
+      "alta": "2026-12-24",
+      "titles": {
+        "es": "El gran negocio",
+        "en": "Big Business"
+      },
+      "copy": {
+        "minutes": 19,
+        "height": 574
+      },
+      "published": "2024-12-18"
     }
   ]
 }

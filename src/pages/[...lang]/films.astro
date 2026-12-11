@@ -55,7 +55,7 @@ const secciones = [
       {
         secciones.map((s) => (
           <a href={localizePath(lang, s.path)} class="group flex flex-col bg-surface p-5 no-underline transition-colors hover:bg-film-white">
-            <span class="flex items-baseline justify-between gap-2">
+            <span class="flex flex-wrap items-baseline justify-between gap-x-2">
               <span class="font-display text-headline-lg leading-tight text-ink transition-colors group-hover:text-muted">{s.label}</span>
               <span class="font-mono text-meta-data text-ochre-dim">{s.n}</span>
             </span>

@@ -284,6 +284,59 @@
       "blurb_gl": "Como traballaban os grandes directores de Hollywood a comezos dos vinte, contado por un xornalista que pasaba os días nas rodaxes.",
       "blurb_eu": "Nola egiten zuten lan Hollywoodeko zuzendari handiek hogeiko hamarkadaren hasieran, filmaketetan egunak ematen zituen kazetari batek kontatuta.",
       "blurb_ca": "Com treballaven els grans directors de Hollywood a principis dels vint, explicat per un periodista que passava els dies als rodatges."
+    },
+    {
+      "id": "mywonderfulvisit00chaprich",
+      "title": "My Wonderful Visit",
+      "author": "Charles Chaplin",
+      "year": 1922,
+      "lang": "en",
+      "alta": "2026-12-17",
+      "blurb_es": "En 1921, después de «El chico», Chaplin vuelve a Londres por primera vez desde que se fue a América. Las multitudes que lo esperan, los barrios de su infancia y la Europa de posguerra, contados por él mismo.",
+      "blurb_en": "In 1921, after The Kid, Chaplin returns to London for the first time since leaving for America. The crowds waiting for him, the streets of his childhood and post-war Europe, in his own words.",
+      "blurb_gl": "En 1921, despois de «El chico», Chaplin volve a Londres por primeira vez desde que marchou a América. As multitudes que o agardan, os barrios da súa infancia e a Europa de posguerra, contados por el mesmo.",
+      "blurb_eu": "1921ean, «El chico» filmaren ondoren, Chaplin Londresera itzultzen da Ameriketara joan zenetik lehen aldiz. Zain dituen jendetzak, haurtzaroko auzoak eta gerraosteko Europa, berak kontatuta.",
+      "blurb_ca": "El 1921, després d’«El chico», Chaplin torna a Londres per primera vegada des que va marxar a Amèrica. Les multituds que l’esperen, els barris de la seva infantesa i l’Europa de postguerra, explicats per ell mateix.",
+      "cover": "title"
+    },
+    {
+      "id": "behindscreen00unse",
+      "title": "Behind the Screen",
+      "author": "Samuel Goldwyn",
+      "year": 1923,
+      "lang": "en",
+      "alta": "2026-12-17",
+      "blurb_es": "Las primeras memorias del productor Samuel Goldwyn: cómo pasó de vender guantes a hacer películas y cómo eran, vistas de cerca, las estrellas de los primeros años de Hollywood.",
+      "blurb_en": "Producer Samuel Goldwyn’s first memoir: how he went from selling gloves to making films, and what the stars of early Hollywood were like up close.",
+      "blurb_gl": "As primeiras memorias do produtor Samuel Goldwyn: como pasou de vender luvas a facer películas e como eran, vistas de preto, as estrelas dos primeiros anos de Hollywood.",
+      "blurb_eu": "Samuel Goldwyn ekoizlearen lehen oroitzapenak: eskularruak saltzetik filmak egitera nola igaro zen, eta nolakoak ziren, gertutik ikusita, Hollywooden lehen urteetako izarrak.",
+      "blurb_ca": "Les primeres memòries del productor Samuel Goldwyn: com va passar de vendre guants a fer pel·lícules i com eren, vistes de prop, les estrelles dels primers anys de Hollywood."
+    },
+    {
+      "id": "ifilmedwar00maliuoft",
+      "title": "How I Filmed the War",
+      "author": "Geoffrey H. Malins",
+      "year": 1920,
+      "lang": "en",
+      "alta": "2026-12-24",
+      "blurb_es": "Uno de los dos operadores que rodaron «La batalla del Somme» (1916) cuenta cómo filmó bajo el fuego la película que vieron millones de británicos en plena guerra, cuando aún no se sabía qué se podía enseñar de ella.",
+      "blurb_en": "One of the two cameramen who shot The Battle of the Somme (1916) tells how he filmed under fire the picture seen by millions of Britons in the middle of the war, when no one yet knew what could be shown of it.",
+      "blurb_gl": "Un dos dous operadores que rodaron «La batalla del Somme» (1916) conta como filmou baixo o lume a película que viron millóns de británicos en plena guerra, cando aínda non se sabía que se podía ensinar dela.",
+      "blurb_eu": "«La batalla del Somme» (1916) filmatu zuten bi kameralarietako batek kontatzen du nola filmatu zuen tiro artean milioika britainiarrek gerra betean ikusi zuten filma, oraindik hartaz zer erakuts zitekeen ez zekitenean.",
+      "blurb_ca": "Un dels dos operadors que van rodar «La batalla del Somme» (1916) explica com va filmar sota el foc la pel·lícula que van veure milions de britànics en plena guerra, quan encara no se sabia què se’n podia ensenyar."
+    },
+    {
+      "id": "breakingintomovi00emerrich",
+      "title": "Breaking into the Movies",
+      "author": "John Emerson y Anita Loos",
+      "year": 1921,
+      "lang": "en",
+      "alta": "2026-12-24",
+      "blurb_es": "Anita Loos y John Emerson, los guionistas que inventaron al Douglas Fairbanks risueño, explican a quien quiera entrar en el cine cómo se escribe, se interpreta y se vende una película.",
+      "blurb_en": "Anita Loos and John Emerson, the writers who invented the smiling Douglas Fairbanks, explain to would-be filmmakers how a picture is written, acted and sold.",
+      "blurb_gl": "Anita Loos e John Emerson, os guionistas que inventaron o Douglas Fairbanks sorrinte, explican a quen queira entrar no cine como se escribe, se interpreta e se vende unha película.",
+      "blurb_eu": "Anita Loos eta John Emerson, Douglas Fairbanks irribarretsua asmatu zuten gidoilariek, zineman sartu nahi duenari azaltzen diote nola idazten, antzezten eta saltzen den film bat.",
+      "blurb_ca": "Anita Loos i John Emerson, els guionistes que van inventar el Douglas Fairbanks somrient, expliquen a qui vulgui entrar al cinema com s’escriu, s’interpreta i es ven una pel·lícula."
     }
   ]
 }

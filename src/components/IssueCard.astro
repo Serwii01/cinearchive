@@ -1,6 +1,7 @@
 ---
 import { useTranslations, localizePath, type Lang } from '../i18n/ui';
 import { coverUrl, type Periodical } from '../lib/periodicals';
+import { esNovedad } from '../lib/novedades';
 
 interface Props {
   item: Periodical;
@@ -14,7 +15,7 @@ const cover = coverUrl(item.id);
 const typeLabel = t(item.type === 'magazine' ? 'archive.type.magazine' : 'archive.type.newspaper');
 ---
 
-<article class="group flex h-full flex-col bg-surface">
+<article class="ajusta-titulo group flex h-full flex-col bg-surface">
   <a href={href} class="flex h-full flex-1 flex-col no-underline">
     <div class="flex items-center justify-between border-b border-ink px-3 py-2">
       <span class="label">{typeLabel}</span>
@@ -33,6 +34,7 @@ const typeLabel = t(item.type === 'magazine' ? 'archive.type.magazine' : 'archiv
     </div>
 
     <div class="flex flex-1 flex-col p-3">
+      {esNovedad(item) && <span class="label mb-1 self-start bg-ochre px-1.5 text-on-accent">{t('home.new')}</span>}
       <h3 class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">
         {item.title}
       </h3>

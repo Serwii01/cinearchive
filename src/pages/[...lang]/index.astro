@@ -25,6 +25,7 @@ import { manifesto } from '../../data/manifesto';
 import { normalizeLang, useTranslations, localizePath, formatDate, type Lang } from '../../i18n/ui';
 import { filmSlug } from '../../lib/slug';
 import { websiteLd, organizationLd } from '../../lib/seo';
+import { escaparate, esNovedad } from '../../lib/novedades';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -46,7 +47,8 @@ const sample = <T,>(arr: T[], n: number): T[] => {
   const step = arr.length / n;
   return Array.from({ length: n }, (_, i) => arr[Math.floor(i * step)]);
 };
-const cinemaPicks = sample(pdFilms, 4);
+// Lo que entró el jueves va delante (lib/novedades.ts); el resto, la muestra de siempre.
+const cinemaPicks = escaparate(pdFilms, sample(pdFilms, 8), 4);
 const collectionPicks = collections.slice(0, 3);
 // Dosieres especiales: son dos y van los dos, no se recorta ninguno.
 const dossierPicks = dossiers.map((d) => ({ slug: d.slug, c: dossierCopy(d, lang) }));
@@ -62,7 +64,7 @@ const collage = await Promise.all(
 );
 const slideCount = carouselArticles.length + (collage.length ? 1 : 0);
 const figurePicks = sample(figures, 6);
-const bookPicks = sample(books, 4);
+const bookPicks = escaparate(books, sample(books, 8), 4);
 // En la portada solo las 3 revistas más recientes (por año de fundación). La
 // hemeroteca (/archive) sigue mostrándolas todas.
 
@@ -257,7 +259,7 @@ const homeJsonLd = [
       <a href={localizePath(lang, 'archive')} class="label no-underline hover:text-ink">{t('home.viewArchive')} →</a>
     </div>
 
-    <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[44%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
+    <div class="grid ruled grid-cols-2 border border-ink md:grid-cols-4 no-scrollbar max-md:flex max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:[&>*]:w-[44%] max-md:[&>*]:shrink-0 max-md:[&>*]:snap-start">
       {latestIssues.map((item) => <IssueCard item={item} lang={lang} />)}
     </div>
   </section>
@@ -276,6 +278,7 @@ const homeJsonLd = [
               <img src={bookCoverUrl(b.id)} alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-top" />
             </div>
             <div class="p-3">
+              {esNovedad(b) && <span class="label mb-1 inline-block bg-ochre px-1.5 text-on-accent">{t('home.new')}</span>}
               <h3 class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted max-md:line-clamp-3">{b.title}</h3>
               <p class="mt-1 font-mono text-meta-data text-muted">{b.author} · {b.year}</p>
             </div>
@@ -300,6 +303,7 @@ const homeJsonLd = [
               <img src={pdThumbUrl(f.id)} alt="" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
             </div>
             <div class="p-3">
+              {esNovedad(f) && <span class="label mb-1 inline-block bg-ochre px-1.5 text-on-accent">{t('home.new')}</span>}
               <h3 class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">{pdTitle(f, lang)}</h3>
               <p class="mt-1 font-mono text-meta-data text-muted">{f.director} · {f.year}</p>
             </div>

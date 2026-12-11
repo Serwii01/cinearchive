@@ -25,6 +25,8 @@ const t = useTranslations(lang);
 // para gl/eu/ca se cae al idioma de contenido correspondiente.
 const cl = contentLang(lang);
 const sp = Astro.url.searchParams;
+// Resultados: TMDB da 20 por página, así que la cuadrícula va a 2, 4 y 5
+// columnas, que los reparten sin hueco (con 3 y 6 la última fila quedaba a medias).
 
 const genreIds = new Set(GENRES.map((g) => g.id));
 const langCodes = new Set(LANGUAGES.map((l) => l.code));
@@ -538,7 +540,7 @@ for (let p = Math.max(1, page - 2); p <= Math.min(results.totalPages, page + 2);
     {results.results.length === 0 ? (
       <p class="mt-10 font-mono text-body-md text-muted">{t('discover.empty')}</p>
     ) : (
-      <div class="mt-4 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-6">
+      <div class="mt-4 grid ruled grid-cols-2 border border-ink sm:grid-cols-4 lg:grid-cols-5">
         {results.results.map((r) => (
           <a href={localizePath(lang, filmPathFor(r.id, lang, titulosEnlaces, r.title))} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
             <div class="aspect-[2/3] w-full border-b border-ink bg-charcoal">
