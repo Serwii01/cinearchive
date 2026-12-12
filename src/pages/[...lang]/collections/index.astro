@@ -23,10 +23,18 @@ const t = useTranslations(lang);
       <p class="mt-4 max-w-2xl text-body-lg text-charcoal">{t('collections.intro')}</p>
     </header>
 
-    <div class="mt-10 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
+    {/* Buscador: título y texto de cada colección en el idioma de la página (ver lib/ui/filtros.ts). */}
+    <form id="c-filtros" class="mt-6 flex flex-wrap items-end gap-3" role="search">
+      <input name="q" type="search" autocomplete="off" placeholder={t('collections.search')} aria-label={t('collections.search')} class="w-full max-w-sm border border-ink bg-white px-3 py-2 font-mono text-meta-data text-ink placeholder:text-muted focus:bg-film-white focus:outline-none" />
+      <p class="ml-auto font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="c-n">{collections.length}</span> / {collections.length}</p>
+    </form>
+    <p id="c-vacio" class="mt-10 hidden font-mono text-body-md text-muted">{t('collections.empty')}</p>
+
+    <div id="c-lista" class="mt-6 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
       {
         collections.map((c) => (
           <a
+            data-search={`${collectionTitle(c, lang)} ${collectionBlurb(c, lang)} ${c.title_es} ${c.title_en}`}
             href={localizePath(lang, `collections/${c.slug}`)}
             class="group flex flex-col bg-surface no-underline transition-colors hover:bg-film-white"
           >
@@ -43,3 +51,9 @@ const t = useTranslations(lang);
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  import { montarFiltros } from '../../../lib/ui/filtros';
+  const id = (x: string) => document.getElementById(x);
+  montarFiltros({ form: id('c-filtros') as HTMLFormElement | null, lista: id('c-lista'), prefijo: '', contador: id('c-n'), vacio: id('c-vacio') });
+</script>
