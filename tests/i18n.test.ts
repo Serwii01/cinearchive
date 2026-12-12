@@ -71,6 +71,14 @@ describe('localizePath', () => {
     expect(localizePath('ca', 'films')).toBe('/ca/films');
   });
 
+  it('quita la barra final: una base para pegar ids se escribe con `${localizePath(...)}/`', () => {
+    // Con localizePath(lang, 'person/') + id el reparto completo enlazaba a
+    // /person1903874 (404). La barra hay que ponerla fuera.
+    expect(localizePath('es', 'person/')).toBe('/person');
+    expect(`${localizePath('es', 'person')}/${1903874}`).toBe('/person/1903874');
+    expect(`${localizePath('en', 'person')}/${1903874}`).toBe('/en/person/1903874');
+  });
+
   it('nunca devuelve la cadena vacía: la portada es "/"', () => {
     // Un href="" recarga la página actual en vez de ir a la portada.
     for (const lang of LANGS) expect(localizePath(lang)).not.toBe('');

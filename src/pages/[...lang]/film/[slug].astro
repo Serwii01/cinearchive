@@ -226,7 +226,9 @@ const creditosT = {
   noms: t('film.awardsNoms'),
   none: t('film.awardsNone'),
   showAll: t('film.showAll'),
-  person: localizePath(lang, 'person/'),
+  // La barra se pone aquí: localizePath quita la del final, y con 'person/' el
+  // reparto completo enlazaba a /person1903874 (404) en vez de /person/1903874.
+  person: `${localizePath(lang, 'person')}/`,
 };
 const similar: TmdbSearchResult[] = [];
 const seen = new Set<number>([tmdbId]);
