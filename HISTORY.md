@@ -2,6 +2,11 @@
 
 > Sesiones antiguas de STATUS.md, de más reciente a más antigua. No hace falta leerlo al retomar.
 
+### 2026-12-11 (altas de los jueves)
+- Lo nuevo de la semana va primero: lib/novedades.ts (lo que entró en los últimos 7 días, por `alta` o `added`) ordena la portada (películas, libros, hemeroteca) con la marca «Novedad», y lib/teletipo.ts abre la barra amarilla con el artículo y la tanda del jueves. En las páginas prerenderizadas la barra se pone al día en el navegador con /api/teletipo.
+- Preparadas las altas del 17-12 y el 24-12 (2 películas, 2 libros y 2 revistas cada una), con portadas revisadas a mano (Cine-Mundial 1923 y 1927 y Chaplin llevaban tapa de tela). Comprobado en local adelantando tres al día de hoy y devolviéndolas a su fecha.
+- Kansas City Confidential y The Big Combo ya estaban como «El cuarto hombre» y «Agente especial»: buscar por tmdbId, no por título.
+
 ### 2026-12-11 noche (cuatro mejoras)
 - Programar altas: campo opcional `alta` en películas de Cine abierto, libros y revistas (lib/alta.ts: `listaDelDia` filtra por el día de Madrid y se recalcula al cambiar el día, sin tocar los 22 sitios que leen el catálogo). Cine abierto (índice, fichas, décadas, tipos), fichas de biblioteca y de hemeroteca pasan de prerender a servidor con caché de 1 h (httpcache) y entran en sitemap-editorial.xml (sitemap-0 baja de 1.905 a 335 URL). Probado con El viento a 2099: 404, fuera de la lista y del sitemap.
 - Banda sonora: botón de 30 s en cada corte. De Deezer se guarda el id del corte y /api/soundtrack/muestra redirige a una URL fresca (la suya caduca en horas); la de Apple va directa. media-src del Caddyfile: *.dzcdn.net y audio-ssl.itunes.apple.com. Un solo <audio>, preload none. Comprobado con Origen.

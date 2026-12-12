@@ -40,6 +40,11 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Probar el correo de estrenos antes del domingo 13-12 (18:00): en /admin, recuadro «Estrenos de los domingos» bajo Correos → «Ver el correo» y «Enviarme una prueba»; revisarlo en Gmail y en el móvil.
 - [ ] Rejillas `.ruled` con la última fila incompleta dejan una celda vacía cerrada (es a propósito, ver global.css); si molesta, decidir caso por caso (p. ej. /games con 5 juegos en 3 columnas).
 - [ ] Jueves 17-12: comprobar en producción que las seis altas salen primero en portada con «Novedad» y en la barra amarilla
+- [ ] Codex (hasta fin de mes): solo contenido siguiendo docs/anadir-contenido.md; empezar con «$retomar cinearchive» y antes de cada commit revisar git status --short (solo src/data, public, STATUS.md) y npm run comprobar
+- [ ] YouTube: pasar node scripts/comprobar-youtube.mjs una vez al mes y quitar o sustituir los vídeos caídos
+- [ ] (Opcional) YouTube: en los vídeos del canal ruso con pista de subtítulos, activarlos solos (cc_lang_pref); antes hay que distinguir en youtube.json los subtítulos grabados de las pistas
+- [ ] (Opcional) npm run solo-contenido: comprobación que falle si un cambio toca archivos fuera de los de contenido
+- [ ] (Opcional) CRM: arreglar el instalador 0.5.0 (NSIS no puede ejecutar el desinstalador temporal; probar sin firma o con Defender/Smart App Control revisado)
 
 ## Última sesión
 
@@ -56,6 +61,11 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - Arreglos vistos en producción: la sala del cineclub tenía un `import` fuera del `<script>` (se pintaba como texto y la cuenta atrás no iba en el velo) y la cuenta atrás salía en horas («149:01:31»); ahora cuenta días aparte (lib/cineclubsync.ts `cuentaAtras`, con test). Causa de fondo: los colores con opacidad (`bg-ink/80`, `border-ink/30`, `text-white/80`…) no se generaban porque el color era `var(--c-ink)` a secas; ahora ink, charcoal, on-accent y white van en canales RGB (`--c-*-rgb` en global.css, en los dos temas). Efecto en toda la web: esas líneas finas ya no salen en negro pleno y el modal de borrar reseña tiene velo. Portada: la cabecera mide 38rem (antes 32) para que la foto de la película del día salga casi en 16:9 y en móvil va en 16:9.
 - Altas del 31-12 al 21-01 (6 por jueves): películas Las tres edades, Ménilmontant, Cabiria, Charlot en la calle de la Paz, Within Our Gates (copia hallada en la Filmoteca Española), La sonriente Madame Beudet, El hombre sin piernas y Lonesome (las largas con `cineclub: false`); libros de Chaplin (1916), Fairbanks, Louella Parsons, Rob Wagner, The Truth About the Movies, The Sins of Hollywood, Star-Dust in Hollywood y Hands of Hollywood; revistas Photoplay 1923 y 1917, Cinéa 1922 y 1923 (las primeras en francés: filtro «Français» en /archive), Moving Picture World 1914, Motion Picture Magazine 1923, Picture-Play 1920-21 y Motion Picture News 1928. Textos de las revistas sacados de su OCR (cada blurb cita lo que de verdad trae el volumen). Portadas de tapa lisa cambiadas a mano por la del primer número o la portadilla. Comprobado en local adelantando la tanda del 31 a hoy (portada, barra amarilla, ficha en euskera, filtro) y devuelta a su fecha.
 - Tipos: arreglados los 18 errores antiguos de `tsc`; ahora `npm run tipos` va en la CI (después del build, que genera `.astro/`) y en `comprobar`. Los `.astro` no los mira tsc (haría falta @astrojs/check).
+- Completas en YouTube (desplegado): 112 películas (111 de Mosfilm, 50 con subtítulos en castellano, y Narcissus del NFB) en src/data/youtube.json; bloque «Película completa en YouTube» en la ficha y sección «En YouTube» al final de Cine abierto con filtros
+- Guía docs/anadir-contenido.md para que cualquier IA añada contenido sin tocar código (cine PD, YouTube, libros, revistas, artículos, colecciones, dosieres, juegos), enlazada desde AGENTS.md
+- scripts/buscar-youtube.mjs: candidatas solo de canales oficiales (lista CANALES) con avisos; fetch-youtube.mjs rellena datos de TMDB; comprobar-youtube.mjs dice qué vídeos han caído
+- CRM 0.5.0: el instalador NSIS falla en Windows («spawn UNKNOWN» al crear el desinstalador); se dejó versión portable (.zip) en Escritorio/Cine Archive/CRM junto al Setup 0.4.0
+- Escritorio ordenado en Cine Archive/ (docs con 5 PDFs de funcionamiento, Marca, Iconos, Posts redes, Privado, CRM, YouTube)
 
 ### 2026-12-11 (responsividad y cuadrículas)
 - Revisión de 50 páginas a 375, 768, 1024 y 1440 px (desbordes, textos que se salen, últimas filas a medias). Ninguna desbordaba en horizontal.
@@ -66,11 +76,6 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - Revisión de responsividad en ~50 páginas a 375/768/1024/1440: fichas de película y persona a dos columnas con mínimo (antes «Dónde ver» se montaba sobre la ficha en tableta)
 - Cuadrículas sin huecos: estanterías de 12, filmografías de 30, Descubrir/búsqueda 2/4/5, colecciones según número; última fila a medias rayada; títulos de tarjeta ajustados con cqi (.ajusta-titulo)
 - Commit be5936f subido, CI en verde y desplegado por SSH; comprobado en producción (teletipo, ficha nueva, Descubrir, alta del 17 aún oculta)
-
-### 2026-12-11 (altas de los jueves)
-- Lo nuevo de la semana va primero: lib/novedades.ts (lo que entró en los últimos 7 días, por `alta` o `added`) ordena la portada (películas, libros, hemeroteca) con la marca «Novedad», y lib/teletipo.ts abre la barra amarilla con el artículo y la tanda del jueves. En las páginas prerenderizadas la barra se pone al día en el navegador con /api/teletipo.
-- Preparadas las altas del 17-12 y el 24-12 (2 películas, 2 libros y 2 revistas cada una), con portadas revisadas a mano (Cine-Mundial 1923 y 1927 y Chaplin llevaban tapa de tela). Comprobado en local adelantando tres al día de hoy y devolviéndolas a su fecha.
-- Kansas City Confidential y The Big Combo ya estaban como «El cuarto hombre» y «Agente especial»: buscar por tmdbId, no por título.
 
 ## Decisiones
 - **films_cache con tope** (7 nov): 20.000 películas sin dueño como mucho; las de usuarios no se borran nunca. Las copias de seguridad no llevan sus datos.
@@ -102,6 +107,8 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - El atlas sigue las fronteras de la ONU, no las de hecho: Palestina y el Sáhara Occidental tienen forma propia y el Sáhara se ve entero (decisión de Sergio, 9-12-2026)
 - Changelog renumerado seguido (Sergio no quiere huecos): la versión actual pasa de 1.25 a 1.20. Las versiones de HISTORY.md anteriores al 10-12 usan la numeración vieja. Los lectores del RSS verán una vez como nuevas las entradas renumeradas (el guid lleva el número).
 - Cuadrículas: columnas que dividan el número fijo de elementos; nada de md:grid-cols-12 con huecos grandes (anotado en CLAUDE.md)
+- YouTube solo con subidas del titular de los derechos (estudio, filmoteca, autor) o dominio público: incrustar una pirata a sabiendas es infracción en la UE (GS Media). Mosfilm sube una versión por idioma con subtítulos grabados; el título original (oEmbed) dice cuál es
+- Codex y otras IA solo añaden contenido; el código se queda fuera de su alcance
 
 ## Problemas conocidos
 - Margen de RAM y conexiones muy justo en el VPS: cualquier servicio nuevo tiene que caber en lo que queda.
