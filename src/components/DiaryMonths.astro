@@ -5,6 +5,7 @@
  *
  * La rejilla es de 1, 2 o 3 columnas según la pantalla, y cada mes se cierra
  * con casillas vacías para que no quede una fila a medias con un hueco negro.
+ * Los data-* (search, nota, rewatch) son para los filtros de /diary.
  */
 import Stars from './Stars.astro';
 import { useTranslations, localizePath, type Lang } from '../i18n/ui';
@@ -30,15 +31,20 @@ const months = groupByMonth(items);
   const padSm = n % 2;
   const padLg = (3 - (n % 3)) % 3;
   return (
-    <div class="mt-10">
+    <div class="mt-10" data-mes>
       <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">
-        {monthLabel(m.month, lang)} <span class="label">· {n}</span>
+        {monthLabel(m.month, lang)} <span class="label">· <span data-n>{n}</span></span>
       </h2>
       <ol class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3">
         {m.items.map((v) => {
           const b = briefs.get(v.tmdbId);
           return (
-            <li class="bg-surface">
+            <li
+              class="bg-surface"
+              data-search={[b?.title, b?.director, b?.year].filter(Boolean).join(' ')}
+              data-nota={v.rating ?? ''}
+              data-rewatch={v.rewatch ? '1' : '0'}
+            >
               <a href={localizePath(lang, `film/${filmSlug(v.tmdbId, b?.title)}`)} class="flex h-full gap-3 p-3 no-underline hover:bg-film-white">
                 <span class="w-10 shrink-0 font-display text-headline-lg leading-none text-ink">{Number(v.watchedOn.slice(8, 10))}</span>
                 <div class="h-24 w-16 shrink-0 border border-ink bg-charcoal">
@@ -54,8 +60,8 @@ const months = groupByMonth(items);
             </li>
           );
         })}
-        {Array.from({ length: padSm }, () => <li class="hidden bg-surface sm:block lg:hidden" aria-hidden="true"></li>)}
-        {Array.from({ length: padLg }, () => <li class="hidden bg-surface lg:block" aria-hidden="true"></li>)}
+        {Array.from({ length: padSm }, () => <li class="hidden bg-surface sm:block lg:hidden" aria-hidden="true" data-hueco></li>)}
+        {Array.from({ length: padLg }, () => <li class="hidden bg-surface lg:block" aria-hidden="true" data-hueco></li>)}
       </ol>
     </div>
   );

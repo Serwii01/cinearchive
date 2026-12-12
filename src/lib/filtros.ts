@@ -79,3 +79,22 @@ export function escribirUrl(
   }
   return url;
 }
+
+/**
+ * Filtros del diario: texto (título, director, año), nota y tipo de
+ * visionado. La nota es de 0,5 a 5: «4» deja las de 4 o más, «5» solo las de
+ * cinco estrellas y «sin», las que no tienen nota. Tipo: «primera» o
+ * «revisionado»; vacío, todos.
+ */
+export function pasaDiario(d: Datos, f: { q?: string; nota?: string; tipo?: string }): boolean {
+  if (f.q && !norm(d.search ?? '').includes(norm(f.q))) return false;
+  if (f.nota) {
+    const nota = d.nota ? Number(d.nota) : null;
+    if (f.nota === 'sin') {
+      if (nota != null) return false;
+    } else if (nota == null || nota < Number(f.nota)) return false;
+  }
+  if (f.tipo === 'primera' && d.rewatch === '1') return false;
+  if (f.tipo === 'revisionado' && d.rewatch !== '1') return false;
+  return true;
+}

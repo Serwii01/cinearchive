@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { norm, pasa, comparador, leerUrl, escribirUrl, type Datos } from '../src/lib/filtros';
+import { norm, pasa, pasaDiario, comparador, leerUrl, escribirUrl, type Datos } from '../src/lib/filtros';
 
 describe('norm', () => {
   it('quita tildes y mayúsculas', () => {
@@ -78,5 +78,38 @@ describe('URL', () => {
     expect(url.searchParams.has('h-pais')).toBe(false);
     expect(url.searchParams.has('h-orden')).toBe(false);
     expect(url.searchParams.get('b-q')).toBe('chaplin');
+  });
+});
+
+describe('pasaDiario', () => {
+  const vista: Datos = { search: 'Oppenheimer Christopher Nolan 2023', nota: '4.5', rewatch: '0' };
+  const otraVez: Datos = { search: 'Vértigo Alfred Hitchcock 1958', nota: '5', rewatch: '1' };
+  const sinNota: Datos = { search: 'Cabiria Giovanni Pastrone 1914', nota: '', rewatch: '0' };
+
+  it('sin filtros pasa todo', () => {
+    for (const d of [vista, otraVez, sinNota]) expect(pasaDiario(d, {})).toBe(true);
+  });
+
+  it('busca por título, director o año, sin tildes', () => {
+    expect(pasaDiario(vista, { q: 'nolan' })).toBe(true);
+    expect(pasaDiario(otraVez, { q: 'vertigo' })).toBe(true);
+    expect(pasaDiario(sinNota, { q: '1914' })).toBe(true);
+    expect(pasaDiario(vista, { q: 'hitchcock' })).toBe(false);
+  });
+
+  it('nota mínima, solo cinco estrellas y sin nota', () => {
+    expect(pasaDiario(vista, { nota: '4' })).toBe(true);
+    expect(pasaDiario(vista, { nota: '5' })).toBe(false);
+    expect(pasaDiario(otraVez, { nota: '5' })).toBe(true);
+    expect(pasaDiario(sinNota, { nota: '3' })).toBe(false);
+    expect(pasaDiario(sinNota, { nota: 'sin' })).toBe(true);
+    expect(pasaDiario(vista, { nota: 'sin' })).toBe(false);
+  });
+
+  it('primera vez o revisionados', () => {
+    expect(pasaDiario(vista, { tipo: 'primera' })).toBe(true);
+    expect(pasaDiario(otraVez, { tipo: 'primera' })).toBe(false);
+    expect(pasaDiario(otraVez, { tipo: 'revisionado' })).toBe(true);
+    expect(pasaDiario(vista, { tipo: 'revisionado' })).toBe(false);
   });
 });

@@ -35,6 +35,7 @@ const briefs = await getFilmsBrief([...new Set(viewings.map((v) => v.tmdbId))], 
 const goalYear = year ?? new Date().getUTCFullYear();
 const goal = await yearGoal(userId, goalYear);
 const base = localizePath(lang, 'diary');
+const selectCls = 'border border-ink bg-white px-2 py-1 font-mono text-meta-data text-ink focus:bg-film-white focus:outline-none';
 ---
 
 <BaseLayout title={t('diary.title')} noindex>
@@ -64,6 +65,31 @@ const base = localizePath(lang, 'diary');
       </nav>
     )}
 
+    {viewings.length > 1 && (
+      // Filtros dentro del año elegido: en el navegador, con el estado en la
+      // URL junto a ?year= (lógica en lib/filtros.ts, pasaDiario).
+      <form id="d-filtros" class="mt-6 flex flex-wrap items-end gap-3" role="search">
+        <label class="flex flex-col gap-1"><span class="label">{t('archive.search')}</span>
+          <input name="q" type="search" autocomplete="off" placeholder={t('diary.search')} class={`${selectCls} w-64 max-w-full py-1.5`} /></label>
+        <label class="flex flex-col gap-1"><span class="label">{t('diary.filterRating')}</span>
+          <select name="nota" class={selectCls}>
+            <option value="">{t('diary.ratingAny')}</option>
+            <option value="5">{t('diary.rating5')}</option>
+            {[4, 3, 2].map((n) => <option value={n}>{t('diary.ratingMin').replace('{n}', String(n))}</option>)}
+            <option value="sin">{t('diary.unrated')}</option>
+          </select></label>
+        <label class="flex flex-col gap-1"><span class="label">{t('diary.filterKind')}</span>
+          <select name="tipo" class={selectCls}>
+            <option value="">{t('diary.kindAll')}</option>
+            <option value="primera">{t('diary.kindFirst')}</option>
+            <option value="revisionado">{t('diary.kindRewatch')}</option>
+          </select></label>
+        <button id="d-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
+        <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="d-n">{viewings.length}</span> / {viewings.length}</p>
+      </form>
+    )}
+    <p id="d-vacio" class="mt-10 hidden font-mono text-body-md text-muted">{t('diary.noMatch')}</p>
+
     {viewings.length === 0 ? (
       <p class="mt-10 max-w-2xl font-mono text-body-md text-muted">{t('diary.empty')}</p>
     ) : (
@@ -75,3 +101,57 @@ const base = localizePath(lang, 'diary');
     )}
   </section>
 </BaseLayout>
+
+<script>
+  import { pasaDiario } from '../../lib/filtros';
+
+  // Filtros del diario. Los meses que se quedan vacíos se esconden, y los
+  // huecos de relleno también: cuadraban con el mes entero, no con lo filtrado.
+  const form = document.getElementById('d-filtros') as HTMLFormElement | null;
+  const campos = ['q', 'nota', 'tipo'] as const;
+  const campo = (n: string) => form?.elements.namedItem(n) as HTMLInputElement | HTMLSelectElement | null;
+
+  const aplicar = (guardar = true) => {
+    if (!form) return;
+    const v = Object.fromEntries(campos.map((n) => [n, campo(n)?.value ?? '']));
+    const filtrando = campos.some((n) => v[n]);
+    let total = 0;
+    for (const mes of document.querySelectorAll<HTMLElement>('[data-mes]')) {
+      let n = 0;
+      for (const li of mes.querySelectorAll<HTMLElement>('li[data-search]')) {
+        const ok = pasaDiario(li.dataset, v);
+        li.hidden = !ok;
+        if (ok) n++;
+      }
+      for (const h of mes.querySelectorAll<HTMLElement>('[data-hueco]')) h.hidden = filtrando;
+      mes.hidden = n === 0;
+      const cuenta = mes.querySelector('[data-n]');
+      if (cuenta) cuenta.textContent = String(n);
+      total += n;
+    }
+    const contador = document.getElementById('d-n');
+    if (contador) contador.textContent = String(total);
+    document.getElementById('d-vacio')?.classList.toggle('hidden', total > 0);
+    document.getElementById('d-limpiar')?.classList.toggle('hidden', !filtrando);
+    if (guardar) {
+      const url = new URL(location.href);
+      for (const n of campos) {
+        if (v[n]) url.searchParams.set(n, v[n]);
+        else url.searchParams.delete(n);
+      }
+      history.replaceState(history.state, '', url);
+    }
+  };
+
+  const params = new URLSearchParams(location.search);
+  for (const n of campos) {
+    const el = campo(n);
+    const val = params.get(n);
+    if (el && val) el.value = val;
+  }
+  aplicar(false);
+  form?.addEventListener('input', () => aplicar());
+  form?.addEventListener('change', () => aplicar());
+  form?.addEventListener('submit', (e) => e.preventDefault());
+  form?.addEventListener('reset', () => setTimeout(() => aplicar()));
+</script>
