@@ -28,6 +28,12 @@
     --c-muted: #4f4633;
     --c-white: #ffffff; /* fondo de inputs / texto sobre "ink" */
     --c-error: #ba1a1a;
+    /* Los mismos colores en canales RGB, para las clases con opacidad (ver
+       tailwind.config.mjs). Si cambias uno de arriba, cambia también este. */
+    --c-ink-rgb: 0 0 0;
+    --c-charcoal-rgb: 26 26 26;
+    --c-on-accent-rgb: 26 26 26;
+    --c-white-rgb: 255 255 255;
   }
 
   /* ---- Tema OSCURO ---- */
@@ -47,6 +53,10 @@
     --c-muted: #a89f8c;
     --c-white: #161616; /* inputs oscuros / texto oscuro sobre "ink" claro */
     --c-error: #ff7a7a;
+    --c-ink-rgb: 236 236 236;
+    --c-charcoal-rgb: 201 201 201;
+    --c-on-accent-rgb: 26 26 26;
+    --c-white-rgb: 22 22 22;
   }
 
   html {

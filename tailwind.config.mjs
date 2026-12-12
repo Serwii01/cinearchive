@@ -7,11 +7,14 @@ export default {
     colors: {
       transparent: 'transparent',
       current: 'currentColor',
-      ink: 'var(--c-ink)',
-      charcoal: 'var(--c-charcoal)',
+      // Los que se usan con opacidad (bg-ink/80, border-ink/30, text-white/80…) van
+      // en canales RGB: con var(--c-ink) a secas Tailwind 3 no sabe aplicar el /80
+      // y no genera la clase, así que esos velos y bordes salían transparentes.
+      ink: 'rgb(var(--c-ink-rgb) / <alpha-value>)',
+      charcoal: 'rgb(var(--c-charcoal-rgb) / <alpha-value>)',
       ochre: 'var(--c-ochre)',
       'ochre-dim': 'var(--c-ochre-dim)',
-      'on-accent': 'var(--c-on-accent)',
+      'on-accent': 'rgb(var(--c-on-accent-rgb) / <alpha-value>)',
       background: 'var(--c-background)',
       surface: 'var(--c-surface)',
       'film-white': 'var(--c-film-white)',
@@ -19,7 +22,7 @@ export default {
       outline: 'var(--c-outline)',
       'outline-variant': 'var(--c-outline-variant)',
       muted: 'var(--c-muted)',
-      white: 'var(--c-white)',
+      white: 'rgb(var(--c-white-rgb) / <alpha-value>)',
       error: 'var(--c-error)',
     },
     extend: {

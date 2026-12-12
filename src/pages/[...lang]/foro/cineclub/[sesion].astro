@@ -121,9 +121,9 @@ const i18n = {
     </div>
   </section>
 
-  import { fechaFmt } from '../../../../lib/fechas';
   <script>
-    import { driftSeconds, DERIVA_MAX } from '../../../../lib/cineclubsync';
+    import { fechaFmt } from '../../../../lib/fechas';
+    import { driftSeconds, DERIVA_MAX, reloj, cuentaAtras } from '../../../../lib/cineclubsync';
 
     const sala = document.querySelector<HTMLElement>('[data-sala]');
     if (sala) {
@@ -140,15 +140,13 @@ const i18n = {
 
       const video = sala.querySelector<HTMLVideoElement>('[data-video]');
       const cortina = sala.querySelector<HTMLElement>('[data-cortina]');
-      const reloj = sala.querySelector<HTMLElement>('[data-reloj]');
+      const relojEl = sala.querySelector<HTMLElement>('[data-reloj]');
       const estado = sala.querySelector<HTMLElement>('[data-estado]')!;
       const directo = sala.querySelector<HTMLButtonElement>('[data-directo]');
       let dentro = false;
 
-      const mmss = (s: number) => {
-        const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = Math.floor(s % 60);
-        return `${h ? `${h}:` : ''}${String(m).padStart(h ? 2 : 1, '0')}:${String(x).padStart(2, '0')}`;
-      };
+      const mmss = reloj;
+      const idioma = document.documentElement.lang || 'es';
       const alDirecto = () => {
         if (!video) return;
         // Salto puesto por la sala, no por la persona: no cuenta como «se ha ido».
@@ -161,8 +159,8 @@ const i18n = {
         const t = ahora();
         if (t < empieza) {
           const falta = (empieza - t) / 1000;
-          if (reloj) reloj.textContent = mmss(falta);
-          estado.textContent = T.startsIn.replace('{time}', mmss(falta));
+          if (relojEl) relojEl.textContent = cuentaAtras(falta, idioma);
+          estado.textContent = T.startsIn.replace('{time}', cuentaAtras(falta, idioma));
         } else if (t < empieza + dura * 1000) {
           estado.textContent = `● ${T.live} · ${mmss(enPelicula())} / ${mmss(dura)}`;
           if (video && dentro) {
@@ -175,10 +173,10 @@ const i18n = {
             if (deriva > DERIVA_MAX && !video.paused && !video.seeking && !video.dataset.pausada) alDirecto();
             if (directo) directo.hidden = !video.dataset.pausada && !video.paused;
           }
-          if (reloj) reloj.textContent = T.playing;
+          if (relojEl) relojEl.textContent = T.playing;
         } else {
           estado.textContent = t < empieza + (dura + despues) * 1000 ? T.ended : T.closed;
-          if (reloj) reloj.textContent = T.ended;
+          if (relojEl) relojEl.textContent = T.ended;
           if (directo) directo.hidden = true;
         }
       }

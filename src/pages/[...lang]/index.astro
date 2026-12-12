@@ -106,10 +106,13 @@ const homeJsonLd = [
 
       La altura es FIJA en escritorio: las diapositivas se apilan en la misma
       celda y las inactivas se ocultan con visibility, no con display, así la
-      cabecera no cambia de tamaño al pasar de una a otra. */}
+      cabecera no cambia de tamaño al pasar de una a otra. Mide 38rem y no 32:
+      con 32 a la foto de la película del día, que se queda con lo que dejan el
+      texto y la efeméride, le tocaba una franja de 175 px que cortaba la cabeza
+      a lo que saliera; con 38 se acerca al 16:9 de la imagen. */}
   <section class="border-b border-ink">
     <div class="frame">
-      <div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-[32rem]">
+      <div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-[38rem]">
         <home-carousel class="flex min-h-0 flex-col border-ink max-md:hidden md:col-span-7 md:border-r" data-interval="7000">
           <div class="grid min-h-0 flex-1 overflow-hidden">
             {/* Un artículo por diapositiva: título y entradilla, nada más. */}
@@ -181,13 +184,13 @@ const homeJsonLd = [
                     height="720"
                     fetchpriority="high"
                     decoding="async"
-                    class="h-44 w-full object-cover md:h-full"
+                    class="aspect-video w-full object-cover object-[center_35%] md:aspect-auto md:h-full"
                   />
                 ) : (
-                  <div class="film-grain h-44 w-full md:h-full" />
+                  <div class="film-grain aspect-video w-full md:aspect-auto md:h-full" />
                 )}
               </a>
-              <div class="flex flex-col gap-2 p-6">
+              <div class="flex flex-col gap-1.5 px-6 py-5">
                 <span class="label">{t('home.filmOfDay')}</span>
                 <h1 class="font-display text-headline-lg leading-tight">
                   <a href={filmHref!} class="text-ink no-underline hover:text-muted">{film.title}</a>
