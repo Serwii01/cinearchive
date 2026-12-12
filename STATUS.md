@@ -48,6 +48,18 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-12 (cine chileno en el exilio y cine cubano)
+
+- Añadidos en local «Chile en una sala de montaje de La Habana» (`/dossiers/cine-chileno-exilio`) y «¿Quién mira desde el balcón?» (`/dossiers/cine-cubano`). Cada uno lleva cuatro fichas comentadas, cronología, festival y fuentes en `src/data/dossiers.ts`. Las fichas de «Noche sobre Chile», «El jaguar» y «Soy Cuba» incluyen la película completa. Cinco idiomas y novedades en la versión 1.21. Sin commit ni push por indicación de Sergio.
+
+### 2026-12-12 (dosier del deshielo)
+
+- «El deshielo, plano a plano» en los cinco idiomas, en `/dossiers/cine-sovietico-deshielo`. Cuatro películas completas de Mosfilm, cronología, Cannes y seis fuentes. Añadido en local a `src/data/dossiers.ts` y al historial de la versión 1.21. Pendiente de publicación junto con las 12 películas de YouTube.
+
+### 2026-12-12 (ampliación de YouTube)
+
+- Añadidas en local 12 películas completas de Mosfilm a `src/data/youtube.json` (124 en total). «El jaguar» con subtítulos en castellano y 11 con subtítulos en inglés, entre ellas «Assa», «Nueve días de un año» y «Guerra y paz, Parte II: Natasha Rostova». Fichas completadas con TMDB y novedad anotada en los cinco idiomas en la versión 1.21.
+
 ### 2026-12-12 (preparado para seguir sin Claude Code)
 - Completas en YouTube (rama `youtube-completas`): `src/data/youtube.json` (112: 111 de Mosfilm y Narcissus del NFB; 50 con subtítulos en castellano, grabados en `@Mosfilm_eng` o como pista en `@MosfilmRuOfficial`, que tiene subtítulos de verdad en muchas; el resto en inglés), lib/youtube.ts con test, bloque «Película completa en YouTube» en la ficha (iframe de youtube-nocookie al pulsar, que el CSP ya permitía; si lo hay, no sale el tráiler), `scripts/comprobar-youtube.mjs` (oEmbed: dice cuáles han caído o ya no se pueden incrustar) y la regla en AGENTS.md (solo subidas del titular o dominio público). Quedan fuera Kin-dza-dza (solo subtítulos en búlgaro), La tienda roja (no se sabe si va doblada) y el Potemkin (ya en Cine abierto). Más títulos: el canal `@Mosfilm_eng` tiene cientos. Cine abierto tiene al final la sección «En YouTube» (tarjetas con buscador y filtros de subtítulos, década y orden, prefijo `yt-` en la URL; por defecto, las de castellano primero: orden `idx` de lib/filtros.ts). Título, año, director e imagen van en el propio JSON: `node --env-file=.env scripts/fetch-youtube.mjs` tras añadir entradas (cirílico de TMDB → nombre en inglés). Para que otra IA (Codex) añada más: `scripts/buscar-youtube.mjs` busca en los canales oficiales autorizados (lista `CANALES`) y deja candidatas con avisos en `scripts/.youtube/candidatas.json` (no se versiona); el paso a paso, en `docs/anadir-contenido.md`, la guía para añadir cualquier contenido (cine de dominio público, YouTube, libros, revistas, artículos, colecciones, dosieres y juegos) sin tocar código, enlazada desde AGENTS.md.
 - Cuadrículas (12-12): la saga de las fichas (`ruled-inner`, líneas arriba e izquierda en cada casilla) dejaba la última entrega sin línea derecha si la fila no se llenaba: ahora cierra con `fillers()` (4/6/3 columnas). Filmografía de /person: la última columna lleva el borde derecho transparente (se dibujaba encima del marco y salía una barra más gorda) y el cartel va en `absolute inset-0` dentro de su caja 2:3 (TMDB tiene carteles 198×291 que descuadraban la fila).

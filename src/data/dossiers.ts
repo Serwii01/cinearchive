@@ -624,5 +624,686 @@ const sahara: Dossier = {
   },
 };
 
+const deshielo: Dossier = {
+  slug: 'cine-sovietico-deshielo',
+  sources: [
+    { label: 'Criterion · The Cranes Are Flying: A Free Camera', url: 'https://www.criterion.com/current/posts/200-the-cranes-are-flying-a-free-camera' },
+    { label: 'Criterion · Ballad of a Soldier', url: 'https://www.criterion.com/current/posts/201-ballad-of-a-soldier' },
+    { label: 'Criterion · Ivan’s Childhood: Dream Come True', url: 'https://www.criterion.com/current/posts/589-ivan-s-childhood-dream-come-true' },
+    { label: 'Mosfilm · Девять дней одного года', url: 'https://mosfilm.ru/cinema/films/devyat-dney-odnogo-goda/' },
+    { label: 'Festival de Cannes · Sorok Pervyi', url: 'https://www.festival-cannes.com/en/f/sorok-pervyi/' },
+    { label: 'Festival de Cannes · Cannes and Russia', url: 'https://www.festival-cannes.com/en/2011/cannes-and-russia-a-love-hate-relationship/' },
+  ],
+  copy: {
+    es: {
+      kicker: 'Dosier especial · Cine soviético',
+      title: 'El deshielo, plano a plano',
+      blurb: 'Una despedida entre la multitud, un permiso de unos días y un camión de manzanas. Cuatro películas de Mosfilm sobre el tiempo que le queda a cada uno.',
+      lead: 'Verónica mira por la ventanilla de un autobús. Cuando baja por el otro lado, la cámara baja con ella y se abre paso entre las familias que despiden a los reclutas. Hay cientos de personas en la calle. A nosotros también nos falta una.',
+      body: [
+        'En «Cuando pasan las cigüeñas», Verónica busca a Borís. El operador Serguéi Urusevski consigue que nos cueste tanto encontrarlo como a ella. Para contar la partida de los soldados, el director Mijaíl Kalatózov nos ha puesto en el lugar de quien llega tarde a despedirse. Desde ahí se ve muy poco del desfile.',
+        'Que un estudio estatal dedicara semejante despliegue técnico a la angustia de una sola persona dice mucho del deshielo. Tras la muerte de Stalin en 1953, y sobre todo a partir de la denuncia del culto a su personalidad en 1956, los cineastas soviéticos ganaron margen para hablar de la guerra que habían vivido. También pudieron preguntarse qué había pasado en casa durante aquellos años.',
+        'Grigori Chujrái calcula el precio de la guerra en horas de viaje. Al soldado Aliosha le dan permiso para reparar el tejado de su madre. Cada vez que se para a ayudar a alguien en el camino, le queda menos tiempo para estar con ella. El espectador acaba en una posición incómoda. Queremos que sea generoso y que, por una vez, piense en su propio tren.',
+        'En 1962, dos películas de Mosfilm llevan esa cuenta del tiempo en direcciones distintas. Andréi Tarkovski le devuelve a un niño explorador, mientras duerme, las horas de juego que le ha quitado el frente. Mijaíl Romm escoge nueve días de la vida de un físico nuclear y deja entre ellos huecos que el espectador tiene que reconstruir. En esos intervalos han cambiado la salud del científico y la vida de quienes lo quieren.',
+        'Prueba a ver las cuatro seguidas y fíjate en quién espera. Primero una muchacha en una calle de Moscú, después una madre al borde de un camino. Al llegar al laboratorio de Romm, en plena paz, la pregunta sigue abierta. ¿Quién pone el tiempo que hace falta para que otro pueda cumplir con su deber?',
+      ],
+      quote: {
+        text: '¿Estás satisfecho con tu vida?',
+        source: '«Nueve días de un año» (1962), pregunta a Gúsev recogida por Mosfilm',
+      },
+      chronology: [
+        { year: '1953', title: 'Después de Stalin', text: 'Muere Stalin. Empieza una apertura desigual en la cultura soviética.' },
+        { year: '1956', title: 'El XX Congreso', text: 'Nikita Jrushchov denuncia el culto a Stalin ante el Partido Comunista de la Unión Soviética.' },
+        { year: '1957', title: 'La cámara sale a la calle', text: 'Se estrena «Cuando pasan las cigüeñas», con Tatiana Samóilova en el papel de Verónica.' },
+        { year: '1959', title: 'Un viaje a casa', text: 'En «La balada del soldado», Chujrái sigue a un joven que se aleja del frente con unos días de permiso.' },
+        { year: '1962', title: 'Dos relojes', text: 'Coinciden el primer largometraje de Tarkovski y el retrato de un científico de Mijaíl Romm.' },
+      ],
+      festival: {
+        name: 'Festival de Cannes',
+        body: [
+          'En 1958 el jurado de Cannes concedió la Palma de Oro a «Cuando pasan las cigüeñas». Un año antes, «El cuarenta y uno», de Chujrái, había recibido el Premio Especial por unanimidad. El público del festival pudo ver en dos ediciones consecutivas cómo dos directores soviéticos contaban una guerra desde la intimidad de una pareja.',
+          'Las películas llegaban a Francia tras una selección oficial soviética. El palmarés permite seguir las obras que cruzaron la frontera. Para saber cuáles se quedaron fuera hay que leer también la correspondencia entre el festival y las delegaciones.',
+        ],
+        facts: [
+          ['Sede', 'Cannes, Francia'],
+          ['Edición', '1958'],
+          ['Palma de Oro', 'Cuando pasan las cigüeñas'],
+        ],
+      },
+      filmsIntro: 'Cuatro películas completas en sus fichas. Para empezar, sigue un ramo de flores y observa cómo cambia de manos.',
+      films: [
+        { tmdbId: 38360, note: 'El ramo que Verónica lleva a la estación tiene un destinatario preciso. Mira a cuántas personas alcanza al final de la escena.' },
+        { tmdbId: 46592, note: 'Unas pastillas de jabón hacen un viaje accidentado. Sigue el encargo de un soldado a otro para descubrir cuánto se ignora en el frente de lo que sucede en casa.' },
+        { tmdbId: 31442, note: 'En uno de los sueños de Iván, un camión lleva una carga de manzanas bajo la lluvia. Fíjate en cómo cambia la luz sobre la cara de la niña.' },
+        { tmdbId: 131045, note: 'Entre un día y el siguiente, busca en los gestos de Gúsev lo que no cuenta a sus amigos sobre la radiación que ha recibido.' },
+      ],
+    },
+    en: {
+      kicker: 'Special dossier · Soviet cinema',
+      title: 'The Thaw, shot by shot',
+      blurb: 'A farewell in a crowd, a few days’ leave and a truckload of apples. Four Mosfilm pictures about the time each of us has left.',
+      lead: 'Veronika looks out of a bus window. When she steps off on the far side, the camera follows her down and threads its way through families seeing off the recruits. Hundreds of people fill the street. We too are one person short.',
+      body: [
+        'In «The Cranes Are Flying», Veronika is searching for Boris. Cinematographer Sergei Urusevsky makes it as hard for us to find him as it is for her. To show us the soldiers leaving, director Mikhail Kalatozov has put us in the shoes of someone running late to say goodbye. From here we can barely see the parade.',
+        'That a state studio could put such technical resources at the service of one person’s distress tells us a good deal about the Thaw. After Stalin died in 1953, particularly after the denunciation of his personality cult in 1956, Soviet filmmakers gained room to talk about the war they had lived through. They could also ask what had happened back home during those years.',
+        'Grigori Chukhrai measures the cost of war in hours on the road. Private Alyosha gets leave to mend his mother’s roof. Each time he stops to help someone, he has less time to spend with her. It puts us in an awkward position. We want him to be generous and, just this once, to think about catching his own train.',
+        'In 1962 two Mosfilm pictures took that reckoning in different directions. In his sleep, Andrei Tarkovsky’s young scout gets back the hours of play the front has taken from him. Mikhail Romm picks nine days in the life of a nuclear physicist, leaving us to fill in the gaps. In those intervals the scientist’s health has changed, and so have the lives of the people who love him.',
+        'Watch the four films in sequence and notice who waits. First a young woman on a Moscow street, then a mother by the roadside. By the time we reach Romm’s laboratory, well into peacetime, the question still stands. Whose time does it take for someone else to do their duty?',
+      ],
+      quote: {
+        text: 'Are you happy with your life?',
+        source: '«Nine Days of One Year» (1962), a question put to Gusev, quoted by Mosfilm',
+      },
+      chronology: [
+        { year: '1953', title: 'After Stalin', text: 'Stalin dies. An uneven cultural opening begins in the Soviet Union.' },
+        { year: '1956', title: 'The Twentieth Congress', text: 'Nikita Khrushchev denounces the cult of Stalin before the Communist Party of the Soviet Union.' },
+        { year: '1957', title: 'The camera takes to the streets', text: '«The Cranes Are Flying» opens with Tatyana Samoylova as Veronika.' },
+        { year: '1959', title: 'A journey home', text: 'In «Ballad of a Soldier», Chukhrai follows a young man leaving the front on a few days’ leave.' },
+        { year: '1962', title: 'Two clocks', text: 'Tarkovsky’s first feature appears in the same year as Mikhail Romm’s portrait of a scientist.' },
+      ],
+      festival: {
+        name: 'Festival de Cannes',
+        body: [
+          'In 1958 the Cannes jury awarded the Palme d’Or to «The Cranes Are Flying». A year earlier Chukhrai’s «The Forty-First» had won the Special Prize by unanimous vote. In two consecutive editions festival audiences saw two Soviet directors tell a war story through the private life of a couple.',
+          'An official Soviet selection process determined which films travelled to France. The awards list lets us trace the films that crossed the border. To learn which ones stayed behind we also need the correspondence between the festival and the delegations.',
+        ],
+        facts: [
+          ['Location', 'Cannes, France'],
+          ['Edition', '1958'],
+          ['Palme d’Or', 'The Cranes Are Flying'],
+        ],
+      },
+      filmsIntro: 'Watch all four films in full on their individual pages. Start by following a bouquet as it changes hands.',
+      films: [
+        { tmdbId: 38360, note: 'Veronika takes flowers to the station for one particular person. See how many people they reach by the end of the scene.' },
+        { tmdbId: 46592, note: 'A few bars of soap have an eventful journey. Follow an errand one soldier gives another to see how little news of home reaches the front.' },
+        { tmdbId: 31442, note: 'In one of Ivan’s dreams a truck carries apples through the rain. Watch how the light shifts across the girl’s face.' },
+        { tmdbId: 131045, note: 'From one day to the next, look for clues in Gusev’s gestures to what he keeps from his friends about his exposure to radiation.' },
+      ],
+    },
+    gl: {
+      kicker: 'Dosier especial · Cine soviético',
+      title: 'O desxeo, plano a plano',
+      blurb: 'Unha despedida entre a multitude, uns días de permiso e un camión de mazás. Catro películas de Mosfilm sobre o tempo que lle queda a cadaquén.',
+      lead: 'Verónica mira pola xanela dun autobús. Cando baixa polo outro lado, a cámara baixa con ela e ábrese paso entre as familias que despiden os recrutas. Hai centos de persoas na rúa. A nós tamén nos falta unha.',
+      body: [
+        'En «Cando pasan os grous», Verónica busca a Borís. O director de fotografía Serguéi Urusevski consegue que nos custe tanto atopalo coma a ela. Para contar a marcha dos soldados, o director Mikhail Kalatózov púxonos no lugar de quen chega tarde á despedida. Desde aí vese ben pouco do desfile.',
+        'Que un estudo estatal dedicase semellante despregamento técnico á angustia dunha soa persoa di moito do desxeo. Tras a morte de Stalin en 1953, e sobre todo a partir da denuncia do culto á súa personalidade en 1956, os cineastas soviéticos gañaron marxe para falar da guerra que viviran. Tamén puideron preguntarse que pasara na casa durante aqueles anos.',
+        'Grigori Chukhrai mide o custo da guerra en horas de viaxe. Ao soldado Aliosha danlle permiso para arranxar o tellado da casa da nai. Cada vez que para a axudar a alguén polo camiño, quédalle menos tempo para estar con ela. Como espectadores, sentímonos incómodos. Queremos que sexa xeneroso e que, por unha vez, pense en coller o seu tren.',
+        'En 1962 dúas películas de Mosfilm levan esa conta do tempo en direccións distintas. Andrei Tarkovski devólvelle a un neno explorador, mentres dorme, as horas de xogo que lle quitou a fronte. Mikhail Romm escolle nove días da vida dun físico nuclear e deixa entre eles ocos que temos que encher. Neses intervalos mudou a saúde do científico e mais a vida de quen o quere.',
+        'Proba a ver as catro seguidas e fíxate en quen agarda. Primeiro unha moza nunha rúa de Moscova, despois unha nai á beira dun camiño. Ao chegarmos ao laboratorio de Romm, en plena paz, a pregunta segue aberta. Quen pon o tempo que cómpre para que outra persoa cumpra co seu deber?',
+      ],
+      quote: {
+        text: 'Estás satisfeito coa túa vida?',
+        source: '«Nove días dun ano» (1962), pregunta a Gúsev recollida por Mosfilm',
+      },
+      chronology: [
+        { year: '1953', title: 'Despois de Stalin', text: 'Morre Stalin. Comeza unha apertura desigual na cultura soviética.' },
+        { year: '1956', title: 'O XX Congreso', text: 'Nikita Khrushchev denuncia o culto a Stalin ante o Partido Comunista da Unión Soviética.' },
+        { year: '1957', title: 'A cámara sae á rúa', text: 'Estréase «Cando pasan os grous», con Tatiana Samóilova no papel de Verónica.' },
+        { year: '1959', title: 'Unha viaxe á casa', text: 'En «A balada do soldado», Chukhrai segue un mozo que se afasta da fronte cuns días de permiso.' },
+        { year: '1962', title: 'Dous reloxos', text: 'Coinciden a primeira longametraxe de Tarkovski e o retrato dun científico que filma Mikhail Romm.' },
+      ],
+      festival: {
+        name: 'Festival de Cannes',
+        body: [
+          'En 1958 o xurado de Cannes concedeulle a Palma de Ouro a «Cando pasan os grous». Un ano antes, «O corenta e un», de Chukhrai, recibira o Premio Especial por unanimidade. En dúas edicións seguidas o público viu como dous directores soviéticos contaban unha guerra desde a intimidade dunha parella.',
+          'As películas chegaban a Francia tras unha selección oficial soviética. O palmarés permite seguir as obras que cruzaron a fronteira. Para saber cales quedaron fóra cómpre ler tamén a correspondencia entre o festival e as delegacións.',
+        ],
+        facts: [
+          ['Sede', 'Cannes, Francia'],
+          ['Edición', '1958'],
+          ['Palma de Ouro', 'Cando pasan os grous'],
+        ],
+      },
+      filmsIntro: 'As catro películas están completas nas súas fichas. Para empezar, segue un ramo de flores e observa como cambia de mans.',
+      films: [
+        { tmdbId: 38360, note: 'O ramo que Verónica leva á estación ten un destinatario preciso. Mira a cantas persoas chega ao rematar a escena.' },
+        { tmdbId: 46592, note: 'Unhas pastillas de xabón fan unha viaxe accidentada. Sigue a encarga dun soldado a outro para descubrir o pouco que se sabe na fronte do que ocorre na casa.' },
+        { tmdbId: 31442, note: 'Nun dos soños de Iván, un camión leva unha carga de mazás baixo a chuvia. Fíxate en como cambia a luz na cara da nena.' },
+        { tmdbId: 131045, note: 'Entre un día e o seguinte, busca nos xestos de Gúsev o que lles agocha aos amigos sobre a radiación que recibiu.' },
+      ],
+    },
+    eu: {
+      kicker: 'Dosier berezia · Sobietar zinema',
+      title: 'Desizoztea, planoz plano',
+      blurb: 'Agur bat jendetzaren erdian, egun batzuetako baimena eta kamioi bat sagarrez beteta. Bakoitzari geratzen zaion denborari buruzko lau film, Mosfilm estudioaren eskutik.',
+      lead: 'Veronika autobuseko leihotik begira dago. Beste aldetik jaisten denean, kamera ere harekin jaitsi eta bidea egiten hasten da soldadugaiei agur esatera etorri diren familien artean. Ehunka lagun daude kalean. Guk ere bat falta dugu.',
+      body: [
+        '«Kurriloak hegan» filmean, Borisen bila dabil Veronika. Sergei Urusevski argazki zuzendariak lortu du guri ere neskari bezainbeste kostatzea mutila aurkitzea. Soldaduen irteera kontatzeko, agur esatera berandu iritsi denaren lekuan jarri gaitu Mikhail Kalatozov zuzendariak. Handik nekez ikusten da desfilea.',
+        'Estatuko estudio batek pertsona bakar baten ezinegona erakusteko hainbeste baliabide tekniko erabiltzeak ederki adierazten du zer izan zen desizoztea. Stalin 1953an hil ondoren, eta batez ere 1956an haren nortasunaren gurtza salatu zutenetik aurrera, zinemagile sobietarrek askatasun handiagoa izan zuten bizitako gerraz hitz egiteko. Urte haietan etxean zer gertatu zen ere galde zezaketen.',
+        'Grigori Txukhraik bidaia ordutan neurtzen du gerraren kostua. Aliosha soldaduari amaren etxeko teilatua konpontzeko baimena eman diote. Bidean norbaiti laguntzeko gelditzen den bakoitzean, denbora gutxiago geratzen zaio amarekin egoteko. Ikusleok estu hartzen gaitu horrek. Eskuzabala izatea nahi dugu, eta behingoz bere trena hartzeaz arduratzea ere bai.',
+        '1962an Mosfilmeko bi filmek bide desberdinetatik eraman zuten denboraren kontaketa hori. Andrei Tarkovskik, haur esploratzailea lo dagoen bitartean, fronteak kendutako jolas orduak itzultzen dizkio. Mikhail Rommek fisikari nuklear baten bizitzako bederatzi egun aukeratu ditu, eta ikusleak bete behar ditu tarteko hutsuneak. Denbora horretan zientzialariaren osasuna eta hura maite dutenen bizitza aldatu egin dira.',
+        'Ikusi laurak segidan eta erreparatu zain dagoenari. Lehenik neska bat Moskuko kale batean, gero ama bat bide bazterrean. Rommen laborategira iristen garenean, bake garaian bete-betean, galderak erantzunaren zain dirau. Nork jarri behar du denbora beste norbaitek bere eginbeharra bete dezan?',
+      ],
+      quote: {
+        text: 'Gustura al zaude zure bizitzarekin?',
+        source: '«Urte bateko bederatzi egun» (1962), Gusevi egindako galdera, Mosfilmek jasoa',
+      },
+      chronology: [
+        { year: '1953', title: 'Stalinen ondoren', text: 'Stalin hil da. Sobietar kultura irekitzen hasi da, arlo batzuetan besteetan baino azkarrago.' },
+        { year: '1956', title: 'XX. Biltzarra', text: 'Nikita Khrustxovek Stalinen gurtza salatu du Sobietar Batasuneko Alderdi Komunistaren aurrean.' },
+        { year: '1957', title: 'Kamera kalera atera da', text: '«Kurriloak hegan» estreinatu da, Tatiana Samoilova Veronikaren rolean.' },
+        { year: '1959', title: 'Etxerako bidaia', text: '«Soldaduaren balada» filmean, Txukhraik egun batzuetako baimenarekin frontetik urruntzen ari den gazte bati jarraitzen dio.' },
+        { year: '1962', title: 'Bi erloju', text: 'Urte berean iritsi dira Tarkovskiren lehen film luzea eta Mikhail Rommek zientzialari bati egindako erretratua.' },
+      ],
+      festival: {
+        name: 'Cannesko zinema jaialdia',
+        body: [
+          '1958an Cannesko epaimahaiak Urrezko Palma eman zion «Kurriloak hegan» filmari. Urtebete lehenago Txukhrairen «Berrogeita batgarrena» filmak Sari Berezia jaso zuen aho batez. Bi urtez jarraian, bi zuzendari sobietarrek bikote baten intimitatetik gerra nola kontatzen zuten ikusi ahal izan zuten jaialdiko ikusleek.',
+          'Filmak Frantziara iritsi aurretik, agintari sobietarrek hautaketa egiten zuten. Sarien zerrendan muga zeharkatu zuten lanen arrastoari jarrai diezaiokegu. Zein geratu ziren kanpoan jakiteko, jaialdiaren eta ordezkaritzen arteko gutunak ere irakurri behar dira.',
+        ],
+        facts: [
+          ['Egoitza', 'Cannes, Frantzia'],
+          ['Edizioa', '1958'],
+          ['Urrezko Palma', 'Kurriloak hegan'],
+        ],
+      },
+      filmsIntro: 'Lau filmak osorik ikus ditzakezu bakoitzaren fitxan. Hasteko, jarraitu lore sorta bati eta ikusi nola igarotzen den eskuz esku.',
+      films: [
+        { tmdbId: 38360, note: 'Veronikak geltokira daraman lore sorta pertsona jakin batentzat da. Begiratu eszenaren amaieran zenbat lagunengana iritsi den.' },
+        { tmdbId: 46592, note: 'Xaboi pastilla batzuek gorabeheraz betetako bidaia egiten dute. Jarraitu soldadu batek besteari egindako enkarguari, frontean etxeko kontuez zein gutxi dakiten ikusteko.' },
+        { tmdbId: 31442, note: 'Ivanen ametsetako batean, kamioi batek sagarrak daramatza euripean. Erreparatu neskatoaren aurpegiko argi aldaketei.' },
+        { tmdbId: 131045, note: 'Egun batetik bestera, bilatu Guseven keinuetan jasotako erradiazioaz lagunei ezkutatzen diena.' },
+      ],
+    },
+    ca: {
+      kicker: 'Dossier especial · Cinema soviètic',
+      title: 'El desglaç, pla a pla',
+      blurb: 'Un comiat entre la gentada, uns dies de permís i un camió de pomes. Quatre pel·lícules de Mosfilm sobre el temps que li queda a cadascú.',
+      lead: 'La Verònica mira per la finestra d’un autobús. Quan baixa per l’altra banda, la càmera baixa amb ella i s’obre pas entre les famílies que acomiaden els reclutes. Hi ha centenars de persones al carrer. A nosaltres també ens en falta una.',
+      body: [
+        'A «Quan passen les cigonyes», la Verònica busca en Borís. El director de fotografia Serguei Urussevski aconsegueix que ens costi tant trobar-lo com a ella. Per explicar la marxa dels soldats, el director Mikhaïl Kalatózov ens ha posat al lloc de qui arriba tard al comiat. Des d’aquí es veu ben poca cosa de la desfilada.',
+        'Que un estudi estatal dediqués un desplegament tècnic com aquest a l’angoixa d’una sola persona diu molt del desglaç. Després de la mort de Stalin el 1953, i sobretot arran de la denúncia del culte a la seva personalitat el 1956, els cineastes soviètics van guanyar marge per parlar de la guerra que havien viscut. També es van poder preguntar què havia passat a casa durant aquells anys.',
+        'Grigori Txukhrai calcula el preu de la guerra en hores de viatge. Al soldat Alioixa li donen permís per arreglar la teulada de casa la mare. Cada cop que s’atura a ajudar algú pel camí, li queda menys temps per estar amb ella. Com a espectadors ens trobem en una posició incòmoda. Volem que sigui generós i que, per una vegada, pensi a agafar el seu tren.',
+        'El 1962 dues pel·lícules de Mosfilm porten aquest recompte del temps en direccions diferents. Andrei Tarkovski torna a un nen explorador, mentre dorm, les hores de joc que li ha pres el front. Mikhaïl Romm tria nou dies de la vida d’un físic nuclear i hi deixa buits que hem d’omplir. En aquests intervals han canviat la salut del científic i la vida dels qui se l’estimen.',
+        'Prova de veure-les totes quatre seguides i fixa’t en qui espera. Primer una noia en un carrer de Moscou, després una mare a la vora d’un camí. Quan arribem al laboratori de Romm, en plena pau, la pregunta continua oberta. Qui hi posa el temps que cal perquè algú altre compleixi el seu deure?',
+      ],
+      quote: {
+        text: 'Estàs satisfet amb la teva vida?',
+        source: '«Nou dies d’un any» (1962), pregunta a Gússev recollida per Mosfilm',
+      },
+      chronology: [
+        { year: '1953', title: 'Després de Stalin', text: 'Mor Stalin. Comença una obertura desigual en la cultura soviètica.' },
+        { year: '1956', title: 'El XX Congrés', text: 'Nikita Khrusxov denuncia el culte a Stalin davant del Partit Comunista de la Unió Soviètica.' },
+        { year: '1957', title: 'La càmera surt al carrer', text: 'S’estrena «Quan passen les cigonyes», amb Tatiana Samóilova en el paper de Verònica.' },
+        { year: '1959', title: 'Un viatge a casa', text: 'A «La balada del soldat», Txukhrai segueix un jove que s’allunya del front amb uns dies de permís.' },
+        { year: '1962', title: 'Dos rellotges', text: 'Coincideixen el primer llargmetratge de Tarkovski i el retrat que fa Mikhaïl Romm d’un científic.' },
+      ],
+      festival: {
+        name: 'Festival de Canes',
+        body: [
+          'El 1958 el jurat de Canes va atorgar la Palma d’Or a «Quan passen les cigonyes». Un any abans, «El quaranta-unè», de Txukhrai, havia rebut el Premi Especial per unanimitat. En dues edicions consecutives el públic va veure com dos directors soviètics explicaven una guerra des de la intimitat d’una parella.',
+          'Les pel·lícules arribaven a França després d’una selecció oficial soviètica. El palmarès permet seguir les obres que van travessar la frontera. Per saber quines en van quedar fora també cal llegir la correspondència entre el festival i les delegacions.',
+        ],
+        facts: [
+          ['Seu', 'Canes, França'],
+          ['Edició', '1958'],
+          ['Palma d’Or', 'Quan passen les cigonyes'],
+        ],
+      },
+      filmsIntro: 'Les quatre pel·lícules es poden veure senceres a les fitxes. Per començar, segueix un ram de flors i observa com canvia de mans.',
+      films: [
+        { tmdbId: 38360, note: 'El ram que la Verònica porta a l’estació té un destinatari concret. Mira a quantes persones arriba al final de l’escena.' },
+        { tmdbId: 46592, note: 'Unes pastilles de sabó fan un viatge accidentat. Segueix l’encàrrec d’un soldat a un altre per descobrir com se’n sap de poc, al front, del que passa a casa.' },
+        { tmdbId: 31442, note: 'En un dels somnis de l’Ivan, un camió duu una càrrega de pomes sota la pluja. Fixa’t com canvia la llum a la cara de la nena.' },
+        { tmdbId: 131045, note: 'D’un dia a l’altre, busca en els gestos d’en Gússev allò que amaga als amics sobre la radiació que ha rebut.' },
+      ],
+    },
+  },
+};
+
+const chile: Dossier = {
+  slug: 'cine-chileno-exilio',
+  sources: [
+    { label: 'Biblioteca Nacional de Chile · Cine chileno en el exilio', url: 'https://www.memoriachilena.gob.cl/602/w3-article-3336.html' },
+    { label: 'Patricio Guzmán · La batalla de Chile', url: 'https://www.patricioguzman.com/filmografia/la-batalla-de-chile' },
+    { label: 'CineChile · Diálogo de exiliados', url: 'https://cinechile.cl/pelicula/dialogos-de-exiliados/' },
+    { label: 'CineChile · Sebastián Alarcón', url: 'https://cinechile.cl/persona/sebastian-alarcon/' },
+    { label: 'CineChile · Noche sobre Chile', url: 'https://cinechile.cl/pelicula/noche-sobre-chile/' },
+    { label: 'CineChile · El Jaguar', url: 'https://cinechile.cl/pelicula/el-jaguar/' },
+    { label: 'Festival Internacional de Cine de Viña del Mar · Historia', url: 'https://cinevina.cl/festival/historia/' },
+  ],
+  copy: {
+    es: {
+      kicker: 'Dosier especial · Cine chileno en el exilio',
+      title: 'Chile en una sala de montaje de La Habana',
+      blurb: 'De Santiago a La Habana, París y Moscú. Cuatro películas sobre lo que se pudo llevar al exilio y lo que hubo que reconstruir.',
+      lead: 'En una pequeña sala de La Habana, dos hombres vuelven a una calle de Santiago. Pueden detener una marcha, escuchar otra vez una respuesta, volver a mirar una cara. Saben cómo acabó el día. Quien habla ante la cámara todavía no lo sabe.',
+      body: [
+        'El 11 de septiembre de 1973, los militares quemaron en los estudios de Chile Films miles de metros de película. El material que había rodado el equipo de Patricio Guzmán logró salir del país. En Cuba, Guzmán y el montador Pedro Chaskel tuvieron que decidir qué hacer con un conocimiento que los separaba de las personas filmadas.',
+        'La primera parte de «La batalla de Chile» ofrece una respuesta. Escuchamos a los vecinos hablar de las elecciones parlamentarias de marzo. Cada cual hace sus cuentas, anticipa una victoria o teme una derrota. Durante unos minutos, el desenlace del año vuelve a estar en disputa.',
+        'En París, Raúl Ruiz encontró una dificultad más doméstica. ¿Quién pone la casa para la próxima reunión? En «Diálogos de exiliados» hasta la decisión más pequeña puede acabar en votación. Basta mirar quién tiene sitio para alojar a otro para descubrir cuánto de la vieja división de clases ha viajado con el grupo.',
+        'Sebastián Alarcón ya estudiaba en Moscú cuando se produjo el golpe. Allí reconstruyó la detención de un arquitecto chileno en «Noche sobre Chile». Años después llevó una novela peruana a una escuela militar de ficción en «El jaguar». Entre las dos películas cambia el lugar desde donde se oye la orden. Primero la recibe un detenido. Después vemos cómo se aprende a darla.',
+      ],
+      quote: {
+        text: 'Es una película documental realizada al mismo tiempo que se producían los hechos.',
+        source: 'Patricio Guzmán, sobre «La batalla de Chile»',
+      },
+      chronology: [
+        { year: '1969', title: 'Una beca en Moscú', text: 'Alarcón viaja a la Unión Soviética para estudiar cine.' },
+        { year: '1973', title: 'El golpe', text: 'El ataque a Chile Films y la dispersión de los equipos interrumpen los rodajes.' },
+        { year: '1975–1979', title: 'Tres estrenos', text: 'Las tres partes de «La batalla de Chile» llegan al público a medida que termina el montaje de cada una.' },
+        { year: '1977', title: 'Santiago en ruso', text: 'Alarcón y Aleksandr Kosarev estrenan «Noche sobre Chile».' },
+        { year: '1990', title: 'El reencuentro', text: 'Viña del Mar recupera su festival internacional.' },
+      ],
+      festival: {
+        name: 'Festival Internacional de Cine de Viña del Mar',
+        body: [
+          'En el calendario del festival, la segunda edición internacional es de 1969 y la tercera de 1990. Entre dos números consecutivos caben veintiún años y todas las películas de este dosier.',
+          'La organización llamó a la tercera edición «el festival del reencuentro». Para medir esa distancia, imagina ver en una misma sala una calle filmada antes del golpe y su reconstrucción soviética.',
+        ],
+        facts: [
+          ['Sede', 'Viña del Mar, Chile'],
+          ['Primeras ediciones internacionales', '1967 y 1969'],
+          ['Tercera edición', '1990'],
+        ],
+      },
+      filmsIntro: 'Cuatro formas de filmar a distancia. «Noche sobre Chile» y «El jaguar» se pueden ver completas con subtítulos en castellano en sus fichas.',
+      films: [
+        { tmdbId: 258563, note: 'Fíjate en quién toma la palabra y quién presta la casa. Las dos formas de poder rara vez coinciden en las reuniones que filma Ruiz.' },
+        { tmdbId: 132144, note: 'En la primera parte de la trilogía, escucha las predicciones electorales. ¿Qué cambia en una entrevista cuando ya conoces el resultado?' },
+        { tmdbId: 263186, note: 'Manuel es arquitecto. Sigue su recorrido desde la vivienda hasta el estadio y observa cómo se transforma la función de cada espacio.' },
+        { tmdbId: 399428, note: 'Alarcón adapta libremente «La ciudad y los perros», de Mario Vargas Llosa. Mira cómo se reparten los cadetes la tarea de vigilarse unos a otros.' },
+      ],
+    },
+    en: {
+      kicker: 'Special dossier · Chilean cinema in exile',
+      title: 'Chile in a Havana editing room',
+      blurb: 'From Santiago to Havana, Paris and Moscow. Four films about what could be carried into exile and what had to be rebuilt.',
+      lead: 'In a small room in Havana two men return to a Santiago street. They can stop a march, listen again to an answer, take another look at a face. They know how the day ended. The person speaking to the camera has yet to find out.',
+      body: [
+        'On 11 September 1973 soldiers burned thousands of metres of film at the Chile Films studios. The footage shot by Patricio Guzmán’s crew made it out of the country. In Cuba, Guzmán and editor Pedro Chaskel had to decide what to do with the knowledge that separated them from the people on screen.',
+        'The first part of «The Battle of Chile» offers one answer. We hear residents discussing the March parliamentary elections. Everyone does the maths, expecting victory or fearing defeat. For a few minutes the outcome of that year is up for grabs again.',
+        'In Paris, Raúl Ruiz ran into a more domestic problem. Who can host the next meeting? In «Dialogues of the Exiles» even the smallest decision can go to a vote. Look at who has room to take someone in and you can see how much of the old class divide travelled with the group.',
+        'Sebastián Alarcón was already studying in Moscow when the coup took place. There he reconstructed the arrest of a Chilean architect in «Night Over Chile». Years later he took a Peruvian novel into a fictional military academy in «The Jaguar». Between the films our position shifts. First we hear an order as a prisoner does. Then we see how someone learns to give it.',
+      ],
+      quote: {
+        text: 'It is a documentary made as the events were unfolding.',
+        source: 'Patricio Guzmán on «The Battle of Chile»',
+      },
+      chronology: [
+        { year: '1969', title: 'A scholarship in Moscow', text: 'Alarcón travels to the Soviet Union to study film.' },
+        { year: '1973', title: 'The coup', text: 'The attack on Chile Films and the dispersal of crews interrupt production.' },
+        { year: '1975–1979', title: 'Three releases', text: 'The three parts of «The Battle of Chile» reach audiences as work on each is completed.' },
+        { year: '1977', title: 'Santiago in Russian', text: 'Alarcón and Aleksandr Kosarev release «Night Over Chile».' },
+        { year: '1990', title: 'The reunion', text: 'Viña del Mar revives its international festival.' },
+      ],
+      festival: {
+        name: 'Viña del Mar International Film Festival',
+        body: [
+          'The festival calendar puts the second international edition in 1969 and the third in 1990. Between two consecutive numbers lie twenty-one years and every film in this dossier.',
+          'The organisers called the third edition a festival of reunion. To gauge the distance, imagine sitting in the same theatre watching a street filmed before the coup and its Soviet reconstruction.',
+        ],
+        facts: [
+          ['Location', 'Viña del Mar, Chile'],
+          ['First international editions', '1967 and 1969'],
+          ['Third edition', '1990'],
+        ],
+      },
+      filmsIntro: 'Four ways to film from afar. «Night Over Chile» and «The Jaguar» are available in full with Spanish subtitles on their film pages.',
+      films: [
+        { tmdbId: 258563, note: 'Notice who takes the floor and who provides the room. These two forms of power rarely coincide at the meetings Ruiz films.' },
+        { tmdbId: 132144, note: 'Listen to the election forecasts in the first part of the trilogy. How does knowing the result change an interview?' },
+        { tmdbId: 263186, note: 'Manuel is an architect. Follow him from his home to the stadium and watch each space take on a different function.' },
+        { tmdbId: 399428, note: 'Alarcón freely adapts Mario Vargas Llosa’s «The Time of the Hero». Watch how the cadets divide up the work of policing each other.' },
+      ],
+    },
+    gl: {
+      kicker: 'Dosier especial · Cine chileno no exilio',
+      title: 'Chile nunha sala de montaxe da Habana',
+      blurb: 'De Santiago á Habana, París e Moscova. Catro películas sobre o que se puido levar ao exilio e o que houbo que reconstruír.',
+      lead: 'Nunha pequena sala da Habana, dous homes volven a unha rúa de Santiago. Poden deter unha marcha, escoitar outra vez unha resposta, volver mirar unha cara. Saben como rematou o día. Quen fala ante a cámara aínda non o sabe.',
+      body: [
+        'O 11 de setembro de 1973 os militares queimaron milleiros de metros de película nos estudos de Chile Films. O material que rodara o equipo de Patricio Guzmán conseguiu saír do país. En Cuba, Guzmán e o montador Pedro Chaskel tiveron que decidir que facer co que sabían e que os separaba das persoas filmadas.',
+        'A primeira parte de «A batalla de Chile» ofrece unha resposta. Escoitamos a veciñanza falar das eleccións parlamentarias de marzo. Cadaquén bota as súas contas, anticipa unha vitoria ou teme unha derrota. Durante uns minutos, o desenlace do ano volve estar en disputa.',
+        'En París, Raúl Ruiz atopou unha dificultade máis doméstica. Quen pon a casa para a próxima reunión? En «Diálogos de exiliados» ata a decisión máis pequena pode acabar en votación. Abonda con mirar quen ten sitio para acoller outra persoa para descubrir canto da vella división de clases viaxou co grupo.',
+        'Sebastián Alarcón xa estudaba en Moscova cando se produciu o golpe. Alí reconstruíu a detención dun arquitecto chileno en «Noite sobre Chile». Anos despois levou unha novela peruana a unha escola militar de ficción en «O xaguar». Entre as dúas películas cambia o lugar desde onde se oe a orde. Primeiro recíbea un detido. Despois vemos como se aprende a dala.',
+      ],
+      quote: {
+        text: 'É unha película documental feita ao mesmo tempo que se producían os feitos.',
+        source: 'Patricio Guzmán, sobre «A batalla de Chile»',
+      },
+      chronology: [
+        { year: '1969', title: 'Unha bolsa en Moscova', text: 'Alarcón viaxa á Unión Soviética para estudar cine.' },
+        { year: '1973', title: 'O golpe', text: 'O ataque a Chile Films e a dispersión dos equipos interrompen as rodaxes.' },
+        { year: '1975–1979', title: 'Tres estreas', text: 'As tres partes de «A batalla de Chile» chegan ao público a medida que remata a montaxe de cada unha.' },
+        { year: '1977', title: 'Santiago en ruso', text: 'Alarcón e Aleksandr Kosarev estrean «Noite sobre Chile».' },
+        { year: '1990', title: 'O reencontro', text: 'Viña del Mar recupera o seu festival internacional.' },
+      ],
+      festival: {
+        name: 'Festival Internacional de Cine de Viña del Mar',
+        body: [
+          'No calendario do festival, a segunda edición internacional é de 1969 e a terceira de 1990. Entre dous números consecutivos caben vinte e un anos e todas as películas deste dosier.',
+          'A organización chamou á terceira edición «o festival do reencontro». Para medir esa distancia, imaxina ver na mesma sala unha rúa filmada antes do golpe e a súa reconstrución soviética.',
+        ],
+        facts: [
+          ['Sede', 'Viña del Mar, Chile'],
+          ['Primeiras edicións internacionais', '1967 e 1969'],
+          ['Terceira edición', '1990'],
+        ],
+      },
+      filmsIntro: 'Catro maneiras de filmar a distancia. «Noite sobre Chile» e «O xaguar» pódense ver enteiras con subtítulos en castelán nas súas fichas.',
+      films: [
+        { tmdbId: 258563, note: 'Fíxate en quen toma a palabra e quen presta a casa. As dúas formas de poder poucas veces coinciden nas reunións que filma Ruiz.' },
+        { tmdbId: 132144, note: 'Na primeira parte da triloxía, escoita as predicións electorais. Que cambia nunha entrevista cando xa coñeces o resultado?' },
+        { tmdbId: 263186, note: 'Manuel é arquitecto. Sigue o seu percorrido desde a vivenda ata o estadio e observa como cambia a función de cada espazo.' },
+        { tmdbId: 399428, note: 'Alarcón adapta libremente «A cidade e os cans», de Mario Vargas Llosa. Mira como reparten os cadetes a tarefa de se vixiaren uns aos outros.' },
+      ],
+    },
+    eu: {
+      kicker: 'Dosier berezia · Txileko zinema erbestean',
+      title: 'Txile Habanako muntaketa gela batean',
+      blurb: 'Santiagotik Habanara, Parisera eta Moskura. Erbestera eraman ahal izan zutenari eta berreraiki behar izan zutenari buruzko lau film.',
+      lead: 'Habanako gela txiki batean, bi gizon Santiagoko kale batera itzuli dira. Manifestazio bat geldi dezakete, erantzun bat berriro entzun, aurpegi bati berriro begiratu. Badakite nola amaitu zen eguna. Kamera aurrean hizketan ari denak oraindik ez daki.',
+      body: [
+        '1973ko irailaren 11n militarrek milaka metro film erre zituzten Chile Films estudioetan. Patricio Guzmánen taldeak filmatutako materiala herrialdetik ateratzea lortu zuten. Kuban, Guzmánek eta Pedro Chaskel muntatzaileak bazekiten filmatutako pertsonek artean ez zekiten zerbait. Zer egin jakintza horrekin?',
+        '«Txileko gudua» lanaren lehen zatiak erantzun bat ematen du. Auzotarrak entzuten ditugu martxoko legebiltzarrerako hauteskundeez hizketan. Nork bere kontuak egiten ditu, irabazteko itxaropenez edo galtzeko beldurrez. Minutu batzuetan berriro ere zalantzan dago urtea nola amaituko den.',
+        'Parisen, Raúl Ruizek etxeko arazo bat aurkitu zuen. Nork utziko du etxea hurrengo bilerarako? «Erbesteratuen arteko elkarrizketak» filmean erabakirik txikiena ere bozketa bidez har daiteke. Beste norbait hartzeko lekua nork duen ikustea aski da lehengo klase bereizketak taldearekin noraino bidaiatu duen jakiteko.',
+        'Sebastián Alarcón Moskun ikasten ari zen jada estatu kolpea gertatu zenean. Han birsortu zuen arkitekto txiletar baten atxiloketa «Gaua Txilen» filmean. Urte batzuk geroago Peruko eleberri bat fikziozko akademia militar batera eraman zuen «Jaguarra» filmean. Agindua beste toki batetik entzuten dugu film bakoitzean. Lehenik atxilotu batek jasotzen du. Gero agintzen nola ikasten den ikusten dugu.',
+      ],
+      quote: {
+        text: 'Gertakariak jazotzen ari ziren une berean egindako dokumentala da.',
+        source: 'Patricio Guzmán, «Txileko gudua» filmari buruz',
+      },
+      chronology: [
+        { year: '1969', title: 'Beka bat Moskun', text: 'Alarcón Sobietar Batasunera joan da zinema ikastera.' },
+        { year: '1973', title: 'Estatu kolpea', text: 'Chile Filmsen aurkako erasoak eta taldeen sakabanaketak filmaketak eten dituzte.' },
+        { year: '1975–1979', title: 'Hiru estreinaldi', text: '«Txileko gudua» lanaren hiru zatiak muntatu ahala iritsi dira ikusleengana.' },
+        { year: '1977', title: 'Santiago errusieraz', text: 'Alarcónek eta Aleksandr Kosarevek «Gaua Txilen» estreinatu dute.' },
+        { year: '1990', title: 'Berriz elkartzeko garaia', text: 'Viña del Marrek nazioarteko jaialdia berreskuratu du.' },
+      ],
+      festival: {
+        name: 'Viña del Marko Nazioarteko Zinemaldia',
+        body: [
+          'Jaialdiaren egutegian nazioarteko bigarren edizioa 1969koa da eta hirugarrena 1990ekoa. Elkarren segidako bi zenbakiren artean hogeita bat urte eta dosier honetako film guztiak sartzen dira.',
+          'Antolatzaileek berriz elkartzeko jaialdia deitu zioten hirugarren edizioari. Tarte hori neurtzeko, irudikatu areto berean estatu kolpearen aurretik filmatutako kale bat eta sobietarrek egindako haren berreraikuntza ikusten ari zarela.',
+        ],
+        facts: [
+          ['Egoitza', 'Viña del Mar, Txile'],
+          ['Nazioarteko lehen edizioak', '1967 eta 1969'],
+          ['Hirugarren edizioa', '1990'],
+        ],
+      },
+      filmsIntro: 'Urrutitik filmatzeko lau modu. «Gaua Txilen» eta «Jaguarra» osorik ikus ditzakezu beren fitxetan, gaztelaniazko azpitituluekin.',
+      films: [
+        { tmdbId: 258563, note: 'Erreparatu hitza hartzen duenari eta etxea uzten duenari. Ruizek filmatutako bileretan nekez biltzen dira bi botere horiek esku beretan.' },
+        { tmdbId: 132144, note: 'Trilogiaren lehen zatian, entzun hauteskundeei buruzko iragarpenak. Zer aldatzen da elkarrizketa batean emaitza badakizunean?' },
+        { tmdbId: 263186, note: 'Manuel arkitektoa da. Jarraitu etxetik estadioraino eta ikusi nola aldatzen den espazio bakoitzaren eginkizuna.' },
+        { tmdbId: 399428, note: 'Alarcónek Mario Vargas Llosaren «Hiria eta txakurrak» eleberriaren egokitzapen librea egin zuen. Begiratu nola banatzen duten kadeteek elkar zaintzeko lana.' },
+      ],
+    },
+    ca: {
+      kicker: 'Dossier especial · Cinema xilè a l’exili',
+      title: 'Xile en una sala de muntatge de l’Havana',
+      blurb: 'De Santiago a l’Havana, París i Moscou. Quatre pel·lícules sobre el que es va poder endur a l’exili i el que es va haver de reconstruir.',
+      lead: 'En una petita sala de l’Havana, dos homes tornen a un carrer de Santiago. Poden aturar una marxa, tornar a escoltar una resposta, tornar a mirar una cara. Saben com va acabar el dia. Qui parla davant la càmera encara no ho sap.',
+      body: [
+        'L’11 de setembre de 1973 els militars van cremar milers de metres de pel·lícula als estudis de Chile Films. El material que havia rodat l’equip de Patricio Guzmán va aconseguir sortir del país. A Cuba, Guzmán i el muntador Pedro Chaskel van haver de decidir què fer amb aquell coneixement que els separava de les persones filmades.',
+        'La primera part de «La batalla de Xile» ofereix una resposta. Sentim els veïns parlar de les eleccions parlamentàries de març. Cadascú fa els seus comptes, anticipa una victòria o tem una derrota. Durant uns minuts, el desenllaç de l’any torna a estar en disputa.',
+        'A París, Raúl Ruiz va topar amb una dificultat més domèstica. Qui posa la casa per a la reunió vinent? A «Diàlegs d’exiliats» fins i tot la decisió més petita pot acabar en votació. N’hi ha prou de mirar qui té lloc per acollir algú altre per descobrir fins a quin punt la vella divisió de classes ha viatjat amb el grup.',
+        'Sebastián Alarcón ja estudiava a Moscou quan es va produir el cop d’estat. Allà va reconstruir la detenció d’un arquitecte xilè a «Nit sobre Xile». Anys després va traslladar una novel·la peruana a una escola militar de ficció a «El jaguar». Entre les dues pel·lícules canvia el lloc des d’on se sent l’ordre. Primer la rep un detingut. Després veiem com s’aprèn a donar-la.',
+      ],
+      quote: {
+        text: 'És una pel·lícula documental feta al mateix temps que es produïen els fets.',
+        source: 'Patricio Guzmán, sobre «La batalla de Xile»',
+      },
+      chronology: [
+        { year: '1969', title: 'Una beca a Moscou', text: 'Alarcón viatja a la Unió Soviètica per estudiar cinema.' },
+        { year: '1973', title: 'El cop d’estat', text: 'L’atac a Chile Films i la dispersió dels equips interrompen els rodatges.' },
+        { year: '1975–1979', title: 'Tres estrenes', text: 'Les tres parts de «La batalla de Xile» arriben al públic a mesura que s’acaba el muntatge de cadascuna.' },
+        { year: '1977', title: 'Santiago en rus', text: 'Alarcón i Aleksandr Kosarev estrenen «Nit sobre Xile».' },
+        { year: '1990', title: 'El retrobament', text: 'Viña del Mar recupera el seu festival internacional.' },
+      ],
+      festival: {
+        name: 'Festival Internacional de Cinema de Viña del Mar',
+        body: [
+          'Al calendari del festival, la segona edició internacional és del 1969 i la tercera del 1990. Entre dos números consecutius hi caben vint-i-un anys i totes les pel·lícules d’aquest dossier.',
+          'L’organització va anomenar la tercera edició «el festival del retrobament». Per mesurar aquesta distància, imagina’t veure en una mateixa sala un carrer filmat abans del cop i la seva reconstrucció soviètica.',
+        ],
+        facts: [
+          ['Seu', 'Viña del Mar, Xile'],
+          ['Primeres edicions internacionals', '1967 i 1969'],
+          ['Tercera edició', '1990'],
+        ],
+      },
+      filmsIntro: 'Quatre maneres de filmar a distància. «Nit sobre Xile» i «El jaguar» es poden veure senceres amb subtítols en castellà a les seves fitxes.',
+      films: [
+        { tmdbId: 258563, note: 'Fixa’t en qui pren la paraula i qui deixa la casa. Les dues formes de poder poques vegades coincideixen a les reunions que filma Ruiz.' },
+        { tmdbId: 132144, note: 'A la primera part de la trilogia, escolta les prediccions electorals. Què canvia en una entrevista quan ja saps el resultat?' },
+        { tmdbId: 263186, note: 'En Manuel és arquitecte. Segueix el seu recorregut des de l’habitatge fins a l’estadi i observa com canvia la funció de cada espai.' },
+        { tmdbId: 399428, note: 'Alarcón adapta lliurement «La ciutat i els gossos», de Mario Vargas Llosa. Mira com es reparteixen els cadets la feina de vigilar-se els uns als altres.' },
+      ],
+    },
+  },
+};
+
+const cuba: Dossier = {
+  slug: 'cine-cubano',
+  sources: [
+    { label: 'Ley de creación del ICAIC · Gaceta Oficial, 24 de marzo de 1959', url: 'https://derechodelacultura.org/wp-content/uploads/2015/02/3_5_2_3_cub_l_instituto_cubano_del_arte_1959.pdf' },
+    { label: 'UNESCO · Negativos originales del Noticiero ICAIC Latinoamericano', url: 'https://www.unesco.org/es/memory-world/lac/original-negatives-noticiero-icaic-latinoamericano-1960-1990' },
+    { label: 'Criterion · I Am Cuba: The Filmmakers Who Came In from the Cold', url: 'https://www.criterion.com/current/posts/8451-i-am-cuba-the-filmmakers-who-came-in-from-the-cold' },
+    { label: 'Criterion · Lucía: In Progress', url: 'https://www.criterion.com/current/posts/7115-lucia-in-progress' },
+    { label: 'Rice University · Memorias del subdesarrollo', url: 'https://calac.rice.edu/memorias-del-subdesarrollo' },
+    { label: 'Universidad Carlos III de Madrid · De cierta manera', url: 'https://humanidadesdigitales.uc3m.es/s/cine-de-movilidad/item/9496' },
+    { label: 'Universidad de Buenos Aires · De cierta manera', url: 'https://publicaciones.filo.uba.ar/sites/publicaciones.filo.uba.ar/files/Filmografias-tomo%20II%20int.pdf#page=291' },
+    { label: 'Granma · Diciembre en La Habana es una fiesta…', url: 'https://www.granma.cu/37festival-internacional-del-nuevo-cine-latinoamericano/2015-12-04/diciembre-en-la-habana-es-una-fiesta-02-02-2016-16-02-42' },
+    { label: 'Patricio Guzmán · La batalla de Chile', url: 'https://www.patricioguzman.com/filmografia/la-batalla-de-chile' },
+  ],
+  copy: {
+    es: {
+      kicker: 'Dosier especial · Cine cubano',
+      title: '¿Quién mira desde el balcón?',
+      blurb: 'De la cámara suspendida de «Soy Cuba» a las calles de Miraflores. Cuatro películas discuten quién puede hablar en nombre de una isla.',
+      lead: 'Sergio tiene un telescopio en el balcón. Desde su piso en La Habana puede acercarse a una persona que camina por la calle sin que esa persona pueda devolverle la mirada. «Memorias del subdesarrollo» nos presta el aparato. También nos deja oír lo que piensa su dueño.',
+      body: [
+        'En marzo de 1959, la ley que creó el Instituto Cubano del Arte e Industria Cinematográficos (ICAIC) abrió con una declaración sobre la naturaleza artística del cine. Muy pronto el instituto tuvo que resolver una cuestión de calendario. Cada semana había que llevar a las salas una nueva edición del Noticiero ICAIC Latinoamericano.',
+        'Durante treinta años el noticiero reunió imágenes de la isla y del mundo. En la ficción de Tomás Gutiérrez Alea también entran las noticias, las fotografías y los discursos grabados. A veces parecen ilustrar las opiniones de Sergio. Otras veces hace falta apartarse de su voz para entender lo que vemos.',
+        'Cuatro años antes, «Soy Cuba» había ensayado otra manera de mirar desde arriba. En el entierro de un estudiante la cámara sube por la fachada de un edificio, atraviesa un taller de tabaco y sale al aire sobre el cortejo. Para sostener esa mirada hicieron falta técnicos cubanos y soviéticos trabajando a ambos lados de la ventana.',
+        'Sara Gómez acerca la cámara a una discusión de pareja en «De cierta manera». Yolanda enseña en una escuela y Mario trabaja en una fábrica. Para entender por qué discuten hay que salir de casa, entrar en una asamblea y conocer a los vecinos de Miraflores. El barrio tiene voz en la película y a menudo lleva la contraria a sus protagonistas.',
+      ],
+      quote: {
+        text: 'El cine es un arte.',
+        source: 'Ley de creación del ICAIC, 24 de marzo de 1959',
+      },
+      chronology: [
+        { year: '1959', title: 'Nace el ICAIC', text: 'El nuevo instituto reúne producción, distribución y exhibición cinematográficas.' },
+        { year: '1960', title: 'Una cita semanal', text: 'Empieza a proyectarse el Noticiero ICAIC Latinoamericano, dirigido por Santiago Álvarez.' },
+        { year: '1964', title: 'Una isla en cuatro relatos', text: 'Mijaíl Kalatózov estrena la coproducción cubano-soviética «Soy Cuba».' },
+        { year: '1968', title: 'Dos estrenos', text: '«Lucía» y «Memorias del subdesarrollo» proponen dos maneras de contar la historia desde la vida privada.' },
+        { year: '1977', title: 'Miraflores', text: 'Se estrena «De cierta manera», el único largometraje de Sara Gómez, fallecida en 1974.' },
+      ],
+      festival: {
+        name: 'Festival Internacional del Nuevo Cine Latinoamericano',
+        body: [
+          'En diciembre de 1979 llegaron a La Habana más de seiscientos cineastas. Entre las películas que compartieron el Gran Premio Coral de ficción estaba la brasileña «Coronel Delmiro Gouveia», de Geraldo Sarno.',
+          'Para entonces, el ICAIC ya había acogido el montaje de «La batalla de Chile». La ciudad que reunía a los directores en diciembre también había dado a algunos de ellos una mesa de trabajo durante años.',
+        ],
+        facts: [
+          ['Sede', 'La Habana, Cuba'],
+          ['Primera edición', '3 al 10 de diciembre de 1979'],
+          ['Galardón', 'Coral'],
+        ],
+      },
+      filmsIntro: 'Empieza por «Soy Cuba», disponible íntegra en su ficha, y sigue el recorrido de la cámara desde los tejados hasta la calle.',
+      films: [
+        { tmdbId: 32015, note: 'Durante el funeral, intenta localizar el instante en que la cámara pierde el suelo bajo sus pies. La multitud sigue caminando al mismo paso.' },
+        { tmdbId: 88591, note: 'Humberto Solás da el mismo nombre a tres mujeres de épocas distintas. Compara el espacio que tiene cada una para moverse dentro de casa.' },
+        { tmdbId: 47576, note: 'Escucha a Sergio sin perder de vista las imágenes de archivo. ¿En qué momento dejas de fiarte de su comentario?' },
+        { tmdbId: 162505, note: 'Cuando la historia de Mario y Yolanda se interrumpe para contar la del barrio, fíjate en quién pasa a explicar lo que ocurre.' },
+      ],
+    },
+    en: {
+      kicker: 'Special dossier · Cuban cinema',
+      title: 'Who’s watching from the balcony?',
+      blurb: 'From the suspended camera of «I Am Cuba» to the streets of Miraflores. Four films ask who gets to speak for an island.',
+      lead: 'Sergio keeps a telescope on his balcony. From his Havana flat he can bring a passer-by close without letting them look back. «Memories of Underdevelopment» lends us the instrument. We also get to hear what its owner thinks.',
+      body: [
+        'In March 1959 the law establishing the Cuban Institute of Cinematographic Art and Industry (ICAIC) opened with a declaration about cinema as an art form. The institute soon faced a scheduling problem. A fresh edition of the Latin American ICAIC Newsreel had to reach cinemas every week.',
+        'For thirty years the newsreel gathered images from Cuba and around the world. News reports, photographs and recorded speeches also find their way into Tomás Gutiérrez Alea’s fiction. At times they seem to illustrate Sergio’s opinions. At others we need to tune out his voice to understand what we see.',
+        'Four years earlier «I Am Cuba» had tried another way of looking down from above. At a student’s funeral the camera climbs the face of a building, passes through a cigar workshop and floats out over the procession. Cuban and Soviet technicians worked on both sides of the window to sustain that gaze.',
+        'Sara Gómez draws the camera close to a couple arguing in «One Way or Another». Yolanda teaches school and Mario works in a factory. To understand their quarrel we have to leave home, attend a meeting and meet the neighbours in Miraflores. The neighbourhood has a voice of its own and often contradicts the leads.',
+      ],
+      quote: {
+        text: 'Cinema is an art.',
+        source: 'Law establishing ICAIC, 24 March 1959',
+      },
+      chronology: [
+        { year: '1959', title: 'ICAIC is founded', text: 'The new institute brings film production, distribution and exhibition together.' },
+        { year: '1960', title: 'A weekly date', text: 'Screenings of the Latin American ICAIC Newsreel begin under Santiago Álvarez.' },
+        { year: '1964', title: 'An island in four stories', text: 'Mikhail Kalatozov releases the Cuban-Soviet production «I Am Cuba».' },
+        { year: '1968', title: 'Two premieres', text: '«Lucía» and «Memories of Underdevelopment» explore two ways of telling history through private lives.' },
+        { year: '1977', title: 'Miraflores', text: '«One Way or Another» reaches screens. It is the only feature by Sara Gómez, who died in 1974.' },
+      ],
+      festival: {
+        name: 'International Festival of New Latin American Cinema',
+        body: [
+          'More than six hundred filmmakers came to Havana in December 1979. Among the films sharing the Grand Coral Prize for fiction was Geraldo Sarno’s Brazilian feature «Coronel Delmiro Gouveia».',
+          'By then ICAIC had already hosted the editing of «The Battle of Chile». The city that brought filmmakers together in December had also given some of them a place to work for years.',
+        ],
+        facts: [
+          ['Location', 'Havana, Cuba'],
+          ['First edition', '3–10 December 1979'],
+          ['Award', 'Coral'],
+        ],
+      },
+      filmsIntro: 'Start with «I Am Cuba», available in full on its film page, and follow the camera down from the rooftops to the street.',
+      films: [
+        { tmdbId: 32015, note: 'During the funeral try to spot the instant the camera loses the ground beneath its feet. The crowd keeps walking at the same pace.' },
+        { tmdbId: 88591, note: 'Humberto Solás gives three women from different eras the same name. Compare how much room each has to move around at home.' },
+        { tmdbId: 47576, note: 'Listen to Sergio while keeping an eye on the archive footage. When do you stop trusting his commentary?' },
+        { tmdbId: 162505, note: 'When the story of the neighbourhood interrupts Mario and Yolanda’s, notice who takes over the telling.' },
+      ],
+    },
+    gl: {
+      kicker: 'Dosier especial · Cine cubano',
+      title: 'Quen mira desde o balcón?',
+      blurb: 'Da cámara suspendida de «Son Cuba» ás rúas de Miraflores. Catro películas discuten quen pode falar en nome dunha illa.',
+      lead: 'Sergio ten un telescopio no balcón. Desde o seu piso na Habana pode achegarse a unha persoa que anda pola rúa sen que esa persoa poida devolverlle a mirada. «Memorias do subdesenvolvemento» préstanos o aparello. Tamén nos deixa oír o que pensa o dono.',
+      body: [
+        'En marzo de 1959 a lei que creou o Instituto Cubano da Arte e Industria Cinematográficas (ICAIC) abría cunha declaración sobre a natureza artística do cine. Axiña o instituto tivo que resolver unha cuestión de calendario. Cada semana había que levar ás salas unha nova edición do Noticiero ICAIC Latinoamericano.',
+        'Durante trinta anos o noticiario reuniu imaxes da illa e do mundo. Na ficción de Tomás Gutiérrez Alea tamén entran as novas, as fotografías e os discursos gravados. Ás veces parecen ilustrar as opinións de Sergio. Outras cómpre afastarse da súa voz para entender o que vemos.',
+        'Catro anos antes, «Son Cuba» ensaiara outra maneira de mirar desde arriba. No enterro dun estudante a cámara sobe pola fachada dun edificio, atravesa un obradoiro de tabaco e sae ao aire sobre o cortexo. Para soster esa mirada fixeron falta técnicos cubanos e soviéticos traballando a ambos os lados da xanela.',
+        'Sara Gómez achega a cámara a unha discusión de parella en «De certa maneira». Yolanda dá clase nunha escola e Mario traballa nunha fábrica. Para entender por que discuten hai que saír da casa, entrar nunha asemblea e coñecer a veciñanza de Miraflores. O barrio ten voz na película e adoita levarlles a contraria aos protagonistas.',
+      ],
+      quote: {
+        text: 'O cine é unha arte.',
+        source: 'Lei de creación do ICAIC, 24 de marzo de 1959',
+      },
+      chronology: [
+        { year: '1959', title: 'Nace o ICAIC', text: 'O novo instituto reúne produción, distribución e exhibición cinematográficas.' },
+        { year: '1960', title: 'Unha cita semanal', text: 'Empeza a proxectarse o Noticiero ICAIC Latinoamericano, dirixido por Santiago Álvarez.' },
+        { year: '1964', title: 'Unha illa en catro relatos', text: 'Mikhail Kalatózov estrea a coprodución cubano-soviética «Son Cuba».' },
+        { year: '1968', title: 'Dúas estreas', text: '«Lucía» e «Memorias do subdesenvolvemento» propoñen dúas maneiras de contar a historia desde a vida privada.' },
+        { year: '1977', title: 'Miraflores', text: 'Estréase «De certa maneira», a única longametraxe de Sara Gómez, falecida en 1974.' },
+      ],
+      festival: {
+        name: 'Festival Internacional do Novo Cine Latinoamericano',
+        body: [
+          'En decembro de 1979 chegaron á Habana máis de seiscentos cineastas. Entre as películas que compartiron o Gran Premio Coral de ficción estaba a brasileira «Coronel Delmiro Gouveia», de Geraldo Sarno.',
+          'Daquela o ICAIC xa acollera a montaxe de «A batalla de Chile». A cidade que reunía os directores en decembro tamén lles dera a algúns deles unha mesa de traballo durante anos.',
+        ],
+        facts: [
+          ['Sede', 'A Habana, Cuba'],
+          ['Primeira edición', 'Do 3 ao 10 de decembro de 1979'],
+          ['Galardón', 'Coral'],
+        ],
+      },
+      filmsIntro: 'Empeza por «Son Cuba», dispoñible enteira na súa ficha, e segue o percorrido da cámara desde os tellados ata a rúa.',
+      films: [
+        { tmdbId: 32015, note: 'Durante o enterro, intenta localizar o intre en que a cámara perde o chan baixo os pés. A multitude segue a camiñar ao mesmo paso.' },
+        { tmdbId: 88591, note: 'Humberto Solás dálles o mesmo nome a tres mulleres de épocas distintas. Compara o espazo que ten cada unha para moverse pola casa.' },
+        { tmdbId: 47576, note: 'Escoita a Sergio sen perder de vista as imaxes de arquivo. En que momento deixas de fiarte do seu comentario?' },
+        { tmdbId: 162505, note: 'Cando a historia de Mario e Yolanda se interrompe para contar a do barrio, fíxate en quen pasa a explicar o que ocorre.' },
+      ],
+    },
+    eu: {
+      kicker: 'Dosier berezia · Kubako zinema',
+      title: 'Nor dago balkoitik begira?',
+      blurb: '«Ni Kuba naiz» filmeko kamera esekitik Mirafloreseko kaleetara. Lau filmek galdetzen dute nork hitz egin dezakeen uharte baten izenean.',
+      lead: 'Sergiok teleskopio bat du balkoian. Habanako etxetik kalean dabilen pertsona bat gertutik ikus dezake, besteak begirada itzultzeko aukerarik izan gabe. «Azpigarapenaren memoriak» filmak tresna utzi digu. Jabearen pentsamenduak ere entzun ditzakegu.',
+      body: [
+        '1959ko martxoan Kubako Arte eta Industria Zinematografikoen Institutua (ICAIC) sortu zuen legeak zinemaren izaera artistikoa aldarrikatu zuen hasieran. Laster egutegi kontu bat konpondu behar izan zuen institutuak. Astero Noticiero ICAIC Latinoamericano albistegiaren ale berri bat eraman behar zen zinema aretoetara.',
+        'Hogeita hamar urtez uharteko eta mundu osoko irudiak bildu zituen albistegiak. Tomás Gutiérrez Alearen fikzioan ere albisteak, argazkiak eta grabatutako hitzaldiak ageri dira. Batzuetan Sergioren iritziak argitzeko balio dutela dirudi. Beste batzuetan haren ahotsa alde batera utzi behar dugu ikusten duguna ulertzeko.',
+        'Lau urte lehenago «Ni Kuba naiz» filmak goitik begiratzeko beste modu bat probatu zuen. Ikasle baten hiletan kamera eraikin baten fatxadan gora igo, zigarro tailer bat zeharkatu eta airera ateratzen da segizioaren gainera. Begirada horri eusteko teknikari kubatarrak eta sobietarrak aritu ziren lanean leihoaren bi aldeetan.',
+        'Sara Gómezek bikote baten eztabaidara hurbildu du kamera «Nolabait» filmean. Yolanda eskolan irakasle da eta Mariok lantegi batean egiten du lan. Zergatik eztabaidatzen duten ulertzeko etxetik irten, batzar batera joan eta Mirafloreseko bizilagunak ezagutu behar ditugu. Auzoak badu ahotsa filmean eta sarritan aurka egiten die protagonistei.',
+      ],
+      quote: {
+        text: 'Zinema arte bat da.',
+        source: 'ICAIC sortu zuen legea, 1959ko martxoaren 24a',
+      },
+      chronology: [
+        { year: '1959', title: 'ICAIC sortu da', text: 'Institutu berriak filmen ekoizpena, banaketa eta erakusketa bildu ditu.' },
+        { year: '1960', title: 'Asteroko hitzordua', text: 'Santiago Álvarezek zuzendutako Noticiero ICAIC Latinoamericano ematen hasi dira.' },
+        { year: '1964', title: 'Uharte bat lau kontakizunetan', text: 'Mikhail Kalatozovek Kubaren eta Sobietar Batasunaren arteko «Ni Kuba naiz» koprodukzioa estreinatu du.' },
+        { year: '1968', title: 'Bi estreinaldi', text: '«Lucía» eta «Azpigarapenaren memoriak» filmek bizitza pribatutik historia kontatzeko bi modu proposatu dituzte.' },
+        { year: '1977', title: 'Miraflores', text: '«Nolabait» estreinatu da, 1974an hildako Sara Gómezen film luze bakarra.' },
+      ],
+      festival: {
+        name: 'Latinoamerikako Zinema Berriaren Nazioarteko Jaialdia',
+        body: [
+          '1979ko abenduan seiehun zinemagile baino gehiago iritsi ziren Habanara. Fikziozko filmen Coral Sari Nagusia partekatu zuten lanen artean zegoen Geraldo Sarnoren «Coronel Delmiro Gouveia» film brasildarra.',
+          'Ordurako ICAICen muntatua zuten «Txileko gudua». Abenduan zuzendariak bildu zituen hiriak haietako batzuei lanerako mahai bat ere eman zien urte luzez.',
+        ],
+        facts: [
+          ['Egoitza', 'Habana, Kuba'],
+          ['Lehen edizioa', '1979ko abenduaren 3tik 10era'],
+          ['Saria', 'Coral'],
+        ],
+      },
+      filmsIntro: 'Hasi «Ni Kuba naiz» filmarekin. Fitxan osorik ikus dezakezu. Jarraitu kamerari teilatuetatik kaleraino.',
+      films: [
+        { tmdbId: 32015, note: 'Hiletan, saiatu kamerak oinen azpiko lurra galtzen duen unea aurkitzen. Jendetzak erritmo berean jarraitzen du oinez.' },
+        { tmdbId: 88591, note: 'Humberto Solásek izen bera eman die hiru garaitako hiru emakumeri. Konparatu bakoitzak etxean mugitzeko duen lekua.' },
+        { tmdbId: 47576, note: 'Entzun Sergiori artxiboko irudiak bistatik galdu gabe. Noiz uzten diozu haren azalpenetan fidatzeari?' },
+        { tmdbId: 162505, note: 'Mario eta Yolandaren istorioa auzoarena kontatzeko eteten denean, erreparatu gertatzen dena azaltzeko hitza hartzen duenari.' },
+      ],
+    },
+    ca: {
+      kicker: 'Dossier especial · Cinema cubà',
+      title: 'Qui mira des del balcó?',
+      blurb: 'De la càmera suspesa de «Soc Cuba» als carrers de Miraflores. Quatre pel·lícules discuteixen qui pot parlar en nom d’una illa.',
+      lead: 'En Sergio té un telescopi al balcó. Des del seu pis a l’Havana es pot acostar a una persona que camina pel carrer sense que aquesta li pugui tornar la mirada. «Memòries del subdesenvolupament» ens deixa l’aparell. També ens permet sentir què pensa el seu propietari.',
+      body: [
+        'El març del 1959 la llei que va crear l’Institut Cubà de l’Art i la Indústria Cinematogràfics (ICAIC) s’obria amb una declaració sobre la naturalesa artística del cinema. Ben aviat l’institut va haver de resoldre una qüestió de calendari. Cada setmana calia portar a les sales una nova edició del Noticiero ICAIC Latinoamericano.',
+        'Durant trenta anys el noticiari va aplegar imatges de l’illa i del món. A la ficció de Tomás Gutiérrez Alea també hi entren les notícies, les fotografies i els discursos enregistrats. De vegades semblen il·lustrar les opinions d’en Sergio. D’altres cal allunyar-se de la seva veu per entendre el que veiem.',
+        'Quatre anys abans, «Soc Cuba» havia assajat una altra manera de mirar des de dalt. A l’enterrament d’un estudiant la càmera s’enfila per la façana d’un edifici, travessa un taller de tabac i surt a l’aire damunt del seguici. Per sostenir aquella mirada van caldre tècnics cubans i soviètics treballant a banda i banda de la finestra.',
+        'Sara Gómez acosta la càmera a una discussió de parella a «De certa manera». La Yolanda fa classes en una escola i en Mario treballa en una fàbrica. Per entendre per què discuteixen cal sortir de casa, entrar en una assemblea i conèixer el veïnat de Miraflores. El barri té veu a la pel·lícula i sovint porta la contrària als protagonistes.',
+      ],
+      quote: {
+        text: 'El cinema és un art.',
+        source: 'Llei de creació de l’ICAIC, 24 de març de 1959',
+      },
+      chronology: [
+        { year: '1959', title: 'Neix l’ICAIC', text: 'El nou institut aplega producció, distribució i exhibició cinematogràfiques.' },
+        { year: '1960', title: 'Una cita setmanal', text: 'Es comença a projectar el Noticiero ICAIC Latinoamericano, dirigit per Santiago Álvarez.' },
+        { year: '1964', title: 'Una illa en quatre relats', text: 'Mikhaïl Kalatózov estrena la coproducció cubanosoviètica «Soc Cuba».' },
+        { year: '1968', title: 'Dues estrenes', text: '«Lucía» i «Memòries del subdesenvolupament» proposen dues maneres d’explicar la història des de la vida privada.' },
+        { year: '1977', title: 'Miraflores', text: 'S’estrena «De certa manera», l’únic llargmetratge de Sara Gómez, morta el 1974.' },
+      ],
+      festival: {
+        name: 'Festival Internacional del Nou Cinema Llatinoamericà',
+        body: [
+          'El desembre del 1979 van arribar a l’Havana més de sis-cents cineastes. Entre les pel·lícules que van compartir el Gran Premi Coral de ficció hi havia la brasilera «Coronel Delmiro Gouveia», de Geraldo Sarno.',
+          'L’ICAIC ja havia acollit el muntatge de «La batalla de Xile». La ciutat que aplegava els directors al desembre també havia donat a alguns d’ells una taula de treball durant anys.',
+        ],
+        facts: [
+          ['Seu', 'L’Havana, Cuba'],
+          ['Primera edició', 'Del 3 al 10 de desembre de 1979'],
+          ['Guardó', 'Coral'],
+        ],
+      },
+      filmsIntro: 'Comença per «Soc Cuba», disponible sencera a la seva fitxa, i segueix el recorregut de la càmera des dels terrats fins al carrer.',
+      films: [
+        { tmdbId: 32015, note: 'Durant l’enterrament, intenta localitzar l’instant en què la càmera perd el terra sota els peus. La gentada continua caminant al mateix pas.' },
+        { tmdbId: 88591, note: 'Humberto Solás dona el mateix nom a tres dones d’èpoques diferents. Compara l’espai que té cadascuna per moure’s dins de casa.' },
+        { tmdbId: 47576, note: 'Escolta en Sergio sense perdre de vista les imatges d’arxiu. En quin moment deixes de refiar-te del seu comentari?' },
+        { tmdbId: 162505, note: 'Quan la història d’en Mario i la Yolanda s’interromp per explicar la del barri, fixa’t en qui passa a explicar què està passant.' },
+      ],
+    },
+  },
+};
+
 /** Los dosieres, en el orden en que se muestran. */
-export const dossiers: Dossier[] = [palestina, sahara];
+export const dossiers: Dossier[] = [palestina, sahara, deshielo, chile, cuba];

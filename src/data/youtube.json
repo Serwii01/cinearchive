@@ -1800,6 +1800,198 @@
       "runtime": 138,
       "backdrop": "/8om2YlmUXDPwbyw2p7lU11CRN38.jpg",
       "poster": "/gb16emau72f1xMfinHpzqixcQYp.jpg"
+    },
+    {
+      "tmdbId": 399428,
+      "titulo": "Ягуар",
+      "video": "Ymw_YYy9N5I",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Jaguar",
+      "original": "Ягуар",
+      "year": 1987,
+      "director": "Sebastián Alarcón",
+      "runtime": null,
+      "backdrop": "/gwpcHCDTzquQ7k7uPzeHj0NrAbA.jpg",
+      "poster": "/ilPKsyy33lZvQJE7xLPCuRzPsqG.jpg"
+    },
+    {
+      "tmdbId": 74502,
+      "titulo": "Яды, или всемирная история отравлений",
+      "video": "bvChOTAsHec",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Poisons or the World History of Poisoning",
+      "original": "Яды, или всемирная история отравлений",
+      "year": 2001,
+      "director": "Karen Shakhnazarov",
+      "runtime": 106,
+      "backdrop": "/twjAeBldbE2zDInbtRPC4JPXdxP.jpg",
+      "poster": "/AdTpWAbc4t70r7q2kbc0Lfv5evC.jpg"
+    },
+    {
+      "tmdbId": 63716,
+      "titulo": "Nieve ardiente",
+      "video": "NtkRkPTfy_0",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Hot Snow",
+      "original": "Горячий снег",
+      "year": 1972,
+      "director": "Gavriil Egiazarov",
+      "runtime": 105,
+      "backdrop": "/8IGNuivnjMyt1oDFPuWDjbaRiKX.jpg",
+      "poster": "/wBweGUHDuutVpClBht3skwXmXFb.jpg"
+    },
+    {
+      "tmdbId": 49580,
+      "titulo": "Служили два товарища",
+      "video": "zu5MADkiCek",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Two Comrades Were Serving",
+      "original": "Служили два товарища",
+      "year": 1968,
+      "director": "Yevgeni Karelov",
+      "runtime": 99,
+      "backdrop": "/3n3hBvNJgj5agNxYpbkdb4mToGc.jpg",
+      "poster": "/cmLEVBzEcRxxxAaboSa2x985MEF.jpg"
+    },
+    {
+      "tmdbId": 143040,
+      "titulo": "Парад планет",
+      "video": "0FP_iL0TZ6M",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Planet Parade",
+      "original": "Парад планет",
+      "year": 1984,
+      "director": "Vadim Abdrashitov",
+      "runtime": 92,
+      "backdrop": "/9HPWz0P2l7DkFMzez1Ln5ZE1Q4z.jpg",
+      "poster": "/oJBf7KPPKAHlyYSnebuQFqxTFx0.jpg"
+    },
+    {
+      "tmdbId": 131045,
+      "titulo": "Nueve días de un año",
+      "video": "HGf-cZZDH3s",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Nine Days of One Year",
+      "original": "Девять дней одного года",
+      "year": 1962,
+      "director": "Mikhail Romm",
+      "runtime": 111,
+      "backdrop": "/yZjUERxuw11QiL3UGZVrpaZIu3q.jpg",
+      "poster": "/fbE3BSA8kkifg63njCeM3jzDhFS.jpg"
+    },
+    {
+      "tmdbId": 76277,
+      "titulo": "Женитьба Бальзаминова",
+      "video": "rqo7pe3_11Q",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Marriage of Balzaminov",
+      "original": "Женитьба Бальзаминова",
+      "year": 1964,
+      "director": "Konstantin Voinov",
+      "runtime": 85,
+      "backdrop": "/d1DJ3DiGdkqD86hQlLbfVx6FVuS.jpg",
+      "poster": "/ueENoMrWYpx0Xx7tkEFNDhshn4S.jpg"
+    },
+    {
+      "tmdbId": 388966,
+      "titulo": "Русский вопрос",
+      "video": "W_cI2XSyfYg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Russian Question",
+      "original": "Русский вопрос",
+      "year": 1948,
+      "director": "Mikhail Romm",
+      "runtime": 91,
+      "backdrop": null,
+      "poster": "/1VokYLLrXl07cqaQMT4sEDLMuMe.jpg"
+    },
+    {
+      "tmdbId": 267712,
+      "titulo": "Огненные вёрсты",
+      "video": "jVs1l2HKj00",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Miles of Fire",
+      "original": "Огненные вёрсты",
+      "year": 1957,
+      "director": "Samson Samsonov",
+      "runtime": 85,
+      "backdrop": "/55cOnAUgbGbMNadGZ3TvVtGsgvp.jpg",
+      "poster": "/eMXNT28crWQkwDS9CmKVkyqLYw3.jpg"
+    },
+    {
+      "tmdbId": 47985,
+      "titulo": "Асса",
+      "video": "VOeDP6eUgD0",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Assa",
+      "original": "Асса",
+      "year": 1987,
+      "director": "Sergei Solovyov",
+      "runtime": 150,
+      "backdrop": "/tNSawhPreTeqUJae8aEOAPhsc51.jpg",
+      "poster": "/3Lu4Glnrf5Gek2CbIzg8LxkGNEj.jpg"
+    },
+    {
+      "tmdbId": 110470,
+      "titulo": "В зоне особого внимания",
+      "video": "0xqSmIBZHMM",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "In the Zone of Special Attention",
+      "original": "В зоне особого внимания",
+      "year": 1978,
+      "director": "Andrey Malyukov",
+      "runtime": 98,
+      "backdrop": "/xuK5W4kXkuobDWqfH1EYHbSatTj.jpg",
+      "poster": "/xo4iOfjLPKjWqXjHmuJczcHNdTW.jpg"
+    },
+    {
+      "tmdbId": 149465,
+      "titulo": "Guerra y paz, Parte II: Natasha Rostova",
+      "video": "uJjqSfdFuUI",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "War and Peace, Part II: Natasha Rostova",
+      "original": "Война и Мир 2: Наташа Ростова",
+      "year": 1966,
+      "director": "Serguéi Bondarchuk",
+      "runtime": 98,
+      "backdrop": "/7mZiY9HtlpJLJJVbczRJyQSmhQm.jpg",
+      "poster": "/iaRjBOEzlTr6jjDry2to83MU4mF.jpg"
     }
   ]
 }
