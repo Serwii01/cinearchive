@@ -73,7 +73,7 @@ const isEmpty = !stats || stats.total === 0;
               <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('stats.topGenres')}</h2>
               <ul class="mt-4 flex flex-col gap-2">
                 {stats.topGenres.map((g) => (
-                  <li class="grid grid-cols-[5.5rem_1fr_2rem] items-center gap-3 sm:grid-cols-[8rem_1fr_2rem]">
+                  <li class="grid grid-cols-[8rem_1fr_2rem] items-center gap-3">
                     <span class="truncate font-mono text-meta-data text-charcoal">{g.label}</span>
                     <span class="h-4 bg-ink" style={`width:${pct(g.count, genreMax)}%`}></span>
                     <span class="text-right font-mono text-meta-data text-muted">{g.count}</span>
@@ -89,8 +89,9 @@ const isEmpty = !stats || stats.total === 0;
               <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('stats.topDirectors')}</h2>
               <ul class="mt-4 flex flex-col gap-2">
                 {stats.people.directors.map((d) => (
-                  <li class="grid grid-cols-[5.5rem_1fr_2rem] items-center gap-3 sm:grid-cols-[8rem_1fr_2rem]">
-                    <a href={personUrl(d.id)} class="truncate font-mono text-meta-data text-charcoal no-underline hover:text-ink hover:underline">{d.name}</a>
+                  <li class="grid grid-cols-[1fr_2rem] items-center gap-x-3 gap-y-1 sm:grid-cols-[8rem_1fr_2rem] sm:gap-y-3">
+                    {/* En móvil el nombre va encima de la barra: en 5,5rem salía «Christophe…». */}
+                    <a href={personUrl(d.id)} title={d.name} class="col-span-2 truncate sm:col-span-1 font-mono text-meta-data text-charcoal no-underline hover:text-ink hover:underline">{d.name}</a>
                     <span class="h-4 bg-ochre" style={`width:${pct(d.count, dirMax)}%`}></span>
                     <span class="text-right font-mono text-meta-data text-muted">{d.count}</span>
                   </li>
@@ -105,8 +106,8 @@ const isEmpty = !stats || stats.total === 0;
               <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('stats.topActors')}</h2>
               <ul class="mt-4 flex flex-col gap-2">
                 {stats.people.actors.map((d) => (
-                  <li class="grid grid-cols-[5.5rem_1fr_2rem] items-center gap-3 sm:grid-cols-[8rem_1fr_2rem]">
-                    <a href={personUrl(d.id)} class="truncate font-mono text-meta-data text-charcoal no-underline hover:text-ink hover:underline">{d.name}</a>
+                  <li class="grid grid-cols-[1fr_2rem] items-center gap-x-3 gap-y-1 sm:grid-cols-[8rem_1fr_2rem] sm:gap-y-3">
+                    <a href={personUrl(d.id)} title={d.name} class="col-span-2 truncate sm:col-span-1 font-mono text-meta-data text-charcoal no-underline hover:text-ink hover:underline">{d.name}</a>
                     <span class="h-4 bg-ink" style={`width:${pct(d.count, actMax)}%`}></span>
                     <span class="text-right font-mono text-meta-data text-muted">{d.count}</span>
                   </li>

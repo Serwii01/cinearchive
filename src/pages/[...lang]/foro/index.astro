@@ -124,12 +124,15 @@ const hace = (d: Date) => timeAgo(d, locales[lang], ahora);
                   <p class="font-display text-headline-md leading-tight text-ink">{h.title}</p>
                   <p class="mt-1 font-mono text-meta-data text-muted">
                     {catLabel(h.category)} · @{h.author.username} · {hace(orden === 'new' ? h.createdAt : h.lastPostAt)}
+                    {/* En móvil las respuestas van aquí: en su columna le quitaban al
+                        título medio ancho y lo partían en siete líneas. */}
+                    <span class="sm:hidden"> · {h.replies === 1 ? t('forum.oneReply') : `${h.replies} ${t('forum.replies')}`}</span>
                     {(sinLeer.get(h.id) ?? 0) > 0 && (
                       <span class="forum-new ml-1">{(sinLeer.get(h.id) ?? 0) === 1 ? t('forum.unreadOne') : t('forum.unreadN').replace('{n}', String(sinLeer.get(h.id)))}</span>
                     )}
                   </p>
                 </div>
-                <span class="shrink-0 text-right font-mono text-meta-data text-muted">
+                <span class="hidden shrink-0 text-right font-mono text-meta-data text-muted sm:block">
                   <span class="block font-display text-headline-md text-ink">{h.replies}</span>{h.replies === 1 ? t('forum.replyOne') : t('forum.replies')}
                 </span>
               </a>

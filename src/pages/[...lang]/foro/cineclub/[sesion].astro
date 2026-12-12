@@ -78,10 +78,12 @@ const i18n = {
             <>
               <video data-video src={video.url} poster={pdThumbUrl(sesion.film.id)} preload="none" playsinline controls class="aspect-video w-full bg-charcoal"></video>
               {/* Antes de empezar y al entrar: la cuenta atrás o el botón de entrar. */}
-              <div data-cortina class="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-ink/80 p-6 text-center">
-                <p data-reloj class="font-display text-display-mobile text-white">—</p>
+              {/* En móvil el vídeo mide ~190 px de alto: reloj más pequeño y sin la nota,
+                  que si no se montaban sobre los controles. */}
+              <div data-cortina class="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-ink/80 p-3 text-center sm:gap-4 sm:p-6">
+                <p data-reloj class="font-display text-headline-md text-white sm:text-display-mobile">—</p>
                 <button type="button" data-entrar class="btn btn-primary">{t('forum.enter')}</button>
-                <p class="max-w-md font-mono text-meta-data text-white/80">{t('forum.enterNote')}</p>
+                <p class="max-w-md font-mono text-meta-data text-white/80 max-sm:hidden">{t('forum.enterNote')}</p>
               </div>
             </>
           ) : (

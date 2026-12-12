@@ -232,7 +232,9 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
               </a>
             </p>
           )}
-          <div class="mt-4 flex gap-6 font-mono text-meta-data text-ink">
+          {/* Con wrap: a 375 px «Figuras» se salía por la derecha, y en euskera las
+              etiquetas son aún más largas. */}
+          <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2 font-mono text-meta-data text-ink sm:gap-x-6">
             {canView ? (
               <>
                 <button type="button" data-conn="followers" class="text-left no-underline hover:text-muted"><strong class="text-headline-md">{counts.followers}</strong> {t('profile.followers')}</button>
