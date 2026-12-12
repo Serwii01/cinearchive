@@ -49,6 +49,15 @@ describe('comparador', () => {
     expect(ids('added')).toEqual(['3', '2', '0', '1']);
   });
 
+  it('recién llegados sin fecha: manda la posición en los datos (lo último añadido, primero)', () => {
+    const sinFecha: Datos[] = [
+      { idx: '0', pos: '10' },
+      { idx: '1', pos: '99' },
+      { idx: '2', pos: '3', alta: '2026-12-17' },
+    ];
+    expect(sinFecha.slice().sort(comparador('added')).map((d) => d.idx)).toEqual(['2', '1', '0']);
+  });
+
   it('por título y por autor, sin que las tildes lo descoloquen', () => {
     expect(ids('title')).toEqual(['3', '2', '1', '0']);
     expect(ids('author')).toEqual(['3', '1', '2', '0']);

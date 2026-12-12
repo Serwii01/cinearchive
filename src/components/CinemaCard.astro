@@ -6,8 +6,9 @@
  * va a dos columnas y la tarjeta entera se queda sin sinopsis ni tipos: a una
  * columna, las 159 películas eran casi noventa pantallas.
  */
-import { pdThumbUrl, pdLicenseLabel, pdDecade, pdIsShort, pdTitle, pdSearchText, type PdFilm } from '../lib/pdfilms';
+import { pdFilms, pdThumbUrl, pdLicenseLabel, pdDecade, pdIsShort, pdTitle, pdSearchText, type PdFilm } from '../lib/pdfilms';
 import { localizedField, useTranslations, localizePath, type Lang } from '../i18n/ui';
+import { entrada } from '../lib/novedades';
 
 interface Props {
   film: PdFilm;
@@ -29,6 +30,11 @@ const datos = filtrable
       'data-length': pdIsShort(f) ? 'short' : 'feature',
       'data-country': f.country,
       'data-search': pdSearchText(f).toLowerCase(),
+      // Para ordenar (lib/filtros.ts): año, título en su idioma y día en que entró.
+      'data-year': String(f.year),
+      'data-title': pdTitle(f, lang),
+      'data-alta': entrada(f),
+      'data-pos': String(pdFilms.indexOf(f)),
     }
   : {};
 ---

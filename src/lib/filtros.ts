@@ -37,8 +37,9 @@ const texto = (a: string | undefined, b: string | undefined) => (a ?? '').locale
  * Comparador para ordenar la lista. `idx` es la posición original: deshace los
  * empates para que el orden no baile de una vez a otra.
  * - old / new: por año.
- * - added: lo último en entrar primero (`alta`, AAAA-MM-DD); lo que no tiene
- *   alta es del fondo de siempre y va detrás, en su orden de partida.
+ * - added: lo último en entrar primero. Manda la fecha de entrada (`alta`,
+ *   AAAA-MM-DD); sin fecha, la posición en el archivo de datos (`pos`): lo
+ *   nuevo se añade siempre al final del JSON, así que más alto es más reciente.
  * - title / author: alfabético, sin tener en cuenta tildes.
  */
 export function comparador(orden: string): (a: Datos, b: Datos) => number {
@@ -47,7 +48,7 @@ export function comparador(orden: string): (a: Datos, b: Datos) => number {
     case 'new':
       return (a, b) => num(b.year) - num(a.year) || desempate(a, b);
     case 'added':
-      return (a, b) => (b.alta ?? '').localeCompare(a.alta ?? '') || desempate(a, b);
+      return (a, b) => (b.alta ?? '').localeCompare(a.alta ?? '') || num(b.pos) - num(a.pos) || desempate(a, b);
     case 'title':
       return (a, b) => texto(a.title, b.title) || desempate(a, b);
     case 'author':

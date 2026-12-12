@@ -101,6 +101,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
               data-year={item.year}
               data-title={item.title}
               data-alta={entrada(item)}
+              data-pos={periodicals.indexOf(item)}
             ><IssueCard item={item} lang={lang} /></div>
           ))}
         </div>
@@ -155,6 +156,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
               data-title={b.title}
               data-author={b.author}
               data-alta={entrada(b)}
+              data-pos={books.indexOf(b)}
             >
               <a href={localizePath(lang, `library/${b.id}`)} class="flex h-full flex-col no-underline">
                 <div class="flex items-center justify-between border-b border-ink px-3 py-2"><span class="label">{t('cinema.publicDomain')}</span><span class="font-mono text-meta-data text-muted">{b.year}</span></div>

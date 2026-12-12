@@ -131,6 +131,15 @@ const selectCls =
         </label>
           </div>
         </details>
+        <label class="flex flex-col gap-1">
+          <span class="label">{t('archive.sort')}</span>
+          <select id="f-orden" name="orden" class={selectCls}>
+            <option value="old">{t('archive.sort.old')}</option>
+            <option value="new">{t('archive.sort.new')}</option>
+            <option value="added">{t('archive.sort.added')}</option>
+            <option value="title">{t('archive.sort.title')}</option>
+          </select>
+        </label>
         <button id="f-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
         <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">
           {t('cinema.showing')} <span id="f-n">{items.length}</span> / {items.length}
@@ -148,6 +157,8 @@ const selectCls =
 </BaseLayout>
 
 <script>
+  import { comparador } from '../../../lib/filtros';
+
   // Filtros de Cine abierto. Todo en el navegador (la página es estática) y con
   // el estado en la URL: ?tipo=horror&sonido=silent se puede compartir, y al
   // volver de una ficha los filtros siguen puestos.
@@ -157,7 +168,8 @@ const selectCls =
   const rows = document.getElementById('cinema-rows');
   const count = document.getElementById('f-n');
   const clear = document.getElementById('f-limpiar');
-  const campos = ['q', 'tipo', 'sonido', 'duracion', 'decada', 'pais'] as const;
+  const campos = ['q', 'tipo', 'sonido', 'duracion', 'decada', 'pais', 'orden'] as const;
+  const grid = document.getElementById('cinema-grid');
   const campo = (n: string) => form?.elements.namedItem(n) as HTMLInputElement | HTMLSelectElement | null;
 
   // Quita tildes para que «metropolis» encuentre «Metrópolis».
@@ -179,7 +191,11 @@ const selectCls =
       cell.hidden = !ok;
       if (ok) visible++;
     }
-    const filtrando = campos.some((n) => v[n]);
+    // Orden: se mueven los nodos, así la rejilla .ruled sigue cuadrando. Lo de
+    // siempre (más antiguas primero) es el orden en que llegan del servidor.
+    const cmp = comparador(v.orden);
+    if (grid) grid.append(...cells.slice().sort((a, b) => cmp(a.dataset, b.dataset)));
+    const filtrando = campos.some((n) => (n === 'orden' ? v.orden !== 'old' : v[n]));
     if (count) count.textContent = String(visible);
     empty?.classList.toggle('hidden', visible !== 0);
     rows?.classList.toggle('hidden', filtrando);
@@ -188,7 +204,7 @@ const selectCls =
     if (guardar) {
       const url = new URL(location.href);
       for (const n of campos) {
-        if (v[n]) url.searchParams.set(n, v[n]);
+        if (v[n] && !(n === 'orden' && v[n] === 'old')) url.searchParams.set(n, v[n]);
         else url.searchParams.delete(n);
       }
       history.replaceState(history.state, '', url);
