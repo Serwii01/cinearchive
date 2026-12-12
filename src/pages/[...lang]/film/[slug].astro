@@ -51,6 +51,7 @@ import { userFilms } from '../../../db/schema';
 import { and, eq } from 'drizzle-orm';
 import '../../../styles/map.css';
 import { busquedas, quiereBandaSonora, titulosDeBusqueda } from '../../../lib/soundtrack';
+import { fillers } from '../../../lib/grid';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -856,9 +857,9 @@ const crumbsJsonLd = breadcrumbLd([
                       class="block no-underline hover:bg-film-white"
                       title={p.title}
                     >
-                      <div class="aspect-[2/3] w-full bg-charcoal">
+                      <div class="relative aspect-[2/3] w-full bg-charcoal">
                         {p.poster_path ? (
-                          <img src={posterUrl(p.poster_path, 'w185')} srcset={posterSet(posterUrl(p.poster_path, 'w185'))} sizes="(min-width: 768px) 10vw, (min-width: 640px) 16vw, 25vw" alt="" width="185" height="278" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+                          <img src={posterUrl(p.poster_path, 'w185')} srcset={posterSet(posterUrl(p.poster_path, 'w185'))} sizes="(min-width: 768px) 10vw, (min-width: 640px) 16vw, 25vw" alt="" width="185" height="278" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
                         ) : (
                           <div class="film-grain h-full w-full"></div>
                         )}
@@ -869,6 +870,10 @@ const crumbsJsonLd = breadcrumbLd([
                   </li>
                 );
               })}
+              {/* Casillas vacías hasta cerrar la última fila: estas líneas las pone cada
+                  casilla (arriba e izquierda), y sin ellas una saga de 5 en 3 columnas
+                  dejaba la última entrega sin línea a la derecha y la fila a medias. */}
+              {fillers(saga.parts.length, { base: 4, sm: 6, md: 3 }).map((cls) => <li class={`bg-surface ${cls}`} aria-hidden="true"></li>)}
             </ol>
           </section>
         )}

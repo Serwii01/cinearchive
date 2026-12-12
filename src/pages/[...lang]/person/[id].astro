@@ -224,7 +224,11 @@ const jsonLd = [
           s.films.length > 0 ? (
             <section class="mt-10 first-of-type:mt-4" data-filmo data-pager={JSON.stringify(pagerT)} data-per={POR_PAGINA}>
               <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{s.label} <span class="label">· {s.films.length}</span></h2>
-              <div data-lista class="mt-4 grid ruled grid-cols-3 border border-ink lg:grid-cols-5">
+              {/* La línea derecha de la última columna la pone solo el marco: con la de
+                  la casilla encima, en anchos con decimales salían dos líneas juntas
+                  (una barra más gorda). Transparente y no quitada, para que la casilla no
+                  sea 1 px más ancha que las demás. Las páginas son de 30, múltiplo de 3 y de 5. */}
+              <div data-lista class="mt-4 grid ruled grid-cols-3 border border-ink lg:grid-cols-5 [&>:nth-child(3n)]:border-r-transparent lg:[&>:nth-child(3n)]:border-r-ink lg:[&>:nth-child(5n)]:border-r-transparent">
                 {s.films.map((f, i) => (
                   <a
                     href={localizePath(lang, filmPathFor(f.id, lang, titulosEnlaces, f.title))}
@@ -234,10 +238,13 @@ const jsonLd = [
                     hidden={i >= POR_PAGINA}
                     class="group flex flex-col bg-surface no-underline hover:bg-film-white"
                   >
-                    <div class="aspect-[2/3] w-full border-b border-ink bg-charcoal">
+                    {/* La imagen va encima de la caja (absolute): algunos carteles de TMDB no
+                        son 2:3 exactos (198×291) y estiraban o encogían su caja, y las portadas
+                        de una fila dejaban de cuadrar. */}
+                    <div class="relative aspect-[2/3] w-full shrink-0 border-b border-ink bg-charcoal">
                       {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
                       {f.poster ? (
-                        <img src={f.poster} srcset={posterSet(f.poster)} sizes="(min-width: 1024px) 18vw, 33vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+                        <img src={f.poster} srcset={posterSet(f.poster)} sizes="(min-width: 1024px) 18vw, 33vw" alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
                       ) : (
                         <div class="film-grain h-full w-full"></div>
                       )}
