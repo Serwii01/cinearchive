@@ -14,6 +14,7 @@
     "db:push": "drizzle-kit push",
     "db:deploy": "node --env-file-if-exists=.env scripts/migrate.mjs",
     "test": "vitest run",
+    "comprobar": "node scripts/comprobar.mjs",
     "test:watch": "vitest"
   },
   "dependencies": {

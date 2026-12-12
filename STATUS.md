@@ -1,11 +1,14 @@
 # Estado del proyecto
 
-> Lo mantiene Claude al terminar cada tarea, sin esperar a `/cerrar`. Es la memoria de trabajo: dónde se quedó y qué viene después.
+> Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.19 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
+- [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 24-12-2026. Para el 31-12 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1).
+- [ ] Gemini CLI: instalarlo, registrar ProjectHub con `npm run instalar -- --clientes gemini` y probar una tarea pequeña siguiendo docs/trabajar-con-gemini.md.
+- [ ] (Opcional) GitHub: proteger `main` para que no acepte cambios con la CI en rojo (Settings → Branches → regla para main → exigir la comprobación «test-y-build»).
 - [ ] Juegos con cuenta: tras desplegar (migración 0037), jugar un reto con sesión y mirar «Con tu cuenta» en /games. Antes no se guardaba nada en la cuenta: las cifras empiezan de cero.
 - [ ] Postgres: contadores a cero el 11-12-2026 (`consultas.sh reset`); hacia el 14-12 mirar `consultas.sh` y los aciertos de caché a los dos o tres días. Si los sitemaps siguen arriba, columnas generadas en films_cache (adult, vote_count, con sinopsis) para no leer el JSON entero.
 - [ ] Foro sembrado el 9-12 (los 10 hilos de @cinearchive): responder desde tu cuenta a quien escriba en ellos los primeros días.
@@ -41,6 +44,13 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] Repasar con sesión la responsividad de las páginas privadas (cuenta, diario, estadísticas, listas), que no se revisaron
 
 ## Última sesión
+
+### 2026-12-12 (preparado para seguir sin Claude Code)
+- `AGENTS.md` es ahora el archivo de instrucciones único, válido para cualquier agente: completo y con reglas de trabajo (rama por tarea, cambios pequeños, comprobar siempre, preguntar antes de commit) y zonas peligrosas (migraciones, Docker/Caddy, auth, secretos, CI). `CLAUDE.md` solo lo importa.
+- `npm run comprobar` (scripts/comprobar.mjs): tests, build y, además, migraciones existentes modificadas, `.env` versionado y JSON de `src/data/` rotos. `--rapido` sin build.
+- `.gemini/settings.json`: Gemini CLI lee `AGENTS.md` y guarda punto de restauración.
+- docs/mantenimiento.md (tareas habituales paso a paso) y docs/trabajar-con-gemini.md (cómo pedirle las cosas y cuándo parar).
+- `tsc --noEmit` da 18 errores antiguos (casi todos en tests: novedades, newsletter, films-cache); la CI no los mira y por eso `comprobar` tampoco. Arreglarlos permitiría añadirlo.
 
 ### 2026-12-11 (responsividad y cuadrículas)
 - Revisión de 50 páginas a 375, 768, 1024 y 1440 px (desbordes, textos que se salen, últimas filas a medias). Ninguna desbordaba en horizontal.
