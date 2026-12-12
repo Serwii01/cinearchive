@@ -7,6 +7,9 @@ import CinemaCard from '../../../components/CinemaCard.astro';
 import CinemaGroupNav from '../../../components/CinemaGroupNav.astro';
 import { pdFilms, pdIsShort, pdTitle, PD_TAGS, type PdFilm } from '../../../lib/pdfilms';
 import { useTranslations, localizePath, normalizeLang } from '../../../i18n/ui';
+import { pelisYoutube, ytTitulo, enCastellano, idiomasTexto } from '../../../lib/youtube';
+import { backdropUrl } from '../../../lib/tmdb';
+import { filmSlug } from '../../../lib/slug';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -29,6 +32,14 @@ const filas: { titulo: string; films: PdFilm[] }[] = [
   { titulo: t('cinema.rowSilent'), films: fila(items.filter((f) => !f.sound && !f.essential && !pdIsShort(f) && f.year >= 1920).reverse()) },
   { titulo: t('cinema.rowShorts'), films: fila(items.filter((f) => pdIsShort(f) && !f.essential).reverse()) },
 ].filter((r) => r.films.length > 0);
+
+// Completas en YouTube (lib/youtube.ts): aparte, porque no se ven aquí sino en
+// su ficha y no valen para el cineclub. Primero las que traen subtítulos en
+// castellano y, dentro, de la más antigua a la más reciente.
+const yt = pelisYoutube
+  .map((p, pos) => ({ p, pos, titulo: ytTitulo(p, lang) }))
+  .sort((a, b) => Number(enCastellano(b.p)) - Number(enCastellano(a.p)) || (a.p.year ?? 0) - (b.p.year ?? 0));
+const ytDecadas = [...new Set(yt.map(({ p }) => Math.floor((p.year ?? 0) / 10) * 10))].sort((a, b) => a - b);
 
 const selectCls =
   'border border-ink bg-white px-2 py-1 font-mono text-meta-data text-ink focus:bg-film-white focus:outline-none';
@@ -152,12 +163,101 @@ const selectCls =
       <p id="cinema-empty" class="mt-10 hidden font-mono text-body-md text-muted">{t('cinema.empty')}</p>
     </section>
 
+    {yt.length > 0 && (
+      <section class="mt-16 border-t border-ink pt-8" aria-labelledby="cinema-yt">
+        <h2 id="cinema-yt" class="text-headline-lg text-ink">{t('cinema.ytTitle')}</h2>
+        <p class="mt-3 max-w-2xl text-body-lg text-charcoal">{t('cinema.ytIntro')}</p>
+
+        <form id="yt-filtros" class="mt-6 flex flex-wrap items-end gap-3 border-b border-ink pb-4" role="search">
+          <label class="flex flex-col gap-1">
+            <span class="label">{t('search.title')}</span>
+            <input name="q" type="search" autocomplete="off" placeholder={t('cinema.searchPlaceholder')} aria-label={t('cinema.searchPlaceholder')} class={`${selectCls} w-64 max-w-full py-1.5`} />
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="label">{t('cinema.ytSubs')}</span>
+            <select name="subs" class={selectCls}>
+              <option value="">{t('archive.all')}</option>
+              <option value="es">{t('cinema.ytSubsEs')}</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="label">{t('archive.filterDecade')}</span>
+            <select name="decada" class={selectCls}>
+              <option value="">{t('archive.all')}</option>
+              {ytDecadas.map((d) => <option value={d}>{d}s</option>)}
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="label">{t('archive.sort')}</span>
+            <select name="orden" class={selectCls}>
+              <option value="idx">{t('cinema.ytSortDefault')}</option>
+              <option value="old">{t('archive.sort.old')}</option>
+              <option value="new">{t('archive.sort.new')}</option>
+              <option value="title">{t('archive.sort.title')}</option>
+            </select>
+          </label>
+          <button id="yt-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
+          <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">
+            {t('cinema.showing')} <span id="yt-n">{yt.length}</span> / {yt.length}
+          </p>
+        </form>
+
+        <div id="yt-lista" class="mt-6 grid ruled grid-cols-2 border border-ink lg:grid-cols-3">
+          {yt.map(({ p, titulo }, idx) => (
+            <article
+              class="group flex h-full flex-col bg-surface"
+              data-idx={String(idx)}
+              data-search={[titulo, p.titulo, p.title_en, p.original, p.director, p.year].filter(Boolean).join(' ')}
+              data-subs={enCastellano(p) ? 'es' : 'otros'}
+              data-decada={String(Math.floor((p.year ?? 0) / 10) * 10)}
+              data-year={String(p.year ?? '')}
+              data-title={titulo}
+            >
+              <a href={localizePath(lang, `film/${filmSlug(p.tmdbId, titulo)}`)} class="flex h-full flex-col no-underline">
+                <div class="flex items-center justify-between gap-2 border-b border-ink px-3 py-2">
+                  <span class="label truncate">YouTube<span class="max-sm:hidden"> · {p.canal}</span></span>
+                  <span class="shrink-0 font-mono text-meta-data text-muted">{p.year}</span>
+                </div>
+                <div class="aspect-video overflow-hidden border-b border-ink bg-charcoal">
+                  {p.backdrop && (
+                    <img src={backdropUrl(p.backdrop, 'w300')} alt="" width="300" height="169" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                  )}
+                </div>
+                <div class="flex flex-1 flex-col p-3">
+                  <h3 class="font-display text-body-lg font-medium leading-tight text-ink transition-colors group-hover:text-muted sm:text-headline-md">{titulo}</h3>
+                  <p class="mt-1 font-mono text-meta-data text-muted">
+                    {p.director}{p.runtime && ` · ${p.runtime}′`}
+                  </p>
+                  <p class="mt-auto pt-3 font-mono text-meta-data uppercase tracking-[0.06em] text-muted">
+                    {p.sinDialogos ? t('film.ytNoDialog') : t('film.ytSubs').replace('{list}', idiomasTexto(p.subtitulos, lang))}
+                  </p>
+                </div>
+              </a>
+            </article>
+          ))}
+        </div>
+        <p id="yt-vacio" class="mt-10 hidden font-mono text-body-md text-muted">{t('cinema.empty')}</p>
+      </section>
+    )}
+
     <p class="mt-10 border-t border-ink pt-4 font-mono text-meta-data text-muted">{t('archive.credit')}</p>
   </section>
 </BaseLayout>
 
 <script>
   import { comparador } from '../../../lib/filtros';
+  import { montarFiltros } from '../../../lib/ui/filtros';
+
+  // La sección de YouTube, con sus propios filtros (yt-q, yt-subs… en la URL).
+  const porId = (x: string) => document.getElementById(x);
+  montarFiltros({
+    form: porId('yt-filtros') as HTMLFormElement | null,
+    lista: porId('yt-lista'),
+    prefijo: 'yt-',
+    contador: porId('yt-n'),
+    vacio: porId('yt-vacio'),
+    limpiar: porId('yt-limpiar'),
+  });
 
   // Filtros de Cine abierto. Todo en el navegador (la página es estática) y con
   // el estado en la URL: ?tipo=horror&sonido=silent se puede compartir, y al

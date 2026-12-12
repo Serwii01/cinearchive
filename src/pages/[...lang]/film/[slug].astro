@@ -52,6 +52,7 @@ import { and, eq } from 'drizzle-orm';
 import '../../../styles/map.css';
 import { busquedas, quiereBandaSonora, titulosDeBusqueda } from '../../../lib/soundtrack';
 import { fillers } from '../../../lib/grid';
+import { youtubeDe, idiomasTexto } from '../../../lib/youtube';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -298,6 +299,15 @@ const back = resolveBackLink(Astro.request.headers.get('referer'), lang, t, [
 // Si está en Cine abierto, la ficha lo dice bien arriba: es lo que más busca
 // quien llega desde Google («ver X completa») y enlaza la página del vídeo.
 const gratis = pdFilmByTmdbId(tmdbId);
+// Completa en YouTube, subida por su titular (lib/youtube.ts). Si la hay, el
+// tráiler sobra: serían dos reproductores con el mismo fotograma.
+const yt = youtubeDe(tmdbId);
+const ytInfo = yt
+  ? [
+      t('film.ytBy').replace('{canal}', yt.canal),
+      yt.sinDialogos ? t('film.ytNoDialog') : t('film.ytSubs').replace('{list}', idiomasTexto(yt.subtitulos, lang)),
+    ].join(' · ')
+  : '';
 // Lo que dijo la prensa del estreno, si es una película de Cine abierto con críticas elegidas.
 const criticasEpoca = criticasDeTmdb(tmdbId);
 
@@ -516,8 +526,29 @@ const crumbsJsonLd = breadcrumbLd([
           </a>
         )}
 
+        {/* Completa en YouTube: como el tráiler, el vídeo no se pide hasta pulsar. */}
+        {yt && (
+          <section class="mt-8 border border-ink" aria-labelledby="yt-titulo">
+            <h2 id="yt-titulo" class="label bg-ink px-3 py-1.5 text-background">{t('film.ytFull')}</h2>
+            <div id="yt-full" data-key={yt.video} data-titulo={tmdb.title}>
+              <button type="button" id="yt-full-btn" class="group relative block w-full" aria-label={t('film.ytPlay')}>
+                {trailerThumb ? (
+                  <img src={trailerThumb} alt="" width="780" height="439" loading="lazy" decoding="async" class="aspect-video w-full object-cover" />
+                ) : (
+                  <div class="film-grain aspect-video w-full"></div>
+                )}
+                <span class="absolute inset-0 flex items-center justify-center bg-ink/30 transition-colors group-hover:bg-ink/50">
+                  <span class="btn btn-primary pointer-events-none">▶︎ {t('film.ytPlay')}</span>
+                </span>
+              </button>
+            </div>
+            <p class="border-t border-ink px-3 py-2 font-mono text-meta-data text-ink">{ytInfo}</p>
+            <p class="border-t border-ink px-3 py-2 font-mono text-meta-data text-muted">{t('film.ytNote')}</p>
+          </section>
+        )}
+
         {/* Tráiler (YouTube, carga diferida al pulsar → privacidad) */}
-        {trailer && (
+        {trailer && !yt && (
           <div id="trailer" class="mt-8 border border-ink" data-key={trailer}>
             <button type="button" id="trailer-btn" class="group relative block w-full" aria-label={t('film.playTrailer')}>
               {trailerThumb ? (
@@ -946,21 +977,25 @@ const crumbsJsonLd = breadcrumbLd([
     import { wireBackLinks } from '../../../lib/ui/backnav';
     wireBackLinks();
 
-    // Tráiler: inyecta el iframe de YouTube solo al pulsar (privacidad + menos peso).
-    const tw = document.getElementById('trailer');
-    const tb = document.getElementById('trailer-btn');
-    tb?.addEventListener('click', () => {
-      const key = tw?.dataset.key;
-      if (!tw || !key) return;
-      const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${key}?autoplay=1`;
-      f.title = 'Tráiler';
-      f.allow = 'autoplay; encrypted-media; fullscreen';
-      f.setAttribute('allowfullscreen', '');
-      f.className = 'aspect-video w-full';
-      f.style.border = '0';
-      tw.replaceChildren(f);
-    });
+    // Tráiler y película completa: el iframe de YouTube solo se pone al pulsar
+    // (privacidad + menos peso). Hasta entonces la página no llama a YouTube.
+    const incrusta = (cajaId: string, botonId: string, titulo: string) => {
+      const caja = document.getElementById(cajaId);
+      document.getElementById(botonId)?.addEventListener('click', () => {
+        const key = caja?.dataset.key;
+        if (!caja || !key) return;
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(key)}?autoplay=1`;
+        f.title = caja.dataset.titulo || titulo;
+        f.allow = 'autoplay; encrypted-media; fullscreen';
+        f.setAttribute('allowfullscreen', '');
+        f.className = 'aspect-video w-full';
+        f.style.border = '0';
+        caja.replaceChildren(f);
+      });
+    };
+    incrusta('trailer', 'trailer-btn', 'Tráiler');
+    incrusta('yt-full', 'yt-full-btn', 'YouTube');
 
     // Selector de región: pide a /api/films/:id/watch, que ahora es una lectura
     // de nuestra propia caché (el "dónde ver" de todas las regiones viene dentro

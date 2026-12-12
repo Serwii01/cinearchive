@@ -672,7 +672,7 @@ export function posterSrcset(path: string | null): string | null {
   return posterSet(posterUrl(path, 'w342')) ?? null;
 }
 
-export function backdropUrl(path: string | null, size: 'w780' | 'w1280' = 'w1280') {
+export function backdropUrl(path: string | null, size: 'w300' | 'w780' | 'w1280' = 'w1280') {
   return path ? `${TMDB_IMG}/${size}${path}` : null;
 }
 

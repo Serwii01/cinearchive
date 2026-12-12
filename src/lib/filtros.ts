@@ -27,7 +27,7 @@ export function pasa(d: Datos, valores: Record<string, string>): boolean {
   return true;
 }
 
-export const ORDENES = ['old', 'new', 'added', 'title', 'author'] as const;
+export const ORDENES = ['old', 'new', 'added', 'title', 'author', 'idx'] as const;
 export type Orden = (typeof ORDENES)[number];
 
 const num = (s: string | undefined) => Number(s) || 0;
@@ -41,10 +41,14 @@ const texto = (a: string | undefined, b: string | undefined) => (a ?? '').locale
  *   AAAA-MM-DD); sin fecha, la posición en el archivo de datos (`pos`): lo
  *   nuevo se añade siempre al final del JSON, así que más alto es más reciente.
  * - title / author: alfabético, sin tener en cuenta tildes.
+ * - idx: tal como lo manda el servidor (cuando ese orden ya es el bueno, como
+ *   las de YouTube de Cine abierto, con las de subtítulos en castellano primero).
  */
 export function comparador(orden: string): (a: Datos, b: Datos) => number {
   const desempate = (a: Datos, b: Datos) => num(a.idx) - num(b.idx);
   switch (orden) {
+    case 'idx':
+      return desempate;
     case 'new':
       return (a, b) => num(b.year) - num(a.year) || desempate(a, b);
     case 'added':

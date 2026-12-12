@@ -1,0 +1,1805 @@
+{
+  "note": "Películas completas en YouTube subidas por su titular: el estudio (Mosfilm, NFB…), el propio autor, o de dominio público. Nunca subidas de terceros de películas con derechos. titulo es solo para leer el archivo; la ficha usa el de TMDB. Comprobar con scripts/comprobar-youtube.mjs.",
+  "items": [
+    {
+      "tmdbId": 1398,
+      "titulo": "Stalker",
+      "video": "4HRopHsl_Hg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Stalker",
+      "original": "Сталкер",
+      "year": 1979,
+      "director": "Andréi Tarkovski",
+      "runtime": 162,
+      "backdrop": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
+      "poster": "/c6lF6PYnq6rtYTUM8me0D0DCpwa.jpg"
+    },
+    {
+      "tmdbId": 593,
+      "titulo": "Solaris",
+      "video": "r_fOakbPjyQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Solaris",
+      "original": "Солярис",
+      "year": 1972,
+      "director": "Andréi Tarkovski",
+      "runtime": 166,
+      "backdrop": "/jZv1u7uzpOE5JOc2MmrvPUZWoyb.jpg",
+      "poster": "/69J6Hplvaw5o5lfCRqFRd4nmuH7.jpg"
+    },
+    {
+      "tmdbId": 1396,
+      "titulo": "El espejo",
+      "video": "Mbj0ZTqVgOg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Mirror",
+      "original": "Зеркало",
+      "year": 1975,
+      "director": "Andréi Tarkovski",
+      "runtime": 106,
+      "backdrop": "/9UAcMhSCDJ2OCo5QdPpSERjhMA1.jpg",
+      "poster": "/hLzhdirfOApuoXoS8SnGNotu1bf.jpg"
+    },
+    {
+      "tmdbId": 31442,
+      "titulo": "La infancia de Iván",
+      "video": "_TAvXRF5ZHc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Ivan's Childhood",
+      "original": "Иваново детство",
+      "year": 1962,
+      "director": "Andréi Tarkovski",
+      "runtime": 95,
+      "backdrop": "/vC7RVvliGGxuiZKbcHSmGZHxNsF.jpg",
+      "poster": "/vClgmSRnROyHfzqokPrIM3GRCi.jpg"
+    },
+    {
+      "tmdbId": 895,
+      "titulo": "Andrei Rublev",
+      "video": "je75FDjcUP4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Andrei Rublev",
+      "original": "Андрей Рублёв",
+      "year": 1966,
+      "director": "Andréi Tarkovski",
+      "runtime": 183,
+      "backdrop": "/jqha8JCXm0aJ5SJ03Jd0JmGgWRs.jpg",
+      "poster": "/3aodTV8q8iIRtaw9dxeU8DuKlta.jpg"
+    },
+    {
+      "tmdbId": 25237,
+      "titulo": "Masacre (Ven y mira)",
+      "video": "_BWVqR4tX84",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Come and See",
+      "original": "Иди и смотри",
+      "year": 1985,
+      "director": "Elem Klimov",
+      "runtime": 142,
+      "backdrop": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+      "poster": "/j2hzNkmwYT184eP9qYdjViiYxCO.jpg"
+    },
+    {
+      "tmdbId": 38360,
+      "titulo": "Cuando pasan las cigüeñas",
+      "video": "WEKiTOla0xQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Cranes Are Flying",
+      "original": "Летят журавли",
+      "year": 1957,
+      "director": "Mijaíl Kalatózov",
+      "runtime": 97,
+      "backdrop": "/r6bIGLFJ2ml9L970RNpuwDyb4Af.jpg",
+      "poster": "/ijPJ98012j35WFW6fVjnOPuTlCm.jpg"
+    },
+    {
+      "tmdbId": 21028,
+      "titulo": "Moscú no cree en las lágrimas",
+      "video": "MXtJWq5ZEeg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Moscow Does Not Believe in Tears",
+      "original": "Москва слезам не верит",
+      "year": 1980,
+      "director": "Vladímir Menshov",
+      "runtime": 142,
+      "backdrop": "/eVbDEVjNIj2fRBiWObMTcuI5bI3.jpg",
+      "poster": "/nYY09D4a5KY42Lj9SbgZcs31XJS.jpg"
+    },
+    {
+      "tmdbId": 9764,
+      "titulo": "Dersu Uzala (El cazador)",
+      "video": "W8X1rTHeGGs",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Dersu Uzala",
+      "original": "Дерсу Узала",
+      "year": 1975,
+      "director": "Akira Kurosawa",
+      "runtime": 144,
+      "backdrop": "/33hRze5MIFzwV2MR3kF5QzPkgjR.jpg",
+      "poster": "/xYWPyzDfCmX6xK51wwGNkQNA9fv.jpg"
+    },
+    {
+      "tmdbId": 50183,
+      "titulo": "La ascensión",
+      "video": "PAcfM7gbMps",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Ascent",
+      "original": "Восхождение",
+      "year": 1977,
+      "director": "Larisa Shepitko",
+      "runtime": 111,
+      "backdrop": "/A2IJUMyMJZCowjWq32GWqLcEmg9.jpg",
+      "poster": "/lWioTDPDhz0KHlm83FJnv0MIrok.jpg"
+    },
+    {
+      "tmdbId": 20848,
+      "titulo": "Sol blanco del desierto",
+      "video": "Pw6YzbxYAQY",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The White Sun of the Desert",
+      "original": "Белое солнце пустыни",
+      "year": 1969,
+      "director": "Vladimir Motyl",
+      "runtime": 85,
+      "backdrop": "/wsl9ig1xEGX7q7SidK3gaOMmqY9.jpg",
+      "poster": "/slUxfkPILNh9iZPhuhMSf8C1TsR.jpg"
+    },
+    {
+      "tmdbId": 46592,
+      "titulo": "La balada del soldado",
+      "video": "8zooDjp0VrE",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Ballad of a Soldier",
+      "original": "Баллада о солдате",
+      "year": 1959,
+      "director": "Grigoriy Chukhray",
+      "runtime": 84,
+      "backdrop": "/dt580H0MCP5Epuc0sI9TxmtjqnU.jpg",
+      "poster": "/du0i0WATYldugXmUI7pI5axbcL3.jpg"
+    },
+    {
+      "tmdbId": 9797,
+      "titulo": "Iván el Terrible",
+      "video": "EDFMLBItJs4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Ivan the Terrible, Part I",
+      "original": "Иван Грозный",
+      "year": 1944,
+      "director": "Sergei Eisenstein",
+      "runtime": 100,
+      "backdrop": "/ohn9zA2dUbVuo4ajx32Em97qvMr.jpg",
+      "poster": "/dfqqiPnlCt3f3tjoQn5FqFDTluJ.jpg"
+    },
+    {
+      "tmdbId": 43118,
+      "titulo": "Iván el Terrible, segunda parte: la conjura de los boyardos",
+      "video": "bpNMjsiuaLA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Ivan the Terrible, Part II: The Boyars' Plot",
+      "original": "Иван Грозный. Сказ второй: Боярский заговор",
+      "year": 1958,
+      "director": "Sergei Eisenstein",
+      "runtime": 88,
+      "backdrop": "/w634xBnBcTrtBGFB9AZtTE34q4O.jpg",
+      "poster": "/hTjDH9947pGjPdjBODmD88DrQDI.jpg"
+    },
+    {
+      "tmdbId": 147371,
+      "titulo": "Guerra y paz, Parte I: Andrey Bolkonskiy",
+      "video": "9vGfXabVaGo",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "War and Peace, Part I: Andrei Bolkonsky",
+      "original": "Война и Мир 1: Андрей Болконский",
+      "year": 1966,
+      "director": "Serguéi Bondarchuk",
+      "runtime": 147,
+      "backdrop": "/xPW7hyo8L42cXuooxoyhEbvjW1U.jpg",
+      "poster": "/bDmHZhKzmMGZZmfLm1BxiTEyAvo.jpg"
+    },
+    {
+      "tmdbId": 86382,
+      "titulo": "Lucharon por su patria",
+      "video": "SOyeluZmy8Y",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "They Fought for Their Motherland",
+      "original": "Они сражались за Родину",
+      "year": 1975,
+      "director": "Serguéi Bondarchuk",
+      "runtime": 151,
+      "backdrop": "/6GWatVM3dqOFqPhPOn2iw9uD4G.jpg",
+      "poster": "/ya1BPU1e5xy6m7f1I0QE70vD03D.jpg"
+    },
+    {
+      "tmdbId": 10235,
+      "titulo": "Alexander Nevsky",
+      "video": "Gq4PaJfod4w",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Alexander Nevsky",
+      "original": "Александр Невский",
+      "year": 1938,
+      "director": "Sergei Eisenstein",
+      "runtime": 112,
+      "backdrop": "/gciZ1BbYpg7h230eK7Pj1MO14rt.jpg",
+      "poster": "/4x9X4l0HK5rshIZWu9PoPOhCsHb.jpg"
+    },
+    {
+      "tmdbId": 32015,
+      "titulo": "Soy Cuba",
+      "video": "Y3HpI898dwg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "I Am Cuba",
+      "original": "Soy Cuba",
+      "year": 1964,
+      "director": "Mijaíl Kalatózov",
+      "runtime": 141,
+      "backdrop": "/acLH19t48M0FviMd9XM2MA3NWGE.jpg",
+      "poster": "/caJm1ximM3g1tvk098t6Dq2GfHW.jpg"
+    },
+    {
+      "tmdbId": 31139,
+      "titulo": "Idilio de oficina",
+      "video": "mi4gQMDgB_g",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Office Romance",
+      "original": "Служебный роман",
+      "year": 1977,
+      "director": "Eldar Ryazanov",
+      "runtime": 159,
+      "backdrop": "/A3mZj0EuwVnoB8ISpqvCYbE06Vz.jpg",
+      "poster": "/qDWsBgj4fXEwtKNVq0V5jUjmrjs.jpg"
+    },
+    {
+      "tmdbId": 27924,
+      "titulo": "Maratón de otoño",
+      "video": "X4e4-tYlHwo",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Autumn Marathon",
+      "original": "Осенний марафон",
+      "year": 1979,
+      "director": "Georgiy Daneliya",
+      "runtime": 90,
+      "backdrop": "/8KELZaEYdKe6M4Vn7Q6B9EjmkDJ.jpg",
+      "poster": "/d5cMMn1nN6ACcmrr7bKqQmTOnqz.jpg"
+    },
+    {
+      "tmdbId": 38359,
+      "titulo": "El árbol rojo",
+      "video": "bMFkZxzECfQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Red Snowball Tree",
+      "original": "Калина красная",
+      "year": 1974,
+      "director": "Vasiliy Shukshin",
+      "runtime": 107,
+      "backdrop": "/4ZnRDSj0K6nz9G34zkaywbgo3WU.jpg",
+      "poster": "/eUDyVxNNZHmqhEV3gtojazJWTOi.jpg"
+    },
+    {
+      "tmdbId": 20878,
+      "titulo": "Un rapto a la caucasiana",
+      "video": "xy_ji_hsC6c",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Kidnapping, Caucasian Style",
+      "original": "Кавказская пленница, или Новые приключения Шурика",
+      "year": 1967,
+      "director": "Leonid Gaidai",
+      "runtime": 82,
+      "backdrop": "/lYg9Iqn4U1WFaDUUdaN2NH8OqrK.jpg",
+      "poster": "/1vsDY5zdFFyMFfMmJkNhlMlN896.jpg"
+    },
+    {
+      "tmdbId": 83539,
+      "titulo": "La carta que nunca fue enviada",
+      "video": "CVU_Xu_AXNQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "fr"
+      ],
+      "title_en": "Letter Never Sent",
+      "original": "Неотправленное письмо",
+      "year": 1960,
+      "director": "Mijaíl Kalatózov",
+      "runtime": 97,
+      "backdrop": "/w5v52YJtol2h0KXCZzSt6Y18loA.jpg",
+      "poster": "/cyCUvLKYKYADpAR3pnb2ynOqlXT.jpg"
+    },
+    {
+      "tmdbId": 257563,
+      "titulo": "Narcissus",
+      "video": "YN9Iu0z2waI",
+      "canal": "NFB",
+      "subtitulos": [],
+      "sinDialogos": true,
+      "title_en": "Narcissus",
+      "original": "Narcissus",
+      "year": 1983,
+      "director": "Norman McLaren",
+      "runtime": 22,
+      "backdrop": "/xAgmQLDjQQPIMAPf6mqD4s2Fg9m.jpg",
+      "poster": "/qnzzCc0KBqfUZfhCfqdAgBqsy3l.jpg"
+    },
+    {
+      "tmdbId": 451765,
+      "titulo": "Anna Karenina. La venganza es el perdón",
+      "video": "VvlKaUxJlVA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Anna Karenina. Vronsky's Story",
+      "original": "Анна Каренина. История Вронского",
+      "year": 2017,
+      "director": "Karen Shakhnazarov",
+      "runtime": 138,
+      "backdrop": "/7lOS3hDAsYowqLMfFfRm0uLq8Ar.jpg",
+      "poster": "/i3HgR7rajycoIESHtVkAK67Sj94.jpg"
+    },
+    {
+      "tmdbId": 27862,
+      "titulo": "Yo paseo por Moscú",
+      "video": "Y0GLd_Ra34E",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Walking the Streets of Moscow",
+      "original": "Я шагаю по Москве",
+      "year": 1964,
+      "director": "Georgiy Daneliya",
+      "runtime": 78,
+      "backdrop": "/eVQ3nRByV4YIg9jUGEqZrCDm8wN.jpg",
+      "poster": "/yI519CY6l39QGtV8M6DF5vtYuOk.jpg"
+    },
+    {
+      "tmdbId": 338942,
+      "titulo": "Camino a Berlín",
+      "video": "4ESkx6fP6jE",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "On the Road to Berlin",
+      "original": "Дорога на Берлин",
+      "year": 2015,
+      "director": "Sergei Popov",
+      "runtime": 82,
+      "backdrop": "/6Zy9PKDNN4Ttoh2mEV8Qflanfvh.jpg",
+      "poster": "/uWLkvC8QCWAxi0kKBTZOpXJvbI.jpg"
+    },
+    {
+      "tmdbId": 138263,
+      "titulo": "Путь в «Сатурн»",
+      "video": "A7kXiE_84Pk",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Road to 'Saturn'",
+      "original": "Путь в «Сатурн»",
+      "year": 1967,
+      "director": "Villen Azarov",
+      "runtime": 79,
+      "backdrop": "/fgAOb3PRrHL5PPf19UQZG2u2sU2.jpg",
+      "poster": "/5PyRpR0wLsenjBJqpZiszBHGR10.jpg"
+    },
+    {
+      "tmdbId": 138265,
+      "titulo": "Конец «Сатурна»",
+      "video": "n7G6dcIZfyU",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The End of 'Saturn'",
+      "original": "Конец «Сатурна»",
+      "year": 1968,
+      "director": "Villen Azarov",
+      "runtime": 91,
+      "backdrop": "/sH006JwcWEceegoTKnqpl7XkSqH.jpg",
+      "poster": "/iMyj6KWHDKSxpSFrt7etkyZURWE.jpg"
+    },
+    {
+      "tmdbId": 74711,
+      "titulo": "Ciudad cero",
+      "video": "x8lM3Sgs93c",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Zerograd",
+      "original": "Город Зеро",
+      "year": 1990,
+      "director": "Karen Shakhnazarov",
+      "runtime": 103,
+      "backdrop": "/ejFYAet054QRRgyhHjkRz0HkV6a.jpg",
+      "poster": "/dHpjZmTMbwfoFXVvsP7lLAcz8WU.jpg"
+    },
+    {
+      "tmdbId": 32334,
+      "titulo": "Любовь и голуби",
+      "video": "d3kA7SVYcyU",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Love and Pigeons",
+      "original": "Любовь и голуби",
+      "year": 1984,
+      "director": "Vladímir Menshov",
+      "runtime": 107,
+      "backdrop": "/7qhcCzR62VqT6i3iMuzi47MOhGN.jpg",
+      "poster": "/iAvoTk90oVedGpCf1WEGFO0yxhP.jpg"
+    },
+    {
+      "tmdbId": 20873,
+      "titulo": "El brazo de brillantes",
+      "video": "XVBxtAJAlf4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Diamond Arm",
+      "original": "Бриллиантовая рука",
+      "year": 1969,
+      "director": "Leonid Gaidai",
+      "runtime": 94,
+      "backdrop": "/azc8hiaT0sNAxNP1MSC591Oxod1.jpg",
+      "poster": "/kBSPGuqykXm7nb7UYjpx2RVhKhl.jpg"
+    },
+    {
+      "tmdbId": 142881,
+      "titulo": "Коммунист",
+      "video": "IHtLcD0WAlc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Communist",
+      "original": "Коммунист",
+      "year": 1958,
+      "director": "Yuli Raizman",
+      "runtime": 105,
+      "backdrop": "/1VK560weGGyvkk6GopUyYvfTXn8.jpg",
+      "poster": "/oRnW9yfa7SQNp9AiI2zHsHYmg6O.jpg"
+    },
+    {
+      "tmdbId": 47033,
+      "titulo": "День полнолуния",
+      "video": "JLh__8NaU1k",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Day of the Full Moon",
+      "original": "День полнолуния",
+      "year": 1998,
+      "director": "Karen Shakhnazarov",
+      "runtime": 93,
+      "backdrop": "/xJkb8rea7NIJbEKOGUt9ZqH7Z2K.jpg",
+      "poster": "/klvY59USdSmXXgrnfR2VWSQou53.jpg"
+    },
+    {
+      "tmdbId": 70966,
+      "titulo": "El mensajero",
+      "video": "6gj5FEfPEYI",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Messenger Boy",
+      "original": "Курьер",
+      "year": 1986,
+      "director": "Karen Shakhnazarov",
+      "runtime": 88,
+      "backdrop": "/zPeX8rVwRKFsrUafNk3lNBbiOxd.jpg",
+      "poster": "/f3XRZ6fQ8bjaG4Py5u7nTBI6tzr.jpg"
+    },
+    {
+      "tmdbId": 111237,
+      "titulo": "White Tiger",
+      "video": "MHZ_oMgGHgc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "White Tiger",
+      "original": "Белый тигр",
+      "year": 2012,
+      "director": "Karen Shakhnazarov",
+      "runtime": 105,
+      "backdrop": "/6V1HaqhKgkS2OjvdT7bvpRJezGy.jpg",
+      "poster": "/xBd0XIoZBTIuA6SsrvaVylrLc4q.jpg"
+    },
+    {
+      "tmdbId": 65545,
+      "titulo": "El amor en la URSS",
+      "video": "WhcXaFBThR4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Vanished Empire",
+      "original": "Исчезнувшая империя",
+      "year": 2008,
+      "director": "Karen Shakhnazarov",
+      "runtime": 89,
+      "backdrop": "/AtXsnb9gKcfD4ZTNfNaUy2sPZWj.jpg",
+      "poster": "/1TpVrK36Ibgvgwe1LGrZTgNBdJO.jpg"
+    },
+    {
+      "tmdbId": 88564,
+      "titulo": "El destino de un hombre",
+      "video": "XLSqH7xk-90",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Fate of a Man",
+      "original": "Судьба человека",
+      "year": 1959,
+      "director": "Serguéi Bondarchuk",
+      "runtime": 103,
+      "backdrop": "/6mhdyuGaSaqUpmg2Wv48ZpKlT6A.jpg",
+      "poster": "/bX79WuQ0ojHGoQNNtlvXIcCUGfd.jpg"
+    },
+    {
+      "tmdbId": 527266,
+      "titulo": "Решение о ликвидации",
+      "video": "0HmBBebD4hY",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Decision: Liquidation",
+      "original": "Решение о ликвидации",
+      "year": 2018,
+      "director": "Aleksandr Aravin",
+      "runtime": 96,
+      "backdrop": "/4L1OPhgf3GB95AxD35HxJ8FFQs1.jpg",
+      "poster": "/lHpWMV2pCDWKijwToLJLosK1Q2p.jpg"
+    },
+    {
+      "tmdbId": 335735,
+      "titulo": "Liberacion El Arco de Fuego (Osvobozhdenie Part 1)",
+      "video": "pvLtI7M0l6E",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Liberation - Part 1 : The Fire Bulge",
+      "original": "Освобождение: Огненная Дуга",
+      "year": 1970,
+      "director": "Yuri Ozerov",
+      "runtime": 93,
+      "backdrop": "/97TJMO9ZzcXYopM82Z0Dkk0NzEt.jpg",
+      "poster": "/UeTalP8ZD6dXi1GehxuM8PL71Q.jpg"
+    },
+    {
+      "tmdbId": 392615,
+      "titulo": "Liberacion La Ruptura (Osvobozhdenie Part 2)",
+      "video": "GC13XOGqBhA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Liberation - Part 2 : Breakthrough",
+      "original": "Освобождение. Фильм 2-й. Прорыв",
+      "year": 1970,
+      "director": "Yuri Ozerov",
+      "runtime": 87,
+      "backdrop": "/w4aBHQVPraDa8p4kU2jyvjtY1K5.jpg",
+      "poster": "/43LiJbnHc1lh1KM1h6Z9Eq9NmCs.jpg"
+    },
+    {
+      "tmdbId": 225409,
+      "titulo": "Liberacion La direccion del ataque Principal (Osvobozhdenie Part 3)",
+      "video": "BA4KyvLfAM4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Liberation - Part 3 : Direction of the Main Blow",
+      "original": "Освобождение. Фильм 3-й. Направление главного удара",
+      "year": 1971,
+      "director": "Yuri Ozerov",
+      "runtime": 125,
+      "backdrop": "/yJVTAGMMe64jRsgYS6yQnVjRy9q.jpg",
+      "poster": "/qbaRDmGRTRQ4IiJRCf5v3q18GMN.jpg"
+    },
+    {
+      "tmdbId": 425348,
+      "titulo": "Liberacion La Batalla de Berlin (Osvobozhdenie Part 4)",
+      "video": "OOyMOlqjVKs",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Liberation - Part 4 : The Battle of Berlin",
+      "original": "Освобождение. Фильм 4-й. Битва за Берлин",
+      "year": 1971,
+      "director": "Yuri Ozerov",
+      "runtime": 79,
+      "backdrop": "/cewpGIX6NRLtwxTVxiB2s5Jf0zw.jpg",
+      "poster": "/7jG2dIlE4mwE5Gq98Kwc7Zki8uB.jpg"
+    },
+    {
+      "tmdbId": 425350,
+      "titulo": "Освобождение 5: Последний штурм",
+      "video": "6BI9C_1oFs8",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Liberation - Part 5 : The Last Assault",
+      "original": "Освобождение 5: Последний штурм",
+      "year": 1971,
+      "director": "Yuri Ozerov",
+      "runtime": 75,
+      "backdrop": "/fMn26gKobNFRlVGFjhnMOr9FNpQ.jpg",
+      "poster": "/7jG2dIlE4mwE5Gq98Kwc7Zki8uB.jpg"
+    },
+    {
+      "tmdbId": 263186,
+      "titulo": "Ночь над Чили",
+      "video": "H7uklzp41K8",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Night Over Chile",
+      "original": "Ночь над Чили",
+      "year": 1977,
+      "director": "Sebastián Alarcón, Aleksandr Kosarev",
+      "runtime": 111,
+      "backdrop": "/ifzabNcHAXkta9OBcR5dcqbnuc2.jpg",
+      "poster": "/k7MvwdljO6qNKVLCOV1klfhgagX.jpg"
+    },
+    {
+      "tmdbId": 20875,
+      "titulo": "Operación Y y otras aventuras de Shurik",
+      "video": "DQY754QIx6E",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Operation Y and Other Shurik's Adventures",
+      "original": "Операция «Ы» и другие приключения Шурика",
+      "year": 1965,
+      "director": "Leonid Gaidai",
+      "runtime": 95,
+      "backdrop": "/k9r86oHFo06ZC21zw2FkRD9wcJX.jpg",
+      "poster": "/UObZrxhJklRmaOepUS9iTs9x4f.jpg"
+    },
+    {
+      "tmdbId": 56477,
+      "titulo": "Мы из джаза",
+      "video": "TVXJ6SX5u1U",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "We're from Jazz",
+      "original": "Мы из джаза",
+      "year": 1983,
+      "director": "Karen Shakhnazarov",
+      "runtime": 89,
+      "backdrop": "/nxhPj6eYAPVTNZjFnb5jdTS7tHd.jpg",
+      "poster": "/9GAi8JBHSuWFwDnrkW4PskJQWBc.jpg"
+    },
+    {
+      "tmdbId": 65110,
+      "titulo": "Зимний вечер в Гаграх",
+      "video": "OWA2LghQyRo",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Winter Evening in Gagry",
+      "original": "Зимний вечер в Гаграх",
+      "year": 1985,
+      "director": "Karen Shakhnazarov",
+      "runtime": 88,
+      "backdrop": "/qZ9SryX2XjyRi6woJnr6NS0nJxX.jpg",
+      "poster": "/lSDiTnvE0jnPnHThgoNZs18MWCf.jpg"
+    },
+    {
+      "tmdbId": 862258,
+      "titulo": "Vladivostok",
+      "video": "slm86O8jhIc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "Vladivostok",
+      "original": "Владивосток",
+      "year": 2021,
+      "director": "Anton Bormatov",
+      "runtime": 97,
+      "backdrop": "/5K7PV0SkZ2S9XGEkkRYZIO765PI.jpg",
+      "poster": "/ertLJS2aRtPoWExA4JL66HUwl0m.jpg"
+    },
+    {
+      "tmdbId": 42275,
+      "titulo": "Не может быть!",
+      "video": "JdM2eBVIpqU",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "It Can't Be!",
+      "original": "Не может быть!",
+      "year": 1975,
+      "director": "Leonid Gaidai",
+      "runtime": 92,
+      "backdrop": "/Api3ej14ucvcRsqz89YS6IQe954.jpg",
+      "poster": "/rmxoa3hYcQxweULdO34BRoViqss.jpg"
+    },
+    {
+      "tmdbId": 81571,
+      "titulo": "Американская дочь",
+      "video": "lPPoVz2Xw-I",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "American Daughter",
+      "original": "Американская дочь",
+      "year": 1995,
+      "director": "Karen Shakhnazarov",
+      "runtime": 98,
+      "backdrop": "/4JDEAt1kk4afhW4uxBeJA3DOMuJ.jpg",
+      "poster": "/bovw43CPzHkvIM3pSfxLTIaAWUu.jpg"
+    },
+    {
+      "tmdbId": 54474,
+      "titulo": "Estrella: señal de socorro",
+      "video": "RxiKLT7SV_A",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "The Star",
+      "original": "Звезда",
+      "year": 2002,
+      "director": "Nikolay Lebedev",
+      "runtime": 97,
+      "backdrop": "/cVWSNDSC8pY7KBUq0CZbKXlmOLv.jpg",
+      "poster": "/66ZOdVlCRsDtSIhbNnpdK93s6lx.jpg"
+    },
+    {
+      "tmdbId": 56547,
+      "titulo": "Гараж",
+      "video": "VahEhy4HJu4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Garage",
+      "original": "Гараж",
+      "year": 1979,
+      "director": "Eldar Ryazanov",
+      "runtime": 101,
+      "backdrop": "/frnkWiz4yfkQrm4CplhpFSNg2OQ.jpg",
+      "poster": "/6RnHUa3h5Dfe1fRXjdvsJFDaWSO.jpg"
+    },
+    {
+      "tmdbId": 31648,
+      "titulo": "12 стульев",
+      "video": "d5GSQY4Lt-E",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "12 Chairs",
+      "original": "12 стульев",
+      "year": 1971,
+      "director": "Leonid Gaidai",
+      "runtime": 161,
+      "backdrop": "/tuoytAAyfcfvyuShMPEFkpqhR2O.jpg",
+      "poster": "/fVzfgLPgrEOti2svUqwyLCtIeML.jpg"
+    },
+    {
+      "tmdbId": 20803,
+      "titulo": "Ivan Vasilievich cambia de profesión",
+      "video": "l7eIIIPBNUc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Ivan Vasilyevich Changes His Profession",
+      "original": "Иван Васильевич меняет профессию",
+      "year": 1973,
+      "director": "Leonid Gaidai",
+      "runtime": 88,
+      "backdrop": "/z8125Gm4hadwQZOcFiZ7uor77E4.jpg",
+      "poster": "/67LEf1qzezdKrgjxRYKno5vYVra.jpg"
+    },
+    {
+      "tmdbId": 32336,
+      "titulo": "Вокзал для двоих",
+      "video": "bUya5DBvw_g",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Station for Two",
+      "original": "Вокзал для двоих",
+      "year": 1983,
+      "director": "Eldar Ryazanov",
+      "runtime": 142,
+      "backdrop": "/v1NhZcgFwf0kV60C9mpyLbHCz4F.jpg",
+      "poster": "/vEZC98nct2DdZyBzOn8HFC2F0UT.jpg"
+    },
+    {
+      "tmdbId": 66091,
+      "titulo": "Un romance despiadado",
+      "video": "_394TmF4DKY",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Ruthless Romance",
+      "original": "Жестокий романс",
+      "year": 1984,
+      "director": "Eldar Ryazanov",
+      "runtime": 142,
+      "backdrop": "/i9jxoPhQp7SE8CZYYQU3oG2mlKM.jpg",
+      "poster": "/ji88xUX6D5IQAU7SdTo0ZHupO1F.jpg"
+    },
+    {
+      "tmdbId": 38837,
+      "titulo": "Una pieza inacabada para piano mecánico",
+      "video": "XNrAhFUWimI",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "An Unfinished Piece for Player Piano",
+      "original": "Неоконченная пьеса для механического пианино",
+      "year": 1977,
+      "director": "Nikita Mijalkov",
+      "runtime": 98,
+      "backdrop": "/guY9U0bFpQ5rUpxcnCE4Bp3JqCq.jpg",
+      "poster": "/nMJ1sXrTwkKJwQdRBWRnXjQEmzJ.jpg"
+    },
+    {
+      "tmdbId": 83446,
+      "titulo": "Unos días en la vida de Oblomov",
+      "video": "LxEFja8NYac",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Oblomov",
+      "original": "Несколько дней из жизни И.И. Обломова",
+      "year": 1980,
+      "director": "Nikita Mijalkov",
+      "runtime": 140,
+      "backdrop": "/gwRS8rZMGLMhjauNZpoHJ9FI8Zt.jpg",
+      "poster": "/hp6Bf1xfU1uU9uoYI5j3rSmnbmF.jpg"
+    },
+    {
+      "tmdbId": 73100,
+      "titulo": "Раба любви",
+      "video": "Otr_5MVh_00",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "A Slave of Love",
+      "original": "Раба любви",
+      "year": 1976,
+      "director": "Nikita Mijalkov",
+      "runtime": 90,
+      "backdrop": "/sc703okgh7Rt3GbhhN9QTw7taBF.jpg",
+      "poster": "/4Rq4uS8DJ1VKBPIJFfKIxglviGb.jpg"
+    },
+    {
+      "tmdbId": 63107,
+      "titulo": "¡Qué viva México!",
+      "video": "5rknic8PmWI",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "¡Qué Viva México!",
+      "original": "Да здравствует Мексика!",
+      "year": 1979,
+      "director": "Sergei Eisenstein",
+      "runtime": 84,
+      "backdrop": "/nnxPFfZ5GAApA6Ww0zeMDOJIOvo.jpg",
+      "poster": "/yBlXOXozag5OGsNM9LEl8YPA4HY.jpg"
+    },
+    {
+      "tmdbId": 98200,
+      "titulo": "Третья Мещанская",
+      "video": "iX-UCLF-pnY",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Bed and Sofa",
+      "original": "Третья Мещанская",
+      "year": 1927,
+      "director": "Abram Room",
+      "runtime": 87,
+      "backdrop": "/5VL3Rh6jW7lNQH5ZBUqA01XNacy.jpg",
+      "poster": "/eHq6lswz6sk6d4eqw2gGDH5oq63.jpg"
+    },
+    {
+      "tmdbId": 57230,
+      "titulo": "El Viyi",
+      "video": "4YmQn6q36HQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Viy",
+      "original": "Вий",
+      "year": 1967,
+      "director": "Georgi Kropachyov, Konstantin Ershov",
+      "runtime": 78,
+      "backdrop": "/sNjRnpuMVSmavDnyWUiuTn6cY7T.jpg",
+      "poster": "/vm3M3T3qR77QFOhK5VAq906htuG.jpg"
+    },
+    {
+      "tmdbId": 39768,
+      "titulo": "Cuidado con el coche",
+      "video": "flkjrJyBiSg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Beware of the Car!",
+      "original": "Берегись автомобиля",
+      "year": 1966,
+      "director": "Eldar Ryazanov",
+      "runtime": 94,
+      "backdrop": "/8KvYrF6oax8ZUIzi0z3mQmVPQUW.jpg",
+      "poster": "/wSqpPo4rSH4OIwfLyUxRHqfqBZI.jpg"
+    },
+    {
+      "tmdbId": 20886,
+      "titulo": "Bienvenidos o prohibida la entrada a los extraños",
+      "video": "X-4LQzazwUs",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Welcome, or No Trespassing",
+      "original": "Добро пожаловать, или Посторонним вход воспрещен",
+      "year": 1964,
+      "director": "Elem Klimov",
+      "runtime": 73,
+      "backdrop": "/avCDRUMLMwoh4ATAgrWCAYdz0Nv.jpg",
+      "poster": "/u9CaUFPBKA0N0xvu0V7ftpVuZdc.jpg"
+    },
+    {
+      "tmdbId": 71393,
+      "titulo": "El frío verano del 53",
+      "video": "Fuelwdp8SCE",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Cold Summer of 1953",
+      "original": "Холодное лето пятьдесят третьего",
+      "year": 1988,
+      "director": "Aleksandr Proshkin",
+      "runtime": null,
+      "backdrop": "/yKVsApIMgQVGEvaVn2Tmr48OSp3.jpg",
+      "poster": "/aVSvsoYiyyiHyn0o5KRbph7breW.jpg"
+    },
+    {
+      "tmdbId": 147164,
+      "titulo": "El asesino del zar",
+      "video": "u_dvb1UFMJA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Assassin of the Tsar",
+      "original": "Цареубийца",
+      "year": 1991,
+      "director": "Karen Shakhnazarov",
+      "runtime": 98,
+      "backdrop": "/3bzdHjZkyUQ2NjhJZnfNMwlVr9N.jpg",
+      "poster": "/xI7ptfuiZRjAAoCoCfwRSltHu6a.jpg"
+    },
+    {
+      "tmdbId": 46741,
+      "titulo": "El cuarenta y uno",
+      "video": "USSRE6d6qcA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Forty-First",
+      "original": "Сорок первый",
+      "year": 1956,
+      "director": "Grigoriy Chukhray",
+      "runtime": 88,
+      "backdrop": "/5If6RAu3bukc476IoqiowLUKlGh.jpg",
+      "poster": "/nqvWL3i3mZsN3a9vgHg331YS9JI.jpg"
+    },
+    {
+      "tmdbId": 20870,
+      "titulo": "Афоня",
+      "video": "L9HATyYkZLs",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "es"
+      ],
+      "title_en": "Afonya",
+      "original": "Афоня",
+      "year": 1975,
+      "director": "Georgiy Daneliya",
+      "runtime": 92,
+      "backdrop": "/mRXBRZXbYqJmcrWVhT5xpPY43F.jpg",
+      "poster": "/6wp40fUEK8qlfqyFE1uvTV8bg4e.jpg"
+    },
+    {
+      "tmdbId": 50013,
+      "titulo": "Alas",
+      "video": "Q3xqC1h-eB8",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Wings",
+      "original": "Крылья",
+      "year": 1966,
+      "director": "Larisa Shepitko",
+      "runtime": 85,
+      "backdrop": "/ub2oe0ndOVkaPCQdfCu3kc6LjV9.jpg",
+      "poster": "/dWUoC27bFeoQlcOw9FtdIRgAfgA.jpg"
+    },
+    {
+      "tmdbId": 131349,
+      "titulo": "Tema",
+      "video": "X_LasBr5N08",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Theme",
+      "original": "Тема",
+      "year": 1979,
+      "director": "Gleb Panfilov",
+      "runtime": 98,
+      "backdrop": "/4MOGyaG8ko2Mre5ezphG3H8ZUW3.jpg",
+      "poster": "/uv3UfQceKtEooXdtTiVAr5a4SmO.jpg"
+    },
+    {
+      "tmdbId": 143887,
+      "titulo": "Tío Vania",
+      "video": "EF3A9mmRzGc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Uncle Vanya",
+      "original": "Дядя Ваня",
+      "year": 1970,
+      "director": "Andréi Konchalovski",
+      "runtime": 104,
+      "backdrop": "/vi2OSJrmJn51V4DcNZec5m7QQe4.jpg",
+      "poster": "/cRwKdaY8nftgXOiQebpUjBJpkIp.jpg"
+    },
+    {
+      "tmdbId": 83422,
+      "titulo": "Алые паруса",
+      "video": "Mhz-bn1ys4Y",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Scarlet Sails",
+      "original": "Алые паруса",
+      "year": 1961,
+      "director": "Aleksandr Ptushko",
+      "runtime": 88,
+      "backdrop": "/iqRi4cIbhmp5aZ1jBYdDuiDoeDg.jpg",
+      "poster": "/iCUlJ1Xaxv0bCsjXuFreyeKDhTf.jpg"
+    },
+    {
+      "tmdbId": 61266,
+      "titulo": "Accidente de caza",
+      "video": "HVQBlFwvD0o",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "My Tender and Affectionate Beast",
+      "original": "Мой ласковый и нежный зверь",
+      "year": 1978,
+      "director": "Emil Loteanu",
+      "runtime": 105,
+      "backdrop": "/gTCyXiB6YPzZdrePj7xf7dpdmNM.jpg",
+      "poster": "/tJAtWyIEV3aFUUKy0nYXJQwS2OZ.jpg"
+    },
+    {
+      "tmdbId": 62504,
+      "titulo": "Всадник по имени Смерть",
+      "video": "yidR9iA8SZc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Rider Named Death",
+      "original": "Всадник по имени Смерть",
+      "year": 2004,
+      "director": "Karen Shakhnazarov",
+      "runtime": 106,
+      "backdrop": "/szlYztG8UbXK324XXAN6RnXsdNG.jpg",
+      "poster": "/ArVm8bE0zW2f7pH0mOOdHk8tcY9.jpg"
+    },
+    {
+      "tmdbId": 72892,
+      "titulo": "Aeropuerto en llamas",
+      "video": "FVeQztp0AjE",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Air Crew",
+      "original": "Экипаж",
+      "year": 1980,
+      "director": "Aleksandr Mittá",
+      "runtime": null,
+      "backdrop": "/s2lO59YNCmrXuCh2O1QiHR7fsMN.jpg",
+      "poster": "/iF9yDXGKdxZdQa7KtaU3yRfjIgw.jpg"
+    },
+    {
+      "tmdbId": 206424,
+      "titulo": "Libertad, dulce palabra",
+      "video": "cYUlJ4eHxcc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "es"
+      ],
+      "title_en": "This Sweet Word – Liberty",
+      "original": "Это сладкое слово - свобода!",
+      "year": 1973,
+      "director": "Vytautas Žalakevičius",
+      "runtime": 163,
+      "backdrop": "/cIT6iC6ac4pYtRcw2715kv8kdfo.jpg",
+      "poster": "/cpftGNlMYcC2sydq6TflcocItX9.jpg"
+    },
+    {
+      "tmdbId": 118153,
+      "titulo": "La Espada y el Dragón",
+      "video": "uopfqauEz64",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "es"
+      ],
+      "title_en": "Ilya Muromets",
+      "original": "Илья Муромец",
+      "year": 1956,
+      "director": "Aleksandr Ptushko",
+      "runtime": 91,
+      "backdrop": "/dOqFKzcTRPOuAjBpNevHLODP5Zj.jpg",
+      "poster": "/nBRxQq1ySSLh37xmNMWJjWfccl1.jpg"
+    },
+    {
+      "tmdbId": 72819,
+      "titulo": "El pabellón Nº 6",
+      "video": "7lDz_9RW5zA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "title_en": "Ward No. 6",
+      "original": "Палата N°6",
+      "year": 2009,
+      "director": "Karen Shakhnazarov, Aleksandr Gornovsky",
+      "runtime": 83,
+      "backdrop": "/z2Rphds9uR6C3YtrdwaIYTzJgJK.jpg",
+      "poster": "/6PQaktad8zXZ8V6p2hX5XKDF6te.jpg"
+    },
+    {
+      "tmdbId": 83620,
+      "titulo": "Los parientes",
+      "video": "du-1H8aLtj8",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "title_en": "Kin",
+      "original": "Родня",
+      "year": 1982,
+      "director": "Nikita Mijalkov",
+      "runtime": 98,
+      "backdrop": "/aLCEyxpDyQMRSfbGK1omr0kQrKi.jpg",
+      "poster": "/ot4Qm4lPBKEeWvT3f1qlY45mqgH.jpg"
+    },
+    {
+      "tmdbId": 91261,
+      "titulo": "История Аси Клячиной, которая любила, да не вышла замуж",
+      "video": "O6Ab-0yNmYQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Story of Asya Klyachina, Who Loved, But Did Not Marry",
+      "original": "История Аси Клячиной, которая любила, да не вышла замуж",
+      "year": 1966,
+      "director": "Andréi Konchalovski",
+      "runtime": 93,
+      "backdrop": "/lTN3LGGj5VUEFpruVLHMhXmesyU.jpg",
+      "poster": "/lSD150yCfGzXywF7KKqRK7LIKTC.jpg"
+    },
+    {
+      "tmdbId": 146521,
+      "titulo": "Начало неведомого века",
+      "video": "3yAWXXqWVdg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Beginning of an Unknown Era",
+      "original": "Начало неведомого века",
+      "year": 1967,
+      "director": "Larisa Shepitko, Andrey Smirnov",
+      "runtime": 73,
+      "backdrop": "/diwiy9QIidKloFfKGlWlh24RwzX.jpg",
+      "poster": "/e99SMRhIrUrWIldBWhFZ1PZjcTT.jpg"
+    },
+    {
+      "tmdbId": 38361,
+      "titulo": "Amigo entre mis enemigos",
+      "video": "e0ECy37ayUw",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "At Home Among Strangers, a Stranger Among His Own",
+      "original": "Свой среди чужих, чужой среди своих",
+      "year": 1974,
+      "director": "Nikita Mijalkov",
+      "runtime": 97,
+      "backdrop": "/zjrofF5d9znhWavasqKVhWtkRtE.jpg",
+      "poster": "/mgc3FFUajGtbMPRQ6aK4dp33Yy9.jpg"
+    },
+    {
+      "tmdbId": 27920,
+      "titulo": "Серёжа",
+      "video": "i9SxQkt-Kyc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "A Summer to Remember",
+      "original": "Серёжа",
+      "year": 1960,
+      "director": "Igor Talankin, Georgiy Daneliya",
+      "runtime": 80,
+      "backdrop": "/eg0nfBKSDcP7ev3Gr1c9BMEtJh6.jpg",
+      "poster": "/p5efoGSjO0Zo5kdQv6rROkHnFCp.jpg"
+    },
+    {
+      "tmdbId": 20946,
+      "titulo": "Сказка о потерянном времени",
+      "video": "rmyF-XTrHeU",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "A Tale of Lost Times",
+      "original": "Сказка о потерянном времени",
+      "year": 1964,
+      "director": "Aleksandr Ptushko",
+      "runtime": 76,
+      "backdrop": "/9p2kurCrfXEy4lVUD84UDJE9SNF.jpg",
+      "poster": "/5ricYxT86cFr0GCNqJEyxiRP3ML.jpg"
+    },
+    {
+      "tmdbId": 190785,
+      "titulo": "Cielo despejado",
+      "video": "xWBsKDLzq20",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Clear Skies",
+      "original": "Чистое небо",
+      "year": 1961,
+      "director": "Grigoriy Chukhray",
+      "runtime": 110,
+      "backdrop": "/xg04oNSwfrtsAUeOGb88MbZvRgk.jpg",
+      "poster": "/mUY8f3vn2jXb2ItVDAG6PknEaqJ.jpg"
+    },
+    {
+      "tmdbId": 97666,
+      "titulo": "Ширли-мырли",
+      "video": "_v3Kl79PMuE",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "What a Mess!",
+      "original": "Ширли-мырли",
+      "year": 1995,
+      "director": "Vladímir Menshov",
+      "runtime": 143,
+      "backdrop": "/8I931Yn7331fFeS0sB52xJDmwA1.jpg",
+      "poster": "/aboB73RjkfM3oqxTad0lF9JRLGw.jpg"
+    },
+    {
+      "tmdbId": 14495,
+      "titulo": "La flor de piedra",
+      "video": "k6QNtZRtsjM",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "pt"
+      ],
+      "title_en": "Stone Flower",
+      "original": "Каменный цветок",
+      "year": 1946,
+      "director": "Aleksandr Ptushko",
+      "runtime": 78,
+      "backdrop": "/y2jsy6JP1eqgLi6w20pcMh0P8AE.jpg",
+      "poster": "/1uaOGsu6EeqH6eIxdChelDorTMJ.jpg"
+    },
+    {
+      "tmdbId": 37128,
+      "titulo": "Весёлые ребята",
+      "video": "chDRXQ77IgA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Jolly Fellows",
+      "original": "Весёлые ребята",
+      "year": 1934,
+      "director": "Grigori Aleksandrov",
+      "runtime": 96,
+      "backdrop": "/9K4dDhCV5ZnwYZqFufoe4L70xXU.jpg",
+      "poster": "/uZPpYqIKEY3GlzpdMgLSJxkiRWQ.jpg"
+    },
+    {
+      "tmdbId": 131958,
+      "titulo": "Где находится нофелет?",
+      "video": "MS9Mq2ZfW1s",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Where Is Enohp Located?",
+      "original": "Где находится нофелет?",
+      "year": 1988,
+      "director": "Gerald Bezhanov",
+      "runtime": 78,
+      "backdrop": "/gZOqm5O4tIGOSgEQ0kkcAuutnbW.jpg",
+      "poster": "/qbkt8hjMxf6H054K4YiRxtWSv1H.jpg"
+    },
+    {
+      "tmdbId": 27861,
+      "titulo": "Мимино",
+      "video": "P4k2LNPRV-0",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en",
+        "fr"
+      ],
+      "title_en": "Mimino",
+      "original": "Мимино",
+      "year": 1977,
+      "director": "Georgiy Daneliya",
+      "runtime": 97,
+      "backdrop": "/sk2vIjjqxr8aBeCGx1zSxpscvzF.jpg",
+      "poster": "/61reasUU2uxRFQhxfKdvVHHMOsl.jpg"
+    },
+    {
+      "tmdbId": 63304,
+      "titulo": "La balada del Húsar",
+      "video": "929O4WzLRDg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Ballad of a Hussar",
+      "original": "Гусарская баллада",
+      "year": 1963,
+      "director": "Eldar Ryazanov",
+      "runtime": 96,
+      "backdrop": "/1eA14ee9HceViYc2vHe5e7T8HAK.jpg",
+      "poster": "/4Bzy43hgPcFKF4OYH5ih3Jrzadn.jpg"
+    },
+    {
+      "tmdbId": 149170,
+      "titulo": "Дворянское гнездо",
+      "video": "QjdiwagdPIQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "A Nest of Gentry",
+      "original": "Дворянское гнездо",
+      "year": 1969,
+      "director": "Andréi Konchalovski",
+      "runtime": 111,
+      "backdrop": "/lXkW7tumbkUc5MUjuH8N0neLYs2.jpg",
+      "poster": "/dB8rXbT5rJtxYXhmRsnU8AT3Tjf.jpg"
+    },
+    {
+      "tmdbId": 63258,
+      "titulo": "Карнавальная ночь",
+      "video": "TxrtUnWBCeI",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Carnival Night",
+      "original": "Карнавальная ночь",
+      "year": 1956,
+      "director": "Eldar Ryazanov",
+      "runtime": 78,
+      "backdrop": "/tbt8vxgw6Zkrzc1YvCKw4Rul8ef.jpg",
+      "poster": "/yQ0Vk0FifhPr21K7oGqBSSkiXF9.jpg"
+    },
+    {
+      "tmdbId": 222468,
+      "titulo": "Сны",
+      "video": "LOBTHu00w0g",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Dreams",
+      "original": "Сны",
+      "year": 1993,
+      "director": "Aleksandr Borodyanskiy, Karen Shakhnazarov",
+      "runtime": 78,
+      "backdrop": "/4pNXRnls4m5wBBtlePriLlkGPJC.jpg",
+      "poster": "/iGEoEW68pMfSBDZ57oi7In2rlBm.jpg"
+    },
+    {
+      "tmdbId": 48676,
+      "titulo": "Первый учитель",
+      "video": "dAkZ4s6jJjc",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The First Teacher",
+      "original": "Первый учитель",
+      "year": 1965,
+      "director": "Andréi Konchalovski",
+      "runtime": 100,
+      "backdrop": "/buyW2sd5Vftp8sqFa2wZNxoB5CB.jpg",
+      "poster": "/17aPizqOFn7asj4gxQ24taI9duk.jpg"
+    },
+    {
+      "tmdbId": 20871,
+      "titulo": "Caballeros afortunados",
+      "video": "XukcyHljlCE",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Gentlemen of Fortune",
+      "original": "Джентльмены удачи",
+      "year": 1971,
+      "director": "Aleksandr Sery",
+      "runtime": 88,
+      "backdrop": "/ky6bvpEtk1cpmIDiV2hXsCXwiNs.jpg",
+      "poster": "/cpLjQbg1Ddxq0inv2p8s8MhxuXL.jpg"
+    },
+    {
+      "tmdbId": 50186,
+      "titulo": "Табор уходит в небо",
+      "video": "wo8Mi4bFq8g",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Gypsy Camp Vanishes Into the Blue",
+      "original": "Табор уходит в небо",
+      "year": 1976,
+      "director": "Emil Loteanu",
+      "runtime": null,
+      "backdrop": "/wuZPUSahUaZc0f8D8jNd1vMpaqH.jpg",
+      "poster": "/7yuGZASBuwrvn7y6fxoNdfWWg8a.jpg"
+    },
+    {
+      "tmdbId": 104810,
+      "titulo": "Июльский дождь",
+      "video": "37LJpExHdLQ",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "July Rain",
+      "original": "Июльский дождь",
+      "year": 1967,
+      "director": "Marlen Khutsiyev",
+      "runtime": 109,
+      "backdrop": "/ivnknwHWZdYsMIPVj4uWHTtvKzu.jpg",
+      "poster": "/mMD2WIiZrqlZw86weKSfrEAuBX0.jpg"
+    },
+    {
+      "tmdbId": 306739,
+      "titulo": "Добряки",
+      "video": "8T7jjfQocg0",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Kind Men",
+      "original": "Добряки",
+      "year": 1980,
+      "director": "Karen Shakhnazarov",
+      "runtime": 82,
+      "backdrop": "/nOxIcs9P0X2pWNqaRd9V842o5Bf.jpg",
+      "poster": "/oN3VNoF961XazVTWdDyIi6n1ACa.jpg"
+    },
+    {
+      "tmdbId": 63306,
+      "titulo": "Кубанские казаки",
+      "video": "kzyQFBoN4qg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Cossacks of the Kuban",
+      "original": "Кубанские казаки",
+      "year": 1950,
+      "director": "Ivan Pyryev",
+      "runtime": null,
+      "backdrop": "/gEA7Y6TLhccdscEgSVWsQHJBMSq.jpg",
+      "poster": "/zeUKkTx3CdGJRtYEnTaAogfTtKu.jpg"
+    },
+    {
+      "tmdbId": 333270,
+      "titulo": "Consigna: amor y libertad",
+      "video": "8o6amP0RPyk",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Life Is Beautiful",
+      "original": "La vita è bella",
+      "year": 1979,
+      "director": "Grigoriy Chukhray",
+      "runtime": 101,
+      "backdrop": "/yyZwQLeJWXQBeyZwFiCd17xnvlJ.jpg",
+      "poster": "/yOzBy5OwK0YmbDZeTm6NaY8MnIQ.jpg"
+    },
+    {
+      "tmdbId": 53837,
+      "titulo": "Лунная радуга",
+      "video": "Luzg5_FNXrY",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Moon Rainbow",
+      "original": "Лунная радуга",
+      "year": 1983,
+      "director": "Andrei Yermash",
+      "runtime": 88,
+      "backdrop": "/jnm33o0cNZIErTIOz172OtRx0b0.jpg",
+      "poster": "/uqdFzlbJ0Nwtww27R3jJy5voBHH.jpg"
+    },
+    {
+      "tmdbId": 71051,
+      "titulo": "Спортлото-82",
+      "video": "UA0Bq306Nq4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "SportLotto - 82",
+      "original": "Спортлото-82",
+      "year": 1982,
+      "director": "Leonid Gaidai",
+      "runtime": null,
+      "backdrop": "/stnOZzvpyc3R04GFoiMxHq02qae.jpg",
+      "poster": "/bUsKu4NPaBT8eLTlfVOV5kK71CS.jpg"
+    },
+    {
+      "tmdbId": 67845,
+      "titulo": "Soviet: la respuesta",
+      "video": "rALCUZv_cyk",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Detached Mission",
+      "original": "Одиночное плавание",
+      "year": 1986,
+      "director": "Mikhail Tumanishvili",
+      "runtime": 96,
+      "backdrop": "/hSdXXYBwwaai5AtkkWaEn7CXUre.jpg",
+      "poster": "/zDNlK4TOzBIKr9oLrpwzOPazoWd.jpg"
+    },
+    {
+      "tmdbId": 127141,
+      "titulo": "The Tavern on Pyatnitskaya 8Traktir na Pyatnitskoy)",
+      "video": "0Jfalzt0cIo",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Tavern on Pyatnitskaya",
+      "original": "Трактир на Пятницкой",
+      "year": 1978,
+      "director": "Alexandr Faintsimmer",
+      "runtime": 85,
+      "backdrop": "/o7ZiWVCKhJbPT6YFXyGYX2m5kye.jpg",
+      "poster": "/fPVJR3GDKaZqjndoVmOsHRS7NA1.jpg"
+    },
+    {
+      "tmdbId": 65716,
+      "titulo": "Суета сует",
+      "video": "WlXPIJX2xwM",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Fuss of the Fusses",
+      "original": "Суета сует",
+      "year": 1979,
+      "director": "Alla Surikova",
+      "runtime": 87,
+      "backdrop": "/selwh9JeiYWNMrr7E3Zat4LVJUJ.jpg",
+      "poster": "/pP8epMslX4wXq0FzHwMXP7EUZ0k.jpg"
+    },
+    {
+      "tmdbId": 530501,
+      "titulo": "Белые ночи",
+      "video": "_XCPFsWl1tg",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "White Nights",
+      "original": "Белые ночи",
+      "year": 1960,
+      "director": "Ivan Pyryev",
+      "runtime": 97,
+      "backdrop": "/7VZpxq1GCkqGKQrIhi8iCadN3HH.jpg",
+      "poster": "/mxGVQLn8WwjeooyC58yCFdF3HxN.jpg"
+    },
+    {
+      "tmdbId": 20975,
+      "titulo": "Девчата",
+      "video": "4GskjSBw9lA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Girls",
+      "original": "Девчата",
+      "year": 1962,
+      "director": "Yuri Chulyukin",
+      "runtime": 96,
+      "backdrop": "/8bgqAgtG2IW8q04lDVfkNTzP5dL.jpg",
+      "poster": "/2bPUOZAgpQmv9TlGbj5qtTsiF7q.jpg"
+    },
+    {
+      "tmdbId": 65142,
+      "titulo": "Самая обаятельная и привлекательная",
+      "video": "eXaYYMvmNZ4",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "The Most Charming and Attractive",
+      "original": "Самая обаятельная и привлекательная",
+      "year": 1985,
+      "director": "Gerald Bezhanov",
+      "runtime": 89,
+      "backdrop": "/bVMrrI8ZamKlKp3l9Kzcp8Bu2yB.jpg",
+      "poster": "/phy8a5Gja6avjQFialfRMNXKqNA.jpg"
+    },
+    {
+      "tmdbId": 57778,
+      "titulo": "Las increíbles aventuras de unos italianos en Rusia",
+      "video": "VHWQr77axHA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Unbelievable Adventures of Italians in Russia",
+      "original": "Невероятные приключения итальянцев в России",
+      "year": 1974,
+      "director": "Eldar Ryazanov",
+      "runtime": 104,
+      "backdrop": "/ksf9cbKl4anahWrqb6fo96iRnLB.jpg",
+      "poster": "/1zI0YnlxTGKBZcydGAjjhRVUhq2.jpg"
+    },
+    {
+      "tmdbId": 53194,
+      "titulo": "El fascismo ordinario",
+      "video": "MLR3g6E2pZA",
+      "canal": "Mosfilm",
+      "subtitulos": [
+        "en"
+      ],
+      "title_en": "Triumph Over Violence",
+      "original": "Обыкновенный фашизм",
+      "year": 1965,
+      "director": "Mikhail Romm",
+      "runtime": 138,
+      "backdrop": "/8om2YlmUXDPwbyw2p7lU11CRN38.jpg",
+      "poster": "/gb16emau72f1xMfinHpzqixcQYp.jpg"
+    }
+  ]
+}

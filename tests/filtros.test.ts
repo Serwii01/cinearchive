@@ -39,6 +39,10 @@ describe('comparador', () => {
   ];
   const ids = (orden: string) => lista.slice().sort(comparador(orden)).map((d) => d.idx);
 
+  it('idx: tal como venían del servidor', () => {
+    expect(ids('idx')).toEqual(['0', '1', '2', '3']);
+  });
+
   it('por año, de antiguo a reciente y al revés; empate, como venían', () => {
     expect(ids('old')).toEqual(['1', '2', '3', '0']);
     expect(ids('new')).toEqual(['0', '2', '3', '1']);
