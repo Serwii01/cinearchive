@@ -10,7 +10,7 @@ La web está en producción y tiene usuarios. Romperla es peor que tardar más.
 1. **Antes de tocar nada**: lee `STATUS.md` (estado y pendientes) y, enteros, los archivos que vayas a cambiar. Busca cómo se hace ya algo parecido en el repo y cópialo; no inventes otra forma.
 2. **Una tarea cada vez, en su propia rama**: `git switch -c <tarea-corta>`. En `main` solo cambios de contenido (JSON de `src/data/`, `STATUS.md`), y también con `npm run comprobar` en verde.
 3. **Cambios pequeños.** Si una tarea pide tocar más de ~8 archivos, para y propón un plan por partes antes de seguir.
-4. **Comprueba siempre**: `npm run comprobar` (tests, build, migraciones, JSON y secretos) tiene que acabar en «Todo bien» antes de cada commit. Si falla, arréglalo; nunca desactives ni borres un test para que pase.
+4. **Comprueba siempre**: `npm run comprobar` (tests, build, tipos, migraciones, JSON y secretos) tiene que acabar en «Todo bien» antes de cada commit. Si falla, arréglalo; nunca desactives ni borres un test para que pase.
 5. **No des por hecho que algo funciona**: si cambias una página, ábrela con `npm run dev` y mírala.
 6. **Commit, push y despliegue los decide Sergio**: pregunta antes. Al terminar, actualiza `STATUS.md` y, si es una versión, `src/data/changelog.json`.
 7. **Si no estás seguro, pregunta.** Mejor una pregunta que un arreglo a ciegas.
@@ -57,7 +57,8 @@ npm install
 npm run dev           # http://localhost:4321 (lee .env si existe)
 npm run build && npm start
 npm test              # vitest run
-npm run comprobar     # antes de cada commit: tests, build y comprobaciones de seguridad
+npm run comprobar     # antes de cada commit: tests, build, tipos y comprobaciones de seguridad
+npm run tipos         # solo los tipos (tsc; necesita haber hecho un build antes)
 npm run db:generate   # tras tocar src/db/schema.ts (commitea drizzle/)
 npm run db:migrate
 node --env-file=.env scripts/<script>.mjs   # generadores que usan TMDB

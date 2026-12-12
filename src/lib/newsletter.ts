@@ -158,7 +158,7 @@ export async function startSend(issue: NewsletterIssue = CURRENT_ISSUE): Promise
   const actual = job;
   void (async () => {
     for (const d of lista) {
-      const ok = await sendEmail({ to: d.email, ...buildIssueEmail(issue, normalizeLang(d.locale), d.id) }).catch(() => false);
+      const ok = await sendEmail({ to: d.email, ...buildIssueEmail(issue, normalizeLang(d.locale ?? undefined), d.id) }).catch(() => false);
       if (ok) {
         actual.sent++;
         await db.insert(newsletterSends).values({ issue: issue.id, userId: d.id }).onConflictDoNothing();

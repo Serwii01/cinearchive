@@ -22,7 +22,7 @@ describe('boletín de novedades', () => {
     expect(c.html).toContain('https://cinearchive.es/eu/estrenos#el-dia');
     expect(c.html).toContain('/eu/newsletter/baja?u=ana');
     expect(c.text).toContain('/eu/newsletter/baja?u=ana');
-    expect(c.subject).toBe(CURRENT_ISSUE.copy.eu.subject);
+    expect(c.subject).toBe(CURRENT_ISSUE.copy.eu?.subject);
     expect(c.replyTo).toBe('contacto@cinearchive.es');
   });
 
@@ -35,8 +35,8 @@ describe('boletín de novedades', () => {
     for (const issue of ISSUES) {
       const rutas = issue.copy.es.items.map((i) => i.path);
       for (const lang of ['en', 'gl', 'eu', 'ca'] as const) {
-        expect(issue.copy[lang].items.map((i) => i.path), `${issue.id} ${lang}`).toEqual(rutas);
-        expect(issue.copy[lang].subject).toBeTruthy();
+        expect(issue.copy[lang]?.items.map((i) => i.path), `${issue.id} ${lang}`).toEqual(rutas);
+        expect(issue.copy[lang]?.subject).toBeTruthy();
       }
     }
   });

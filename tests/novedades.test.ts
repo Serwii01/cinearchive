@@ -35,7 +35,7 @@ describe('esNovedad', () => {
 });
 
 describe('novedades y escaparate', () => {
-  const viejas = [{ id: 'v1' }, { id: 'v2' }, { id: 'v3' }];
+  const viejas: Array<{ id: string; alta?: string }> = [{ id: 'v1' }, { id: 'v2' }, { id: 'v3' }];
   const lista = [
     ...viejas,
     { id: 'pasada', alta: '2026-12-10' },

@@ -50,7 +50,7 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - `npm run comprobar` (scripts/comprobar.mjs): tests, build y, además, migraciones existentes modificadas, `.env` versionado y JSON de `src/data/` rotos. `--rapido` sin build.
 - `.gemini/settings.json`: Gemini CLI lee `AGENTS.md` y guarda punto de restauración.
 - docs/mantenimiento.md (tareas habituales paso a paso) y docs/trabajar-con-gemini.md (cómo pedirle las cosas y cuándo parar).
-- `tsc --noEmit` da 18 errores antiguos (casi todos en tests: novedades, newsletter, films-cache); la CI no los mira y por eso `comprobar` tampoco. Arreglarlos permitiría añadirlo.
+- Tipos: arreglados los 18 errores antiguos de `tsc`; ahora `npm run tipos` va en la CI (después del build, que genera `.astro/`) y en `comprobar`. Los `.astro` no los mira tsc (haría falta @astrojs/check).
 
 ### 2026-12-11 (responsividad y cuadrículas)
 - Revisión de 50 páginas a 375, 768, 1024 y 1440 px (desbordes, textos que se salen, últimas filas a medias). Ninguna desbordaba en horizontal.

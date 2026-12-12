@@ -1,7 +1,7 @@
 // npm run comprobar: lo que hay que pasar antes de cada commit.
 //
 // Existe para trabajar con agentes de IA menos fiables (Gemini CLI y otros) sin
-// que un error llegue a cinearchive.es. Hace lo mismo que la CI (tests y build)
+// que un error llegue a cinearchive.es. Hace lo mismo que la CI (tests, build y tipos)
 // y además vigila los errores que la CI no ve y que más daño harían en el VPS:
 // tocar una migración ya aplicada, versionar secretos o romper un JSON de datos.
 //
@@ -9,7 +9,7 @@
 //      npm run comprobar -- --rapido (sin build, para ir probando)
 
 import { execSync, spawnSync } from 'node:child_process';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const rapido = process.argv.includes('--rapido');
@@ -73,9 +73,11 @@ function revisarJson(dir) {
 }
 revisarJson('src/data');
 
-// 5. Tests (incluye el de i18n: todo texto en los 5 idiomas) y build, como la CI.
+// 5. Tests (incluye el de i18n: todo texto en los 5 idiomas), build y tipos, como la CI.
+//    Los tipos necesitan .astro/, que genera el build: en --rapido solo si ya existe.
 paso('Tests', 'npx vitest run');
 if (!rapido) paso('Build', 'npm run build');
+if (!rapido || existsSync('.astro')) paso('Tipos', 'npx tsc --noEmit');
 
 console.log('\n== Resultado ==');
 for (const a of avisos) console.log(`AVISO: ${a}`);

@@ -1,5 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
+import type { FilmLocations } from '../src/lib/wikidata';
 
 vi.mock('../src/db/client', () => ({ db: {} }));
 const { hayQueGuardar, wikidataAlDia, sirveLaCache } = await import('../src/lib/films');
@@ -29,7 +30,7 @@ describe('films_cache: cuándo se reescribe la fila de una ficha', () => {
 });
 
 describe('localizaciones de Wikidata', () => {
-  const lugares = { filming: [], narrative: [] };
+  const lugares: FilmLocations = { v: 2, filming: [], narrative: [] };
 
   it('sirven si tienen formato actual y menos de 60 días', () => {
     expect(wikidataAlDia(lugares, hace(10 * DIA), ahora)).toBe(true);

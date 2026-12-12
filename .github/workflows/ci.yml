@@ -29,6 +29,9 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      # Los tipos, después del build: necesitan los de Astro que genera en .astro/.
+      # Pillan campos mal escritos y datos con forma equivocada que un test no mira.
+      - run: npm run tipos
 
   imagenes:
     # Solo lo que pasa los tests llega a una imagen: un commit roto no se despliega.

@@ -8,7 +8,7 @@
  */
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
-import sharp from 'sharp';
+import sharp, { type OverlayOptions } from 'sharp';
 import { EB_GARAMOND_600, SPACE_MONO_400, SPACE_MONO_700 } from './fonts.data';
 
 export const STORY_W = 1080;
@@ -130,7 +130,7 @@ export async function buildBackground(posters: Buffer[]): Promise<Buffer> {
   const cols = 3, rows = 4;
   const cw = Math.ceil(STORY_W / cols); // 360
   const ch = Math.ceil(STORY_H / rows); // 480
-  const composites: sharp.OverlayOptions[] = [];
+  const composites: OverlayOptions[] = [];
   for (let i = 0; i < cols * rows; i++) {
     const src = posters[i % posters.length];
     try {

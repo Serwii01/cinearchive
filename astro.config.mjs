@@ -8,6 +8,7 @@ import swVersion from './integrations/sw-version.mjs';
 const SITE = process.env.SITE_URL ?? 'https://cinearchive.es';
 
 /** Quita la barra final de una URL absoluta, salvo la de la raíz del dominio. */
+/** @param {string} url */
 const sinBarra = (url) => url.replace(/^(https?:\/\/[^/]+\/.+?)\/+$/, '$1');
 
 // https://astro.build/config
