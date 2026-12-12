@@ -23,7 +23,7 @@ La web está en producción y tiene usuarios. Romperla es peor que tardar más.
 - `.github/workflows/ci.yml`: es lo que impide que un commit roto llegue al VPS.
 - Nada de `git push --force`, `git reset --hard`, `DROP`/`DELETE` en la base de producción ni borrar datos de usuarios.
 
-Tareas habituales paso a paso: `docs/mantenimiento.md`.
+Tareas habituales paso a paso: `docs/mantenimiento.md`. **Añadir contenido** (películas de dominio público, YouTube, libros, revistas, artículos, colecciones, dosieres, juegos): `docs/anadir-contenido.md`; si la tarea es solo de contenido, no se toca código.
 
 ## Stack
 - **Astro 7 en modo SSR** (`@astrojs/node` 11 standalone). El contenido editorial se prerenderiza; lo dinámico va por servidor.

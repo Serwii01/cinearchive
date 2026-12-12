@@ -20,3 +20,6 @@ backups/
 
 # Candidatos y caché de scripts/fetch-critica.mjs (se revisan a mano)
 scripts/.critica/
+
+# Candidatas de scripts/buscar-youtube.mjs (se revisan a mano)
+scripts/.youtube/

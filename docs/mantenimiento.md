@@ -1,7 +1,8 @@
 # Mantenimiento de Cine Archive
 
 Las tareas que se repiten, paso a paso, para hacerlas a mano o pedírselas a
-cualquier agente de IA. Las reglas generales están en `AGENTS.md`.
+cualquier agente de IA. Las reglas generales están en `AGENTS.md`; cómo añadir
+cada tipo de contenido (también películas de YouTube), en `docs/anadir-contenido.md`.
 
 **Regla de oro:** nada llega al VPS sin `npm run comprobar` en verde en tu
 equipo y la CI en verde en GitHub. Si algo se rompe en producción, primero
