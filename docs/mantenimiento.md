@@ -11,7 +11,7 @@ vuelves atrás (apartado 5) y después lo arreglas con calma.
 
 ## 1. Altas de los jueves (2 películas, 2 libros, 2 revistas)
 
-Lo programado llega hasta el **24-12-2026**; los artículos, hasta el
+Lo programado llega hasta el **21-01-2027**; los artículos, hasta el
 **18-02-2027**. A partir de ahí, cada semana:
 
 1. Elige las piezas en Internet Archive (dominio público). Para películas,
