@@ -7,6 +7,9 @@ import Ensayo from '../../components/Ensayo.astro';
 import MontajeIdeas from '../../components/MontajeIdeas.astro';
 import PlanosCine from '../../components/PlanosCine.astro';
 import MarcaEscuela from '../../components/MarcaEscuela.astro';
+import ProgramaFabrica from '../../components/ProgramaFabrica.astro';
+import PlatoLibre from '../../components/PlatoLibre.astro';
+import MesaColor from '../../components/MesaColor.astro';
 import TiempoEscena from '../../components/TiempoEscena.astro';
 import RodajeBus from '../../components/RodajeBus.astro';
 import CuadernoTaller from '../../components/CuadernoTaller.astro';
@@ -25,7 +28,9 @@ import { useTranslations, localizePath, normalizeLang } from '../../i18n/ui';
 const lang = normalizeLang(Astro.params.lang);
 if (!Astro.locals.user) return Astro.redirect(localizePath(lang, 'login'));
 const t = useTranslations(lang);
-const filas = await db.select({
+const mesas = ['studio','color', ...LECCIONES] as const;
+const lab = mesas.find(id => id === Astro.url.searchParams.get('lab'));
+const filas = lab ? [] : await db.select({
   lesson: learningProgress.lesson,
   completed: learningProgress.completed,
   updatedAt: learningProgress.updatedAt,
@@ -41,12 +46,12 @@ const controles = [
   ['fill', 0, 100, 1, 35, '%'],
 ] as const;
 const campus = localizePath(lang,'aprender');
-const actual = LECCIONES.find((id) => id === Astro.url.searchParams.get('leccion'));
+const actual = lab ? (lab === 'color' || lab === 'studio' ? undefined : lab) : LECCIONES.find(id => id === Astro.url.searchParams.get('leccion'));
 const curso = fundamentos[lang];
 const completo = hechas.size === LECCIONES.length;
 // Las posiciones varían entre sesiones, pero se mantienen al revisar un intento.
 const orden = createHash('sha256').update('quiz/' + Astro.locals.session!.id + '/' + actual).digest();
-const preguntas = actual ? [...curso[actual].temas, ...aplicacion[lang][actual]].map((tema,i) => {
+const preguntas = actual && !lab ? [...curso[actual].temas, ...aplicacion[lang][actual]].map((tema,i) => {
   const indices = [0,1,2];
   if (orden[i] % 2) indices.reverse();
   const giro = orden[i+6] % 3;
@@ -57,17 +62,44 @@ const talleres = {
   camera:'camLab', script:'scene', edit:'desk', lighting:'lightLab',
   sound:'soundLab', staging:'rehearsal', meaning:'projector',
 } as const;
+const ejercicios = { camera:'camera', script:'script', edit:'edit', lighting:'shadow', sound:'cue', staging:'gaze', meaning:'crowd' } as const;
 const memoria = 'curso-' + actual;
-const intento = actual ? Astro.cookies.get(memoria)?.value ?? '' : '';
+const intento = actual && !lab ? Astro.cookies.get(memoria)?.value ?? '' : '';
 if (intento) Astro.cookies.delete(memoria, { path: campus });
 const resultado = actual ? corregir(actual, intento) : null;
 const superada = actual && hechas.has(actual);
 const proxima = actual && LECCIONES.slice(LECCIONES.indexOf(actual)+1).find((id)=>!hechas.has(id)) || siguiente;
 const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left font-medium text-on-accent';
 ---
-<BaseLayout noindex title={actual ? t(`learn.${actual}`)+' · '+t('learn.title') : t('learn.title')} description={t('learn.intro')}>
+<BaseLayout noindex title={lab ? t('lab.title') : actual ? t(`learn.${actual}`)+' · '+t('learn.title') : t('learn.title')} description={t('learn.intro')}>
   <section class="frame py-8 md:py-12">
-    {!actual && <>
+    {lab && <>
+      <header class="mb-6 border-b border-ink pb-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <a class="label" href={campus+'#programa-fabrica'}>← {t('learn.return')}</a>
+          <MarcaEscuela lang={lang}/>
+        </div>
+        <h1 class="mt-4 text-display-mobile md:text-display-lg">{t('lab.title')}</h1>
+        <p class="my-4 max-w-3xl">{t('lab.intro')}</p>
+        <nav class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3" aria-label={t('lab.title')}>
+          {mesas.map((id,i)=><a href={campus+'?lab='+id} aria-current={lab===id?'page':undefined}
+            class="flex min-h-11 items-center gap-3 border border-ink p-3 no-underline hover:underline aria-[current=page]:bg-ochre aria-[current=page]:text-on-accent">
+            <span class="font-mono text-meta-data">0{i+1}</span>{id==='studio'?t('studio.studio'):id==='color'?t('lab.color'):t(`learn.${id}`)}
+          </a>)}
+        </nav>
+      </header>
+      {lab==='studio' && <PlatoLibre lang={lang}/>}
+      {lab==='color' && <MesaColor lang={lang}/>}
+      {actual && <div class="mb-5 max-w-3xl">
+        <p class="label">{t('learn.practiceTitle')}</p>
+        <p class="my-2 text-body-lg">{t(`learn.${ejercicios[actual]}Book`)}</p>
+        <details>
+          <summary class="cursor-pointer py-3 underline">{t('learn.verifyBook')}</summary>
+          <p class="border-l-4 border-ochre pl-4">{t(`learn.${actual}Check`)}</p>
+        </details>
+      </div>}
+    </>}
+    {!actual && !lab && <>
     <header id="campus" class="border-b border-ink pb-6">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
@@ -79,6 +111,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
       <h1 class="mt-4 text-display-mobile md:text-display-lg">{t('learn.title')}</h1>
       {Astro.url.searchParams.get('error') === 'save' && <p role="alert" class="my-4 text-error">{t('learn.error')}</p>}
       <p class="mt-3 max-w-2xl text-body-lg">{t('learn.premise')}</p>
+      <a class="mt-3 inline-block py-2 font-medium" href={campus+'?lab=studio'}>{t('lab.enter')} →</a>
       <div class="mt-5 grid border border-ink bg-surface md:grid-cols-2">
         <div class="p-5 md:p-7">
           <div class="label">{t('learn.campus')} / {t('learn.courseNumber')}</div>
@@ -123,6 +156,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
       </div>
     </header>
     {completo && <CertificadoCurso lang={lang} nombre={Astro.locals.user.name} />}
+    <ProgramaFabrica lang={lang} />
     <section id="la-fabrica" aria-labelledby="sobre-la-fabrica" class="mt-6 scroll-mt-5">
       <a href={localizePath(lang,'la-fabrica')} class="group grid items-center gap-3 border border-ink bg-surface p-5 no-underline md:p-6 lg:grid-cols-[minmax(16rem,1fr)_minmax(0,2fr)_auto] lg:gap-8">
         <h2 id="sobre-la-fabrica" class="text-headline-lg group-hover:underline">{t('factory.title')}</h2>
@@ -165,7 +199,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
     </aside>
 
     </>}
-    {actual && <>
+    {actual && !lab && <>
       <header id="leccion" class="border-b border-ink pb-6">
         <div class="flex flex-wrap justify-between gap-3">
           <a class="label" href={campus}>← {t('learn.return')}</a>
@@ -220,7 +254,9 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
         </aside>
       </div>
       <RodajeBus lang={lang} leccion={actual} />
-      {(actual==='script'||actual==='edit') && <TallerCine lang={lang} tipo={actual} />}
+    </>}
+    {actual && <>
+      {(actual==='script'||actual==='edit') && <TallerCine lang={lang} tipo={actual} lab={!!lab} />}
       {actual==='sound' && <TallerSonido lang={lang} />}
       {actual==='staging' && <Ensayo lang={lang} />}
       {actual==='meaning' && <MontajeIdeas lang={lang} ejemplo={curso.meaning.ejemplo} />}
@@ -333,6 +369,8 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
 
         <p id="practica-libre" class="my-4 max-w-3xl text-body-md">{actual==='camera'?t('learn.pair'):t('learn.lightTask')}</p>
       </>}
+    </>}
+    {actual && !lab && <>
       <CuadernoTaller lang={lang} leccion={actual} />
       <LecturasCine lang={lang} actual={actual} />
       <div class="mt-4 flex flex-wrap justify-between gap-3">

@@ -2,6 +2,7 @@
 export const prerender = true;
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MarcaEscuela from '../../components/MarcaEscuela.astro';
+import ProgramaFabrica from '../../components/ProgramaFabrica.astro';
 import PlanosCine from '../../components/PlanosCine.astro';
 import { useTranslations, localizePath, normalizeLang, langStaticPaths } from '../../i18n/ui';
 
@@ -76,6 +77,7 @@ const curso = localizePath(lang, 'aprender');
       </div>
       <a class="label inline-block border border-ink bg-ochre px-5 py-4 text-on-accent no-underline hover:bg-ink hover:text-white" href={curso}>{t('learn.openCourse')} →</a>
     </section>
+    <ProgramaFabrica lang={lang} />
   </article>
 </BaseLayout>
 

@@ -3,11 +3,11 @@ import { createHash } from 'node:crypto';
 import PlanosCine from './PlanosCine.astro';
 import { useTranslations, type Lang } from '../i18n/ui';
 
-interface Props { lang: Lang; tipo: 'script' | 'edit' }
+interface Props { lang: Lang; tipo: 'script' | 'edit'; lab?: boolean }
 const { lang, tipo } = Astro.props;
 const t = useTranslations(lang);
 // Dos cuentas que usen la misma pestaña no deben recuperar el mismo borrador.
-const clave = createHash('sha256').update('taller-v1/'+Astro.locals.session!.id).digest('hex').slice(0,24);
+const clave = createHash('sha256').update((Astro.props.lab ? 'lab-v1/' : 'taller-v1/')+Astro.locals.session!.id).digest('hex').slice(0,24);
 const rotulos = ['face','clock','queue'] as const;
 const pasos = [['objective','prompt1'],['obstacle','prompt2'],['decision','prompt3']] as const;
 ---
