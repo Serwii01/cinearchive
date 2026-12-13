@@ -7,18 +7,15 @@ import ThemeToggle from './ThemeToggle.astro';
 const lang: Lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-// Las cinco secciones que la web ES. «Portada» no va: ya se vuelve con la
-// marca, que es lo que todo el mundo pulsa. Artículos y Cines entran porque
-// antes no tenían ni una puerta de navegación: a los artículos solo se llegaba
-// por la portada, y a Cines por el pie. El Foro, por lo mismo (8-12-2026: solo
-// se llegaba desde la portada). Lo que no está aquí (Cine abierto, Figuras,
-// Colecciones, Atlas) cuelga de Filmoteca, que hace de portadilla.
+// Secciones principales. «Portada» no va: ya se vuelve con la
+// marca. Cines sigue accesible desde la portada y el pie para dejar sitio
+// a Aprender sin comprimir los controles del perfil público.
 const nav = [
   { href: localizePath(lang, 'archive'), label: t('nav.archive') },
   { href: localizePath(lang, 'films'), label: t('nav.films') },
   { href: localizePath(lang, 'articles'), label: t('articles.short') },
   { href: localizePath(lang, 'discover'), label: t('nav.discover') },
-  { href: localizePath(lang, 'cines'), label: t('nav.cinesShort') },
+  { href: localizePath(lang, 'aprender'), label: t('learn.nav') },
   { href: localizePath(lang, 'foro'), label: t('forum.title') },
 ];
 // En el menú desplegable (móvil y tableta) van además Cine abierto y Juegos:
@@ -35,7 +32,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
 ---
 
 <header class="border-b border-ink bg-background">
-  <div class="frame flex items-stretch justify-between">
+  <div class="frame flex items-stretch justify-between xl:px-4">
     <div class="flex min-w-0 shrink-0 xl:mr-4 items-stretch">
       {/* Volver: solo con la web instalada, que no tiene la barra del navegador
           (en iPhone no hay otro modo de ir atrás). Lo enseña el script de abajo. */}
@@ -44,7 +41,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
         type="button"
         aria-label={t('nav.back')}
         title={t('nav.back')}
-        class="-ml-4 mr-3 hidden items-center md:-ml-12 border-r border-ink px-4 transition-colors hover:bg-ink hover:text-white"
+        class="-ml-4 mr-3 hidden items-center md:-ml-12 xl:-ml-4 border-r border-ink px-4 transition-colors hover:bg-ink hover:text-white"
       >
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
           <path d="M15 5 8 12l7 7"></path>
@@ -52,20 +49,21 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
       </button>
       <a href={localizePath(lang)} class="flex shrink-0 flex-col justify-center py-4 no-underline">
         <span class="truncate font-display text-body-lg leading-none text-ink sm:text-headline-md">{t('site.title')}</span>
-        <span class="label mt-1 hidden truncate sm:block xl:hidden 2xl:block">{t('site.tagline')}</span>
+        <span class="label mt-1 hidden truncate sm:block xl:hidden min-[1360px]:block">{t('site.tagline')}</span>
       </a>
     </div>
 
-    <div class="flex shrink-0 items-stretch">
+    <div class="flex items-stretch xl:flex-1">
       {/* Navegación de escritorio (xl+). Por debajo de 1280 (iPad Pro vertical,
           Nest Hub…) se usa el menú de hamburguesa, más limpio y sin apreturas. */}
-      <nav class="hidden items-stretch xl:flex" aria-label="Principal">
+      <nav class="hidden flex-1 items-stretch xl:flex" aria-label="Principal">
         {
           nav.map((item) => (
             <a
               href={item.href}
+              aria-current={isActive(item.href) ? 'page' : undefined}
               class:list={[
-                'label flex items-center whitespace-nowrap border-l border-ink px-3 no-underline transition-colors hover:bg-ink hover:text-white 2xl:px-5',
+                'label flex grow items-center justify-center whitespace-nowrap border-l border-ink px-1 no-underline transition-colors hover:bg-ink hover:text-white',
                 isActive(item.href) && 'bg-ink text-white',
               ]}
             >
@@ -132,6 +130,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
       navMenu.map((item) => (
         <a
           href={item.href}
+          aria-current={isActive(item.href) ? 'page' : undefined}
           class:list={[
             'label block border-b border-ink px-4 py-4 no-underline transition-colors hover:bg-ink hover:text-white',
             isActive(item.href) && 'bg-ink text-white',

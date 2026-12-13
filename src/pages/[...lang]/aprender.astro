@@ -1,0 +1,477 @@
+---
+export const prerender = false;
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TallerCine from '../../components/TallerCine.astro';
+import TallerSonido from '../../components/TallerSonido.astro';
+import Ensayo from '../../components/Ensayo.astro';
+import MontajeIdeas from '../../components/MontajeIdeas.astro';
+import PlanosCine from '../../components/PlanosCine.astro';
+import MarcaEscuela from '../../components/MarcaEscuela.astro';
+import TiempoEscena from '../../components/TiempoEscena.astro';
+import RodajeBus from '../../components/RodajeBus.astro';
+import CuadernoTaller from '../../components/CuadernoTaller.astro';
+import CertificadoCurso from '../../components/CertificadoCurso.astro';
+import { createHash } from 'node:crypto';
+import { aplicacion } from '../../data/aplicacion';
+import { eq } from 'drizzle-orm';
+import { db } from '../../db/client';
+import { learningProgress } from '../../db/schema';
+import { fundamentos } from '../../data/fundamentos';
+import { ultimoAutobus } from '../../data/ultimo-autobus';
+import { LECCIONES, corregir, progresoEvaluado } from '../../lib/aprendizaje';
+import LecturasCine from '../../components/LecturasCine.astro';
+import { useTranslations, localizePath, normalizeLang } from '../../i18n/ui';
+
+const lang = normalizeLang(Astro.params.lang);
+if (!Astro.locals.user) return Astro.redirect(localizePath(lang, 'login'));
+const t = useTranslations(lang);
+const filas = await db.select({
+  lesson: learningProgress.lesson,
+  completed: learningProgress.completed,
+  updatedAt: learningProgress.updatedAt,
+}).from(learningProgress).where(eq(learningProgress.userId, Astro.locals.user.id));
+const { hechas, iniciadas, porcentaje, siguiente } = progresoEvaluado(filas);
+const progreso = '/api/me/aprender';
+const controles = [
+  ['lens', 18, 100, 1, 25, 'mm'],
+  ['distance', 1, 8, 0.1, 6, 'm'],
+  ['height', 0.4, 2.4, 0.1, 1.5, 'm'],
+  ['orbit', -60, 60, 1, 0, '°'],
+  ['direction', -180, 180, 1, -40, '°'],
+  ['fill', 0, 100, 1, 35, '%'],
+] as const;
+const campus = localizePath(lang,'aprender');
+const actual = LECCIONES.find((id) => id === Astro.url.searchParams.get('leccion'));
+const curso = fundamentos[lang];
+const completo = hechas.size === LECCIONES.length;
+// Las posiciones varían entre sesiones, pero se mantienen al revisar un intento.
+const orden = createHash('sha256').update('quiz/' + Astro.locals.session!.id + '/' + actual).digest();
+const preguntas = actual ? [...curso[actual].temas, ...aplicacion[lang][actual]].map((tema,i) => {
+  const indices = [0,1,2];
+  if (orden[i] % 2) indices.reverse();
+  const giro = orden[i+6] % 3;
+  return { ...tema, temaId: i % 3, indices: [...indices.slice(giro), ...indices.slice(0,giro)] };
+}) : [];
+const casos = ultimoAutobus[lang];
+const talleres = {
+  camera:'camLab', script:'scene', edit:'desk', lighting:'lightLab',
+  sound:'soundLab', staging:'rehearsal', meaning:'projector',
+} as const;
+const memoria = 'curso-' + actual;
+const intento = actual ? Astro.cookies.get(memoria)?.value ?? '' : '';
+if (intento) Astro.cookies.delete(memoria, { path: campus });
+const resultado = actual ? corregir(actual, intento) : null;
+const superada = actual && hechas.has(actual);
+const proxima = actual && LECCIONES.slice(LECCIONES.indexOf(actual)+1).find((id)=>!hechas.has(id)) || siguiente;
+const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left font-medium text-on-accent';
+---
+<BaseLayout noindex title={actual ? t(`learn.${actual}`)+' · '+t('learn.title') : t('learn.title')} description={t('learn.intro')}>
+  <section class="frame py-8 md:py-12">
+    {!actual && <>
+    <header id="campus" class="border-b border-ink pb-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <a class="label" href={localizePath(lang, 'archive')}>← {t('nav.archive')}</a>
+          <span class="label">{t('learn.school')}</span>
+        </div>
+        <MarcaEscuela lang={lang} />
+      </div>
+      <h1 class="mt-4 text-display-mobile md:text-display-lg">{t('learn.title')}</h1>
+      {Astro.url.searchParams.get('error') === 'save' && <p role="alert" class="my-4 text-error">{t('learn.error')}</p>}
+      <p class="mt-3 max-w-2xl text-body-lg">{t('learn.premise')}</p>
+      <div class="mt-5 grid border border-ink bg-surface md:grid-cols-2">
+        <div class="p-5 md:p-7">
+          <div class="label">{t('learn.campus')} / {t('learn.courseNumber')}</div>
+          <h2 class="my-3 text-headline-md">{t('learn.course')}</h2>
+          <div class="mt-5 flex flex-wrap items-baseline justify-between gap-2">
+            <label for="avance">{t('learn.count')} · {hechas.size}/{LECCIONES.length}</label>
+            <strong class="font-mono">{porcentaje}%</strong>
+          </div>
+          <progress class="my-3 block h-3 w-full" id="avance" max={LECCIONES.length} value={hechas.size}>{porcentaje}%</progress>
+          <p class="text-body-md">{siguiente ? t('learn.saved') : t('learn.finished')}</p>
+          {completo ? <a href="#certificado" class={principal+" mt-4"}>{t('learn.getCert')} ↓</a>
+            : <p class="mt-2 text-body-md">{t('learn.unlock')}</p>}
+          {siguiente && <div class="mt-5 border-t border-ink pt-4">
+            <p class="label">{t('learn.goal')}</p>
+            <p class="mt-2 text-body-lg">{curso[siguiente].objetivo}</p>
+          </div>}
+          {siguiente && <button class={principal+" mt-5"} type="submit" form={'open-'+siguiente}>
+            {iniciadas.size || hechas.size ? t('learn.continue') : t('learn.start')} → {t(`learn.${siguiente}`)}
+          </button>}
+          <PlanosCine />
+          <div class="mt-6 hidden grid-cols-3 gap-1 bg-[#151a1b] p-2 md:grid" aria-hidden="true">
+            {[0,1,2].map(n=><svg viewBox="0 0 640 360" class="w-full"><use href={'#plano-'+n}/></svg>)}
+          </div>
+        </div>
+        <nav class="flex flex-col border-t border-ink md:border-l md:border-t-0" aria-label={t('learn.course')}>
+          {LECCIONES.map((id,i) => (
+            <form method="post" action={progreso} id={'open-'+id} class="border-b border-ink">
+              <input type="hidden" name="lang" value={lang}/>
+              <input type="hidden" name="lesson" value={id}/>
+              <input type="hidden" name="action" value="open"/>
+              <button type="submit" class="flex w-full flex-wrap items-center justify-between gap-2 px-4 py-3 text-left hover:bg-ink hover:text-white" aria-label={t('learn.readLesson')+' · '+t(`learn.${id}`)}>
+                <span class="font-medium">0{i+1} / {t(`learn.${id}`)} →</span>
+                <span class="font-mono text-meta-data">{hechas.has(id) ? '✓ '+t('learn.done') : iniciadas.has(id) ? t('learn.active') : t('learn.pending')}</span>
+              </button>
+              <button type="submit" data-lab hidden formaction={progreso+(id==='camera'||id==='lighting'?'#plato':'#taller')}
+                class="min-h-11 w-full px-4 pb-2 text-left text-body-md underline hover:bg-surface-dim"
+                aria-label={t('learn.workshop')+' · '+t(`learn.${talleres[id]}`)}>▷ {t(`learn.${talleres[id]}`)}</button>
+            </form>
+          ))}
+          <a class="flex flex-1 items-center px-4 py-3" href="#lecturas">{t('learn.library')} ↓</a>
+        </nav>
+      </div>
+    </header>
+    {completo && <CertificadoCurso lang={lang} nombre={Astro.locals.user.name} />}
+    <section id="la-fabrica" aria-labelledby="sobre-la-fabrica" class="mt-6 scroll-mt-5">
+      <a href={localizePath(lang,'la-fabrica')} class="group grid items-center gap-3 border border-ink bg-surface p-5 no-underline md:p-6 lg:grid-cols-[minmax(16rem,1fr)_minmax(0,2fr)_auto] lg:gap-8">
+        <h2 id="sobre-la-fabrica" class="text-headline-lg group-hover:underline">{t('factory.title')}</h2>
+        <p class="max-w-2xl text-body-lg">{t('factory.lead')}</p>
+        <span aria-hidden="true" class="flex h-11 w-11 items-center justify-center bg-ochre text-2xl text-on-accent group-hover:bg-ink group-hover:text-white">→</span>
+      </a>
+    </section>
+    <details class="mt-6 border-y border-ink py-4">
+      <summary class="cursor-pointer text-headline-md">{t('learn.guide')}</summary>
+      <div class="mt-5"><MarcaEscuela lang={lang} /></div>
+      <p class="my-4 max-w-2xl">{t('learn.guideIntro')}</p>
+      <ol class="grid gap-5 md:grid-cols-2">
+        {LECCIONES.map((id,i)=><li class="border-t border-outline-variant pt-3">
+          <h3 class="font-medium">0{i+1} / {t(`learn.${id}`)}</h3>
+          <p class="mt-2">{curso[id].guia}</p>
+        </li>)}
+      </ol>
+    </details>
+    <section id="proyecto" class="mt-7 border-b border-ink pb-6">
+      <h2 class="text-headline-lg">{t('learn.projectTitle')}</h2>
+      <p class="mt-3 max-w-3xl text-body-lg">{t('learn.projectPrompt')}</p>
+      <p class="mt-2 text-meta-data">{t('learn.optional')}</p>
+      <ol class="my-5 grid gap-5 lg:grid-cols-3">
+        {(['projectPlan','projectCut','projectReview'] as const).map((fase,i)=><li class="border-t border-ink pt-3">
+          <span class="label">0{i+1}</span>
+          <p class="mt-2">{t(`learn.${fase}`)}</p>
+        </li>)}
+      </ol>
+      <details class="max-w-3xl">
+        <summary class="cursor-pointer py-2 font-medium underline">{t('learn.solution')}</summary>
+        <p class="border-l-4 border-ochre pl-4">{t('learn.projectExample')}</p>
+      </details>
+    </section>
+    <LecturasCine lang={lang} />
+    <aside class="mt-6 max-w-3xl">
+      <h2 class="label">{t('learn.archive')}</h2>
+      <a class="mt-3 block text-body-lg" href={localizePath(lang,'film/soy-cuba-32015')}>{t('learn.cuba')} ↗</a>
+      <a class="label mt-4 inline-block" href={localizePath(lang,'glossary')}>{t('glossary.title')} →</a>
+      <a class="label mt-6 block" href="#campus">{t('learn.return')} ↑</a>
+    </aside>
+
+    </>}
+    {actual && <>
+      <header id="leccion" class="border-b border-ink pb-6">
+        <div class="flex flex-wrap justify-between gap-3">
+          <a class="label" href={campus}>← {t('learn.return')}</a>
+          <span class="label">{t('learn.lesson')} 0{LECCIONES.indexOf(actual)+1} / {String(LECCIONES.length).padStart(2,'0')} · {porcentaje}%</span>
+        </div>
+        <h1 class="mt-5 text-display-mobile md:text-display-lg">{t(`learn.${actual}`)}</h1>
+        <p class="label mt-5">{t('learn.goal')}</p>
+        <p class="mt-2 max-w-2xl text-body-lg">{curso[actual].objetivo}</p>
+        <nav class="mt-5 flex flex-wrap gap-2" aria-label={t('learn.lesson')}>
+          {curso[actual].temas.map((tema,i)=><a class="border border-ink px-3 py-2 text-body-md no-underline hover:bg-ink hover:text-white" href={'#tema-'+i}>{i+1}. {tema.titulo}</a>)}
+          <div class="flex w-full flex-wrap gap-5 pt-2">
+            <a href="#practica">{t('learn.practiceTitle')} ↓</a>
+            <a hidden id="ir-rodaje" href="#rodaje">{t('learn.directBus')} ↓</a>
+            <a href="#lecturas">{t('learn.library')} ↓</a>
+            <a href="#prueba">{t('learn.quiz')} ↓</a>
+          </div>
+        </nav>
+      </header>
+      <div class="grid gap-6 py-7 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)]">
+        <div class="max-w-3xl">
+          <div class="mb-7 border-l-4 border-ochre pl-4">
+            <p class="label">{t('learn.busCase')} / {t('learn.busTitle')}</p>
+            <p class="mt-2 text-body-md">{t('learn.busIntro')}</p>
+          </div>
+          {curso[actual].temas.map((tema,i)=><article id={'tema-'+i} class="mb-6 scroll-mt-5">
+            <h2 class="text-headline-lg">{i+1}. {tema.titulo}</h2>
+            <p class="mt-3 text-body-lg">{tema.texto}</p>
+            {tema.ampliacion && <p class="mt-3 text-body-lg">{tema.ampliacion}</p>}
+            <section id={'caso-'+i} aria-labelledby={'caso-titulo-'+i} class="my-5 scroll-mt-5 border border-outline-variant bg-surface p-4 md:p-5">
+              <h3 id={'caso-titulo-'+i} class="label">{t('learn.busTitle')} / 0{i+1}</h3>
+              <p class="mt-2 text-body-lg font-medium">{casos[actual][i].caso}</p>
+              <details class="mt-3 border-t border-outline-variant">
+                <summary class="cursor-pointer py-3 font-medium underline">{t('learn.busAnswer')}</summary>
+                <p class="border-l-4 border-ochre pl-4 text-body-lg">{casos[actual][i].razonamiento}</p>
+                {actual==='edit' && i===0 && <TiempoEscena lang={lang} tipo="edit" />}
+                {actual==='sound' && i===2 && <TiempoEscena lang={lang} tipo="sound" />}
+              </details>
+              {resultado && preguntas.map(({temaId},j)=>temaId===i && !resultado.aciertos[j] && <a class="mr-3 mt-2 inline-block py-2" href={'#pregunta-'+j}>{t('learn.busRetry')} {j+1} ↓</a>)}
+            </section>
+          </article>)}
+        </div>
+        <aside id="practica" class="self-start border border-ink bg-surface p-5 lg:sticky lg:top-5">
+          <h2 class="text-headline-md">{t('learn.practiceTitle')}</h2>
+          <p class="mt-3">{curso[actual].practica}</p>
+          <p class="mt-3 text-meta-data">{t('learn.optional')}</p>
+          {actual!=='camera' && actual!=='lighting' && <a id="ir-taller" hidden class="underline" href="#taller">{t('learn.workshop')} ↓</a>}
+          <a id="ir-cuaderno" hidden class="underline" href="#cuaderno">{t('learn.bookLab')} ↓</a>
+          <details class="mt-4 border-t border-ink pt-3">
+            <summary class="cursor-pointer font-medium">{t('learn.solution')}</summary>
+            <p class="mt-3 border-l-4 border-ochre pl-3">{curso[actual].ejemplo}</p>
+          </details>
+        </aside>
+      </div>
+      <RodajeBus lang={lang} leccion={actual} />
+      {(actual==='script'||actual==='edit') && <TallerCine lang={lang} tipo={actual} />}
+      {actual==='sound' && <TallerSonido lang={lang} />}
+      {actual==='staging' && <Ensayo lang={lang} />}
+      {actual==='meaning' && <MontajeIdeas lang={lang} ejemplo={curso.meaning.ejemplo} />}
+      {(actual==='camera'||actual==='lighting') && <>
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-headline-md">{t('learn.try')}</h2>
+          <button id="probar-luz" hidden type="button" class={principal}>{t('learn.practice')} ↓</button>
+        </div>
+    <noscript><p>{t('learn.fallback')}</p></noscript>
+    <div id="plato" hidden data-lighting={actual==='lighting'?'1':'0'}>
+      <section id="retos" class="mb-3" aria-labelledby="titulo-retos">
+        <h3 id="titulo-retos" class="label">{t('learn.guided')}</h3>
+        <div class="my-2 flex flex-wrap gap-2">
+          <button type="button" class="opcion" data-reto="libre">{t('learn.explore')}</button>
+            {actual==='camera' && <button type="button" class="opcion" id="movimientos" aria-controls="mesa-mov">{t('learn.moves')}</button>}
+          {(actual==='lighting' ? ['side','backlit'] as const : ['wide','lowAngle'] as const).map((id,i)=>
+            <button type="button" class="opcion" data-reto={id}>{i+1} / {t(`learn.${id}`)}</button>)}
+        </div>
+        <p id="consigna" class="max-w-3xl"></p>
+        {([
+          'frameGoal','figureSize','grow','shrink','framed','lowGoal','lowerCam','lowDone',
+          'sideGoal','turnSide','sideDone','rimGoal','turnBack','lessFill','moreFill','rimDone',
+          'seeStart','seeMine','solved','startTask','referenceShot',
+        ] as const).map(id=>
+          <span hidden data-pista={id}>{t(`learn.${id}`)}</span>)}
+      </section>
+      <div class="grid border border-ink bg-surface lg:grid-cols-[minmax(0,2fr)_minmax(19rem,1fr)]">
+        <div class="visor-col flex flex-col justify-center bg-[#151a1b]">
+          <div class="flex justify-between px-4 py-2 font-mono text-meta-data uppercase text-[#f5eddb]">
+            <span>{t('learn.finder')} / 16:9</span><span id="angulo"></span>
+          </div>
+          <div class="relative" id="monitor">
+            <canvas width="1280" height="720" class="block h-auto w-full" role="img" aria-label={t('learn.intro')}></canvas>
+            <canvas width="1280" height="720" id="escena" hidden role="img" aria-label={t('learn.intro')}></canvas>
+          </div>
+          <div data-libre class="flex flex-wrap gap-2 bg-[#151a1b] p-3">
+            {(['wide','medium','close'] as const).map((id,i) => (
+              <button type="button" class="shot" data-shot={i}>{t(`learn.${id}`)}</button>
+            ))}
+          </div>
+          <p class="px-4 pb-3 text-meta-data text-[#f5eddb]" id="instruccion">{t('learn.drag')}</p>
+          <p class="px-4 pb-3 text-meta-data text-[#f5eddb]" id="plano-simple" hidden>{t('learn.flat')}</p>
+          <div data-libre class="flex flex-wrap items-center gap-2 border-t border-[#576261] p-3">
+            <button type="button" class="shot" id="guardar">{t('learn.save')}</button>
+            <button type="button" class="shot disabled:opacity-50" id="alternar" disabled>{t('learn.swap')}</button>
+            <span class="font-mono text-meta-data text-[#f1c74a]" role="status" id="ajustes"></span>
+          </div>
+        </div>
+        <div class="panel-ajustes min-w-0 p-4 md:p-5">
+          {actual==='camera' && <section id="mesa-mov" hidden aria-label={t('learn.moves')}>
+            <div class="grid grid-cols-2 gap-1">
+              {(['trackIn','panShot','opticalZoom','dollyZoom'] as const).map(id=>
+                <button type="button" class="opcion" data-mov={id} data-note={t(`learn.${id}Note`)}>{t(`learn.${id}`)}</button>)}
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-2 font-mono text-meta-data">
+              <label for="tiempo-mov">{t('learn.playhead')}</label><span id="reloj-mov"></span>
+            </div>
+            <input id="tiempo-mov" type="range" min="0" max="6" step="0.01" value="0" class="block h-10 w-full accent-ink" />
+            <div class="flex flex-wrap gap-2">
+              <button type="button" class="opcion bg-ochre text-on-accent" id="play-mov" data-play={t('learn.play')} data-pause={t('learn.pause')}>{t('learn.play')}</button>
+              <button type="button" class="opcion" id="inicio-mov">{t('learn.rewind')}</button>
+            </div>
+            <p class="my-4 border-l-4 border-ochre pl-3" id="nota-mov" aria-live="polite"></p>
+            <p hidden id="guia-mov">{t('learn.motionGuide')}</p>
+          </section>}
+          <div id="ayuda-reto" hidden>
+            <div class="mb-3 border-l-4 border-ochre pl-3">
+              <p id="tamano" class="font-mono text-meta-data"></p>
+              <p id="pista" role="status" aria-atomic="true"></p>
+            </div>
+            <div class="mb-3 flex flex-wrap gap-2">
+              <button type="button" class="opcion" id="referencia"></button>
+              <button type="button" class="opcion" id="paso-reto" hidden>{t('learn.nextTask')} →</button>
+            </div>
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="label">{t('learn.set')}</span>
+            <button type="button" id="reset-shot" class="label underline">{t('learn.reset')}</button>
+          </div>
+          <canvas id="esquema" width="800" height="300" class="my-3 block h-auto w-full" role="img" aria-label={t('learn.set')}></canvas>
+          <div class="mb-3 grid grid-cols-2" id="modos">
+            {(['controls','lighting'] as const).map((id,i) => (
+              <button type="button" class="opcion" data-mode={i}>{t(`learn.${id}`)}</button>
+            ))}
+          </div>
+          {controles.map(([id,min,max,step,value,unit]) => (
+            <div class="border-t border-outline-variant pt-2" data-control={id}>
+              <div class="flex items-center justify-between gap-2">
+                <label for={id} class="text-body-md">{t(`learn.${id}`)}</label>
+                <output for={id} class="shrink-0 font-mono text-meta-data" data-unit={unit}></output>
+              </div>
+              <input class="block h-8 w-full cursor-pointer accent-ink" type="range" {id} {min} {max} {step} {value} />
+            </div>
+          ))}
+          <label class="flex items-center gap-2 text-body-md"><input id="thirds" type="checkbox" class="h-4 w-4 accent-ink"/>{t('learn.grid')}</label>
+          <div id="luces" class="mt-3 flex flex-wrap gap-2">
+            {(['front','side','backlit'] as const).map((id,i) => (
+              <button class="opcion" type="button" data-light={i*90}>{t(`learn.${id}`)}</button>
+            ))}
+          </div>
+          <div id="comparar" class="mt-4 border-t border-outline-variant pt-3">
+            <p class="label">{t('learn.compare')}</p>
+            <div class="mt-2 flex flex-wrap gap-2">
+              {[35,70].map((f,i) => <button type="button" class="label border border-ink p-2 hover:bg-ink hover:text-white aria-pressed:bg-ink aria-pressed:text-white" data-shot={i+3}>{f} mm / {2+i*2} m</button>)}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <p id="practica-libre" class="my-4 max-w-3xl text-body-md">{actual==='camera'?t('learn.pair'):t('learn.lightTask')}</p>
+      </>}
+      <CuadernoTaller lang={lang} leccion={actual} />
+      <LecturasCine lang={lang} actual={actual} />
+      <div class="mt-4 flex flex-wrap justify-between gap-3">
+        <a class="py-2" href="#leccion">↑ {t('learn.readLesson')}</a>
+        <a class="py-2" href="#prueba">{t('learn.quiz')} ↓</a>
+      </div>
+      <section id="prueba" class="mt-5 scroll-mt-4 border-t-2 border-ink py-7">
+        <h2 class="text-headline-lg">{t('learn.check')}</h2>
+        <p class="mt-3 max-w-2xl">{t('learn.saved')}</p>
+        {superada && !resultado && <p class="my-4 font-medium">✓ {t('learn.already')}</p>}
+        {resultado && <div id="resultado" role="status" class="mt-5 max-w-3xl border border-ink bg-surface p-4">
+          <p class="font-medium">{t('learn.score')} · {resultado.total}/{preguntas.length}</p>
+          <p>{resultado.aprobado && superada ? '✓ '+t('learn.passed') : t('learn.revise')}</p>
+          {superada && !resultado.aprobado && <p>{t('learn.already')}</p>}
+          {resultado.aprobado && superada && !siguiente && <p class="mt-2 font-medium">{t('learn.finished')}</p>}
+          {completo && <a class={principal+" mt-3"} href={campus+'#certificado'}>{t('learn.getCert')} →</a>}
+          {resultado.aprobado && superada && proxima && <a class="mt-3 inline-block" href="#continuar">{t('learn.next')} ↓</a>}
+          {!resultado.aprobado && <ul class="mt-2">
+            {preguntas.map(({temaId},i)=>!resultado.aciertos[i] && <li><a href={'#pregunta-'+i}>{i+1}. {curso[actual].temas[temaId].titulo} ↓</a></li>)}
+          </ul>}
+        </div>}
+        <form id="evaluacion" method="post" action={progreso} class="max-w-3xl">
+          <input type="hidden" name="lang" value={lang}/>
+          <input type="hidden" name="lesson" value={actual}/>
+          <input type="hidden" name="action" value="grade"/>
+          <p class="my-5">{resultado ? t('learn.again') : t('learn.help')}</p>
+          {preguntas.map((tema,i)=><>
+            {i===3 && <h3 class="mb-5 border-t border-ink pt-5 text-headline-md">{t('learn.apply')}</h3>}
+            <fieldset id={'pregunta-'+i} class="mb-7 min-w-0 scroll-mt-5">
+              <legend class="mb-3 text-body-lg font-medium">{i+1}. {tema.pregunta}</legend>
+              {tema.indices.map(j=>
+                <label class="flex cursor-pointer items-start gap-3 border border-b-0 border-outline-variant p-3 last-of-type:border-b hover:bg-surface has-[:checked]:bg-surface-dim">
+                  <input class="mt-1 h-4 w-4 shrink-0 accent-ink" type="radio" name={'q'+i} value={j} required checked={!!resultado && intento[i]===String(j)}/>
+                  <span>{tema.opciones[j]}</span>
+                </label>)}
+              {resultado && <div data-feedback class:list={['mt-3 border-l-4 pl-4', resultado.aciertos[i] ? 'border-outline-variant' : 'border-ochre']}>
+                <p class="font-medium">{resultado.aciertos[i] ? '✓ '+t('learn.correct') : t('learn.review')}</p>
+                <p>{tema.explicacion}</p>
+                <div class="mt-2 flex flex-wrap gap-x-5">
+                  <a class="py-2" href={'#tema-'+tema.temaId}>{t('learn.back')} · {curso[actual].temas[tema.temaId].titulo} ↑</a>
+                  {!resultado.aciertos[i] && <a class="py-2" href={'#caso-'+tema.temaId}>{t('learn.busReview')} ↑</a>}
+                </div>
+              </div>}
+            </fieldset></>)}
+          <button class={principal} type="submit">{resultado?t('learn.retry'):t('learn.submit')}</button>
+        </form>
+        <div id="continuar" class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-ink pt-5">
+          <a href={campus}>← {t('learn.return')}</a>
+          {superada && proxima && <form method="post" action={progreso}>
+            <input type="hidden" name="lang" value={lang}/>
+            <input type="hidden" name="lesson" value={proxima}/>
+            <input type="hidden" name="action" value="open"/>
+            <button type="submit" class={principal}>{t('learn.next')} → {t(`learn.${proxima}`)}</button>
+          </form>}
+        </div>
+      </section>
+    </>}
+  </section>
+</BaseLayout>
+<style>
+  #avance { appearance:none; border:1px solid rgb(var(--c-ink-rgb)); background:transparent; }
+  #avance::-webkit-progress-bar { background:transparent; }
+  #avance::-webkit-progress-value { background:var(--c-ochre); }
+  #avance::-moz-progress-bar { background:var(--c-ochre); }
+  #plato[hidden], #plato [hidden], #probar-luz[hidden] { display: none; }
+  #plato .opcion { min-height:44px; }
+  #modos .opcion + .opcion { border-inline-start:0; }
+  #plato.guiado #escena { cursor:default; touch-action:auto; }
+  #plato.en-movimiento .panel-ajustes > :not(#mesa-mov, #esquema, label) { display:none; }
+  #plato.en-movimiento #escena { cursor:default; touch-action:auto; }
+  #plato.en-movimiento #esquema { max-height:10rem; object-fit:contain; }
+  #plato.en-movimiento #angulo { text-align:right; }
+  #movimientos { scroll-margin-top:1rem; }
+  #plato.guiado #esquema { max-height:8rem; object-fit:contain; }
+  #plato.guiado #pista { min-height:4.5em; }
+  @media(max-width:1023px) {
+    #plato.guiado .panel-ajustes { display:flex; flex-direction:column; }
+    #plato.guiado #esquema { order:1; }
+    #retos [data-reto=libre] { flex-basis:100%; }
+    #retos [data-reto] { flex:1 1 auto; }
+  }
+  #plato.guiado #paso-reto { background:#f1c74a; color:#151a1b; }
+  @media (max-width:1023px) and (min-height:600px) {
+    #plato > div { display:block; }
+    .visor-col { display:contents; }
+    .visor-col > * { background:#151a1b; }
+    #monitor { position:sticky; top:0; z-index:2; }
+    #monitor canvas { max-height:36vh; object-fit:contain; margin:auto; }
+    #monitor { max-width:64vh; margin:auto; }
+    #plato > div { background:#151a1b; }
+    #plato > div > :last-child { background:var(--c-surface); }
+    #plato input, #plato button { scroll-margin-block:38vh 6rem; }
+  }
+  #escena { width:100%; height:auto; display:block; touch-action:pan-y; cursor:ew-resize; }
+  #monitor.tercios::after {
+    content:''; position:absolute; inset:33.333% 0; border-block:1px solid #fffc; pointer-events:none;
+  }
+  #monitor.tercios::before {
+    content:''; position:absolute; inset:0 33.333%; border-inline:1px solid #fffc; pointer-events:none;
+  }
+  .opcion { border:1px solid rgb(var(--c-ink-rgb)); padding:8px; font-size:14px; }
+  .opcion[aria-pressed=true] { background:rgb(var(--c-ink-rgb)); color:rgb(var(--c-white-rgb)); }
+  .shot { border: 1px solid #878a80; color: #f5eddb; padding: 8px 12px; font-size: 14px; }
+  .shot:hover, .shot[aria-pressed=true] { color: #151a1b; background: #f1c74a; border-color: #f1c74a; }
+</style>
+<script>
+  // La carga del taller y del cuaderno desplaza los contenidos que van debajo.
+  // Al salir por un libro, Atrás debe recordar la ficha concreta sin añadir un paso.
+  document.querySelectorAll<HTMLAnchorElement>('#lecturas article a[href*="?desde="]').forEach(enlace => {
+    enlace.addEventListener('click', evento => {
+      if (evento.defaultPrevented || evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
+      const ficha = enlace.closest('article');
+      if (ficha) history.replaceState(history.state, '', '#' + ficha.id);
+    });
+  });
+  function ajustarDestino() {
+    const id = location.hash.slice(1);
+    if (id.startsWith('lectura') || id === 'rodaje' || id === 'cuaderno' || id === 'prueba' || id.startsWith('pregunta-')) {
+      document.getElementById(id)?.scrollIntoView({ behavior:'instant' });
+    }
+  }
+  window.addEventListener('pageshow', ajustarDestino);
+  document.querySelectorAll<HTMLButtonElement>('[data-lab]').forEach(b=>b.hidden=false);
+  // La corrección corresponde a la respuesta enviada, no a la que se acaba de cambiar.
+  document.querySelectorAll('#evaluacion fieldset').forEach((grupo) => {
+    grupo.addEventListener('change', () => {
+      grupo.querySelector('[data-feedback]')?.remove();
+      document.getElementById('resultado')?.remove();
+    });
+  });
+  if (document.getElementById('plato')) {
+    import('../../lib/ui/aprender').then(({ montarPlato }) => {
+      montarPlato();
+      if (location.hash === '#movimientos') {
+        document.getElementById('movimientos')?.click();
+        document.getElementById('plato')?.scrollIntoView({ behavior:'instant' });
+      }
+      if (location.hash === '#plato') document.getElementById('plato')?.scrollIntoView({ behavior:'instant' });
+      ajustarDestino();
+    });
+  }
+</script>

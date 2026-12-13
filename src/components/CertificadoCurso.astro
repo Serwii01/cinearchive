@@ -1,0 +1,78 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+import { LECCIONES } from '../lib/aprendizaje';
+import MarcaEscuela from './MarcaEscuela.astro';
+
+interface Props { lang: Lang; nombre: string }
+const { lang, nombre } = Astro.props;
+const t = useTranslations(lang);
+// Se fecha la copia que se emite hoy. El último repaso no indica cuándo se aprobó.
+const hoy = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'Europe/Madrid' }).format(new Date());
+---
+<section id="certificado" class="my-7 scroll-mt-5" aria-labelledby="titulo-certificado">
+  <article class="diploma">
+    <div class="marca">
+      <MarcaEscuela lang={lang} diploma />
+    </div>
+    <div class="centro">
+      <h2 id="titulo-certificado">{t('learn.cert')}</h2>
+      <p>{t('learn.recipient')}</p>
+      <p class="nombre" dir="auto">{nombre}</p>
+      <p>{t('learn.earned')}</p>
+      <p class="curso">{t('learn.course')}</p>
+    </div>
+    <ul>
+      {LECCIONES.map(id => <li>{t(`learn.${id}`)}</li>)}
+    </ul>
+    <div class="pie">
+      <span>{t('learn.issued')} · {hoy}</span>
+      <span>cinearchive.es</span>
+    </div>
+    <p class="nota">{t('learn.privateCert')}</p>
+  </article>
+  <button type="button" id="imprimir-certificado" class="mt-4 border border-ink bg-ochre px-4 py-3 font-medium text-on-accent hover:underline">{t('learn.printLab')}</button>
+</section>
+<style>
+  .diploma {
+    max-width: 62rem; background: #fffdf6; color: #161a1b; border: 1px solid;
+    padding: clamp(1rem, 3.5vw, 2.5rem); overflow-wrap: anywhere;
+    border-top: 0.6rem solid #efbe36;
+  }
+  .pie {display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap}
+  .nombre, .curso { @apply font-display; }
+  .marca {border-bottom:1px solid; padding-bottom:.8rem}
+  .centro {text-align:center; padding:2em 0; line-height:1.45}
+  h2, .pie, .nota { @apply font-mono; }
+  h2 {text-transform:uppercase; font-size:.9em; letter-spacing:.12em; margin-bottom:1.5em}
+  .nombre {font-size:clamp(2rem, 5vw, 4rem); line-height:1.1; margin:.24em 0 .4em}
+  .curso {font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.15; margin-top:.4em}
+  ul {display:flex; flex-wrap:wrap; gap:.4em 1em; justify-content:center; font-size:.9em; border-block:1px solid; padding:1em 0}
+  li::before {content:'✓ '; font-weight:bold}
+  .pie, .nota {font-size:.77em; margin-top:1.2em}
+  @page diploma {size:A4 landscape; margin:12mm}
+  @media print {
+    :global(body.imprime-diploma > :not(.diploma)) {display:none!important}
+    :global(body.imprime-diploma) {padding:0!important; margin:0!important; background:white!important}
+    .diploma {page:diploma; break-inside:avoid; max-width:none; min-height:180mm; display:flex; flex-direction:column; padding:9mm; font-size:12pt; print-color-adjust:exact}
+    .centro {padding:6mm 0; margin-block:auto}
+    .nombre {font-size:32pt}
+    .curso {font-size:21pt}
+    .nombre.largo {font-size:19pt}
+  }
+</style>
+<script>
+  const boton = document.getElementById('imprimir-certificado');
+  boton?.addEventListener('click', () => {
+    const copia = document.querySelector<HTMLElement>('#certificado .diploma')!.cloneNode(true) as HTMLElement;
+    copia.querySelector('h2')!.removeAttribute('id');
+    const nombre = copia.querySelector('.nombre')!;
+    if ((nombre.textContent?.length ?? 0) > 54) nombre.classList.add('largo');
+    document.body.append(copia);
+    document.body.classList.add('imprime-diploma');
+    window.addEventListener('afterprint', () => {
+      copia.remove();
+      document.body.classList.remove('imprime-diploma');
+    }, { once: true });
+    window.print();
+  });
+</script>

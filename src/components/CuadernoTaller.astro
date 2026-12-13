@@ -1,0 +1,225 @@
+---
+import { createHash } from 'node:crypto';
+import MarcaEscuela from './MarcaEscuela.astro';
+import type { Leccion } from '../lib/aprendizaje';
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; leccion: Leccion }
+const {lang,leccion}=Astro.props;
+const t=useTranslations(lang);
+const clave=createHash('sha256').update('cuaderno-v1/'+Astro.locals.session!.id).digest('hex').slice(0,24);
+const plato=leccion==='camera'||leccion==='lighting';
+---
+<section id="cuaderno" hidden data-clave={clave} data-curso={leccion}
+  data-fallo={t('learn.memoryLab')} data-sin-texto={t('learn.needTextLab')} data-sin-imagen={t('learn.noImageLab')}
+  class="mt-6 border-y border-ink py-5" aria-labelledby="tit-cuaderno">
+  <div class="mb-3"><MarcaEscuela lang={lang} /></div>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <h2 id="tit-cuaderno" class="text-headline-lg">{t('learn.bookLab')}</h2>
+    <a class="py-2" href={plato?'#plato':'#taller'}>{t('learn.workshop')} ↑</a>
+  </div>
+  <p class="my-3 max-w-3xl">{t('learn.explainLab')}</p>
+  <div class="flex flex-wrap items-center gap-3">
+    <button id="anotar" class="capturar" type="button">{t('learn.saveLab')} <span>A</span></button>
+    <span id="lleno" hidden>{t('learn.fullLab')}</span>
+    <span id="mensaje-toma" role="status"></span>
+  </div>
+  <div class="pruebas my-4 grid gap-4 md:grid-cols-2">
+    {['A','B'].map(v=><article class="min-w-0 border border-ink bg-surface">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-2">
+        <h3 class="label">{t('learn.version')} {v}</h3>
+        <button type="button" class="quitar underline" hidden aria-label={t('learn.removeLab')+' '+v}>{t('learn.removeLab')}</button>
+      </div>
+      <p class="pendiente px-4 pb-4 text-meta-data">{t('learn.emptyLab')}</p>
+      <img hidden class="w-full" alt={t(`learn.${leccion}`)+' · '+v}/>
+      <p class="datos whitespace-pre-wrap p-4 font-mono text-body-md" hidden></p>
+    </article>)}
+  </div>
+  <label class="block font-medium" for="notas-toma">{t('learn.noteLab')}</label>
+  <textarea class="my-2 block w-full border border-ink bg-surface p-3" id="notas-toma" maxlength="1600" rows="3" autocomplete="off"></textarea>
+  <div class="flex flex-wrap items-center gap-4">
+    <button type="button" id="imprimir-toma" class="border border-ink px-3 py-2" disabled>{t('learn.printLab')}</button>
+    <p id="aviso-toma" class="text-meta-data">{t('learn.temporaryLab')}</p>
+  </div>
+</section>
+<style>
+  #cuaderno[hidden], #cuaderno [hidden] {display:none}
+  #cuaderno button {min-height:44px}
+  #cuaderno .datos {overflow-wrap:anywhere}
+  #cuaderno .capturar {background:#f1c74a;color:#151a1b;padding:.6rem 1rem;border:1px solid #151a1b}
+  #cuaderno button:disabled {opacity:.5}
+  #cuaderno button:not(:disabled):hover {text-decoration:underline}
+  @media print {
+    :global(body.imprime-tomas > :not(#hoja-tomas)) {display:none!important}
+    :global(#hoja-tomas) {display:block!important; color:black; background:white; font:12pt/1.5 Georgia,serif}
+    :global(#hoja-tomas p) {white-space:pre-wrap;overflow-wrap:anywhere;margin:1em 0}
+    :global(#hoja-tomas h1) {font-size:20pt;margin: .6em 0 1em}
+    :global(#hoja-tomas article) {break-inside:avoid;border-top:1px solid;padding-top:1em}
+    :global(#hoja-tomas article img) {width:100%;max-height:62mm;object-fit:contain;object-position:left}
+  }
+</style>
+<script>
+  type Prueba = { texto:string; foto?:string };
+  const cuaderno=document.querySelector<HTMLElement>('#cuaderno');
+  if(cuaderno){
+    const $=<T extends Element=HTMLElement>(s:string)=>document.querySelector<T>(s)!;
+    const tipo=cuaderno.dataset.curso!;
+    const clave='cine:pruebas:'+cuaderno.dataset.clave+':'+tipo;
+    const tarjetas=cuaderno.querySelectorAll('article');
+    const notas=$<HTMLTextAreaElement>('#notas-toma');
+    const capturar=$<HTMLButtonElement>('#anotar');
+    const imprimir=$<HTMLButtonElement>('#imprimir-toma');
+    const aviso=$('#mensaje-toma');
+    const pruebas:(Prueba|null)[]=[null,null];
+    const errorMemoria=()=>$('#aviso-toma').textContent=cuaderno!.dataset.fallo!;
+    try{
+      const estado=JSON.parse(sessionStorage.getItem(clave)??'null');
+      if(typeof estado?.notas==='string')notas.value=estado.notas.slice(0,notas.maxLength);
+      pruebas.forEach((_,i)=>{
+        const dato=estado?.pruebas?.[i];
+        if(typeof dato?.texto==='string' && (!dato.foto||typeof dato.foto==='string'&&dato.foto.startsWith('data:image/jpeg;base64,')))pruebas[i]=dato;
+      });
+    }catch{errorMemoria()}
+    function guardar(){
+      imprimir.disabled=!pruebas.some(Boolean)&&!notas.value.trim();
+      try{
+        if(!pruebas.some(Boolean)&&!notas.value)sessionStorage.removeItem(clave);
+        else sessionStorage.setItem(clave,JSON.stringify({pruebas,notas:notas.value}));
+      }catch{errorMemoria()}
+    }
+    function actualizar(){
+      const hueco=pruebas.indexOf(null);
+      $('#lleno').hidden=hueco!==-1;
+      capturar.hidden=hueco===-1;
+      $('#anotar span').textContent=hueco===0?'A':'B';
+      imprimir.disabled=!pruebas.some(Boolean)&&!notas.value.trim();
+      tarjetas.forEach((tarjeta,i)=>{
+        const dato=pruebas[i];
+        const imagen=tarjeta.querySelector('img')!;
+        imagen.hidden=!dato?.foto;
+        if(dato?.foto)imagen.src=dato.foto;else imagen.removeAttribute('src');
+        tarjeta.querySelector<HTMLElement>('.pendiente')!.hidden=!!dato;
+        const texto=tarjeta.querySelector<HTMLElement>('.datos')!;
+        texto.hidden=!dato;
+        texto.textContent=dato?.texto??'';
+        tarjeta.querySelector('button')!.hidden=!dato;
+      });
+    }
+    // Solo se rasterizan los dibujos del taller. Las copias conservan su propio
+    // encuadre aunque cambie la escena mientras se decodifica el SVG.
+    async function imagenDe(origen:SVGSVGElement|HTMLCanvasElement){
+      const copia=document.createElement('canvas');
+      copia.width=640; copia.height=360;
+      const ctx=copia.getContext('2d')!;
+      if(origen instanceof HTMLCanvasElement)ctx.drawImage(origen,0,0,640,360);
+      else{
+        const svg=origen.cloneNode(true) as SVGSVGElement;
+        svg.setAttribute('width','640');svg.setAttribute('height','360');
+        svg.removeAttribute('hidden');
+        const defs=document.querySelector('#taller svg defs');
+        if(defs)svg.prepend(defs.cloneNode(true));
+        const img=new Image();
+        img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(svg));
+        await img.decode();
+        ctx.drawImage(img,0,0,640,360);
+      }
+      return copia;
+    }
+    async function fotografiar(lista:(HTMLCanvasElement|SVGSVGElement)[]){
+      const imagenes=await Promise.all(lista.map(imagenDe));
+      const lienzo=document.createElement('canvas');
+      lienzo.width=imagenes.length*640; lienzo.height=360;
+      imagenes.forEach((imagen,i)=>lienzo.getContext('2d')!.drawImage(imagen,640*i,0));
+      return lienzo.toDataURL('image/jpeg',.85);
+    }
+    async function tomar():Promise<Prueba|null>{
+      const texto=(s:string)=>$(s).textContent!.trim();
+      const lista=(s:string)=>Array.from(document.querySelectorAll<HTMLCanvasElement|SVGSVGElement>(s));
+      let datos='';
+      let fuentes:(HTMLCanvasElement|SVGSVGElement)[]=[];
+      if(tipo==='script'){
+        if($<HTMLButtonElement>('#descargar').disabled)return null;
+        return {texto:texto('#cabecera-escena')+'\n\n'+texto('#texto-escena')};
+      }
+      if(tipo==='camera'||tipo==='lighting'){
+        // WebGL descarta su búfer al componer la pantalla. Redibujamos y
+        // copiamos en el mismo turno, sin conservar cada fotograma en memoria.
+        $('#thirds').dispatchEvent(new Event('input',{bubbles:true}));
+        fuentes=lista('#monitor canvas:not([hidden])');
+        datos=$('#plato').classList.contains('en-movimiento')
+          ? [texto('[data-mov][aria-pressed=true]'),texto('#reloj-mov'),texto('#angulo')].join(' · ')
+          : Array.from(document.querySelectorAll<HTMLElement>('[data-control]'))
+              .filter(e=>e.dataset.control!=='orbit'&&e.dataset.control!=='direction'&&e.dataset.control!=='fill'||!$('#escena').hidden)
+              .map(e=>e.querySelector('label')!.textContent+' '+e.querySelector('output')!.textContent).join(' · ');
+      }else if(tipo==='edit'){
+        const v=$('[data-version][aria-pressed=true]').dataset.version;
+        datos=v+' · '+texto('[data-resumen='+v+']');
+        fuentes=lista('#pista-montaje svg');
+      }else if(tipo==='sound'){
+        datos=$('#enlace').parentElement!.textContent!.trim()+'\n'+texto('#lectura-audio');
+        const fotograma=$<SVGSVGElement>('#imagen-sonido').closest('svg')!;
+        fuentes=[0,2].map(n=>{
+          const svg=fotograma.cloneNode(true) as SVGSVGElement;
+          svg.querySelector('use')!.setAttribute('href','#plano-'+n);
+          return svg;
+        });
+      }else if(tipo==='staging'){
+        datos=texto('#lectura-toma');
+        fuentes=lista('[data-ensayo] svg[role=img]');
+      }else{
+        const fila=$('[data-elegir][aria-pressed=true]').parentElement!;
+        fuentes=Array.from(fila.querySelectorAll<HTMLCanvasElement|SVGSVGElement>('button[data-plano] svg,button[data-plano] canvas'));
+        datos=fila.dataset.corte+' · '+Array.from(fila.querySelectorAll<HTMLElement>('[data-plano]'),e=>e.dataset.nombre).join(' → ');
+        if(fila.dataset.corte==='C')datos+=' · '+texto('output[for=giro]');
+      }
+      try{
+        if(!fuentes.length)throw Error();
+        return {texto:datos,foto:await fotografiar(fuentes)};
+      }catch{
+        aviso.textContent=cuaderno!.dataset.sinImagen!;
+        return {texto:datos};
+      }
+    }
+    capturar.onclick=async()=>{
+      const i=pruebas.indexOf(null);
+      if(i<0)return;
+      aviso.textContent='';
+      capturar.disabled=true;
+      try{
+        const prueba=await tomar();
+        if(!prueba){aviso.textContent=cuaderno.dataset.sinTexto!;return}
+        pruebas[i]=prueba;
+        guardar();actualizar();
+      }finally{capturar.disabled=false}
+    };
+    tarjetas.forEach((tarjeta,i)=>tarjeta.querySelector('button')!.onclick=()=>{
+      pruebas[i]=null;aviso.textContent='';guardar();actualizar();capturar.focus();
+    });
+    notas.oninput=guardar;
+    imprimir.onclick=()=>{
+      const hoja=document.createElement('section');
+      hoja.id='hoja-tomas';
+      hoja.hidden=true;
+      const titulo=document.createElement('h1');
+      titulo.textContent=$('#leccion h1').textContent+' / '+$('#tit-cuaderno').textContent;
+      hoja.append($('#cuaderno [data-marca-escuela]').cloneNode(true),titulo);
+      tarjetas.forEach((tarjeta,i)=>{
+        if(!pruebas[i])return;
+        const bloque=document.createElement('article');
+        const nombre=document.createElement('strong');
+        nombre.textContent=tarjeta.querySelector('h3')!.textContent;
+        bloque.append(nombre);
+        if(pruebas[i]?.foto)bloque.append(tarjeta.querySelector('img')!.cloneNode());
+        const datos=document.createElement('p');datos.textContent=pruebas[i]!.texto;
+        bloque.append(datos);hoja.append(bloque);
+      });
+      const comentario=document.createElement('p');comentario.textContent=notas.value;hoja.append(comentario);
+      document.body.append(hoja);
+      document.body.classList.add('imprime-tomas');
+      window.addEventListener('afterprint',()=>{hoja.remove();document.body.classList.remove('imprime-tomas')},{once:true});
+      window.print();
+    };
+    actualizar();
+    cuaderno.hidden=false;
+    document.getElementById('ir-cuaderno')?.removeAttribute('hidden');
+  }
+</script>

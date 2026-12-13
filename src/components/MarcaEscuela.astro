@@ -1,0 +1,29 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; diploma?: boolean }
+const { lang, diploma = false } = Astro.props;
+const t = useTranslations(lang);
+---
+<div class:list={['marca-escuela', { 'en-certificado': diploma }]} data-marca-escuela>
+  <span class="archivo font-display">
+    <img src="/favicon.svg" width="32" height="32" alt="" />
+    {t('site.title')}
+  </span>
+  <svg viewBox="0 0 90 40" class="fabrica" width="90" height="40" aria-hidden="true">
+    <path d="M1 38V12L21 3V12L41 3V12L61 3V12H71V1H78V12H89V38Z" fill="currentColor"/>
+    {Array.from({ length: 7 }, (_,i) => <rect x={6+i*12} y="19" width="6" height="11" fill="#efbe36"/>)}
+  </svg>
+</div>
+<style>
+  .marca-escuela, .archivo { display:flex; align-items:center; gap:.4em; line-height:1; white-space:nowrap; }
+  .marca-escuela { width:fit-content; max-width:100%; gap:.65em; font-size:clamp(1.125rem, 3vw, 1.5rem); }
+  .archivo img { width:1.12em; height:1.12em; flex:none; }
+  .fabrica { width:2.55em; height:auto; flex:none; }
+  .marca-escuela:not(.en-certificado) .archivo { border-inline-end:1px solid currentColor; padding-inline-end:.65em; }
+  .marca-escuela.en-certificado { width:100%; justify-content:space-between; font-size:clamp(1.125rem, 4vw, 2.2rem); }
+  @media print {
+    .marca-escuela { color:#161a1b; print-color-adjust:exact; }
+    .marca-escuela.en-certificado { font-size:26pt; }
+  }
+</style>

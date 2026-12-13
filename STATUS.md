@@ -48,6 +48,111 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 
 ## Última sesión
 
+### 2026-12-13 · Cine Archive 2.0.0 · La Fábrica
+
+- Versión preparada para main por indicación de Sergio. El historial en los cinco idiomas separa la 2.0.0 de la 1.21. En /library/ solo las portadas WebP reciben la caché de un mes de Caddy.
+- Ensayo local tras compilar con `node scripts/comprobar-aprender.mjs chromium` y `firefox`. PostgreSQL 17 temporal, cuenta previa a 0038 conservada y dos arranques de migraciones. Verificados el acceso en cinco idiomas, siete lecciones en castellano, correcciones, notas, progreso, certificado separado por cuenta y ancho de 320 px. PDF de una página en Chrome. WebKit no arrancó en Windows. El VPS usa PostgreSQL 16.
+- Pendiente de despliegue manual por Sergio tras la CI verde. En el VPS actualizar el repositorio y recrear app y caddy para que se monte el Caddyfile actualizado. Verificar /api/health, acceso desde /la-fabrica, progreso tras recargar y cabeceras de una ficha y una portada de biblioteca.
+
+### 2026-12-13 · Dirige la escena (rama aprender, local)
+
+- «El último autobús» incorpora 14 encargos opcionales, dos por lección en los cinco idiomas. En cada lección, #rodaje permite alternar dos decisiones en el mismo instante, reproducir cuatro segundos, revisar una explicación y saltar al momento clave. Sonido incluye una pista sintética con indicación visual.
+- RodajeBus.astro dibuja la escena en SVG. src/lib/ui/rodaje.ts calcula la posición y los cortes según el tiempo. tests/rodaje.test.ts cubre la continuidad, las decisiones y la correspondencia entre objetivos y tomas. Sin cambios en la nota, el certificado o la base de datos. Sigue sin publicar.
+
+### 2026-12-13 · ¿Qué es La Fábrica? (rama aprender, local)
+
+- Nueva presentación pública en /la-fabrica en cinco idiomas, con acceso desde la tarjeta de portada y desde Aprender. Explica la defensa de una formación cinematográfica pública y accesible, el trabajo colectivo y la mirada de quienes filman.
+- Prueba de montaje con dos versiones, accesible con teclado y sin cuenta. Curso y progreso siguen protegidos. Verificadas las entradas con y sin sesión y la adaptación de la página entre 320 y 1440 px. Sin publicar.
+
+### 2026-12-13 · Identidad de Aprender (rama aprender, local)
+
+- MarcaEscuela.astro reúne el símbolo oficial de Cine Archive, el nombre del archivo y la fábrica de Aprender. Se usa en la portada, el campus, el manual de bolsillo, el cuaderno y el certificado. El diploma conserva la fábrica arriba a la derecha.
+- Se mantiene la cabecera global. El cuaderno impreso separa los estilos de los fotogramas de los del logotipo. Sin publicar.
+
+### 2026-12-13 · Aprender, 42 preguntas y certificado (rama aprender, local)
+
+- Cada lección suma tres casos de aplicación a las tres preguntas originales. La corrección en servidor exige 6/6 y enlaza cada error con el tema y el caso de repaso. El orden de opciones varía entre sesiones. Se respetan los aprobados evaluados anteriores.
+- Tras aprobar las siete lecciones, el campus muestra el certificado de aprovechamiento de Cine Archive con nombre de cuenta y fecha de emisión de la copia en Madrid. Impresión en A4 horizontal y PDF desde el navegador. Formación no reglada, sin registro público ni nuevas tablas.
+- Probado en Chrome local con dos cuentas, intento incompleto, fallo y reintento, desbloqueo en la última lección, acceso independiente y PDF de una página en los cinco idiomas. Sin publicar.
+
+### 2026-12-13 · Cabecera y portada de Aprender (rama aprender, local)
+
+- Aprender sustituye a Cines entre Descubrir y Foro en escritorio y en el menú desplegable. Mantiene su tarjeta bajo la apertura de portada, antes de Artículos, y el acceso desde Archivo. Cines sigue disponible en portada y en el pie.
+- Cabecera de escritorio con Para ti y Salir visibles al iniciar sesión. Navegación flexible y subtítulo de marca a partir de 1360 px en escritorio. Revisada en los cinco idiomas entre 320 y 1920 px, con espacio para avatar, campana y botón de vuelta de la aplicación instalada. Sin publicar.
+
+### 2026-12-13 · Aprender, lecturas y práctica final (rama aprender, local)
+
+- Diez libros para las siete lecciones en LecturasCine.astro, con referencias a los índices originales, ejercicios autónomos y contraste de resultados. Nuevo manual de acompañamiento musical de Edith Lang y George West (1920) incorporado también al catálogo con portada de Internet Archive. Se conservan las altas de los jueves.
+- El campus propone una pieza de tres planos y doce segundos, con dos cortes de sonido, revisión y ejemplo. Es opcional y no cambia la calificación.
+- Las fichas reconocen el origen del campus o de la lección por una lista cerrada y vuelven a la lectura concreta. Fuera del curso conservan la vuelta a la biblioteca general. Verificados en Chrome local los diez enlaces, las siete lecciones, los cinco idiomas y Atrás en móvil. Sin publicar.
+
+### 2026-12-13 · Aprender, talleres y cuaderno (rama aprender, local)
+
+- Cuaderno de rodaje en los siete talleres. Dos pruebas por lección, notas y hoja de impresión. Se guardan en sessionStorage por sesión y lección, sin subir borradores ni cambiar la evaluación. El PDF se obtiene desde el diálogo de impresión.
+- Montaje incorpora una pista de miniaturas proporcional a la duración, copia entre versiones, deshacer y lectura comparativa de orden y ritmo. Sonido permite mover el enlace del tictac a la sirena de 0,5 a 3,5 s con corte visual fijo en 2 s, volumen y ejemplos J, simultáneo y L.
+- Verificados en Chrome local los siete talleres de 320 a 1440 px, capturas, recarga del cuaderno, vista de impresión emulada y sincronía visual de los indicadores J y L. Sin publicar.
+
+### 2026-12-13 (Aprender, bordes de los talleres)
+
+- El plano activo se resalta dentro del botón en la mesa de montaje para evitar que la franja atravesara «Duración». Separadores simples entre versiones, modos del plató y tramos de la línea de tiempo. Comprobados en Chrome local, con Montaje en cinco idiomas de 320 a 1440 px. Rama local `aprender`, sin publicar.
+
+### 2026-12-13 (Aviso de perfil en la prueba de Aprender)
+
+- Reproducida la repetición al abrir nuevas pestañas. ProfileNudge recuerda la fecha al mostrar el aviso durante 30 días por cuenta y navegador. Evita las pestañas ocultas y no interrumpe si el almacenamiento está bloqueado. Sin cambios en cuentas, base de datos ni autenticación.
+- Chrome local con cuenta temporal. Probados recarga, nueva pestaña, cierre con Escape, días 29 y 31 simulados, invitado, cuenta distinta y perfil ya creado. En la rama local `aprender`, sin publicar.
+
+### 2026-12-13 (Aprender, ampliar las lecciones existentes)
+
+- Sergio quiere profundizar en el contenido de las siete lecciones actuales antes de añadir más formaciones. Se ha ampliado la teoría de cada una y añadido un caso razonado por tema en los cinco idiomas. «El último autobús» conecta la salida del turno con 21 decisiones de cine. Montaje compara dos ritmos sobre seis segundos y Sonido ilustra los cortes J y L.
+- Al fallar se puede consultar el caso y volver a la pregunta. Se conservan las 21 preguntas evaluables, las claves de progreso y los talleres. Prueba local de un reintento de 2/3 a 3/3 y comprobación de las vistas adaptables. Reiniciado Astro en 127.0.0.1:4387. Rama local `aprender`, sin publicar.
+
+### 2026-12-13 (Aprender, movimientos de cámara)
+
+- En `/aprender?leccion=camera#movimientos` se pueden comparar travelling, panorámica, zoom y dolly zoom sobre el mismo plató. Tomas de seis segundos con pausa, vuelta al inicio y cursor compartido. La cámara mantiene el eje horizontal para aislar los cambios de óptica y posición. Funciona con WebGL 2 y con la proyección plana de reserva.
+- Probado el acceso con una cuenta de demostración exclusivamente local en un perfil de Chrome separado. Revisados reproducción, comparación, retos, modo libre y anchos de 320 a 1440 px. Sigue en la rama local `aprender`, sin publicación ni migraciones nuevas.
+
+### 2026-12-13 (Aprender, retos guiados del plató)
+
+- Cuatro retos opcionales con pistas al ajustar la toma, comparación con el inicio y vuelta a la configuración libre. Cámara mide la proporción de la figura en el visor y propone un contrapicado. Iluminación permite ensayar luz lateral y contraluz con relleno. Sin WebGL 2 se conservan los retos de cámara en el visor plano.
+- Sin cambios en la evaluación ni en la base de datos. El estado de los ejercicios solo dura mientras está abierta la página. Probados en Chrome local los cuatro retos, comparación, recuperación del modo libre, vista plana y ajuste de pantalla del reto de encuadre en cinco idiomas. Rama local `aprender`, sin publicar.
+
+### 2026-12-13 (Aprender, montaje de ideas y acceso a los talleres)
+
+- Sergio quiere una formación intuitiva, pedagógica y con modelos 3D interactivos. El campus anticipa el próximo objetivo y ofrece un acceso directo por taller. El mismo POST de apertura conserva el progreso. La lección de luz entra en modo iluminación.
+- Séptima lección, Kuleshov y el montaje de ideas. Compara dos contextos del mismo rostro y la fila con un engranaje 3D orientable en el navegador. Los tiempos se mantienen fijos. Siete lecciones y 21 preguntas en los cinco idiomas, seis aprobados anteriores equivalen al 86 %. Rama local `aprender`, sin publicar.
+
+### 2026-12-13 (Aprender, dirección y puesta en escena)
+
+- Sexta lección de Fundamentos en los cinco idiomas. Dirección con verbos, marcas de las actrices y composición con la mirada. Ensayo a cámara fija con dos tomas, nueve posiciones de Rosa y guía de mirada opcional. Los cambios de B duran mientras esté abierta la página.
+- El curso suma 18 preguntas. La cuenta conserva los cinco aprobados anteriores (83 %) y ofrece la sexta lección. Probados evaluación, controles y adaptación a móvil en Chrome local. Rama `aprender` sin publicar, sin migraciones adicionales.
+
+### 2026-12-13 (Aprender en portada, navegación y sonido)
+
+- Rama local `aprender`, sin publicar. Entrada en la cabecera tras Artículos y en el menú desplegable por debajo de 1280 px. Lema oculto en escritorio para dejar sitio a la cuenta. Sección ilustrada entre buscador y hemeroteca con PlanosCine reutilizado en los talleres. Revisados cinco idiomas, invitados y perfil simulado en Chrome.
+- Quinta lección, Sonido y fuera de campo. Compara dos entradas de sirena generada en el navegador al pulsar, con indicación visual y alternativa sin audio. Quince preguntas en total. Se mantienen los aprobados previos, ahora cada lección vale el 20 %. Probadas corrección y persistencia con cuenta local temporal. Sin servicios ni migraciones adicionales.
+
+### 2026-12-13 (Aprender, talleres de Guion y Montaje)
+
+Rama local `aprender`, sin publicar. TallerCine y lib/ui/talleres permiten escribir y descargar una escena en TXT y comparar dos montajes de tres ilustraciones originales con duración regulable. Prácticas opcionales en los cinco idiomas. Los borradores viven en sessionStorage por sesión y pestaña, solo el progreso académico se sincroniza. Probados en Chrome local con cuenta temporal, incluida la corrección del cuestionario, la descarga y la reproducción A/B. Sin nuevas dependencias ni cambios de esquema para los talleres.
+
+### 2026-12-13 (Aprender, curso autosuficiente)
+
+- «Fundamentos del lenguaje cinematográfico» ya se evalúa en el servidor. Cuatro lecciones independientes en `/aprender?leccion=…`, cada una con tres temas, práctica opcional, ejemplo resuelto y tres preguntas con corrección y enlaces al concepto. Aprobado con 3/3 por lección, reintentos ilimitados y sin perder aprobados al repasar. El manual de bolsillo, los libros y el simulador son opcionales. Textos en los cinco idiomas en `src/data/fundamentos.ts`. Mantener sincronizadas las opciones y las soluciones de `src/lib/aprendizaje.ts`.
+- Se reutiliza 0038. Las claves `fundamentos-v1/` distinguen la evaluación de las antiguas marcas manuales, que cuentan como iniciadas. Las respuestas viajan en una cookie de corrección de un solo uso (60 s) y no se guardan en la base. Probado en Chrome con cuentas locales temporales retiradas. Sigue en la rama `aprender`, sin publicar.
+
+### 2026-12-13 (Aprender, campus privado)
+
+- Fase 1 autorizada por Sergio en `aprender`: `/aprender` pasa a SSR privado, con sesión de CineArchive, noindex y sin caché. Curso inicial de cuatro lecciones. El POST de `/api/me/aprender` guarda inicio, finalización manual o reapertura por cuenta con claves comunes a los cinco idiomas. El panel retoma la última lección sin terminar. Tres lecturas del catálogo con ejercicios. No se guardan las tomas ni las respuestas.
+- Migración `0038_progreso_aprender.sql` generada con Drizzle y aplicada solo en PostgreSQL local. Dos cuentas temporales locales comprobadas en Chrome y retiradas. Pendientes el desarrollo del programa completo, manuales propios y evaluaciones. Sin commit, push ni despliegue.
+
+### 2026-12-13 (Aprender, plató 3D)
+
+- En la rama local `aprender`, cuarta lección de iluminación y visor WebGL 2 con personaje y fábrica modelados en `src/lib/ui/plato3d.ts`. Órbita de ±60°, luz principal relativa a la cámara, relleno y comparación temporal de dos tomas. Se conserva el visor Canvas 2D si no hay WebGL. Sin dependencias nuevas. Chrome a 375 px en cinco idiomas y alternativa sin WebGL probados. Sin publicar.
+
+### 2026-12-12 (Aprender, rama `aprender`)
+
+- Sergio autorizó una excepción a la regla de solo contenido para preparar esta primera versión con código, sin publicar. Entrada desde Archivo a `/aprender`, página estática en cinco idiomas con ejercicios de cámara, guion y montaje y enlace a «Soy Cuba». Visor y esquema del plató en Canvas con proyección en perspectiva, figuras planas a distintas profundidades y cámara que apunta automáticamente a la figura. Sin dependencias nuevas en la web, servidor de renderizado ni base de datos. Pruebas en `tests/aprender.test.ts`. Pendiente de revisión de Sergio.
+
 ### 2026-12-12 (cine chileno en el exilio y cine cubano)
 
 - Añadidos en local «Chile en una sala de montaje de La Habana» (`/dossiers/cine-chileno-exilio`) y «¿Quién mira desde el balcón?» (`/dossiers/cine-cubano`). Cada uno lleva cuatro fichas comentadas, cronología, festival y fuentes en `src/data/dossiers.ts`. Las fichas de «Noche sobre Chile», «El jaguar» y «Soy Cuba» incluyen la película completa. Cinco idiomas y novedades en la versión 1.21. Sin commit ni push por indicación de Sergio.

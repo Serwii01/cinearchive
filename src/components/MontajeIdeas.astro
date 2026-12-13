@@ -1,0 +1,180 @@
+---
+import PlanosCine from './PlanosCine.astro';
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; ejemplo: string }
+const {lang,ejemplo}=Astro.props;
+const t=useTranslations(lang);
+const nombres=[t('learn.face'), t('learn.clock'), t('learn.queue'), t('learn.gear')];
+const cortes=[[0,1,0],[0,2,0],[2,3,2]];
+---
+<noscript><p>{t('learn.javascript')}</p></noscript>
+<section id="taller" data-ideas hidden class="border-t border-ink py-6">
+  <PlanosCine/>
+  <h2 class="mb-4 text-headline-lg">{t('learn.projector')}</h2>
+  <div class="mesa grid items-center border border-ink bg-surface">
+    <div class="min-w-0 bg-[#151a1b] p-3 text-[#fff1da]">
+      <div class="mb-2 flex flex-wrap justify-between font-mono text-meta-data">
+        <span id="rotulo"></span><span>3 × 2 s</span>
+      </div>
+      <svg id="pantalla" viewBox="0 0 640 360" aria-hidden="true" class="w-full"><use href="#plano-0"/></svg>
+      <canvas id="maquina" hidden width="960" height="540" class="w-full cursor-ew-resize touch-pan-y" aria-label={t('learn.gear')}></canvas>
+      <div class="mt-3 flex flex-wrap items-center gap-3">
+        <button id="pasar" type="button" class="bg-ochre px-4 text-on-accent" data-play={t('learn.play')} data-stop={t('learn.stop')}>{t('learn.play')}</button>
+        <span id="fotograma-actual" class="text-meta-data"></span>
+      </div>
+    </div>
+    <div class="min-w-0 p-4 md:p-5">
+      <h3 class="text-headline-md">{t('learn.contrast')}</h3>
+      <p class="mb-3 mt-2">{t('learn.readAB')}</p>
+      {cortes.map((planos,i)=><div class="mb-2 grid gap-1" data-corte={'ABC'[i]}>
+        <button type="button" class="border border-ink font-mono" data-elegir aria-label={t('learn.version')+' '+'ABC'[i]}>{'ABC'[i]}</button>
+        {planos.map((plano,j)=><button type="button" data-plano={plano} class="border border-ink bg-[#151a1b]" aria-label={'ABC'[i]+' · '+(j+1)+' · '+nombres[plano]} data-nombre={nombres[plano]}>
+          {plano===3 ? <canvas width="240" height="135" class="w-full" aria-hidden="true"/> :
+            <svg viewBox="0 0 640 360" aria-hidden="true" class="w-full"><use href={'#plano-'+plano}/></svg>}
+        </button>)}
+      </div>)}
+      <p class="mt-4">{t('learn.readC')}</p>
+      <label class="mt-3 block" for="giro">{t('learn.gear')} · <output for="giro">30°</output></label>
+      <input id="giro" type="range" min="-75" max="75" value="30" class="h-10 w-full accent-ink"/>
+      <p class="text-meta-data">{t('learn.turnGear')}</p>
+    </div>
+  </div>
+  <details class="mt-4">
+    <summary class="cursor-pointer font-medium">{t('learn.solution')}</summary>
+    <p class="mt-3 max-w-3xl border-l-4 border-ochre pl-3">{ejemplo}</p>
+  </details>
+</section>
+<style>
+  @media(min-width:1024px){.mesa{grid-template-columns:minmax(0,1.65fr) minmax(20rem,1fr)}}
+  button {min-height:44px}
+  [data-corte]{grid-template-columns: 2.75rem repeat(3,minmax(0,1fr))}
+  #maquina{touch-action:pan-y}
+  button:hover {outline:2px solid currentColor}
+  [aria-pressed=true]{background:#f1c74a;color:#151a1b}
+  [aria-current=true]{outline:3px solid #d59a00;outline-offset:-3px}
+  #maquina[hidden],#pantalla[hidden]{display:none}
+</style>
+<script>
+  const mesa = document.querySelector<HTMLElement>('[data-ideas]');
+  if (mesa) {
+    const get = <T extends Element=HTMLElement>(s:string)=>mesa.querySelector<T>(s)!;
+    const planos = Array.from(mesa.querySelectorAll<HTMLButtonElement>('[data-plano]'));
+    const versiones = Array.from(mesa.querySelectorAll<HTMLButtonElement>('[data-elegir]'));
+    const pantalla = get<SVGSVGElement>('#pantalla');
+    const rueda = get<HTMLCanvasElement>('#maquina');
+    const mini = get<HTMLCanvasElement>('[data-plano="3"] canvas');
+    const giro = get<HTMLInputElement>('#giro');
+    const play = get<HTMLButtonElement>('#pasar');
+    let indice = 0;
+    let temporizador = 0;
+
+    // Proyección ortográfica de una rueda dentada extruida. La cara frontal
+    // tapa los flancos lejanos. Solo se vuelve a dibujar al cambiar el ángulo.
+    function dibujar(){
+      const ctx = rueda.getContext('2d')!;
+      const angulo = giro.valueAsNumber*Math.PI/180;
+      const cos = Math.cos(angulo), sin = Math.sin(angulo);
+      const tau = Math.PI*2;
+      ctx.fillStyle='#28484a';
+      ctx.fillRect(0,0,960,540);
+      ctx.fillStyle='#20383b';
+      for(let x=0;x<960;x+=90) ctx.fillRect(x,0,12,540);
+      const puntos = Array.from({length:64},(_,i)=>{
+        const a = (Math.floor(i/4)+[0,.12,.48,.60][i%4])*tau/16;
+        const r = i%4===0||i%4===3 ? 207 : 251;
+        return {x:r*Math.cos(a),y:r*Math.sin(a)};
+      });
+      const borde = new Path2D();
+      puntos.forEach(p=>borde.lineTo(p.x,p.y));
+      borde.closePath();
+      ctx.save();
+      ctx.translate(480,270);
+      ctx.save();
+      ctx.transform(cos,0,0,1,-sin*64,0);
+      ctx.fillStyle='#18262c';
+      ctx.fill(borde);
+      ctx.restore();
+      const lados = puntos.map((p,i)=>({p,q:puntos[(i+1)%puntos.length]}));
+      lados.sort((a,b)=>sin*(b.p.x+b.q.x-a.p.x-a.q.x));
+      for(const {p,q} of lados){
+        if((q.y-p.y)*sin>=0)continue;
+        ctx.beginPath();
+        ctx.moveTo(p.x*cos-64*sin,p.y);
+        ctx.lineTo(q.x*cos-64*sin,q.y);
+        ctx.lineTo(q.x*cos+64*sin,q.y);
+        ctx.lineTo(p.x*cos+64*sin,p.y);
+        ctx.closePath();
+        ctx.fillStyle=q.x>p.x?'#984832':'#672e27';
+        ctx.fill();
+      }
+      ctx.transform(cos,0,0,1,64*sin,0);
+      ctx.fillStyle='#d96139';
+      ctx.fill(borde);
+      const disco=(x:number,y:number,r:number,color:string)=>{
+        ctx.fillStyle=color;
+        ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill();
+      };
+      disco(0,0,172,'#8e3f2a');
+      disco(0,0,163,'#b34d2b');
+      for(let i=0;i<8;i++){
+        const a=i*tau/8;
+        disco(Math.cos(a)*125,Math.sin(a)*125,14,'#713828');
+        disco(Math.cos(a)*125,Math.sin(a)*125-4,12,'#efb862');
+      }
+      disco(0,0,85,'#e39850');
+      disco(0,0,58,'#172a30');
+      ctx.restore();
+      mini.getContext('2d')!.drawImage(rueda,0,0,240,135);
+      get('output').textContent=giro.value+'°';
+    }
+
+    function mostrar(n:number){
+      indice=n;
+      const fila=Math.floor(n/3);
+      const plano=planos[n].dataset.plano!;
+      rueda.hidden=plano!=='3';
+      pantalla.toggleAttribute('hidden',!rueda.hidden);
+      if(rueda.hidden) get('#pantalla use').setAttribute('href','#plano-'+plano);
+      get('#rotulo').textContent='ABC'[fila]+' / 0'+(n%3+1);
+      get('#fotograma-actual').textContent=planos[n].dataset.nombre!;
+      versiones.forEach((v,i)=>v.setAttribute('aria-pressed',String(i===fila)));
+      planos.forEach((p,i)=>p.setAttribute('aria-current',String(i===n)));
+    }
+    function parar(){
+      clearTimeout(temporizador);
+      temporizador=0;
+      play.textContent=play.dataset.play!;
+    }
+    function paso(n:number){
+      mostrar(n);
+      temporizador=window.setTimeout(()=>n%3===2?parar():paso(n+1),2000);
+    }
+    play.onclick=()=>{
+      if(temporizador){parar();return}
+      play.textContent=play.dataset.stop!;
+      paso(indice-indice%3);
+    };
+    versiones.forEach((v,i)=>v.onclick=()=>{parar();mostrar(i===2?7:i*3)});
+    planos.forEach((p,i)=>p.onclick=()=>{parar();mostrar(i)});
+    giro.oninput=()=>{parar();dibujar();mostrar(7)};
+    let arrastre:{x:number;inicio:number;id:number}|undefined;
+    rueda.onpointerdown=e=>{
+      if(!e.isPrimary)return;
+      parar();
+      rueda.setPointerCapture(e.pointerId);
+      arrastre={x:e.clientX,inicio:giro.valueAsNumber,id:e.pointerId};
+    };
+    rueda.onpointermove=e=>{
+      if(arrastre?.id!==e.pointerId)return;
+      giro.value=String(Math.round(arrastre.inicio+180*(e.clientX-arrastre.x)/rueda.clientWidth));
+      dibujar();
+    };
+    rueda.onlostpointercapture=()=>arrastre=undefined;
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)parar()});
+    window.addEventListener('pagehide',parar);
+    dibujar();mostrar(0);
+    mesa.hidden=false;
+    document.getElementById('ir-taller')?.removeAttribute('hidden');
+    if(location.hash==='#taller'||location.hash==='#prueba')document.querySelector(location.hash)?.scrollIntoView();
+  }
+</script>

@@ -878,3 +878,16 @@ export const gameResults = pgTable(
     dayIdx: index('game_results_day_idx').on(t.day),
   }),
 );
+
+// Las claves de lección son estables entre idiomas. Una fila por lección iniciada,
+// sin almacenar ejercicios, contenido de las tomas ni historial de navegación.
+export const learningProgress = pgTable(
+  'learning_progress',
+  {
+    userId: text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+    lesson: text('lesson').notNull(),
+    completed: boolean('completed').notNull().default(false),
+    updatedAt: timestamp('updated_at').notNull().defaultNow(),
+  },
+  (t) => ({ pk: primaryKey({ columns: [t.userId, t.lesson] }) }),
+);

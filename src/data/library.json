@@ -2,6 +2,19 @@
   "note": "Biblioteca de textos de cine en dominio público (Internet Archive). IDs verificados (mediatype=texts). Miniaturas en public/library/<id>.jpg vía scripts/fetch-library.mjs.",
   "items": [
     {
+      "id": "musicalaccompani00languoft",
+      "title": "Musical Accompaniment of Moving Pictures",
+      "author": "Edith Lang & George West",
+      "year": 1920,
+      "lang": "en",
+      "cover": "title",
+      "blurb_es": "¿Cómo se acompaña un recuerdo o se hace sonar una tormenta desde el órgano de una sala? Lang y West enseñan a pianistas y organistas a seguir los cambios de escena y a crear efectos sonoros en directo.",
+      "blurb_en": "How do you score a memory or conjure a storm at a theatre organ? Lang and West show pianists and organists how to follow scene changes and create live sound effects.",
+      "blurb_gl": "Como se acompaña unha lembranza ou se fai soar unha treboada desde o órgano dunha sala? Lang e West ensinan a pianistas e organistas a seguir os cambios de escena e a crear efectos sonoros en directo.",
+      "blurb_eu": "Nola lagundu oroitzapen bati musikaz edo ekaitz bat sortu zinema aretoko organoarekin? Eszena aldaketei jarraitzen eta soinu efektuak zuzenean sortzen irakasten diete Langek eta Westek piano eta organo jotzaileei.",
+      "blurb_ca": "Com s’acompanya un record o es fa sonar una tempesta des de l’orgue d’una sala? Lang i West ensenyen als pianistes i organistes a seguir els canvis d’escena i a crear efectes sonors en directe."
+    },
+    {
       "id": "artofmovingpictu00lind",
       "title": "The Art of the Moving Picture",
       "author": "Vachel Lindsay",

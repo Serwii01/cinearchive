@@ -4,7 +4,7 @@
  *
  * Si el usuario tiene sesión pero aún NO tiene perfil (username), a los 30 s de
  * cargar la página se le muestra un modal (estética de la app, cerrable) que le
- * propone crearlo. Se enseña una sola vez por sesión para no ser insistente.
+ * propone crearlo. Como máximo una vez cada 30 días por cuenta en este navegador.
  *
  * La detección es en cliente (vía /api/me/social-summary) para que funcione
  * también en las páginas prerenderizadas, donde no hay sesión en el servidor.
@@ -31,50 +31,51 @@ const accountUrl = `${localizePath(lang, 'account')}#profile-editor`;
   import { confirmModal } from '../lib/ui/modals';
 
   const DELAY_MS = 30_000;
-  const SHOWN_KEY = 'cine:profile-nudge-shown';
+  const INTERVALO = 30 * 24 * 60 * 60 * 1000;
+
+  // Reservamos el aviso ANTES de abrirlo para cubrir también una recarga
+  // con el diálogo abierto y dos pestañas que terminan de cargar a la vez.
+  async function reservarAviso(userId: string) {
+    const clave = 'cine:profile-nudge:' + userId;
+    function reservar() {
+      if (document.hidden || document.querySelector('[aria-modal="true"]')) return false;
+      const ahora = Date.now();
+      const ultima = Number(localStorage.getItem(clave));
+      if (ultima > 0 && ahora - ultima < INTERVALO) return false;
+      localStorage.setItem(clave, String(ahora));
+      return true;
+    }
+    try {
+      return navigator.locks ? await navigator.locks.request(clave, reservar) : reservar();
+    } catch {
+      // Si no se puede recordar el aviso, es preferible no interrumpir.
+      return false;
+    }
+  }
 
   const holder = document.getElementById('profile-nudge');
-  // En la propia página de cuenta ya puede crear el perfil: no molestamos allí.
   if (holder && !document.getElementById('profile-editor')) {
-    let already = false;
-    try {
-      already = sessionStorage.getItem(SHOWN_KEY) === '1';
-    } catch {
-      /* sessionStorage no disponible: se mostrará como mucho una vez por carga */
-    }
+    window.setTimeout(async () => {
+      if (document.hidden) return;
+      let data: { authenticated?: boolean; userId?: string; username?: string | null } | null;
+      try {
+        // Respeta también las pestañas que ya lo vieron con la versión anterior.
+        if (sessionStorage.getItem('cine:profile-nudge-shown') === '1') return;
+        const res = await fetch('/api/me/social-summary', { headers: { accept: 'application/json' } });
+        data = res.ok ? await res.json() : null;
+      } catch {
+        return;
+      }
+      if (!data?.authenticated || !data.userId || data.username !== null) return;
+      if (!(await reservarAviso(data.userId))) return;
 
-    if (!already) {
-      window.setTimeout(async () => {
-        try {
-          if (sessionStorage.getItem(SHOWN_KEY) === '1') return; // mostrado en otra pestaña
-        } catch {
-          /* ignore */
-        }
-
-        // ¿Sesión iniciada y sin perfil social?
-        let data: { authenticated?: boolean; username?: string | null } | null = null;
-        try {
-          const res = await fetch('/api/me/social-summary', { headers: { accept: 'application/json' } });
-          data = res.ok ? await res.json() : null;
-        } catch {
-          return; // sin red: no insistimos
-        }
-        if (!data || !data.authenticated || data.username) return; // sin sesión o ya tiene perfil
-
-        try {
-          sessionStorage.setItem(SHOWN_KEY, '1');
-        } catch {
-          /* ignore */
-        }
-
-        const go = await confirmModal({
-          title: holder.dataset.title || '',
-          message: holder.dataset.message || '',
-          confirmLabel: holder.dataset.create || '',
-          cancelLabel: holder.dataset.close || '',
-        });
-        if (go) window.location.href = holder.dataset.account || '/';
-      }, DELAY_MS);
-    }
+      const go = await confirmModal({
+        title: holder.dataset.title || '',
+        message: holder.dataset.message || '',
+        confirmLabel: holder.dataset.create || '',
+        cancelLabel: holder.dataset.close || '',
+      });
+      if (go) window.location.href = holder.dataset.account || '/';
+    }, DELAY_MS);
   }
 </script>

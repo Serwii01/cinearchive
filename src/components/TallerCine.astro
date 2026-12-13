@@ -1,0 +1,127 @@
+---
+import { createHash } from 'node:crypto';
+import PlanosCine from './PlanosCine.astro';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; tipo: 'script' | 'edit' }
+const { lang, tipo } = Astro.props;
+const t = useTranslations(lang);
+// Dos cuentas que usen la misma pestaña no deben recuperar el mismo borrador.
+const clave = createHash('sha256').update('taller-v1/'+Astro.locals.session!.id).digest('hex').slice(0,24);
+const rotulos = ['face','clock','queue'] as const;
+const pasos = [['objective','prompt1'],['obstacle','prompt2'],['decision','prompt3']] as const;
+---
+<noscript><p>{t('learn.javascript')}</p></noscript>
+<section id="taller" hidden data-type={tipo} data-key={clave} class="border-t border-ink py-6">
+  {tipo === 'script' ? <>
+    <h2 class="text-headline-lg">{t('learn.scene')}</h2>
+    <p class="my-4 max-w-2xl text-body-lg">{t('learn.premise')}</p>
+    <div class="grid border border-ink md:grid-cols-2">
+      <div class="bg-surface p-4 md:p-6">
+        {pasos.map(([label, hint],i) =>
+          <label class="mb-4 block">
+            <span class="font-medium">0{i+1} / {t(`learn.${label}`)}</span>
+            <span class="my-1 block text-body-md">{t(`learn.${hint}`)}</span>
+            <textarea maxlength="600" rows="3" autocomplete="off" class="block w-full resize-y border border-ink bg-background p-3 text-body-md"></textarea>
+          </label>
+        )}
+        <button id="borrar-escena" data-confirm={t('learn.confirmClear')} type="button" class="underline">{t('learn.clear')}</button>
+      </div>
+      <div class="border-t border-ink p-4 md:border-l md:border-t-0 md:p-6">
+        <div class="flex justify-between gap-2"><h3 class="label">{t('learn.preview')}</h3><span class="label" id="escritas"></span></div>
+        <div class="my-5 min-h-56 border-y border-outline-variant py-6 font-mono text-body-md">
+          <strong id="cabecera-escena">{t('learn.heading')}</strong>
+          <p id="texto-escena" class="mt-5 whitespace-pre-wrap [overflow-wrap:anywhere]" data-empty={t('learn.empty')}></p>
+        </div>
+        <button id="descargar" class="mandato" type="button">{t('learn.download')}</button>
+        <p id="privacidad" class="mt-3 text-meta-data" data-error={t('learn.cannotSave')}>{t('learn.localDraft')}</p>
+      </div>
+    </div>
+    <h3 class="mt-5 text-headline-md">{t('learn.reviseScene')}</h3>
+    <p class="mt-2 text-body-lg">{t('learn.checklist')}</p>
+  </> : <>
+    <h2 class="text-headline-lg">{t('learn.desk')}</h2>
+    <p class="my-4 max-w-3xl text-body-lg">{t('learn.editHelp')}</p>
+    <PlanosCine />
+    <div class="grid border border-ink lg:grid-cols-[minmax(0,1.7fr)_minmax(22rem,1fr)]">
+      <div class="flex min-w-0 flex-col justify-center bg-[#151a1b] text-[#fff1da]">
+        <div class="flex justify-between gap-2 p-3 font-mono text-meta-data"><span id="nombre-plano"></span><span id="tiempo" class="whitespace-nowrap"></span></div>
+        <svg viewBox="0 0 640 360" class="block w-full" aria-hidden="true"><use id="fotograma" href="#plano-0"/></svg>
+        <div class="mx-3 mt-3">
+          <div id="pista-montaje" class="relative flex">
+            {rotulos.map((_,i)=><button type="button" class="clip" data-clip={i}>
+              <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href={'#plano-'+i}/></svg>
+              <span class="font-mono text-meta-data"></span>
+            </button>)}
+            <div id="aguja" aria-hidden="true"></div>
+          </div>
+          <input id="cursor-montaje" type="range" min="0" step="0.05" value="0" class="h-8 w-full accent-[#f1c74a]" aria-label={t('learn.playhead')}/>
+        </div>
+        <div class="flex flex-wrap gap-2 p-3">
+          <button type="button" id="play" class="mandato" data-play={t('learn.play')} data-pause={t('learn.pause')}>{t('learn.play')}</button>
+          <button type="button" id="inicio">{t('learn.rewind')}</button>
+          <button type="button" id="ambos">{t('learn.playBoth')}</button>
+        </div>
+      </div>
+      <div class="min-w-0 bg-surface p-3 md:p-5">
+        <div class="grid grid-cols-2">
+          {['A','B'].map(v=><button type="button" data-version={v}>{t('learn.version')} {v}</button>)}
+        </div>
+        <ol id="lista-tomas">
+          {rotulos.map((_,i)=><li class="border-ink py-3">
+            <div class="flex items-center gap-2">
+              <button type="button" data-view class="min-w-0 flex-1 text-left"><span class="font-mono">0{i+1} / </span><span data-name></span></button>
+              <button type="button" data-move="-1" aria-label={t('learn.earlier')}>↑</button>
+              <button type="button" data-move="1" aria-label={t('learn.later')}>↓</button>
+            </div>
+            <label class="mt-1 flex items-center gap-3 text-meta-data">
+              {t('learn.length')}
+              <input type="range" class="h-7 w-0 flex-1 accent-ink" min="1" max="6" step="1" />
+              <output class="font-mono"></output>
+            </label>
+          </li>)}
+        </ol>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" id="copiar">{t('learn.copyEdit')} <span></span></button>
+          <button type="button" id="deshacer" disabled>{t('learn.undoEdit')}</button>
+          <button type="button" id="restaurar">{t('learn.restore')}</button>
+        </div>
+      </div>
+    </div>
+    <h3 class="mt-5 text-headline-md">{t('learn.compareCuts')}</h3>
+    <p id="lectura-montaje" class="mt-2 text-body-lg" role="status"></p>
+    {(['sameCut','rhythmEdit','orderEdit','mixedEdit'] as const).map(id=><span hidden data-lectura={id}>{t(`learn.${id}`)}</span>)}
+    <div class="my-3 grid gap-3 md:grid-cols-2">
+      {['A','B'].map(v=><div class="border-l-4 border-ochre pl-3"><strong>{v}</strong> · <span data-resumen={v}></span></div>)}
+    </div>
+    <p class="max-w-3xl text-body-lg">{t('learn.reflect')}</p>
+    <p class="mt-3 text-meta-data" id="privacidad" data-error={t('learn.volatile')}>{t('learn.temporary')}</p>
+    {rotulos.map(k=><span hidden data-rotulo>{t(`learn.${k}`)}</span>)}
+  </>}
+</section>
+<style>
+  #taller button.clip { position:relative; flex-basis:0; min-width:0; padding:0; border:0; background:#151a1b; }
+  .clip svg { width:100%; height:3.75rem; opacity:.65; }
+  .clip span { display:block; font-size:.75rem; padding:.2rem 0; white-space:nowrap; }
+  .clip[aria-current=true] svg { opacity:1; }
+  .clip[aria-current=true] span { color:#151a1b; background:#f1c74a; }
+  #aguja { position:absolute; inset-block:0; width:2px; background:white; box-shadow:0 0 2px #151a1b; pointer-events:none; }
+  #pista-montaje { overflow:hidden; }
+  #pista-montaje .clip:focus-visible { outline-offset:-4px; }
+  #taller button:not(.underline,.clip) { border:1px solid currentColor; padding:.55rem .75rem; min-height:42px; }
+  #taller button:disabled { opacity:.45; cursor:not-allowed; }
+  #taller button:not(:disabled):hover { text-decoration:underline; }
+  #taller .mandato, #taller [aria-pressed=true] { background:#f1c74a; color:#151a1b; border-color:#151a1b; }
+  #taller [data-version] + [data-version] { border-inline-start:0; }
+  #lista-tomas li + li { border-top-width:1px; }
+  #lista-tomas [data-view] { overflow-wrap:anywhere; }
+  #lista-tomas [data-move] { min-width:44px; }
+  /* La selección queda dentro del botón, sin cruzar el control de duración. */
+  #lista-tomas [aria-current=true] [data-view] { background:#f1c74a; color:#151a1b; }
+  #lista-tomas [aria-current=true] .font-mono { font-weight:700; }
+</style>
+<script>
+  import { montarTaller } from '../lib/ui/talleres';
+  const taller=document.querySelector<HTMLElement>('#taller');
+  if(taller) montarTaller(taller);
+</script>

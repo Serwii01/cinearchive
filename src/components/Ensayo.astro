@@ -1,0 +1,131 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const t = useTranslations(Astro.props.lang);
+---
+<noscript><p>{t('learn.javascript')}</p></noscript>
+<section id="taller" data-ensayo hidden class="border-t border-ink py-6">
+  <h2 class="text-headline-lg">{t('learn.rehearsal')}</h2>
+  <p class="my-4 max-w-3xl text-body-lg">{t('learn.blocking')}</p>
+  <div class="ensayo-grid grid items-center border border-ink bg-surface">
+    <div class="bg-[#151a1b] p-2 text-[#fff1da] md:p-4">
+      <svg viewBox="0 0 800 450" class="block w-full" role="img" aria-labelledby="lectura">
+        <title id="lectura">{t('learn.readFrame')}</title>
+        <rect width="800" height="450" fill="#efc68b"/>
+        <circle cx="480" cy="88" r="63" fill="#db643b"/>
+        <path fill="#75483f" d="M37 156V25H65V156H95V54H119V156Z"/>
+        <path fill="#af6048" d="M0 128L200 60V128L400 60V128L600 60V128L800 60V350H0Z"/>
+        <path fill="#d47c52" d="M0 128H800V148H0Z"/>
+        {Array.from({length:10},(_,i)=><g transform={'translate('+(i*64+8)+' 160)'}>
+          <rect width="55" height="91" fill="#793f35"/>
+          <path fill="#305156" d="M3 3H26V42H3ZM29 3H52V42H29ZM3 46H26V87H3ZM29 46H52V87H29Z"/>
+        </g>)}
+        <path fill="#203638" d="M663 142H800V350H663Z"/>
+        {Array.from({length:7},(_,i)=><rect x={670+i*19} y="151" width="12" height="199" fill="#416663"/>)}
+        <rect x="656" y="130" width="144" height="14" fill="#f3c987"/>
+        <path fill="#bf9267" d="M0 350H800V450H0Z"/>
+        <path fill="#a07457" d="M0 350H480L157 450H0ZM630 350H800V450H313Z"/>
+        <g transform="translate(145 0)">
+          <path fill="#6a5344" d="M-39 392H57L-93 421H-145Z"/>
+          <path fill="#182932" d="M-37 279H31L44 385L57 390V397H18L-3 313L-13 397H-42Z"/>
+          <path fill="#24424b" d="M-30 189L13 187L33 210L42 295H-48Z"/>
+          <path fill="#c87448" d="M-15 175H13V201L-15 217Z"/>
+          <path fill="#e8a56b" d="M-19 139L20 133L25 158L34 168L25 170L22 184L6 188L-20 174Z"/>
+          <path fill="#30252a" d="M-32 142L10 132L-6 164L-13 162L-14 186H-31Z"/>
+          <path fill="#d03e26" d="M-34 153L-30 132L-10 117L17 121L34 139L-5 138Z M-32 141L-45 195L-29 182Z"/>
+          <circle cx="16" cy="154" r="3" fill="#182932"/>
+          <path fill="#eea568" d="M74 233L108 212L120 217L107 230L83 248Z"/>
+          <path fill="#376068" d="M-18 205L1 200L42 243L79 226L90 249L34 272L-22 232Z"/>
+          <g transform="translate(106 216) rotate(-13)">
+            <rect y="-38" width="44" height="58" fill="#fff3cd"/>
+            <path stroke="#b53f29" stroke-width="7" d="M6 -27H38"/>
+            <path stroke="#473931" stroke-width="3" d="M6 -15H38M6 -7H38M6 1H29"/>
+          </g>
+          <circle cx="109" cy="221" r="7" fill="#eaa165"/>
+        </g>
+        <g id="rosa" transform="translate(610 0)">
+          <path fill="#6a5344" d="M-36 393H56L-91 423H-182Z"/>
+          <path fill="#182932" d="M-33 280H31L36 384L52 391V397H11L-3 317L-21 397H-47Z"/>
+          <path fill="#b63524" d="M-26 193L14 188L34 205L45 303H-46Z"/>
+          <path fill="#efb274" d="M-13 175H13V201L-13 212ZM-35 276L-18 278L-22 310L-34 316Z"/>
+          <path fill="#d55231" d="M-32 203L-12 205L-5 241L-16 288L-41 283Z"/>
+          <g id="cabeza">
+            <circle cx="-25" cy="143" r="20" fill="#25252b"/>
+            <path fill="#efb274" d="M-19 139L20 131L24 153L34 165L25 168L21 184L-4 186L-21 172Z"/>
+            <path fill="#25252b" d="M-28 167L-27 133L-11 117L14 119L30 138L10 137L-5 162L-16 158L-15 183Z"/>
+            <path fill="#e4a834" d="M-32 137L-17 115L12 112L29 128L11 125L-13 138Z"/>
+            <circle cx="15" cy="151" r="3.5" fill="#182932"/>
+          </g>
+        </g>
+        <path id="mirada" stroke="#fff4c9" stroke-width="4" stroke-dasharray="9 7" fill="none"/>
+      </svg>
+      <p class="mt-2 text-meta-data" id="lectura-toma" aria-live="polite"></p>
+    </div>
+    <div class="min-w-0 p-4 md:p-6">
+      <div class="grid grid-cols-2">
+        {['A','B'].map(v=><button type="button" class="min-h-12 border border-ink aria-pressed:bg-ochre aria-pressed:text-on-accent" data-toma={v}>{t('learn.version')} {v}</button>)}
+      </div>
+      <fieldset id="ajustes" class="my-4 min-w-0 disabled:opacity-60">
+        <label class="block">{t('learn.mark')}
+          <input type="range" min="1" max="9" value="9" class="block h-10 w-full accent-ink" />
+        </label>
+        <div class="mb-5 flex justify-between gap-3 text-meta-data"><span>{t('learn.near')}</span><span class="text-right">{t('learn.far')}</span></div>
+        <fieldset>
+          <legend>{t('learn.gaze')}</legend>
+          <div class="flex flex-wrap gap-x-5">
+            {(['paper','gate'] as const).map(key=><label class="flex min-h-11 items-center gap-2">
+              <input class="h-5 w-5 accent-ink" name="mirada" type="radio" value={key} checked={key==='gate'}/>{t(`learn.${key}`)}
+            </label>)}
+          </div>
+        </fieldset>
+        <button id="restablecer" type="button" class="min-h-11 underline">{t('learn.reset')} B</button>
+      </fieldset>
+      <label class="flex min-h-11 items-center gap-2 border-t border-ink pt-3">
+        <input id="guia" type="checkbox" class="h-5 w-5 shrink-0 accent-ink" checked/>{t('learn.sightline')}
+      </label>
+    </div>
+  </div>
+</section>
+<style>
+  [data-toma] + [data-toma] { border-inline-start:0; }
+  @media (min-width: 1024px) {
+    .ensayo-grid { grid-template-columns: minmax(0, 1.8fr) minmax(18rem, 1fr); }
+  }
+</style>
+<script>
+  const ensayo = document.querySelector<HTMLElement>('[data-ensayo]');
+  if (ensayo) {
+    const get = <T extends Element=HTMLElement>(s:string) => ensayo.querySelector<T>(s)!;
+    const ajustes = get<HTMLFieldSetElement>('#ajustes');
+    const marca = get<HTMLInputElement>('[type=range]');
+    const papel = get<HTMLInputElement>('[value=paper]');
+    const puerta = get<HTMLInputElement>('[value=gate]');
+    const guia = get<HTMLInputElement>('#guia');
+    const botones = ensayo.querySelectorAll<HTMLButtonElement>('[data-toma]');
+    const inicial = { lugar:9, aviso:false };
+    let toma = 'B';
+    let variante = {...inicial};
+    function dibujar(){
+      const { lugar, aviso } = toma==='A' ? inicial : variante;
+      const x = 330 + (lugar-1)*35;
+      get('#rosa').setAttribute('transform','translate('+x+' 0)');
+      get('#cabeza').setAttribute('transform',aviso ? 'rotate(-8 0 166) scale(-1 1)' : 'scale(1)');
+      get('#mirada').setAttribute('d',guia.checked ? (aviso ? 'M'+(x-30)+' 158L276 201' : 'M'+(x+32)+' 151L737 152') : '');
+      ajustes.disabled = toma==='A';
+      marca.value = String(lugar);
+      papel.checked = aviso;
+      puerta.checked = !aviso;
+      botones.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.toma===toma)));
+      const objetivo = (aviso ? papel : puerta).parentElement!.textContent;
+      get('#lectura-toma').textContent = toma+' · '+lugar+' / 9 · Rosa → '+objetivo;
+    }
+    botones.forEach(b=>b.onclick=()=>{toma=b.dataset.toma!;dibujar()});
+    ajustes.oninput=()=>{variante={lugar:marca.valueAsNumber,aviso:papel.checked};dibujar()};
+    guia.onchange=dibujar;
+    get('#restablecer').onclick=()=>{variante={...inicial};dibujar()};
+    dibujar();
+    ensayo.hidden=false;
+    document.getElementById('ir-taller')?.removeAttribute('hidden');
+    if(location.hash==='#prueba'||location.hash==='#taller') document.querySelector(location.hash)?.scrollIntoView();
+  }
+</script>

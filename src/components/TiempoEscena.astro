@@ -1,0 +1,82 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; tipo: 'edit' | 'sound' }
+const { lang, tipo } = Astro.props;
+const t = useTranslations(lang);
+const montaje = tipo === 'edit';
+const nombres = [t('learn.busBoots'), t('learn.busDoor'), t('learn.clock')];
+const filas = montaje ? [
+  { titulo: 'A', planos: nombres, duraciones: [2,2,2] },
+  { titulo: 'B', planos: nombres, duraciones: [1,3,2] },
+] : [
+  { titulo: t('learn.busImage'), planos: [t('learn.busStop'), t('learn.busInside')], duraciones: [4,2] },
+  { titulo: 'J', planos: ['',t('learn.busTicket')], duraciones: [3,3] },
+  { titulo: 'L', planos: [t('learn.busVoice'),''], duraciones: [5,1] },
+];
+---
+<figure class="mt-5 border-t border-outline-variant pt-4">
+  <figcaption class="font-medium">{montaje?t('learn.busRhythm'):t('learn.busCut')}</figcaption>
+  <div class="my-2 flex justify-between font-mono text-meta-data" aria-hidden="true">
+    {Array.from({length:7},(_,i)=><span>{i} s</span>)}
+  </div>
+  <div class:list={['pistas', !montaje && 'sonido']} data-ritmo={montaje?'montaje':'sonido'}>
+    {filas.map(fila=><div class="pista">
+      <strong class="texto">{fila.titulo}</strong>
+      {fila.planos.map((nombre,j)=><div
+        class:list={['fragmento', 'lapso-'+fila.duraciones[j], !nombre && 'sin-sonido']}
+        data-fin={fila.duraciones.slice(0,j+1).reduce((a,b)=>a+b,0)}>
+        {nombre && <span>{nombre}<br/>{fila.duraciones[j]} s</span>}
+      </div>)}
+    </div>)}
+  </div>
+  {montaje && <div hidden id="comparar-ritmo" class="mt-3">
+    <label class="block" for="instante">{t('learn.busCompare')}</label>
+    <input id="instante" class="block h-10 w-full accent-ink" type="range" min="0" max="6" step="0.1" value="1.5" />
+    <output for="instante" class="font-mono text-meta-data"></output>
+  </div>}
+</figure>
+<style>
+  .pistas { position:relative; }
+  .pista { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); margin-bottom:.5rem; }
+  .texto { grid-column:1/-1; font-size:.875rem; }
+  .fragmento { display:grid; place-items:center; padding:.4rem .1rem; text-align:center;
+    font-size:clamp(.75rem,2vw,.95rem); line-height:1.35; border:1px solid rgb(var(--c-ink-rgb)); overflow-wrap:anywhere; }
+  .fragmento + .fragmento { border-inline-start:0; }
+  .lapso-1 { grid-column:span 1; }
+  .lapso-2 { grid-column:span 2; }
+  .lapso-3 { grid-column:span 3; }
+  .lapso-4 { grid-column:span 4; }
+  .lapso-5 { grid-column:span 5; }
+  .sonido .fragmento:not(.sin-sonido), .fragmento[aria-current=true] { background:#f1c74a; color:#151a1b; }
+  .fragmento[aria-current=true] { font-weight:700; }
+  .sonido::after { content:''; position:absolute; top:1.5rem; bottom:0; left:66.6667%; border-left:2px dashed #aa3721; pointer-events:none; }
+  .sonido .pista:nth-child(2) .fragmento:last-child { padding-left:34%; }
+  .sonido .pista:last-child .fragmento:first-of-type { padding-right:20%; }
+  #comparar-ritmo[hidden] {display:none}
+</style>
+<script>
+  const comparador = document.getElementById('comparar-ritmo');
+  if (comparador) {
+    const entrada = comparador.querySelector('input')!;
+    const salida = comparador.querySelector('output')!;
+    const filas = document.querySelectorAll<HTMLElement>('[data-ritmo="montaje"] .pista');
+    const formato = new Intl.NumberFormat(document.documentElement.lang);
+    function comparar() {
+      const tiempo = entrada.valueAsNumber;
+      const lectura = [formato.format(tiempo)+' s'];
+      filas.forEach(fila=>{
+        const planos = Array.from(fila.querySelectorAll<HTMLElement>('[data-fin]'));
+        // En el instante de corte ya vemos el plano siguiente. Al terminar queda el último.
+        const actual = planos.find(plano=>tiempo<Number(plano.dataset.fin)) ?? planos[planos.length-1];
+        planos.forEach(plano=>plano.setAttribute('aria-current',String(plano===actual)));
+        lectura.push(fila.querySelector('strong')!.textContent+' · '+actual.querySelector('span')!.firstChild!.textContent);
+      });
+      salida.value = lectura.join(' / ');
+      entrada.setAttribute('aria-valuetext', salida.value);
+    }
+    entrada.addEventListener('input', comparar);
+    comparar();
+    comparador.hidden = false;
+  }
+</script>

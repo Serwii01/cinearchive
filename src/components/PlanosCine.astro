@@ -1,0 +1,52 @@
+<svg width="0" height="0" aria-hidden="true" class="absolute">
+  <defs>
+    <symbol id="plano-0" viewBox="0 0 640 360">
+      <rect width="640" height="360" fill="#234549"/>
+      {Array.from({length:16},(_,i)=><rect x={i*42} width="34" height="360" fill="#416663"/>)}
+      <path fill="#172731" d="M66 360Q94 312 226 293L403 292Q530 320 564 360Z"/>
+      <path fill="#213036" d="M176 170Q101 124 157 47Q207 2 266 38L411 51Q493 109 432 211L326 284L199 253Z"/>
+      <path fill="#9b533b" d="M255 207H382V316H255Z"/>
+      <path fill="#ecac76" d="M207 80L272 14L395 32L441 98L427 207L390 267L354 288L302 287L221 219Z"/>
+      <path fill="#b86649" d="M207 84L265 67L254 147L271 209L332 287L302 287L221 219Z"/>
+      <path fill="#2b2224" d="M214 189L177 83L287 19L411 42L439 105L357 61L235 134Z"/>
+      <path fill="#b13023" d="M141 112L166 8L229 0H415L446 69L342 39L244 63Z"/>
+      <path fill="#ec5533" d="M141 112L151 64L290 12L410 19L446 69L342 39L244 63Z"/>
+      <ellipse cx="206" cy="176" rx="19" ry="27" fill="#d18458"/>
+      <circle cx="204" cy="206" r="10" fill="#f3bd46"/>
+      <path fill="#38272a" d="M258 137L286 115L334 122L334 131L284 126ZM370 126L415 114L434 128L411 125L371 135Z"/>
+      {[302,402].map(x=><g>
+        <path d={`M${x-29} 157q26 -23 53 -4q-23 20 -53 4`} fill="#fff1d2"/>
+        <circle cx={x+10} cy="154" r="11" fill="#241f25"/><circle cx={x+13} cy="150" r="3" fill="#fff1d2"/>
+      </g>)}
+      <path d="M353 139L375 201L341 205" fill="#b86243"/>
+      <path d="M312 236Q352 225 388 235Q353 253 312 236" fill="#933e32"/>
+      <path d="M198 295L307 322L415 285L398 324L303 360L234 336Z" fill="#dc452b"/>
+    </symbol>
+    <symbol id="plano-1" viewBox="0 0 640 360">
+      <rect width="640" height="360" fill="#ad5942"/>
+      {Array.from({length:9},(_,i)=><path d={`M0 ${i*45}h640m-640 0` } stroke="#934735" stroke-width="4"/>)}
+      <circle cx="329" cy="191" r="158" fill="#713f32"/>
+      <circle cx="320" cy="180" r="152" stroke="#1c2f35" stroke-width="16" fill="#f7e5bc"/>
+      {Array.from({length:60},(_,i)=><path transform={`rotate(${i*6} 320 180)`} d={i%5===0?'M320 45v22':'M320 45v9'} stroke="#1c2f35" stroke-width={i%5===0?6:2}/>)}
+      <path d="M229 180H320L306 69" fill="none" stroke="#1c2f35" stroke-width="12"/>
+      <path d="M320 180L393 278" stroke="#c93b27" stroke-width="4"/><circle cx="320" cy="180" r="10" fill="#c93b27"/>
+    </symbol>
+    <symbol id="plano-2" viewBox="0 0 640 360">
+      <rect width="640" height="360" fill="#f4d49b"/>
+      <circle cx="433" cy="80" r="55" fill="#ed854b"/>
+      <path fill="#894538" d="M76 164V15H105V164ZM131 164V36H154V164Z"/>
+      <path fill="#b96246" d="M0 113L154 55V113L314 55V113L480 55V113L640 55V267H0Z"/>
+      {Array.from({length:16},(_,i)=><rect x={i*41} y="129" width="32" height="45" fill="#739594"/>)}
+      <rect x="473" y="126" width="144" height="146" stroke="#ded0ac" stroke-width="10" fill="#214044"/>
+      {Array.from({length:10},(_,i)=><rect x={478+i*14} y="132" width="9" height="135" fill="#406565"/>)}
+      <rect y="266" width="640" height="94" fill="#c09a74"/>
+      {[0,1,2,3,4,5,6].map(i=><g transform={`translate(${492-i*69} ${202+i*6}) scale(${.62+i*.07})`}>
+        <path d="M-18 134h39l-76 21h-45Z" fill="#865c48"/>
+        <path d="M-15 76L-14 135H-2L1 95L7 135H19L15 76Z" fill="#1e3036"/>
+        <path d="M-22 80L-18 26L0 19L19 27L23 80Z" fill={['#284356','#944033','#386265','#e5b354'][i%4]}/>
+        <circle cy="8" r="15" fill="#db9464"/><path d="M-13 18L-18 0L-8 -11L10 -6L16 2H-1L-2 17Z" fill="#25252b"/>
+        <path d="M-17 1Q-10 -25 16 -6L23 0Z" fill={i%2?'#bb3922':'#243638'}/>
+      </g>)}
+    </symbol>
+  </defs>
+</svg>

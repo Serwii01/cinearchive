@@ -1,5 +1,68 @@
 [
   {
+    "version": "2.0.0",
+    "date": "2026-12-13",
+    "title": {
+      "es": "Nace La Fábrica, la escuela popular de cine de Cine Archive",
+      "en": "Introducing La Fábrica, Cine Archive’s community film school",
+      "gl": "Nace La Fábrica, a escola popular de cine de Cine Archive",
+      "eu": "La Fábrica jaio da, Cine Archiveren herri zinema eskola",
+      "ca": "Neix La Fábrica, l’escola popular de cinema de Cine Archive"
+    },
+    "changes": {
+      "es": [
+        "Conoce La Fábrica, la escuela popular de cine de Cine Archive, y prueba un ejercicio de montaje sin crear una cuenta.",
+        "Con tu cuenta gratuita, entra en Aprender desde el menú o la portada. Estudia a tu ritmo, guarda tus avances y practica con siete lecciones y 42 preguntas con corrección razonada.",
+        "El plató de Aprender ofrece cuatro retos con pistas en directo para practicar encuadre, contrapicado, luz lateral y contraluz. Puedes comparar tu toma con la inicial.",
+        "En «Dirige la escena» puedes probar dos decisiones por lección, comparar las tomas de El último autobús y volver al instante que explica el resultado.",
+        "En los siete talleres puedes guardar dos pruebas en la pestaña, compararlas, tomar notas e imprimirlas. Montaje permite copiar y deshacer cambios. En Sonido puedes adelantar o retrasar la sirena respecto al cambio de plano.",
+        "Aprender incluye un proyecto de doce segundos y diez lecturas con ejercicios. Desde cada libro puedes volver al punto de partida. La biblioteca suma el manual de música para cine de Lang y West.",
+        "Al aprobar las siete lecciones puedes imprimir tu certificado de aprovechamiento de Cine Archive o guardarlo en PDF.",
+        "Si aún no tienes perfil público, la invitación para crearlo aparece como máximo una vez cada 30 días por cuenta en el mismo navegador."
+      ],
+      "en": [
+        "Discover La Fábrica, Cine Archive’s community film school, and try an editing exercise without an account.",
+        "Open Learn from the menu or homepage with a free account. Study at your own pace, save your progress and practise with seven lessons and 42 questions with explanations.",
+        "The Learn set offers four challenges with live hints on framing, low angles, side lighting and backlighting. Compare your shot with the initial one.",
+        "In “Direct the scene” you can try two choices per lesson, compare takes of The Last Bus and revisit the key moment behind each result.",
+        "In all seven workshops you can save two takes in the current tab, compare them, add notes and print them. Editing lets you copy and undo changes. In Sound you can move the siren before or after the picture cut.",
+        "Learn adds a twelve-second project and ten readings with exercises. Each book takes you back to where you started. The library now includes Lang and West’s film music manual.",
+        "Once you pass all seven lessons you can print your Cine Archive certificate of completion or save it as a PDF.",
+        "If you don’t have a public profile yet, the invitation to create one appears at most once every 30 days per account in the same browser."
+      ],
+      "gl": [
+        "Coñece La Fábrica, a escola popular de cine de Cine Archive, e proba un exercicio de montaxe sen crear unha conta.",
+        "Coa túa conta gratuíta entra en Aprender desde o menú ou a portada. Estuda ao teu ritmo, garda os avances e practica con sete leccións e 42 preguntas con corrección razoada.",
+        "O plató de Aprender ofrece catro retos con pistas en directo para practicar o encadre, o contrapicado, a luz lateral e o contraluz. Podes comparar a túa toma coa inicial.",
+        "En «Dirixe a escena» podes probar dúas decisións por lección, comparar as tomas do último autobús e volver ao instante que explica o resultado.",
+        "Nos sete obradoiros podes gardar dúas probas na pestana, comparalas, tomar notas e imprimilas. Montaxe permite copiar e desfacer cambios. En Son podes adiantar ou atrasar a sirena respecto ao cambio de plano.",
+        "Aprender inclúe un proxecto de doce segundos e dez lecturas con exercicios. Desde cada libro podes volver ao punto de partida. A biblioteca incorpora o manual de música para cine de Lang e West.",
+        "Ao aprobar as sete leccións podes imprimir o certificado de aproveitamento de Cine Archive ou gardalo en PDF.",
+        "Se aínda non tes perfil público, o convite para crealo aparece como máximo unha vez cada 30 días por conta no mesmo navegador."
+      ],
+      "eu": [
+        "Ezagutu La Fábrica, Cine Archiveren herri zinema eskola, eta probatu muntaketa ariketa bat konturik sortu gabe.",
+        "Doako kontuarekin, sartu Ikasi atalean menutik edo hasieratik. Ikasi zure erritmoan, gorde aurrerapenak eta praktikatu zazpi ikasgai eta erantzun arrazoituak dituzten 42 galderarekin.",
+        "Ikasi ataleko platoak lau erronka ditu zuzeneko pistekin, enkoadraketa, kontrapikatua, alboko argia eta kontraargia lantzeko. Zure hartualdia hasierakoarekin aldera dezakezu.",
+        "«Zuzendu eszena» atalean bi aukera proba ditzakezu ikasgai bakoitzean, azken autobusaren hartualdiak alderatu eta emaitza azaltzen duen unera itzuli.",
+        "Zazpi tailerretan bi proba gorde ditzakezu fitxan, alderatu, oharrak hartu eta inprimatu. Muntaketan aldaketak kopiatu eta desegin ditzakezu. Soinuan sirena plano aldaketaren aurretik edo ondoren jar dezakezu.",
+        "Ikasi atalean hamabi segundoko proiektu bat eta hamar irakurgai daude, ariketekin. Liburu bakoitzetik abiapuntura itzul zaitezke. Lang eta Westen zinema musikarako eskuliburua gehitu dugu liburutegira.",
+        "Zazpi ikasgaiak gainditzean Cine Archiveren ziurtagiria inprima dezakezu edo PDF gisa gorde.",
+        "Oraindik profil publikorik ez baduzu, sortzeko gonbita gehienez 30 egunean behin agertzen da kontu bakoitzeko nabigatzaile berean."
+      ],
+      "ca": [
+        "Coneix La Fábrica, l’escola popular de cinema de Cine Archive, i prova un exercici de muntatge sense crear cap compte.",
+        "Amb un compte gratuït, entra a Aprendre des del menú o la portada. Estudia al teu ritme, desa els progressos i practica amb set lliçons i 42 preguntes amb respostes raonades.",
+        "El plató d’Aprendre ofereix quatre reptes amb pistes en directe per practicar l’enquadrament, el contrapicat, la llum lateral i el contrallum. Pots comparar la teva presa amb la inicial.",
+        "A «Dirigeix l’escena» pots provar dues decisions per lliçó, comparar les preses de l’últim autobús i tornar a l’instant que explica el resultat.",
+        "Als set tallers pots desar dues proves a la pestanya, comparar-les, prendre notes i imprimir-les. A Muntatge pots copiar i desfer canvis. A So pots avançar o endarrerir la sirena respecte al canvi de pla.",
+        "Aprendre inclou un projecte de dotze segons i deu lectures amb exercicis. Des de cada llibre pots tornar al punt de partida. La biblioteca incorpora el manual de música per al cinema de Lang i West.",
+        "Quan aprovis les set lliçons podràs imprimir el certificat d’aprofitament de Cine Archive o desar-lo en PDF.",
+        "Si encara no tens perfil públic, la invitació per crear-lo apareix com a màxim un cop cada 30 dies per compte al mateix navegador."
+      ]
+    }
+  },
+  {
     "version": "1.21",
     "date": "2026-12-10",
     "title": {

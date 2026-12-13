@@ -1,0 +1,59 @@
+---
+import { bookById, bookCoverUrl } from '../lib/library';
+import { useTranslations, localizePath, type Lang } from '../i18n/ui';
+import type { Leccion } from '../lib/aprendizaje';
+
+interface Props { lang: Lang; actual?: Leccion }
+const { lang, actual } = Astro.props;
+const t = useTranslations(lang);
+const campus = localizePath(lang, 'aprender');
+// Los títulos originales y la paginación impresa permiten localizar cada pasaje en el escaneo.
+const lecturas = [
+  ['camera', 'practicalcinemat00talbrich', 'IV · The Camera and How to Use It · 35', 'cameraBook'],
+  ['camera', 'cinemaparis00epstuoft', 'Grossissement', 'closeBook'],
+  ['script', 'writingthephotop17903gut', 'XX · Everybody’s Girl · 363', 'scriptBook'],
+  ['script', 'cinemacraftsmans00pattuoft', 'IV · The Setting · 49', 'setBook'],
+  ['edit', 'photoplaypsychol00mnrich', 'IV · Attention · 72', 'editBook'],
+  ['lighting', 'pictorialbeautyo00free', 'III · Eye Tests for Beauty · 25', 'shadowBook'],
+  ['sound', 'musicalaccompani00languoft', 'III.5 · Special Effects, and How to Produce Them · 56', 'cueBook'],
+  ['sound', 'behindmotionpict00lescrich', 'XV · Pictures that Talk and Sing · 290', 'syncBook'],
+  ['staging', 'motionpicturedir00milnuoft', 'Illustrating the Use of Detail · 213', 'gazeBook'],
+  ['meaning', 'artofmovingpictu00lind', 'V · The Picture of Crowd Splendor · 39', 'crowdBook'],
+] as const;
+const seleccion = lecturas.filter(([id]) => !actual || actual === id);
+---
+<section id="lecturas" class="scroll-mt-5 border-b border-ink py-7">
+  <h2 class="text-headline-lg">{t('learn.library')}</h2>
+  <p class="my-4 max-w-3xl text-body-lg">{t('learn.books')}</p>
+  {!actual && <nav class="mb-6 flex flex-wrap gap-2" aria-label={t('learn.library')}>
+    {seleccion.map(([id,slug],i) => seleccion[i-1]?.[0] !== id &&
+      <a class="border border-ink px-3 py-2 text-body-md hover:bg-ink hover:text-white" href={'#lectura-'+slug}>{t(`learn.${id}`)}</a>)}
+  </nav>}
+  <div class="grid gap-x-7 gap-y-5 lg:grid-cols-2">
+    {seleccion.map(([id,slug,referencia,nota],i) => {
+      const libro = bookById(slug);
+      const destino = id === 'camera' || id === 'lighting' ? '#plato' : '#taller';
+      return libro && <article id={'lectura-'+slug} class="min-w-0 scroll-mt-5 border-t border-ink pt-4">
+        <p class="label">{t(`learn.${id}`)} · {libro.lang.toUpperCase()}</p>
+        <a class="mt-3 flex items-start gap-4 no-underline" href={localizePath(lang,'library/'+slug)+'?desde='+(actual || 'campus')}>
+          <img src={bookCoverUrl(slug)} alt="" loading="lazy" class="w-20 shrink-0 border border-ink sm:w-24" />
+          <div class="min-w-0 [overflow-wrap:anywhere]">
+            <h3 class="font-display text-headline-md leading-tight" lang={libro.lang}>{libro.title}</h3>
+            <p class="my-2 font-mono text-meta-data">{libro.author} · {libro.year}</p>
+            <span class="underline">{t('learn.read')} →</span>
+          </div>
+        </a>
+        <p lang={libro.lang} class="mt-4 font-mono text-body-md">{referencia}</p>
+        <p class="mt-2 max-w-2xl">{t(`learn.${nota}`)}</p>
+        {seleccion[i-1]?.[0] !== id && <details class="mt-2">
+          <summary class="cursor-pointer py-2 font-medium underline">{t('learn.verifyBook')}</summary>
+          <p class="mb-2 max-w-2xl border-l-4 border-ochre pl-4">{t(`learn.${id}Check`)}</p>
+        </details>}
+        {actual ? <div class="flex flex-wrap gap-x-5">
+          <a class="py-2" href={destino}>{t('learn.workshop')} ↑</a>
+          <a class="py-2" href="#cuaderno">{t('learn.bookLab')} ↑</a>
+        </div> : <button class="py-2 text-left underline" type="submit" form={'open-'+id}>{t('learn.readLesson')} →</button>}
+      </article>;
+    })}
+  </div>
+</section>

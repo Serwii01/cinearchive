@@ -1,0 +1,191 @@
+---
+import PlanosCine from './PlanosCine.astro';
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const t = useTranslations(Astro.props.lang);
+---
+<noscript><p>{t('learn.javascript')}</p></noscript>
+<section id="taller" hidden class="border-t border-ink py-6">
+  <PlanosCine />
+  <h2 class="mb-4 text-headline-lg">{t('learn.audioCut')}</h2>
+  <p class="mb-4 max-w-3xl text-body-lg">{t('learn.syncPractice')}</p>
+  <div class="grid items-center border border-ink bg-surface lg:grid-cols-2">
+    <div class="bg-[#151a1b] p-3 text-[#fff1da]">
+      <svg viewBox="0 0 640 360" class="block w-full" aria-hidden="true"><use id="imagen-sonido" href="#plano-0"/></svg>
+      <div class="my-2 flex flex-wrap justify-between gap-2 font-mono">
+        <span id="plano-sonido" data-ana={t('learn.face')} data-fila={t('learn.queue')}>{t('learn.face')}</span>
+        <span id="aviso-sonido" class="invisible bg-ochre px-2 text-on-accent" data-tick={t("learn.tick")} data-siren={t("learn.siren")}>♪ {t('learn.siren')}</span>
+      </div>
+      <progress class="block h-2 w-full accent-[#f1c74a]" id="avance-sonido" value="0" max="4" aria-label={t('learn.length')}></progress>
+    </div>
+    <div class="grid gap-3 p-4 md:p-7">
+      <div class="relative" id="pistas-sonido">
+        <div class="grid grid-cols-2 text-center text-meta-data bg-[#20383b] text-[#fff1da]">
+          <span class="border-r border-white p-2">{t('learn.face')}</span>
+          <span class="p-2">{t('learn.queue')}</span>
+        </div>
+        <div class="flex bg-[#f1c74a] text-[#151a1b]">
+          <svg viewBox="0 0 400 48" preserveAspectRatio="none" class="block h-12 w-full" aria-hidden="true">
+            <path id="onda" stroke="currentColor" fill="none" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div id="marca-audio" aria-hidden="true"></div>
+        <div id="reloj-audio" aria-hidden="true"></div>
+      </div>
+      <div class="flex justify-between font-mono text-meta-data" aria-hidden="true">
+        {[0,1,2,3,4].map(i=><span>{i} s</span>)}
+      </div>
+      <label>{t('learn.tick')} → {t('learn.siren')} · <output for="enlace">1 s</output>
+        <input type="range" min="0.5" max="3.5" step="0.1" value="1" id="enlace" class="block w-full h-10 accent-ink" />
+      </label>
+      <div class="flex flex-wrap gap-2">
+        {['A · J','B · '+t('learn.atOnce'),'C · L'].map((nombre,i)=>
+          <button type="button" class="border border-ink p-3 aria-pressed:bg-ochre aria-pressed:text-on-accent" data-cue={i+1} aria-pressed={i===0?'true':'false'}>{nombre}</button>
+        )}
+      </div>
+      <p id="lectura-audio" role="status" class="border-l-4 border-ochre pl-3" data-j={t('learn.cutJ')} data-l={t('learn.cutL')} data-sync={t('learn.cutSync')}></p>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" id="escuchar" class="border border-ink bg-ochre text-on-accent p-3">▶ {t('learn.play')}</button>
+        <button type="button" id="parar-sonido" disabled class="border border-ink p-3 disabled:opacity-50">{t('learn.stop')}</button>
+      </div>
+      <label class="flex items-center gap-3 text-meta-data">{t('learn.volumeLab')}
+        <input id="volumen" type="range" min="0" max="100" value="60" class="min-w-0 flex-1 h-9 accent-ink" />
+      </label>
+      <p hidden id="sin-audio" role="status">{t('learn.silent')}</p>
+    </div>
+  </div>
+</section>
+<style>
+  #marca-audio, #reloj-audio { position:absolute; pointer-events:none; left:0; bottom:0; }
+  #marca-audio { height:3rem; border-left:3px solid #a13224; }
+  #reloj-audio { top:0; border-left:2px solid white; box-shadow:0 0 2px black; }
+</style>
+<script>
+  const panel = document.getElementById('taller');
+  if (panel && document.getElementById('avance-sonido')) {
+    const botones = panel.querySelectorAll<HTMLButtonElement>('[data-cue]');
+    const parar = panel.querySelector<HTMLButtonElement>('#parar-sonido')!;
+    const barra = panel.querySelector<HTMLProgressElement>('#avance-sonido')!;
+    const plano = panel.querySelector<HTMLElement>('#plano-sonido')!;
+    const aviso = panel.querySelector<HTMLElement>('#aviso-sonido')!;
+    const enlace = panel.querySelector<HTMLInputElement>('#enlace')!;
+    const volumen = panel.querySelector<HTMLInputElement>('#volumen')!;
+    const lectura = panel.querySelector<HTMLElement>('#lectura-audio')!;
+    const reloj = panel.querySelector<HTMLElement>('#reloj-audio')!;
+    let salida: GainNode | undefined;
+    let audio: AudioContext | undefined;
+    let frame = 0;
+    let turno = 0;
+    function detener() {
+      turno++;
+      cancelAnimationFrame(frame);
+      if (audio) void audio.close();
+      audio = undefined;
+      aviso.classList.add('invisible');
+      parar.disabled = true;
+      salida = undefined;
+    }
+    function pintar(s: number, entrada: number) {
+      barra.value = s;
+      const nombre = s < 2 ? plano.dataset.ana : plano.dataset.fila;
+      if (plano.textContent !== nombre) {
+        plano.textContent = nombre!;
+        panel!.querySelector('#imagen-sonido')!.setAttribute('href',s < 2 ? '#plano-0' : '#plano-2');
+      }
+      reloj.style.left= Math.min(s,4)*25+'%';
+      const rotulo = s < entrada ? aviso.dataset.tick : aviso.dataset.siren;
+      if (aviso.textContent!==rotulo) aviso.textContent=rotulo!;
+      aviso.classList.toggle('invisible', s >= entrada+1.6 || parar.disabled);
+    }
+    function ajustar(){
+      detener();
+      const entrada=enlace.valueAsNumber;
+      const detalle=entrada<2?lectura.dataset.j:entrada>2?lectura.dataset.l:lectura.dataset.sync;
+      if(lectura.textContent!==detalle)lectura.textContent=detalle!;
+      document.getElementById('marca-audio')!.style.left=entrada*25+'%';
+      panel!.querySelector('output')!.textContent=entrada.toLocaleString(document.documentElement.lang)+' s';
+      botones.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.cue)===entrada)));
+      // Esquema de las envolventes. Las marcas de reloj cesan al entrar la sirena.
+      let onda='';
+      for(let x=0;x<400;x+=3){
+        const s=x/100;
+        const amplitud=s<entrada?18*Math.exp(-32*(s%.5)):20*Math.min(1,(s-entrada)/.12,Math.max(0,(Math.min(4,entrada+1.6)-s)/.35));
+        onda+='M'+x+' '+(24-amplitud)+'v'+2*Math.max(0.5,amplitud);
+      }
+      document.getElementById('onda')!.setAttribute('d',onda);
+      pintar(0,entrada);
+    }
+    enlace.oninput=ajustar;
+    volumen.oninput=()=>{if(salida) salida.gain.value=volumen.valueAsNumber/100};
+    async function reproducir(){
+      detener();
+      const actual = turno;
+      const entrada = enlace.valueAsNumber;
+      parar.disabled = false;
+      pintar(0,entrada);
+      let inicio = 0;
+      const mensaje = document.getElementById('sin-audio')!;
+      mensaje.hidden = true;
+      try {
+        const ctx = audio = new AudioContext();
+        await ctx.resume();
+        if (actual !== turno) return;
+        // Fundir la sirena antes del final evita un chasquido en los cortes tardíos.
+        const tono = ctx.createOscillator(), nivel = ctx.createGain();
+        inicio = ctx.currentTime;
+        const t = inicio + entrada;
+        salida=ctx.createGain();
+        salida.gain.value=volumen.valueAsNumber/100;
+        salida.connect(ctx.destination);
+        for(let tiempo=0;tiempo<entrada;tiempo+=.5){
+          const pulso=ctx.createOscillator(),ganancia=ctx.createGain();
+          const desde=inicio+tiempo;
+          pulso.frequency.value=tiempo%1===0?950:720;
+          ganancia.gain.setValueAtTime(.12,desde);
+          ganancia.gain.exponentialRampToValueAtTime(.0001,desde+.07);
+          pulso.connect(ganancia).connect(salida);
+          pulso.start(desde);pulso.stop(desde+.08);
+        }
+        tono.type = 'triangle';
+        tono.frequency.setValueAtTime(270,t);
+        tono.frequency.linearRampToValueAtTime(440,t+.35);
+        tono.frequency.linearRampToValueAtTime(385,t+1.6);
+        nivel.gain.setValueAtTime(0,t);
+        nivel.gain.linearRampToValueAtTime(.09,t+.12);
+        const fin = Math.min(t+1.6,inicio+4);
+        nivel.gain.setValueAtTime(.09,fin-.35);
+        nivel.gain.linearRampToValueAtTime(0,fin);
+        tono.connect(nivel).connect(salida);
+        tono.start(t);
+        tono.stop(fin);
+      } catch {
+        if (actual !== turno) return;
+        if (audio) void audio.close();
+        audio = undefined;
+        mensaje.hidden = false;
+      }
+      const reloj = performance.now();
+      function tick() {
+        if (actual !== turno) return;
+        const s = audio ? audio.currentTime-inicio : (performance.now()-reloj)/1000;
+        pintar(s,entrada);
+        if (s >= 4) detener();
+        else frame = requestAnimationFrame(tick);
+      }
+      tick();
+    }
+    ajustar();
+    botones.forEach(b=>b.onclick=()=>{
+      enlace.value=b.dataset.cue!;
+      ajustar();
+      void reproducir();
+    });
+    document.getElementById('escuchar')!.onclick=reproducir;
+    parar.onclick = detener;
+    window.addEventListener('pagehide',detener);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden) detener()});
+    panel.hidden = false;
+    document.getElementById('ir-taller')?.removeAttribute('hidden');
+    if(location.hash==='#prueba'||location.hash==='#taller')document.querySelector(location.hash)?.scrollIntoView();
+  }
+</script>

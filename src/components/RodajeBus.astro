@@ -1,0 +1,325 @@
+---
+import { rodaje } from '../data/rodaje';
+import type { Leccion } from '../lib/aprendizaje';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; leccion: Leccion }
+const {lang,leccion} = Astro.props;
+const t = useTranslations(lang);
+const variantes = rodaje[lang][leccion];
+const primero = ['camera','sound','staging','meaning'].includes(leccion) ? 1 : 0;
+---
+<section id="rodaje" hidden data-leccion={leccion} data-primero={primero} class="mb-7 scroll-mt-5 border border-ink" aria-labelledby="tit-rodaje">
+  <div class="grid lg:grid-cols-[minmax(0,1.4fr)_minmax(20rem,1fr)] lg:grid-rows-[auto_1fr]">
+    <div class="p-4 md:p-6 lg:col-start-2 lg:pb-0">
+      <h2 class="text-headline-md" id="tit-rodaje">{t('learn.directBus')}</h2>
+      <p class="mt-2 text-body-md">{t('learn.doBus')}</p>
+    </div>
+    <div class="flex min-w-0 flex-col justify-center bg-[#151a1b] p-3 text-white md:p-4 lg:col-start-1 lg:row-start-1 lg:row-span-2">
+      <div class="mb-2 flex flex-wrap justify-between gap-2 font-mono text-meta-data">
+        <span>{t('learn.busTitle')}</span>
+        <span id="tiempo-bus"></span>
+      </div>
+      <svg class="block w-full" viewBox="0 0 640 360" role="img" aria-labelledby="descripcion-bus">
+        <defs>
+          <linearGradient id="tarde-bus" x2="0%" y2="100%">
+            <stop stop-color="#f8a16b"/><stop offset="1" stop-color="#ffe4a3"/>
+          </linearGradient>
+          <g id="viajera-bus">
+            <path d="M-22 0L-38 6H14L32 0Z" fill="#79504b"/>
+            <path d="M-16 -84H0L-10 -5L-3 -2V2H-25Z" fill="#192433" style="transform-origin:0 -77px;transform:rotate(var(--paso,0deg))"/>
+            <path d="M-3 -84H17L25 -6L35 -2V2H11Z" fill="#192433" style="transform-origin:0 -77px;transform:rotate(calc(-1 * var(--paso,0deg)))"/>
+            <path d="M-23 -65L-20 -123L-10 -136H11L22 -121L24 -65Z" fill="currentColor"/>
+            <path d="M-10 -117L0 -83L24 -95L27 -86L-5 -70L-19 -111Z" fill="#152839" opacity=".58"/>
+            <path d="M23 -96L32 -98L35 -91L27 -86Z" fill="#f3b379"/>
+            <path d="M-11 -128V-163H12L18 -146L22 -142L17 -141L15 -132H5L4 -127Z" fill="#f3b379"/>
+            <path d="M-16 -135L-20 -156L-9 -168L12 -167L17 -155L-1 -153L-6 -137Z" fill="#292431"/>
+            <circle cx="11" cy="-147" r="2" fill="#1e202b"/>
+            <path d="M-24 -145L-17 -166L-2 -173L16 -166L21 -157L0 -160ZM-15 -131L12 -133L9 -122L-8 -123Z" fill="var(--panuelo,#da4326)"/>
+          </g>
+          <g id="asiento-bus">
+            <path d="M0 0V-129Q0 -148 17 -148H115Q134 -148 134 -129V0" fill="#184044" stroke="#132b30" stroke-width="9"/>
+            <rect x="11" y="-136" width="112" height="133" rx="8" fill="#287171"/>
+            <rect x="28" y="-122" width="78" height="17" rx="7" fill="#153038" stroke="#d1ac78" stroke-width="5"/>
+          </g>
+        </defs>
+        <g data-vista="calle">
+          <rect width="640" height="360" fill="url(#tarde-bus)"/>
+          <circle cx="394" cy="93" r="53" fill="#ffefaf"/>
+          <path fill="#92504c" d="M0 135V86H20V20H36V86H57V33H71V135H640V274H0Z"/>
+          <path fill="#ac5542" d="M0 134L111 82V134L222 82V134L333 82V134L444 82V134L555 82V134H640V265H0Z"/>
+          {Array.from({length:17},(_,i)=><path d={`M${i*40} 150h32v42h-32ZM${i*40} 199h32v42h-32Z`} fill="#37565b"/>)}
+          <rect y="256" width="640" height="104" fill="#61505a"/>
+          <path d="M0 285H640V360H0Z" fill="#cf8f66"/>
+          <path d="M0 300H640M0 349H640M244 300L216 360M437 300L511 360" stroke="#ae6954" stroke-width="2"/>
+          <path d="M62 282V62" stroke="#182d35" stroke-width="7"/>
+          <rect x="32" y="46" width="60" height="62" fill="#174353" stroke="#fff2ca" stroke-width="4"/>
+          <rect x="42" y="56" width="40" height="24" rx="4" fill="none" stroke="#fff2ca" stroke-width="4"/>
+          <path d="M47 86h5m21 0h5" stroke="#fff2ca" stroke-width="5"/>
+          <g data-vehiculo>
+            <path d="M315 276L357 259H593L617 276Z" fill="#282731"/>
+            <path d="M317 248V110Q317 92 335 92H590L617 114L628 185V248Z" fill="#f2bc48" stroke="#1b303a" stroke-width="4"/>
+            <path d="M319 119H615L626 185H319Z" fill="#172f39"/>
+            {Array.from({length:3},(_,i)=><rect x={329+i*40} y="125" width="35" height="53" fill="#498083"/>)}
+            <path d="M519 125H566V178H519ZM573 125H610L620 178H573Z" fill="#498083"/>
+            <path d="M319 212H626V238H319Z" fill="#c95336"/>
+            <rect x="450" y="119" width="64" height="132" fill="#192934"/>
+            <path d="M454 230H510M454 241H510" stroke="#ffe0a6" stroke-width="4"/>
+            <g data-puertas>
+              {[0,1].map(n=><g transform={'translate('+(450+n*32)+' 0)'}>
+                <rect width="31" height="131" y="119" fill="#244653"/>
+                <rect x="5" y="126" width="21" height="91" fill="#6ba2a0"/>
+              </g>)}
+            </g>
+            {[384,567].map(cx=><g transform={`translate(${cx} 253) scale(1 .8)`}><circle r="28" fill="#17252e"/><circle r="13" fill="#a88365"/></g>)}
+            <rect x="609" y="205" width="16" height="11" fill="#fff4b7"/>
+          </g>
+          <use data-rosa href="#viajera-bus" class="rosa-bus"/>
+          <use data-ana href="#viajera-bus" color="#33606c"/>
+        </g>
+        <g data-vista="rostro">
+          <rect width="640" height="360" fill="url(#tarde-bus)"/>
+          <circle cx="470" cy="152" r="120" fill="#fff2be"/>
+          <path d="M0 305L104 232V305L214 232V305L324 232V305L434 232V305L544 232V305H640V360H0Z" fill="#9c524b"/>
+          <g data-cara>
+            <path d="M44 360L88 303L258 263L414 281L564 360Z" fill="#214457"/>
+            <path d="M210 328L217 215H365L350 307Z" fill="#b75b3e"/>
+            <path d="M178 215L134 198L105 126L141 38L229 3L363 10L456 84L429 219L380 259Z" fill="#35222a"/>
+            <path d="M202 134L372 50L423 117L405 225L359 274H272L196 219Z" fill="#f8ad74"/>
+            <path d="M224 124L243 201L308 274H271L185 218Z" fill="#ce6741"/>
+            <ellipse cx="187" cy="178" rx="25" ry="33" fill="#e28c58"/>
+            <circle cx="179" cy="209" r="10" fill="#efb52f"/>
+            <path d="M104 137L142 32L230 3L364 8L461 92L372 56L252 72ZM135 92L95 184L77 166Z" fill="#e33e24"/>
+            <path d="M246 141L269 127L308 133M361 132L390 126L405 135" fill="none" stroke="#40252a" stroke-width="8"/>
+            {[281,384].map(x=><g>
+              <ellipse cx={x} cy="159" rx="21" ry="12" fill="#ffefd7"/>
+              <g data-pupila><circle cx={x} cy="159" r="11" fill="#291e28"/><circle cx={x+3} cy="155" r="3" fill="#fff"/></g>
+            </g>)}
+            <path d="M334 148L362 209L328 216Z" fill="#bd593e"/>
+            <path d="M300 236Q330 223 365 233Q335 248 300 236" fill="#8d352f"/>
+            <path d="M164 271L317 312L389 269L354 331L291 344L208 323Z" fill="#dc452b"/>
+          </g>
+        </g>
+        <g data-vista="asientos">
+          <rect width="640" height="360" fill="#153038"/>
+          {Array.from({length:4},(_,i)=><g transform={'translate('+(i*162)+' 0)'}>
+            <rect x="5" y="20" width="145" height="210" rx="10" fill="url(#tarde-bus)"/>
+            <path d="M7 187L44 133V187L98 133V187H149V230H7Z" fill="#9c524b"/>
+            <use href="#asiento-bus" x="9" y="266"/>
+          </g>)}
+          {[0,1,2].map(n=><use href="#asiento-bus" transform={'translate('+(n*228-28)+' 397) scale(1.7)'}/>)}
+        </g>
+        <g data-vista="maquina">
+          <rect width="640" height="360" fill="#346466"/>
+          <path d="M0 75H640M0 170H640M0 265H640" stroke="#1e414a" stroke-width="5"/>
+          <rect x="142" y="140" width="356" height="305" rx="19" fill="#162934"/>
+          <rect data-aparato x="157" y="151" width="326" height="256" rx="12" fill="#f4b744"/>
+          <rect x="200" y="167" width="240" height="20" rx="5" fill="#152730"/>
+          <g data-tarjeta>
+            <rect x="222" y="12" width="196" height="151" fill="#fff4d6"/>
+            <path d="M239 34H401M239 49H401M239 64H324" stroke="#ad4938" stroke-width="6"/>
+          </g>
+          <path data-frente d="M166 179H474V360H166Z" fill="#f4b744"/>
+          <g data-reloj>
+            <circle cx="320" cy="267" r="70" fill="#fff2d6" stroke="#172532" stroke-width="10"/>
+            <path d="M320 211V267H367" stroke="#16252e" stroke-width="8" fill="none"/>
+          </g>
+          <g data-validadora>
+            <rect x="218" y="223" width="204" height="70" fill="#183439"/>
+            <path d="M289 252L310 276L350 232" fill="none" stroke="#ade9b2" stroke-width="9"/>
+          </g>
+        </g>
+      </svg>
+      <p id="descripcion-bus" class="mt-2 flex flex-wrap items-center gap-2 text-body-md">
+        {(['busStop','face','busTicket','seatsBus','timeBus'] as const).map((id,i)=><span hidden data-escena={['calle','rostro','lector','asientos','fichar'][i]}>{t(`learn.${id}`)}</span>)}
+        {leccion==='sound' && <span class="bg-ochre px-2 text-on-accent">♪ <span data-ruido>{t('learn.streetBus')}</span><span data-tono>{t('learn.beepBus')}</span></span>}
+      </p>
+      <input id="cursor-bus" class="h-10 w-full accent-[#f1c74a]" type="range" min="0" max="4" step="0.05" value="0" aria-label={t('learn.playhead')}/>
+      <div class="flex flex-wrap gap-2 text-body-md">
+        <button id="pasar-bus" class="bg-ochre text-on-accent" type="button" data-play={t('learn.play')} data-pause={t('learn.pause')}>{t('learn.play')}</button>
+        <button id="inicio-bus" class="border border-current" type="button">{t('learn.rewind')}</button>
+      </div>
+      {leccion==='sound' && <p id="sin-sonido-bus" class="mt-2" hidden>{t('learn.silent')}</p>}
+    </div>
+    <div class="min-w-0 p-4 md:p-6 lg:col-start-2 lg:pt-4">
+      <div id="encargo-bus" tabindex="-1" class="scroll-mt-4 lg:border-t lg:border-ink lg:pt-3">
+        {variantes.map((v,i)=><p data-meta={i} hidden class="font-medium"><span class="label mb-1 block">{t('learn.busCase')} · {primero===i?1:2}/2</span>{v.objetivo}</p>)}
+      </div>
+      <div class="my-3 grid gap-2" role="group" aria-labelledby="encargo-bus">
+        {variantes.map((v,i)=><button type="button" data-decision={i} aria-pressed="false" class="border border-ink text-left aria-pressed:bg-ochre aria-pressed:text-on-accent"><span class="font-mono">{i?'B':'A'} / </span>{v.accion}</button>)}
+      </div>
+      <button id="veredicto-bus" type="button" disabled class="border border-ink font-medium underline disabled:opacity-50">{t('learn.verifyBook')}</button>
+      <div role="status" aria-atomic="true">
+        <div id="lectura-bus" hidden class="mt-4 border-l-4 border-ochre pl-3">
+          <strong data-acierto>✓ {t('learn.solved')}</strong>
+          <strong data-repite>{t('learn.again')}</strong>
+          {variantes.map((v,i)=><p class="mt-1" data-efecto={i}>{v.efecto}</p>)}
+        </div>
+      </div>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <button id="clave-bus" type="button" hidden class="border border-ink">{t('learn.keyBus')}</button>
+        <button id="otra-bus" type="button" hidden class="bg-ink text-white"><span data-siguiente>{t('learn.nextTask')} →</span><span data-reinicio>{t('learn.reset')}</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  #rodaje[hidden], #rodaje [hidden] {display:none}
+  #rodaje button {min-height:44px; padding:.55rem .8rem; overflow-wrap:anywhere}
+  #rodaje button:hover:not(:disabled) {text-decoration:underline}
+  .rosa-bus {color:#92453f; --panuelo:#ffce41}
+  [data-cara].silueta {filter:brightness(.13)}
+  #tiempo-bus {font-variant-numeric:tabular-nums}
+</style>
+<script>
+  import { instanteBus, instanteClave, duracion, type TomaBus } from '../lib/ui/rodaje';
+  import type { Leccion } from '../lib/aprendizaje';
+
+  function montar(panel: HTMLElement) {
+    const id = panel.dataset.leccion as Leccion;
+    const primero = Number(panel.dataset.primero) as TomaBus;
+    const get = <T extends Element=HTMLElement>(s: string) => panel.querySelector<T>(s)!;
+    const todos = <T extends Element=HTMLElement>(s: string) => Array.from(panel.querySelectorAll<T>(s));
+    const cursor = get<HTMLInputElement>('#cursor-bus');
+    const play = get<HTMLButtonElement>('#pasar-bus');
+    const comprobar = get<HTMLButtonElement>('#veredicto-bus');
+    const lectura = get('#lectura-bus'), otra = get('#otra-bus');
+    const clave = get('#clave-bus');
+    const decisiones = todos<HTMLButtonElement>('[data-decision]');
+    const vistas = todos<SVGGElement>('[data-vista]');
+    const escenas = todos('[data-escena]');
+    const ojos = todos<SVGGElement>('[data-pupila]');
+    const ana = get('[data-ana]'), rosa = get('[data-rosa]');
+    const vehiculo = get('[data-vehiculo]'), puertas = get('[data-puertas]');
+    const formato = new Intl.NumberFormat(document.documentElement.lang, {minimumFractionDigits:2,maximumFractionDigits:2});
+    let meta = primero, toma: TomaBus = 0, tiempo = 0, frame = 0;
+    let audio: AudioContext | undefined;
+    let inicio = 0;
+
+    function mostrar(t: number) {
+      tiempo = Math.min(duracion,t);
+      cursor.value = String(tiempo);
+      const estado = instanteBus(id,toma,tiempo);
+      const vista = estado.plano==='fichar'||estado.plano==='lector'?'maquina':estado.plano;
+      vistas.forEach(v=>v.style.display=v.dataset.vista===vista?'':'none');
+      escenas.forEach(e=>e.hidden=e.dataset.escena!==estado.plano);
+      if(vista==='calle'){
+        vehiculo.setAttribute('transform',`translate(${estado.salida} 276) scale(1 1.25) translate(0 -276)`);
+        puertas.setAttribute('transform',`translate(482 0) scale(${estado.cierre} 1) translate(-482 0)`);
+        rosa.style.display=estado.mostrarRosa?'':'none';
+        rosa.setAttribute('transform',`translate(${estado.rosa} 303)`);
+        ana.setAttribute('transform',`translate(${estado.x} ${313+estado.altura}) scale(${estado.giro} 1) scale(${id==='staging'?1.13:1})`);
+        ana.style.setProperty('--paso',estado.paso+'deg');
+        ana.setAttribute('opacity',String(estado.opacidad));
+      }else if(vista==='rostro'){
+        ojos.forEach(o=>o.setAttribute('transform',`translate(${estado.ojos*10-4} 0)`));
+        get('[data-cara]').classList.toggle('silueta',estado.silueta);
+      }else if(vista==='maquina'){
+        const reloj = estado.plano==='fichar';
+        get('[data-reloj]').style.display=reloj?'':'none';
+        get('[data-validadora]').style.display=reloj?'none':'';
+        get('[data-tarjeta]').setAttribute('transform',`translate(0 ${100*estado.tarjeta})`);
+        todos('[data-aparato],[data-frente]').forEach(e=>e.setAttribute('fill',reloj?'#c36143':'#f4b744'));
+      }
+      if(id==='sound'){
+        get('[data-ruido]').hidden=estado.sonido!=='calle';
+        get('[data-tono]').hidden=estado.sonido==='calle';
+      }
+      get('#tiempo-bus').textContent=(toma?'B':'A')+' · '+formato.format(tiempo)+' / 4 s';
+    }
+
+    function parar(){
+      cancelAnimationFrame(frame);
+      frame=0;
+      play.textContent=play.dataset.play!;
+      if(audio)void audio.close();
+      audio=undefined;
+    }
+
+    // El ambiente y la señal se programan respecto al punto elegido, incluso al reanudar.
+    function escuchar(){
+      const ctx = audio = new AudioContext();
+      const cambio = 1+2*toma;
+      const base = ctx.currentTime-tiempo;
+      function tono(hz:number,desde:number,hasta:number,volumen:number){
+        const comienzo = Math.max(desde,tiempo);
+        if(hasta-comienzo<.04)return;
+        const fuente=ctx.createOscillator(), nivel=ctx.createGain();
+        fuente.frequency.value=hz;
+        nivel.gain.setValueAtTime(0,base+comienzo);
+        nivel.gain.linearRampToValueAtTime(volumen,base+comienzo+.015);
+        nivel.gain.setValueAtTime(volumen,base+hasta-.025);
+        nivel.gain.linearRampToValueAtTime(0,base+hasta);
+        fuente.connect(nivel).connect(ctx.destination);
+        fuente.start(base+comienzo);
+        fuente.stop(base+hasta);
+      }
+      tono(92,0,cambio,.045);
+      tono(137,0,cambio,.035);
+      for(let t=cambio;t<4;t+=.65)tono(740,t,t+.13,.04);
+      get('#sin-sonido-bus').hidden=true;
+      void ctx.resume().catch(()=>{if(audio===ctx)get('#sin-sonido-bus').hidden=false});
+    }
+    function reproducir(){
+      if(tiempo>=duracion)mostrar(0);
+      if(id==='sound')try{escuchar()}catch{get('#sin-sonido-bus').hidden=false}
+      inicio=performance.now()-tiempo*1000;
+      play.textContent=play.dataset.pause!;
+      function tick(){
+        mostrar((performance.now()-inicio)/1000);
+        if(tiempo>=duracion)parar();
+        else frame=requestAnimationFrame(tick);
+      }
+      frame=requestAnimationFrame(tick);
+    }
+    play.onclick=()=>frame?parar():reproducir();
+    cursor.oninput=()=>{parar();mostrar(cursor.valueAsNumber)};
+    get('#inicio-bus').onclick=()=>{parar();mostrar(0)};
+    clave.onclick=()=>{
+      parar();
+      mostrar(instanteClave[id]);
+      cursor.focus({preventScroll:true});
+      get('svg').scrollIntoView({block:'center'});
+    };
+    decisiones.forEach((boton,i)=>boton.onclick=()=>{
+      const continuar=!!frame;
+      parar();
+      toma=i as TomaBus;
+      decisiones.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+      comprobar.disabled=false;
+      clave.hidden=lectura.hidden=otra.hidden=true;
+      mostrar(tiempo);
+      if(continuar)reproducir();
+    });
+    comprobar.onclick=()=>{
+      const acierto=meta===toma;
+      get('[data-acierto]').hidden=!acierto;
+      get('[data-repite]').hidden=acierto;
+      todos('[data-efecto]').forEach((e,i)=>e.hidden=i!==toma);
+      clave.hidden=lectura.hidden=false;
+      otra.hidden=!acierto;
+      get('[data-siguiente]').hidden=meta!==primero;
+      get('[data-reinicio]').hidden=meta===primero;
+    };
+    function preparar(){
+      parar();
+      todos('[data-meta]').forEach((p,i)=>p.hidden=i!==meta);
+      decisiones.forEach(b=>b.setAttribute('aria-pressed','false'));
+      clave.hidden=lectura.hidden=otra.hidden=comprobar.disabled=true;
+      mostrar(0);
+    }
+    otra.onclick=()=>{
+      meta=meta===0?1:0;
+      preparar();
+      get('#encargo-bus').focus();
+    };
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)parar()});
+    window.addEventListener('pagehide',parar);
+    preparar();
+    panel.hidden=false;
+    document.getElementById('ir-rodaje')?.removeAttribute('hidden');
+    if(location.hash==='#rodaje')panel.scrollIntoView();
+  }
+  const panel=document.getElementById('rodaje');
+  if(panel)montar(panel);
+</script>
