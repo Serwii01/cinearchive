@@ -7,7 +7,7 @@ import { filmSlug } from '../../lib/slug';
 import { db } from '../../db/client';
 import { userFilms, userLists, userListFilms } from '../../db/schema';
 import PlatformOffers from '../../components/PlatformOffers.astro';
-import { getWatchPrefs, platformOptions } from '../../lib/myplatforms';
+import { filterPlatforms, getWatchPrefs, platformOptions } from '../../lib/myplatforms';
 import { eq, desc, sql, inArray } from 'drizzle-orm';
 import { getFilmsBrief } from '../../lib/films';
 
@@ -23,15 +23,15 @@ const rows = await db
   .where(eq(userFilms.userId, userId))
   .orderBy(desc(userFilms.updatedAt));
 
-const briefs = await getFilmsBrief(rows.map((r) => r.tmdbId), lang);
+const base = localizePath(lang, 'watchlist');
 
 // 'favorite' ya no es un estado, es un flag propio: una peli vista+favorita
 // aparece a la vez en "Vistas" y en "Favoritas". Las filas antiguas con
 // status='favorite' se normalizan al vuelo (cuentan como vistas y favoritas).
 const isFav = (r: (typeof rows)[number]) => r.favorite || r.status === 'favorite';
 const groups: { key: 'favorite' | 'want' | 'seen'; label: string }[] = [
-  { key: 'favorite', label: t('watchlist.favorite') },
   { key: 'want', label: t('watchlist.want') },
+  { key: 'favorite', label: t('watchlist.favorite') },
   { key: 'seen', label: t('watchlist.seen') },
 ];
 const byStatus = (key: 'favorite' | 'want' | 'seen') =>
@@ -41,14 +41,13 @@ const byStatus = (key: 'favorite' | 'want' | 'seen') =>
       ? rows.filter((r) => r.status === 'seen' || r.status === 'favorite')
       : rows.filter((r) => r.status === 'want');
 
-// «Puedo verla ya»: de las pendientes, las que están en tus plataformas (o en
-// cualquiera con suscripción o gratis, si no has elegido) en tu país. Los datos
-// de JustWatch ya están en films_cache: no se pide nada fuera.
+const requested = Astro.url.searchParams.get('tab');
+const active = requested === 'lists' ? 'lists' : groups.find(g => g.key === requested)?.key ?? 'want';
+const current = active === 'lists' ? [] : byStatus(active);
+const briefs = await getFilmsBrief(current.map(r => r.tmdbId), lang);
 const prefs = await getWatchPrefs(userId);
-const pendientes = rows.filter((r) => r.status === 'want').map((r) => r.tmdbId);
-const options = await platformOptions(pendientes, prefs);
-const available = [...options.values()].filter(o => o.now.length);
-const providers = new Map(available.flatMap(o => o.now.map(p => [p.id, p.name] as const)));
+const options = await platformOptions(active === 'want' ? current.map(r => r.tmdbId) : [], prefs);
+const {available, providers} = filterPlatforms(current, options, null);
 const nowLabel = prefs.providers.length ? t('watchlist.onMyPlatforms') : t('watchlist.streamingNow');
 
 // Listas personalizadas del usuario (junto a las de estado).
@@ -60,7 +59,7 @@ const lists = await db
 const listIds = lists.map((l) => l.id);
 const countMap = new Map<string, number>();
 const covers = new Map<string, number[]>();
-if (listIds.length) {
+if (active === 'lists' && listIds.length) {
   const ranked = db.select({
     listId: userListFilms.listId, id: userListFilms.tmdbId,
     n: sql<number>`count(*) over(partition by list_id)::int`.as('n'),
@@ -74,7 +73,10 @@ if (listIds.length) {
   for (const [id, b] of await getFilmsBrief(first.map(r => r.id).filter(id => !briefs.has(id)), lang)) briefs.set(id, b);
 }
 const detailBase = localizePath(lang, 'lists');
-const isEmpty = rows.length === 0 && lists.length === 0;
+const tabs = [
+  ...groups.map(g => ({...g, count: byStatus(g.key).length})),
+  {key:'lists', label:t('watchlist.custom'), count:lists.length},
+];
 ---
 
 <BaseLayout title={t('watchlist.title')} noindex>
@@ -90,35 +92,44 @@ const isEmpty = rows.length === 0 && lists.length === 0;
     data-ok={t('lists.ok')}
   >
     <a href={localizePath(lang, 'account')} class="label no-underline hover:text-ink">← {t('nav.backToAccount')}</a>
-    <header class="mt-6 border-b border-ink pb-6">
-      <span class="label">{t('nav.watchlist')} · {rows.length}</span>
-      <h1 class="mt-3 text-display-mobile md:text-display-lg">{t('watchlist.title')}</h1>
-      <p class="mt-4 max-w-2xl text-body-lg text-charcoal">{t('watchlist.intro')}</p>
+    <header class="mt-6">
+      <h1 class="text-display-mobile md:text-display-lg">{t('watchlist.title')}</h1>
+      <nav class="mt-6 grid grid-cols-2 border border-ink ruled md:grid-cols-4" aria-label={t('watchlist.title')}>
+        {tabs.map(tab => (
+          <a href={tab.key === 'want' ? base : `${base}?tab=${tab.key}`}
+            aria-current={active === tab.key ? 'page' : undefined}
+            class:list={['flex min-w-0 flex-col items-start justify-between gap-2 px-3 py-3 no-underline lg:flex-row lg:items-center lg:p-5',
+              active === tab.key ? 'bg-ochre text-on-accent' : 'bg-surface text-ink hover:bg-film-white']}>
+            <span class="max-w-full break-words font-display text-body-lg leading-tight sm:text-headline-md">{tab.label}</span>
+            <span class="font-mono text-meta-data">{tab.count}</span>
+          </a>
+        ))}
+      </nav>
     </header>
 
-    {isEmpty && (
+    {active !== 'lists' && !current.length && (
       <p class="mt-10 font-mono text-body-md text-muted">
-        {t('watchlist.empty')} <a href={localizePath(lang, 'films')} class="text-ink underline decoration-ochre">{t('nav.films')}</a>
+        {rows.length ? t('films.noResults') : t('watchlist.empty')} <a href={localizePath(lang, 'films')} class="text-ink underline decoration-ochre">{t('nav.films')}</a>
       </p>
     )}
 
     {/* Listas por estado (favorita / pendiente / vista) */}
-    {groups.map((g) => {
-      const items = byStatus(g.key);
+    {groups.filter(g => g.key === active).map((g) => {
+      const items = current;
       return items.length > 0 ? (
-        <div class="mt-10">
+        <div class="mt-6">
           <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{g.label} <span class="label">· {items.length}</span></h2>
           {g.key === 'want' && (
             <div class="mt-4 flex flex-wrap items-center gap-3">
-              {available.length === 0 && <span class="label">{nowLabel} · 0</span>}
-              {available.length > 0 && (
+              {available === 0 && <span class="label">{nowLabel} · 0</span>}
+              {available > 0 && (
                 <button type="button" id="want-now" aria-pressed="false" class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">
-                  {nowLabel} · {available.length}
+                  {nowLabel} · {available}
                 </button>
               )}
               {providers.size > 0 && <select id="want-provider" aria-label={nowLabel} class="max-w-full border border-ink bg-surface p-2 font-mono text-meta-data">
                 <option value="">{t('discover.all')}</option>
-                {[...providers].map(([id,name]) => <option value={id}>{name} · {available.filter(o => o.now.some(p => p.id === id)).length}</option>)}
+                {[...providers].map(([id,p]) => <option value={id}>{p.name} · {p.count}</option>)}
               </select>}
               <a href={`${localizePath(lang, 'account')}#alerts`} class="font-mono text-meta-data text-ink underline decoration-ochre underline-offset-2 hover:text-ochre">
                 {t('film.choosePlatforms')}
@@ -154,11 +165,12 @@ const isEmpty = rows.length === 0 && lists.length === 0;
     })}
 
     {/* Listas personalizadas */}
-    <div class="mt-12">
+    {active === 'lists' && <div class="mt-10">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-3 border-b border-ink pb-2">
-        <h2 class="text-headline-lg text-ink">{t('lists.title')} <span class="label">· {lists.length}</span></h2>
+        <h2 class="text-headline-lg text-ink">{t('watchlist.custom')} <span class="label">· {lists.length}</span></h2>
         <form id="create-list" class="flex flex-wrap items-center gap-2">
           <input
+            aria-label={t('lists.namePlaceholder')}
             name="name"
             required
             maxlength="80"
@@ -179,7 +191,7 @@ const isEmpty = rows.length === 0 && lists.length === 0;
           {lists.map((l) => (
             <li class="flex flex-col gap-3 bg-surface p-4 sm:flex-row sm:items-center sm:justify-between" data-id={l.id} data-is-public={l.isPublic ? '1' : '0'}>
               <a href={`${detailBase}/${l.id}`} class="min-w-0 flex-1 no-underline">
-                <span class="flex gap-1">{covers.get(l.id)?.map(id => briefs.get(id)?.poster && <img loading="lazy" class="h-14 w-9 object-cover" alt="" src={briefs.get(id)?.poster ?? ''} />)}</span>
+                <span class="flex flex-wrap gap-1">{covers.get(l.id)?.map(id => briefs.get(id)?.poster && <img loading="lazy" class="h-14 w-9 object-cover" alt="" src={briefs.get(id)?.poster ?? ''} />)}</span>
                 <span class="block truncate font-display text-headline-md text-ink hover:text-muted" data-name>{l.name}</span>
                 {l.description && <span class="line-clamp-2 break-words text-body-md">{l.description}</span>}
                 <span class="font-mono text-meta-data text-muted">{countMap.get(l.id) ?? 0} {t('lists.count')}</span>
@@ -193,7 +205,7 @@ const isEmpty = rows.length === 0 && lists.length === 0;
           ))}
         </ul>
       )}
-    </div>
+    </div>}
   </section>
 </BaseLayout>
 

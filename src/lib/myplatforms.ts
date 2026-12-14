@@ -74,3 +74,24 @@ export function offers(region: WatchAvailability | undefined, mine: number[]) {
   const paid = (region?.providers ?? []).filter(p => (p.type === 'buy' || p.type === 'rent') && (!mine.length || mine.includes(p.id)));
   return { now, paid, other: !!region?.providers.length && !now.length && !paid.length, link: region?.link };
 }
+
+/** Los contadores son de la lista completa, incluso al navegar por páginas. */
+export function filterPlatforms<T extends {tmdbId: number}>(
+  items: T[], options: Map<number, ReturnType<typeof offers>>, requested: string | null,
+) {
+  const providers = new Map<number, {name:string; count:number}>();
+  let available = 0;
+  for (const item of items) {
+    const now = options.get(item.tmdbId)?.now ?? [];
+    if (now.length) available++;
+    for (const p of now) {
+      providers.set(p.id, {name:p.name, count:(providers.get(p.id)?.count ?? 0) + 1});
+    }
+  }
+  const selected = requested === 'now' || providers.has(Number(requested)) ? requested : null;
+  const matches = !selected ? items : items.filter(item => {
+    const now = options.get(item.tmdbId)?.now ?? [];
+    return selected === 'now' ? now.length > 0 : now.some(p => p.id === Number(selected));
+  });
+  return { providers, available, selected, matches };
+}

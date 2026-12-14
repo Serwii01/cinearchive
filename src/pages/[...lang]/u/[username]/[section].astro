@@ -12,7 +12,7 @@ import { db } from '../../../../db/client';
 import { userFilms } from '../../../../db/schema';
 import PlatformOffers from '../../../../components/PlatformOffers.astro';
 import { filmSlug } from '../../../../lib/slug';
-import { getWatchPrefs, platformOptions } from '../../../../lib/myplatforms';
+import { filterPlatforms, getWatchPrefs, platformOptions } from '../../../../lib/myplatforms';
 import { and, desc, eq, or, sql, ne, gte, isNull, inArray } from 'drizzle-orm';
 import { getFilmsBrief } from '../../../../lib/films';
 import { getProfileByUsername, followState, canViewActivity } from '../../../../lib/social';
@@ -58,20 +58,21 @@ const where = section === 'seen'
   section === 'favorites'
     ? and(eq(userFilms.userId, uid), or(eq(userFilms.favorite, true), eq(userFilms.status, 'favorite')))
     : and(eq(userFilms.userId, uid), eq(userFilms.status, 'want'));
-const [c] = await db.select({ n: sql<number>`count(*)::int` }).from(userFilms).where(where);
-const total = c?.n ?? 0;
+// Los filtros dependen de la cuenta visitante. Sin sesión se conserva la rejilla pública.
+const prefs = viewer && (section === 'pending' || section === 'shared') ? await getWatchPrefs(viewer.id) : null;
+const query = db.select({ tmdbId: userFilms.tmdbId, rating: userFilms.rating })
+  .from(userFilms).where(where)
+  .orderBy(...(rated ? [sql`${userFilms.rating} desc nulls last`] : []), desc(userFilms.updatedAt), userFilms.tmdbId);
+const pending = prefs ? await query : null;
+const platforms = prefs && pending ? await platformOptions(pending.map(i => i.tmdbId), prefs) : null;
+const selection = platforms && pending ? filterPlatforms(pending, platforms, params.get('provider')) : null;
+if (selection?.selected) filters.set('provider', selection.selected);
+const total = selection?.matches.length ?? (await db.select({ n: sql<number>`count(*)::int` }).from(userFilms).where(where))[0].n;
 const pages = Math.max(1, Math.ceil(total / PER_PAGE));
 const page = Number.isInteger(asked) && asked >= 1 && asked <= pages ? asked : 1;
-const items = await db
-  .select({ tmdbId: userFilms.tmdbId, rating: userFilms.rating })
-  .from(userFilms)
-  .where(where)
-  .orderBy(...(rated ? [sql`${userFilms.rating} desc nulls last`] : []), desc(userFilms.updatedAt), userFilms.tmdbId)
-  .limit(PER_PAGE)
-  .offset((page - 1) * PER_PAGE);
-
-const briefs = await getFilmsBrief(items.map((i) => i.tmdbId), lang);
-const platforms = section === 'shared' ? await platformOptions(items.map(i => i.tmdbId), await getWatchPrefs(viewer!.id)) : null;
+const offset = (page - 1) * PER_PAGE;
+const items = selection ? selection.matches.slice(offset, offset + PER_PAGE) : await query.limit(PER_PAGE).offset(offset);
+const briefs = await getFilmsBrief(items.map(i => i.tmdbId), lang);
 const label = { seen: t('watchlist.seen'), shared:t('profile.shared'), favorites: t('watchlist.favorite'), pending: t('watchlist.want') }[section];
 const ownRatings = new Map<number, number | null>();
 if (section === 'seen' && viewer && viewer.id !== uid && items.length) {
@@ -89,6 +90,21 @@ const base = localizePath(lang, `u/${target.username}/${section}`);
     <header class="mt-6 border-b border-ink pb-6">
       <span class="label">{label} · {total}</span>
       <h1 class="mt-3 text-display-mobile md:text-display-lg">{heading}</h1>
+      {selection && prefs && pending && (
+        <nav aria-label={t('film.whereToWatch')} class="mt-5 flex flex-wrap items-center gap-2">
+          {[
+            {id:null, name:t('discover.all'), count:pending.length},
+            {id:'now', name:prefs.providers.length ? t('watchlist.onMyPlatforms') : t('watchlist.streamingNow'), count:selection.available},
+            ...[...selection.providers].map(([id,p]) => ({id:String(id), ...p})),
+          ].map(p => (
+            <a href={p.id ? `${base}?provider=${p.id}` : base} aria-current={selection.selected === p.id ? 'page' : undefined}
+              class:list={['label border border-ink px-3 py-2 no-underline', selection.selected === p.id ? 'bg-ochre text-on-accent' : 'hover:bg-ink hover:text-white']}>
+              {p.name} · {p.count}
+            </a>
+          ))}
+          <a class="tap font-mono text-meta-data underline decoration-ochre" href={localizePath(lang,'account') + '#alerts'}>{t('film.choosePlatforms')}</a>
+        </nav>
+      )}
       {section === 'seen' && <>
         <p class="mt-3 text-body-md">{t('profile.catalog')}</p>
         {ownRatings.size > 0 && <p class="label mt-2">★ @{target.username} · ↓ {t('profile.myScore')}</p>}
@@ -112,15 +128,21 @@ const base = localizePath(lang, `u/${target.username}/${section}`);
     </header>
 
     {items.length === 0 ? (
-      <p class="mt-10 font-mono text-body-md text-muted">—</p>
+      <p class="mt-10 font-mono text-body-md text-muted">{t('films.noResults')}</p>
     ) : (
       <div class="mt-8">
-        {platforms ? <ul class="grid gap-4 sm:grid-cols-2">{items.map(i => {
+        {platforms ? <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">{items.map(i => {
           const film = briefs.get(i.tmdbId);
           const href = localizePath(lang, `film/${filmSlug(i.tmdbId, film?.title)}`);
-          return <li class="flex gap-3 border border-ink p-3">
-            {film?.poster && <img class="h-24 w-16 object-cover" alt="" src={film.poster} loading="lazy" />}
-            <div><a class="font-display text-headline-md" href={href}>{film?.title ?? '#' + i.tmdbId}</a>
+          return <li class="min-w-0 border border-ink bg-surface">
+            <a class="block no-underline hover:text-ochre" href={href}>
+              <div class="aspect-[2/3] border-b border-ink bg-charcoal">
+                {film?.poster ? <img class="h-full w-full object-cover" alt="" src={film.poster} srcset={film.posterSrcset ?? undefined} sizes="(min-width:1024px) 16vw, (min-width:640px) 33vw, 50vw" loading="lazy" /> :
+                  <div class="film-grain flex h-full items-center justify-center break-words p-2 text-center font-display text-white">{film?.title ?? '#' + i.tmdbId}</div>}
+              </div>
+              {film?.poster && <span class="block break-words px-2 pt-2 font-display text-body-lg leading-tight">{film.title}</span>}
+            </a>
+            <div class="break-words px-2 pb-3">{film?.year && <span class="font-mono text-meta-data text-muted">{film.year}</span>}
               <PlatformOffers data={platforms.get(i.tmdbId)} href={href} lang={lang} />
             </div>
           </li>;

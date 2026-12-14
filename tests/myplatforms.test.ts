@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { offers, watchNow, canWatchNow, NOW_TYPES } from '../src/lib/myplatforms';
+import { filterPlatforms, offers, watchNow, canWatchNow, NOW_TYPES } from '../src/lib/myplatforms';
 import type { WatchProvider } from '../src/lib/tmdb';
 
 const P = (id: number, name: string, type: WatchProvider['type']): WatchProvider => ({ id, name, logo: null, type });
@@ -33,5 +33,21 @@ describe('mis plataformas', () => {
     expect(canWatchNow({ ES }, 'MX', [])).toBe(false);
     expect(canWatchNow(null, 'ES', [])).toBe(false);
     expect(watchNow(undefined, [])).toEqual([]);
+  });
+});
+
+describe('filtro de pendientes', () => {
+  const items = Array.from({length: 51}, (_, i) => ({tmdbId: i + 1}));
+  const options = new Map([[1, offers(ES, [2])], [49, offers(ES, [8, 300])], [51, offers(ES, [8])]]);
+  it('cuenta una vez cada película y filtra antes de paginar', () => {
+    const all = filterPlatforms(items, options, 'now');
+    expect(all.available).toBe(2);
+    expect(all.matches).toEqual([items[48], items[50]]);
+    expect(all.providers.get(8)?.count).toBe(2);
+    expect(all.providers.has(2)).toBe(false);
+    expect(filterPlatforms(items, options, '300').matches).toEqual([items[48]]);
+  });
+  it('mantiene la lista completa sin filtro o con una plataforma desconocida', () => {
+    for (const key of [null, '999', '']) expect(filterPlatforms(items, options, key).matches).toEqual(items);
   });
 });

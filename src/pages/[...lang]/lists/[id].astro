@@ -63,7 +63,7 @@ const fromProfile = Astro.url.searchParams.get('from') === 'profile' && !!owner;
 const backHref = fromProfile
   ? localizePath(lang, `u/${owner!.username}`)
   : isOwner
-    ? localizePath(lang, 'watchlist')
+    ? localizePath(lang, 'watchlist') + '?tab=lists'
     : owner
       ? localizePath(lang, `u/${owner.username}`)
       : localizePath(lang);
@@ -95,7 +95,7 @@ const listDesc = `${list.name} · ${films.length} ${t('lists.count')}${owner ? `
     data-nameph={t('lists.namePlaceholder')}
     data-error={t('lists.actionError')}
     data-ok={t('lists.ok')}
-    data-lists={localizePath(lang, 'watchlist')}
+    data-lists={localizePath(lang, 'watchlist') + '?tab=lists'}
   >
     <a href={backHref} class="label no-underline hover:text-ink">← {backLabel}</a>
     <header class="mt-6 flex flex-col gap-4 border-b border-ink pb-6 sm:flex-row sm:items-end sm:justify-between">

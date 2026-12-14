@@ -1,48 +1,5 @@
 [
   {
-    "version": "2.1.0",
-    "date": "2026-12-14",
-    "title": {
-      "es": "Qué ver juntos y dónde encontrarlo",
-      "en": "What to watch together and where to find it",
-      "gl": "Que ver xuntos e onde atopalo",
-      "eu": "Zer ikusi elkarrekin eta non aurkitu",
-      "ca": "Què veure junts i on trobar-ho"
-    },
-    "changes": {
-      "es": [
-        "En Pendientes puedes filtrar por tus plataformas y distinguir la suscripción del alquiler y la compra.",
-        "Desde el perfil puedes ver todas las películas vistas, incluidas las importadas sin fecha, comparar puntuaciones y descubrir qué tenéis pendiente en común.",
-        "Añade una descripción a tus listas y ordena las películas para elegir las primeras portadas.",
-        "Puntuar conserva el borrador de tu reseña. Eliminar la reseña conserva las estrellas."
-      ],
-      "en": [
-        "Filter your watchlist by platform and tell subscriptions, rentals and purchases apart.",
-        "Open all watched films from a profile, including imports without dates. Compare ratings and see what’s on both your watchlists.",
-        "Describe your lists and reorder films to choose which posters appear first.",
-        "Rating a film keeps your review draft. Deleting a review keeps your stars."
-      ],
-      "gl": [
-        "Filtra as pendentes por plataforma e distingue a subscrición do alugueiro e da compra.",
-        "Desde o perfil podes ver todas as películas vistas, incluídas as importadas sen data, comparar puntuacións e descubrir que tedes pendente en común.",
-        "Engade unha descrición ás túas listas e ordena as películas para escoller as primeiras portadas.",
-        "Puntuar conserva o borrador da recensión. Borrar a recensión conserva as estrelas."
-      ],
-      "eu": [
-        "Iragazi ikusteko dituzun filmak plataformaren arabera eta bereizi harpidetza, alokairua eta erosketa.",
-        "Profilean ikusitako film guztiak aurkituko dituzu, baita datarik gabe inportatutakoak ere. Alderatu puntuazioak eta ikusi zer film dituzuen biek ikusteko.",
-        "Gehitu deskribapena zure zerrendei eta ordenatu filmak lehen kartelak aukeratzeko.",
-        "Puntuazioa ematean kritikaren zirriborroa gordetzen da. Kritika ezabatzean izarrak mantentzen dira."
-      ],
-      "ca": [
-        "Filtra les pendents per plataforma i distingeix la subscripció del lloguer i la compra.",
-        "Des del perfil pots veure totes les pel·lícules vistes, incloses les importades sense data, comparar puntuacions i descobrir què teniu pendent en comú.",
-        "Afegeix una descripció a les llistes i ordena les pel·lícules per triar les primeres portades.",
-        "Puntuar conserva l’esborrany de la ressenya. Eliminar la ressenya conserva les estrelles."
-      ]
-    }
-  },
-  {
     "version": "2.0.0",
     "date": "2026-12-13",
     "title": {
@@ -61,7 +18,11 @@
         "En los siete talleres puedes guardar dos pruebas en la pestaña, compararlas, tomar notas e imprimirlas. Montaje permite copiar y deshacer cambios. En Sonido puedes adelantar o retrasar la sirena respecto al cambio de plano.",
         "Aprender incluye un proyecto de doce segundos y diez lecturas con ejercicios. Desde cada libro puedes volver al punto de partida. La biblioteca suma el manual de música para cine de Lang y West.",
         "Al aprobar las siete lecciones puedes imprimir tu certificado de aprovechamiento de Cine Archive o guardarlo en PDF.",
-        "Si aún no tienes perfil público, la invitación para crearlo aparece como máximo una vez cada 30 días por cuenta en el mismo navegador."
+        "Si aún no tienes perfil público, la invitación para crearlo aparece como máximo una vez cada 30 días por cuenta en el mismo navegador.",
+        "En Mis listas, cambia entre Pendientes, Favoritas, Vistas y Otras listas. Filtra los pendientes de cualquier perfil que puedas consultar por tus plataformas.",
+        "Desde el perfil puedes ver todas las películas vistas, incluidas las importadas sin fecha, comparar puntuaciones y descubrir qué tenéis pendiente en común.",
+        "Añade una descripción a tus listas y ordena las películas para elegir las primeras portadas.",
+        "Puntuar conserva el borrador de tu reseña. Eliminar la reseña conserva las estrellas."
       ],
       "en": [
         "Discover La Fábrica, Cine Archive’s community film school, and try an editing exercise without an account.",
@@ -71,7 +32,11 @@
         "In all seven workshops you can save two takes in the current tab, compare them, add notes and print them. Editing lets you copy and undo changes. In Sound you can move the siren before or after the picture cut.",
         "Learn adds a twelve-second project and ten readings with exercises. Each book takes you back to where you started. The library now includes Lang and West’s film music manual.",
         "Once you pass all seven lessons you can print your Cine Archive certificate of completion or save it as a PDF.",
-        "If you don’t have a public profile yet, the invitation to create one appears at most once every 30 days per account in the same browser."
+        "If you don’t have a public profile yet, the invitation to create one appears at most once every 30 days per account in the same browser.",
+        "Switch between Watchlist, Favorites, Seen and Other lists in My lists. Filter any watchlist you can access by your own platforms.",
+        "Open all watched films from a profile, including imports without dates. Compare ratings and see what’s on both your watchlists.",
+        "Describe your lists and reorder films to choose which posters appear first.",
+        "Rating a film keeps your review draft. Deleting a review keeps your stars."
       ],
       "gl": [
         "Coñece La Fábrica, a escola popular de cine de Cine Archive, e proba un exercicio de montaxe sen crear unha conta.",
@@ -81,7 +46,11 @@
         "Nos sete obradoiros podes gardar dúas probas na pestana, comparalas, tomar notas e imprimilas. Montaxe permite copiar e desfacer cambios. En Son podes adiantar ou atrasar a sirena respecto ao cambio de plano.",
         "Aprender inclúe un proxecto de doce segundos e dez lecturas con exercicios. Desde cada libro podes volver ao punto de partida. A biblioteca incorpora o manual de música para cine de Lang e West.",
         "Ao aprobar as sete leccións podes imprimir o certificado de aproveitamento de Cine Archive ou gardalo en PDF.",
-        "Se aínda non tes perfil público, o convite para crealo aparece como máximo unha vez cada 30 días por conta no mesmo navegador."
+        "Se aínda non tes perfil público, o convite para crealo aparece como máximo unha vez cada 30 días por conta no mesmo navegador.",
+        "Nas miñas listas podes cambiar entre Pendentes, Favoritas, Vistas e Outras listas. Filtra as pendentes dos perfís que podes consultar polas túas plataformas.",
+        "Desde o perfil podes ver todas as películas vistas, incluídas as importadas sen data, comparar puntuacións e descubrir que tedes pendente en común.",
+        "Engade unha descrición ás túas listas e ordena as películas para escoller as primeiras portadas.",
+        "Puntuar conserva o borrador da recensión. Borrar a recensión conserva as estrelas."
       ],
       "eu": [
         "Ezagutu La Fábrica, Cine Archiveren herri zinema eskola, eta probatu muntaketa ariketa bat konturik sortu gabe.",
@@ -91,7 +60,11 @@
         "Zazpi tailerretan bi proba gorde ditzakezu fitxan, alderatu, oharrak hartu eta inprimatu. Muntaketan aldaketak kopiatu eta desegin ditzakezu. Soinuan sirena plano aldaketaren aurretik edo ondoren jar dezakezu.",
         "Ikasi atalean hamabi segundoko proiektu bat eta hamar irakurgai daude, ariketekin. Liburu bakoitzetik abiapuntura itzul zaitezke. Lang eta Westen zinema musikarako eskuliburua gehitu dugu liburutegira.",
         "Zazpi ikasgaiak gainditzean Cine Archiveren ziurtagiria inprima dezakezu edo PDF gisa gorde.",
-        "Oraindik profil publikorik ez baduzu, sortzeko gonbita gehienez 30 egunean behin agertzen da kontu bakoitzeko nabigatzaile berean."
+        "Oraindik profil publikorik ez baduzu, sortzeko gonbita gehienez 30 egunean behin agertzen da kontu bakoitzeko nabigatzaile berean.",
+        "Nire zerrendak atalean aukeratu ikusteko dituzun filmak, gogokoak, ikusitakoak edo beste zerrendak. Iragazi ikus ditzakezun profiletako filmak zure plataformen arabera.",
+        "Profilean ikusitako film guztiak aurkituko dituzu, baita datarik gabe inportatutakoak ere. Alderatu puntuazioak eta ikusi zer film dituzuen biek ikusteko.",
+        "Gehitu deskribapena zure zerrendei eta ordenatu filmak lehen kartelak aukeratzeko.",
+        "Puntuazioa ematean kritikaren zirriborroa gordetzen da. Kritika ezabatzean izarrak mantentzen dira."
       ],
       "ca": [
         "Coneix La Fábrica, l’escola popular de cinema de Cine Archive, i prova un exercici de muntatge sense crear cap compte.",
@@ -101,7 +74,11 @@
         "Als set tallers pots desar dues proves a la pestanya, comparar-les, prendre notes i imprimir-les. A Muntatge pots copiar i desfer canvis. A So pots avançar o endarrerir la sirena respecte al canvi de pla.",
         "Aprendre inclou un projecte de dotze segons i deu lectures amb exercicis. Des de cada llibre pots tornar al punt de partida. La biblioteca incorpora el manual de música per al cinema de Lang i West.",
         "Quan aprovis les set lliçons podràs imprimir el certificat d’aprofitament de Cine Archive o desar-lo en PDF.",
-        "Si encara no tens perfil públic, la invitació per crear-lo apareix com a màxim un cop cada 30 dies per compte al mateix navegador."
+        "Si encara no tens perfil públic, la invitació per crear-lo apareix com a màxim un cop cada 30 dies per compte al mateix navegador.",
+        "A Les meves llistes, tria entre Pendents, Preferides, Vistes i Altres llistes. Filtra les pendents dels perfils que pots consultar segons les teves plataformes.",
+        "Des del perfil pots veure totes les pel·lícules vistes, incloses les importades sense data, comparar puntuacions i descobrir què teniu pendent en comú.",
+        "Afegeix una descripció a les llistes i ordena les pel·lícules per triar les primeres portades.",
+        "Puntuar conserva l’esborrany de la ressenya. Eliminar la ressenya conserva les estrelles."
       ]
     }
   },
