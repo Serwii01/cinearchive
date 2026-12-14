@@ -152,6 +152,8 @@ export const userFilms = pgTable(
       .references(() => user.id, { onDelete: 'cascade' }),
     tmdbId: integer('tmdb_id').notNull(),
     status: filmStatus('status').notNull().default('want'),
+    // Una intención de volver a verla no cambia la fecha ni la condición de vista.
+    watchAgain: boolean('watch_again').notNull().default(false),
     /** Favorita: flag independiente del estado (una película valorada puede ser favorita a la vez). */
     favorite: boolean('favorite').notNull().default(false),
     // Estrellas de ½ en ½ (0,5 a 5), nullable. Es `real` y no un entero de

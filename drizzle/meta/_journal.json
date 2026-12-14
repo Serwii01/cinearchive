@@ -281,6 +281,20 @@
       "when": 1797263153415,
       "tag": "0039_listas_descripcion_orden",
       "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1797275418279,
+      "tag": "0040_volver_a_ver",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1797275431925,
+      "tag": "0041_recuperar_vistas",
+      "breakpoints": true
     }
   ]
 }

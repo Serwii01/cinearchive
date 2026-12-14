@@ -10,12 +10,21 @@
 export type Estado = 'want' | 'seen';
 
 export interface Marcas {
+  watchAgain?: boolean;
   status?: Estado;
   favorite?: boolean;
   /** null = quitar la puntuación; undefined = no se toca. */
   rating?: number | null;
   /** El texto de la reseña; undefined = no se toca. */
   note?: string | null;
+}
+
+/** La intención se cambia por sí sola, sin escribir fechas, estrellas ni texto. */
+export function cambioCompatible({status, favorite, rating, note, watchAgain, reviewedAt}: Marcas & {reviewedAt?: string | null}): boolean {
+  if (watchAgain !== undefined) {
+    return [status, favorite, rating, note, reviewedAt].every(value => value === undefined);
+  }
+  return status !== 'want' || (!favorite && rating == null && !note?.trim() && reviewedAt == null);
 }
 
 /**
@@ -31,10 +40,8 @@ export interface Marcas {
  * La vuelta NO se cumple a propósito: marcarla como vista no la hace favorita,
  * y esa asimetría es justo lo que se pide.
  *
- * LO EXPLÍCITO GANA A LO IMPLÍCITO: el ascenso a «vista» solo rellena un estado
- * que quien llama no ha mandado. Si manda `want` a la vez que `favorite`, se
- * respeta el `want` y es lo favorito lo que cae. Sin esa precedencia, pulsar
- * «pendiente» en una favorita la devolvía a «vista» sola.
+ * Con estado explícito se respeta la selección. La API solo admite 'want'
+ * si aún no está vista. Volver a verla se guarda aparte.
  *
  * Devuelve solo los campos que hay que escribir; los que llegan como
  * `undefined` siguen sin tocarse.

@@ -1,0 +1,1 @@
+ALTER TABLE "user_films" ADD COLUMN "watch_again" boolean DEFAULT false NOT NULL;

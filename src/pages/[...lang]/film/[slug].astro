@@ -174,6 +174,7 @@ const seoDesc = [
 let userState: {
   status: 'want' | 'seen';
   favorite: boolean;
+  watchAgain: boolean;
   rating: number | null;
   note: string | null;
   reviewedAt: Date | null;
@@ -189,6 +190,7 @@ if (Astro.locals.user) {
   // 'favorite' era un estado histórico; ahora es un flag. Se normaliza al vuelo.
   if (row) userState = {
     status: row.status === 'want' ? 'want' : 'seen',
+    watchAgain: row.watchAgain,
     favorite: row.favorite || row.status === 'favorite',
     rating: row.rating,
     note: row.note,
@@ -404,6 +406,7 @@ const crumbsJsonLd = breadcrumbLd([
                 tmdbId={tmdbId}
                 lang={lang}
                 status={userState?.status ?? null}
+                watchAgain={userState?.watchAgain ?? false}
                 favorite={userState?.favorite ?? false}
                 rating={userState?.rating ?? null}
                 note={userState?.note ?? null}

@@ -47,8 +47,8 @@ const [row] = await db
   .where(and(eq(userFilms.userId, target.userId), eq(userFilms.tmdbId, tmdbId)))
   .limit(1);
 
-// Solo hay "reseña" si hay nota o valoración; si no, la página no existe.
-if (!row || (row.rating == null && !row.note)) return new Response(null, { status: 404 });
+// La ruta y el perfil comparten el mismo criterio: solo hay reseña con texto.
+if (!row?.note?.trim()) return new Response(null, { status: 404 });
 
 const brief = (await getFilmsBrief([tmdbId], lang)).get(tmdbId);
 const filmHref = localizePath(lang, `film/${filmSlug(tmdbId, brief?.title)}`);

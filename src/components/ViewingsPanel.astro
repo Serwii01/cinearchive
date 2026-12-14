@@ -106,7 +106,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
         if (!res.ok) return say(d.lError!);
         say(d.lLogged!, true);
         // El mismo aviso que al puntuar: la lista se vuelve a pedir y se repinta.
-        document.dispatchEvent(new CustomEvent('film:saved', { detail: { tmdbId } }));
+        document.dispatchEvent(new CustomEvent('film:saved', { detail: { tmdbId, logged: true } }));
       });
 
       const wireDelete = (li: HTMLElement) =>

@@ -95,9 +95,12 @@ export async function addViewing(
     .values({ userId, tmdbId, status: 'seen' })
     .onConflictDoUpdate({
       target: [userFilms.userId, userFilms.tmdbId],
-      set: { status: 'seen' },
-      // Solo sube de «pendiente» a «vista»; una vista o favorita se queda igual.
-      setWhere: eq(userFilms.status, 'want'),
+      // Un nuevo visionado cumple la intención. Un duplicado no la cambia.
+      set: {
+        status: sql`case when ${userFilms.status} = 'want' then 'seen'::film_status else ${userFilms.status} end`,
+        ...(inserted.length ? {watchAgain: false} : {}),
+      },
+      setWhere: sql`${userFilms.status} = 'want' or ${userFilms.watchAgain}`,
     });
 
   invalidateViewer(userId);

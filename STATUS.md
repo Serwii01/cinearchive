@@ -3,7 +3,7 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
-Cine Archive 2.0.0 · La Fábrica, perfiles y listas. En listas-perfil-200 desde main (ea74afa). Migración 0039 probada en local. Despliegue en el VPS pendiente de confirmar. El trabajo del Lab sigue en fabrica-lab.
+Cine Archive 2.0.0 · La Fábrica, perfiles y listas. En mejoras-experiencia desde main (2a463ae). Migraciones 0040 y 0041 probadas en PostgreSQL temporal. Despliegue en el VPS pendiente de confirmar. El trabajo del Lab sigue en fabrica-lab.
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.19 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
@@ -48,6 +48,13 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] (Opcional) CRM: arreglar el instalador 0.5.0 (NSIS no puede ejecutar el desinstalador temporal; probar sin firma o con Defender/Smart App Control revisado)
 
 ## Última sesión
+### 2026-12-14 · Coherencia, navegación y portada (mejoras-experiencia)
+- Bloques 1 y 3. El bloque 2 de perfiles y listas queda aplazado. La versión sigue siendo 2.0.0.
+- «Quiero volver a verla» es una marca privada independiente en vistas. Al registrar otro visionado se limpia. La 0040 añade watch_again y la 0041 repara pendientes con evidencia de visionado (diario, nota, reseña o favorita) sin asignar fechas. No se modifican las migraciones anteriores.
+- La ficha explica quién ve la reseña. El detalle y la imagen de una reseña sin texto devuelven 404. Acceso a los filtros en perfiles con pocos pendientes y filtro de plataformas persistente en la URL de Mis listas.
+- Se mantienen los seis grupos de navegación y los enlaces de la escuela en el mapa del sitio. Por decisión de Sergio, la portada conserva el diseño original de main (2a463ae).
+- Chrome local con y sin sesión en los cinco idiomas, de 320 a 1536 px. Probados navegación con teclado, recuperación de filtros, importación, duplicados, visionado nuevo y acceso al curso. Axe sin infracciones detectadas en nueve vistas móviles. Sin publicar.
+
 ### 2026-12-14 · Mis listas y pendientes del perfil
 - /watchlist abre Pendientes y separa Favoritas, Vistas y Otras listas. Cada sección tiene contador y enlace propio.
 - /u/<usuario>/pending filtra antes de paginar con las plataformas del visitante. Sin sesión mantiene los carteles públicos. Se conservan las restricciones de los perfiles privados.

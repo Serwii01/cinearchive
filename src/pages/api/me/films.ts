@@ -1,11 +1,11 @@
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
-import { and, eq } from 'drizzle-orm';
+import { and, eq, ne } from 'drizzle-orm';
 import { db } from '../../../db/client';
 import { userFilms, reviewLikes, userViewings } from '../../../db/schema';
 import { invalidateRecommendations } from '../../../lib/recs';
 import { invalidateStats } from '../../../lib/stats';
-import { aplicarReglas, fechaVista, hoyEnEspana } from '../../../lib/filmstate';
+import { cambioCompatible, aplicarReglas, fechaVista, hoyEnEspana } from '../../../lib/filmstate';
 import { ensureFirstViewing, moveOnlyViewing, rateLatestViewing } from '../../../lib/viewings';
 
 export const prerender = false;
@@ -24,6 +24,7 @@ export const GET: APIRoute = async ({ locals }) => {
 const upsertSchema = z.object({
   tmdbId: z.number().int().positive(),
   // 'favorite' ya no es un estado: es un flag propio (campo `favorite`).
+  watchAgain: z.boolean().optional(),
   status: z.enum(['want', 'seen']).optional(),
   favorite: z.boolean().optional(),
   // De ½ en ½ estrella, de 0,5 a 5 (ver src/lib/stars.ts).
@@ -46,7 +47,28 @@ export const POST: APIRoute = async ({ locals, request }) => {
       status: 400,
     });
   }
-  const { tmdbId, rating, note } = parsed.data;
+  if (!cambioCompatible(parsed.data)) return Response.json({ error: 'invalid' }, {status: 400});
+  const { tmdbId, rating, note, watchAgain } = parsed.data;
+  if (watchAgain !== undefined) {
+    // Solo cambia la intención. Una importación sin fecha sigue sin fecha.
+    const changed = await db.update(userFilms).set({ watchAgain })
+      .where(and(eq(userFilms.userId, locals.user.id), eq(userFilms.tmdbId, tmdbId), ne(userFilms.status, 'want')))
+      .returning({ id: userFilms.tmdbId });
+    return changed.length ? Response.json({ok:true}) : Response.json({error:'not_seen'}, {status:409});
+  }
+  if (parsed.data.status === 'want') {
+    // No degradar una vista desde otra pestaña o una ficha antigua.
+    const added = await db.insert(userFilms).values({userId:locals.user.id, tmdbId, status:'want'})
+      .onConflictDoNothing().returning({id:userFilms.tmdbId});
+    if (!added.length) {
+      const [existing] = await db.select({status:userFilms.status}).from(userFilms)
+        .where(and(eq(userFilms.userId,locals.user.id),eq(userFilms.tmdbId,tmdbId)));
+      if (existing?.status !== 'want') return Response.json({error:'already_seen'}, {status:409});
+    }
+    invalidateRecommendations(locals.user.id);
+    invalidateStats(locals.user.id);
+    return Response.json({ok:true});
+  }
   // Las tres marcas no son independientes: ver src/lib/filmstate.ts.
   const { status, favorite } = aplicarReglas(parsed.data);
 

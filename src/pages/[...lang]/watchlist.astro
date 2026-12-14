@@ -42,12 +42,14 @@ const byStatus = (key: 'favorite' | 'want' | 'seen') =>
       : rows.filter((r) => r.status === 'want');
 
 const requested = Astro.url.searchParams.get('tab');
-const active = requested === 'lists' ? 'lists' : groups.find(g => g.key === requested)?.key ?? 'want';
-const current = active === 'lists' ? [] : byStatus(active);
+const again = rows.filter(r => r.watchAgain);
+const active = requested === 'again' ? 'again' : requested === 'lists' ? 'lists' : groups.find(g => g.key === requested)?.key ?? 'want';
+const current = active === 'lists' ? [] : active === 'again' ? again : byStatus(active);
 const briefs = await getFilmsBrief(current.map(r => r.tmdbId), lang);
 const prefs = await getWatchPrefs(userId);
-const options = await platformOptions(active === 'want' ? current.map(r => r.tmdbId) : [], prefs);
-const {available, providers} = filterPlatforms(current, options, null);
+const withPlatforms = active === 'want' || active === 'again';
+const options = await platformOptions(withPlatforms ? current.map(r => r.tmdbId) : [], prefs);
+const {available, providers, selected} = filterPlatforms(current, options, Astro.url.searchParams.get('provider'));
 const nowLabel = prefs.providers.length ? t('watchlist.onMyPlatforms') : t('watchlist.streamingNow');
 
 // Listas personalizadas del usuario (junto a las de estado).
@@ -97,9 +99,9 @@ const tabs = [
       <nav class="mt-6 grid grid-cols-2 border border-ink ruled md:grid-cols-4" aria-label={t('watchlist.title')}>
         {tabs.map(tab => (
           <a href={tab.key === 'want' ? base : `${base}?tab=${tab.key}`}
-            aria-current={active === tab.key ? 'page' : undefined}
+            aria-current={(active === 'again' ? 'seen' : active) === tab.key ? 'page' : undefined}
             class:list={['flex min-w-0 flex-col items-start justify-between gap-2 px-3 py-3 no-underline lg:flex-row lg:items-center lg:p-5',
-              active === tab.key ? 'bg-ochre text-on-accent' : 'bg-surface text-ink hover:bg-film-white']}>
+              (active === 'again' ? 'seen' : active) === tab.key ? 'bg-ochre text-on-accent' : 'bg-surface text-ink hover:bg-film-white']}>
             <span class="max-w-full break-words font-display text-body-lg leading-tight sm:text-headline-md">{tab.label}</span>
             <span class="font-mono text-meta-data">{tab.count}</span>
           </a>
@@ -107,6 +109,11 @@ const tabs = [
       </nav>
     </header>
 
+    {(again.length > 0 || active === 'again') && active !== 'lists' && (
+      <a class="tap label mt-4 inline-flex items-center gap-2 underline decoration-ochre" href={active === 'again' ? base + '?tab=seen' : base + '?tab=again'}>
+        {active === 'again' ? '← ' + t('watchlist.seen') : '↻ ' + t('watchlist.again') + ' · ' + again.length}
+      </a>
+    )}
     {active !== 'lists' && !current.length && (
       <p class="mt-10 font-mono text-body-md text-muted">
         {rows.length ? t('films.noResults') : t('watchlist.empty')} <a href={localizePath(lang, 'films')} class="text-ink underline decoration-ochre">{t('nav.films')}</a>
@@ -114,35 +121,35 @@ const tabs = [
     )}
 
     {/* Listas por estado (favorita / pendiente / vista) */}
-    {groups.filter(g => g.key === active).map((g) => {
+    {[...groups,{key:'again',label:t('watchlist.again')}].filter(g => g.key === active).map((g) => {
       const items = current;
       return items.length > 0 ? (
         <div class="mt-6">
           <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{g.label} <span class="label">· {items.length}</span></h2>
-          {g.key === 'want' && (
+          {withPlatforms && (
             <div class="mt-4 flex flex-wrap items-center gap-3">
               {available === 0 && <span class="label">{nowLabel} · 0</span>}
               {available > 0 && (
-                <button type="button" id="want-now" aria-pressed="false" class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">
+                <button type="button" id="want-now" aria-pressed={selected ? 'true' : 'false'} class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">
                   {nowLabel} · {available}
                 </button>
               )}
               {providers.size > 0 && <select id="want-provider" aria-label={nowLabel} class="max-w-full border border-ink bg-surface p-2 font-mono text-meta-data">
                 <option value="">{t('discover.all')}</option>
-                {[...providers].map(([id,p]) => <option value={id}>{p.name} · {p.count}</option>)}
+                {[...providers].map(([id,p]) => <option value={id} selected={selected === String(id)}>{p.name} · {p.count}</option>)}
               </select>}
               <a href={`${localizePath(lang, 'account')}#alerts`} class="font-mono text-meta-data text-ink underline decoration-ochre underline-offset-2 hover:text-ochre">
                 {t('film.choosePlatforms')}
               </a>
             </div>
           )}
-          <div class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3" data-group={g.key}>
+          <div class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3" data-group={g.key} data-filter={selected ?? ''}>
             {items.map((r) => {
               const b = briefs.get(r.tmdbId);
               const href = localizePath(lang, `film/${filmSlug(r.tmdbId, b?.title)}`);
               const data = options.get(r.tmdbId);
               return (
-                <div data-now={data?.now.map(p => p.id).join(',')} class="min-w-0 bg-surface p-3 hover:bg-film-white">
+                <div hidden={!!selected && !data?.now.some(p => selected === 'now' || String(p.id) === selected)} data-now={data?.now.map(p => p.id).join(',')} class="min-w-0 bg-surface p-3 hover:bg-film-white">
                 <a href={href} class="flex gap-3 no-underline">
                   <div class="h-24 w-16 shrink-0 border border-ink bg-charcoal">
                     {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
@@ -155,7 +162,7 @@ const tabs = [
                     {r.note && <p class="mt-1 line-clamp-2 text-body-md text-charcoal/80">{r.note}</p>}
                   </div>
                 </a>
-                {g.key === 'want' && <PlatformOffers {data} {href} {lang} />}
+                {withPlatforms && <PlatformOffers {data} {href} {lang} />}
                 </div>
               );
             })}
@@ -317,11 +324,15 @@ const tabs = [
 <script>
   // «Puedo verla ya»: deja en Pendientes solo las que están en tus plataformas.
   const boton = document.getElementById('want-now');
-  const grupo = document.querySelector<HTMLElement>('[data-group="want"]');
+  const grupo = document.querySelector<HTMLElement>('[data-filter]');
   const provider = document.querySelector<HTMLSelectElement>('#want-provider');
   function filter(active: boolean) {
     boton?.setAttribute('aria-pressed', String(active));
     const selected = provider?.value;
+    const url = new URL(location.href);
+    if (active) url.searchParams.set('provider', selected || 'now');
+    else url.searchParams.delete('provider');
+    history.replaceState(history.state, '', url);
     grupo?.querySelectorAll<HTMLElement>(':scope > div').forEach(cell => {
       const ids = cell.dataset.now;
       cell.hidden = selected ? !ids?.split(',').includes(selected) : active && !ids;

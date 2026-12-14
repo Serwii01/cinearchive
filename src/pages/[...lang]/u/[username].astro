@@ -415,7 +415,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
             <div class="mt-4">
               <PosterGrid items={watchlist.map((id) => ({ tmdbId: id }))} briefs={briefs} lang={lang} />
             </div>
-            {watchlistTotal > watchlist.length && (
+            {(viewer || watchlistTotal > watchlist.length) && (
               <a href={localizePath(lang, `u/${target.username}/pending`)} class="tap label mt-2 hover:text-ink">{t('profile.seeAll')} →</a>
             )}
           </div>

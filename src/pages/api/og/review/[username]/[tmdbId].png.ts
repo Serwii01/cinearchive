@@ -31,7 +31,7 @@ export const GET: APIRoute = async ({ params, url, site }) => {
     .from(userFilms)
     .where(and(eq(userFilms.userId, target.userId), eq(userFilms.tmdbId, tmdbId)))
     .limit(1);
-  if (!row || (row.rating == null && !row.note)) return new Response(null, { status: 404 });
+  if (!row?.note?.trim()) return new Response(null, { status: 404 });
 
   // Ficha básica (título, director, año, cartel).
   const brief = (await getFilmsBrief([tmdbId], lang)).get(tmdbId);

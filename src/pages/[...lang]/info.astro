@@ -39,6 +39,7 @@ const groups: Group[] = [
       { path: 'figures', label: 'nav.figures', desc: 'figures.intro' },
       { path: 'atlas', label: 'nav.atlas', desc: 'atlas.intro' },
       { path: 'foro', label: 'forum.title', desc: 'forum.intro' },
+      { path: 'la-fabrica', label: 'nav.factory', desc: 'factory.lead' },
       { path: 'games', label: 'games.title', desc: 'games.intro' },
     ],
   },
@@ -56,6 +57,7 @@ const groups: Group[] = [
     heading: 'nav.account',
     needsAccount: true,
     items: [
+      { path: 'aprender', label: 'learn.nav', desc: 'learn.teaser' },
       { path: 'account', label: 'nav.account', desc: 'info.account' },
       { path: 'watchlist', label: 'nav.watchlist', desc: 'info.watchlist' },
       { path: 'diary', label: 'diary.title', desc: 'diary.intro' },
@@ -136,10 +138,10 @@ const groups: Group[] = [
             </h2>
             <ul class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 sm:[&>:last-child:nth-child(odd)]:col-span-2">
               {g.items.map((it) => (
-                <a href={localizePath(lang, it.path)} class="group flex flex-col bg-surface p-4 no-underline transition-colors hover:bg-film-white">
+                <li><a href={localizePath(lang, it.path)} class="group flex h-full flex-col bg-surface p-4 no-underline transition-colors hover:bg-film-white">
                   <span class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">{t(it.label)} →</span>
                   <span class="mt-1 text-body-md text-charcoal">{t(it.desc)}</span>
-                </a>
+                </a></li>
               ))}
             </ul>
           </div>

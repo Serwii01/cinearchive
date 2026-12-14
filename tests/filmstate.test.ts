@@ -1,5 +1,25 @@
 import { describe, it, expect } from 'vitest';
-import { aplicarReglas, fechaVista, aInputDate, hoyEnEspana } from '../src/lib/filmstate';
+import { cambioCompatible, aplicarReglas, fechaVista, aInputDate, hoyEnEspana } from '../src/lib/filmstate';
+
+describe('cambioCompatible', () => {
+  it('volver a ver es una intención independiente de la ficha y el diario', () => {
+    expect(cambioCompatible({ watchAgain: true })).toBe(true);
+    expect(cambioCompatible({ watchAgain: false })).toBe(true);
+    expect(cambioCompatible({ watchAgain: true, rating: null })).toBe(false);
+    expect(cambioCompatible({ watchAgain: false, note: '' })).toBe(false);
+    expect(cambioCompatible({ watchAgain: true, reviewedAt: '2026-01-02' })).toBe(false);
+    expect(cambioCompatible({ watchAgain: true, status: 'want' })).toBe(false);
+  });
+
+  it('una pendiente no admite reseña, favorita, fecha ni valoración', () => {
+    expect(cambioCompatible({ status: 'want' })).toBe(true);
+    expect(cambioCompatible({ status: 'want', rating: 0.5 })).toBe(false);
+    expect(cambioCompatible({ status: 'want', note: 'Texto' })).toBe(false);
+    expect(cambioCompatible({ status: 'want', favorite: true })).toBe(false);
+    expect(cambioCompatible({ status: 'want', reviewedAt: '2025-02-14' })).toBe(false);
+    expect(cambioCompatible({ status: 'seen', rating: 4, favorite: true })).toBe(true);
+  });
+});
 
 describe('aplicarReglas', () => {
   it('pendiente se queda en pendiente: no la asciende a vista', () => {

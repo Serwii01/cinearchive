@@ -1,7 +1,6 @@
 ---
 /**
- * Enlaces de la cuenta en la cabecera: «Entrar / Crear cuenta» o «Para ti /
- * Mi cuenta / Salir».
+ * Enlaces de la cuenta en la cabecera: «Entrar / Crear cuenta» o «Mi cuenta / Salir».
  *
  * Vienen YA PINTADOS en la página, las dos variantes, y el CSS enseña la buena
  * (global.css, «auth-nav»). Antes los añadía JavaScript cuando la página ya se
@@ -51,7 +50,6 @@ const l = {
   login: localizePath(lang, 'login'),
   register: localizePath(lang, 'register'),
   account: localizePath(lang, 'account'),
-  recs: localizePath(lang, 'recommendations'),
   notifications: localizePath(lang, 'notifications'),
   home: localizePath(lang),
 };
@@ -65,7 +63,6 @@ const l = {
   <span data-variant="user" class="contents">
     {/* La campana vive en la barra en escritorio; en el menú móvil, como enlace. */}
     {mobile && <a href={l.notifications} class={clase(l.notifications)}>{t('nav.notifications')}</a>}
-    <a href={l.recs} class={clase(l.recs)}>{t('nav.recommendations')}</a>
     <a href={l.account} class={clase(l.account, true)}>{t('nav.account')}</a>
     <button type="button" data-logout aria-label={t('nav.logout')} title={t('nav.logout')} class={btnClass}>
       {

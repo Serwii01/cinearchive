@@ -70,7 +70,7 @@ export const POST: APIRoute = async ({ locals, request }) => {
           .values({ userId, tmdbId: f.tmdbId, ...values, updatedAt: now })
           .onConflictDoUpdate({ target: [userFilms.userId, userFilms.tmdbId], set: { ...values, updatedAt: now } });
         // Dos filas del lote pueden haberse emparejado con la misma película.
-        prev.set(f.tmdbId, {userId, tmdbId:f.tmdbId, ...values, updatedAt:now});
+        prev.set(f.tmdbId, {userId, tmdbId:f.tmdbId, watchAgain: before?.watchAgain ?? false, ...values, updatedAt:now});
         written.add(f.tmdbId);
         if (c) clipped++;
       }

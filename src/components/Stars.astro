@@ -16,4 +16,4 @@ const { rating, lang, class: cls } = Astro.props;
 const { full, half, empty } = starParts(rating);
 ---
 
-<span class={cls} aria-label={`${formatRating(rating, lang)} / 5`}><span aria-hidden="true">{full}{half && '½'}<span class="text-outline-variant">{empty}</span></span></span>
+<span role="img" class={cls} aria-label={`${formatRating(rating, lang)} / 5`}><span aria-hidden="true">{full}{half && '½'}<span class="text-outline-variant">{empty}</span></span></span>

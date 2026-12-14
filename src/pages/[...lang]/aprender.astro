@@ -109,7 +109,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
               <input type="hidden" name="lang" value={lang}/>
               <input type="hidden" name="lesson" value={id}/>
               <input type="hidden" name="action" value="open"/>
-              <button type="submit" class="flex w-full flex-wrap items-center justify-between gap-2 px-4 py-3 text-left hover:bg-ink hover:text-white" aria-label={t('learn.readLesson')+' · '+t(`learn.${id}`)}>
+              <button type="submit" class="flex w-full flex-wrap items-center justify-between gap-2 px-4 py-3 text-left hover:bg-ink hover:text-white">
                 <span class="font-medium">0{i+1} / {t(`learn.${id}`)} →</span>
                 <span class="font-mono text-meta-data">{hechas.has(id) ? '✓ '+t('learn.done') : iniciadas.has(id) ? t('learn.active') : t('learn.pending')}</span>
               </button>
