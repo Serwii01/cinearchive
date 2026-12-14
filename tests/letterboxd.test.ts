@@ -54,6 +54,12 @@ describe('collectFilms', () => {
     reviews: 'Date,Name,Year,Letterboxd URI,Rating,Rewatch,Review,Tags,Watched Date\n2026-03-01,Heat,1995,https://boxd.it/b,4.5,Yes,"Enorme.",,2026-03-01\n',
     likes: 'Date,Name,Year,Letterboxd URI\n2026-03-01,Heat,1995,https://boxd.it/x\n',
   };
+  it('conserva la última reseña aunque el CSV venga invertido y recupera solo fechas explícitas', () => {
+    const [film] = collectFilms({ reviews: files.reviews + '2021-01-01,Heat,1995,,3,,Antes,,2021-02-29\n' });
+    expect(film.review).toBe('Enorme.');
+    expect(film.viewings.map(v => v.date)).toEqual(['2026-03-01']);
+    expect(film.rating).toBe(4.5);
+  });
   const films = collectFilms(files);
   const heat = films.find((f) => f.name === 'Heat')!;
   const ran = films.find((f) => f.name === 'Ran')!;
@@ -134,6 +140,7 @@ describe('mergeFilm', () => {
   });
   it('lo que ya hay gana: no pisa nota, reseña ni fecha', () => {
     const prev = { status: 'seen' as const, favorite: false, rating: 2.5, note: 'Mía', reviewedAt: new Date('2025-01-01T12:00:00Z') };
+    expect(mergeFilm({ ...prev, note: ' ' }, inc(), opts)?.note).toBe('Bien');
     expect(mergeFilm(prev, inc(), opts)).toMatchObject({ rating: 2.5, note: 'Mía', reviewedAt: prev.reviewedAt });
   });
   it('rellena huecos y sube de pendiente a vista', () => {

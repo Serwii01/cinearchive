@@ -42,14 +42,14 @@ export const GET: APIRoute = async ({ locals, url }) => {
   return Response.json({
     lists: lists.map((l) => ({
       id: l.id,
-      name: l.name,
+      name: l.name, description: l.description,
       count: countMap.get(l.id) ?? 0,
       contains: contains.has(l.id),
     })),
   });
 };
 
-const createSchema = z.object({ name: z.string().trim().min(1).max(80) });
+const createSchema = z.object({ name: z.string().trim().min(1).max(80), description: z.string().trim().max(1000).optional() });
 
 /** POST — crear una lista. */
 export const POST: APIRoute = async ({ locals, request }) => {
@@ -64,6 +64,6 @@ export const POST: APIRoute = async ({ locals, request }) => {
   if (Number(c) >= MAX_LISTS) return new Response(JSON.stringify({ error: 'limit' }), { status: 400 });
 
   const id = crypto.randomUUID();
-  await db.insert(userLists).values({ id, userId: locals.user.id, name: parsed.data.name });
-  return Response.json({ id, name: parsed.data.name, count: 0, contains: false });
+  await db.insert(userLists).values({ id, userId: locals.user.id, name: parsed.data.name, description: parsed.data.description || null });
+  return Response.json({ id, name: parsed.data.name, description: parsed.data.description || null, count: 0, contains: false });
 };

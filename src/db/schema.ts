@@ -188,6 +188,7 @@ export const userLists = pgTable(
       .notNull()
       .references(() => user.id, { onDelete: 'cascade' }),
     name: text('name').notNull(),
+    description: text('description'),
     // Opt-in: solo las listas marcadas como públicas aparecen en el perfil público.
     isPublic: boolean('is_public').notNull().default(false),
     createdAt: timestamp('created_at').notNull().defaultNow(),
@@ -206,6 +207,7 @@ export const userListFilms = pgTable(
       .notNull()
       .references(() => userLists.id, { onDelete: 'cascade' }),
     tmdbId: integer('tmdb_id').notNull(),
+    position: integer('position'),
     addedAt: timestamp('added_at').notNull().defaultNow(),
   },
   (t) => ({

@@ -102,7 +102,8 @@ export function lbRating(s: string | undefined): number | null {
   return s && n >= 0.5 && n <= 5 && Number.isInteger(n * 2) ? n : null;
 }
 
-const isDay = (s: string | undefined): s is string => !!s && /^\d{4}-\d{2}-\d{2}$/.test(s);
+const isDay = (s: string | undefined): s is string => !!s && /^\d{4}-\d{2}-\d{2}$/.test(s)
+  && Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
 
 /**
  * Junta todos los CSV en una entrada por película. El orden importa poco: cada
@@ -136,13 +137,23 @@ export function collectFilms(files: LbFiles): LbFilm[] {
       f.viewings.push({ date, rating: lbRating(r.Rating), rewatch: r.Rewatch?.toLowerCase() === 'yes' });
     }
   }
+  const reviewDates = new Map<string, string>();
   for (const r of parseCsv(files.reviews ?? '')) {
     const f = get(r);
     if (!f) continue;
     f.watched = true;
     const text = (r.Review ?? '').trim();
     // Si hay varias reseñas de la misma película se queda la más reciente.
-    if (text) f.review = text;
+    const date = isDay(r['Watched Date']) ? r['Watched Date'] : null;
+    const published = isDay(r.Date) ? r.Date : date ?? '';
+    if (text && published >= (reviewDates.get(f.key) ?? '')) {
+      f.review = text;
+      reviewDates.set(f.key, published);
+    }
+    // Una reseña puede ser la única fuente de la fecha de visionado.
+    if (date && !f.viewings.some(v => v.date === date)) {
+      f.viewings.push({date, rating: lbRating(r.Rating), rewatch: r.Rewatch?.toLowerCase() === 'yes'});
+    }
   }
   for (const r of parseCsv(files.ratings ?? '')) {
     const f = get(r);
@@ -266,16 +277,16 @@ export interface FilmPatch {
  * nada útil).
  */
 export function mergeFilm(prev: ExistingFilm | null, inc: ImportFilm, opts: { likesAsFavorites: boolean }): FilmPatch | null {
-  const seenInc = inc.watched || inc.rating != null || inc.viewings.length > 0;
+  const seenInc = !!inc.review?.trim() || inc.watched || inc.rating != null || inc.viewings.length > 0;
   if (!prev && !seenInc && !inc.watchlist) return null;
 
   const wasSeen = prev ? prev.status !== 'want' : false;
   const status: 'want' | 'seen' = wasSeen || seenInc ? 'seen' : 'want';
   const favorite = (prev?.favorite || prev?.status === 'favorite' || (opts.likesAsFavorites && inc.liked && status === 'seen')) ?? false;
   const rating = prev?.rating ?? inc.rating;
-  const clip = !prev?.note && inc.review ? clipNote(inc.review) : null;
-  const note = prev?.note ?? clip?.text ?? null;
-  const last = inc.viewings.length ? inc.viewings[inc.viewings.length - 1].date : null;
+  const clip = !prev?.note?.trim() && inc.review?.trim() ? clipNote(inc.review.trim()) : null;
+  const note = clip?.text ?? prev?.note ?? null;
+  const last = inc.viewings.reduce((max, v) => v.date > max ? v.date : max, '');
   const reviewedAt = prev?.reviewedAt ?? (last ? new Date(`${last}T12:00:00.000Z`) : null);
 
   return { status, favorite: !!favorite, rating, note, reviewedAt, clipped: !!clip?.clipped };

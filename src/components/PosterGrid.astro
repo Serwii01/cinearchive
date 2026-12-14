@@ -34,12 +34,12 @@ const huecos = fillers(items.length, { base: 4, sm: 6, lg: 12 });
     const b = briefs.get(it.tmdbId);
     return (
       <li class="bg-surface">
-        <a href={localizePath(lang as never, `film/${filmSlug(it.tmdbId, b?.title)}`)} class="block h-full no-underline hover:bg-film-white" title={b?.title}>
+        <a href={localizePath(lang as never, `film/${filmSlug(it.tmdbId, b?.title)}`)} class="block h-full no-underline hover:bg-film-white" title={b?.title} aria-label={b?.title ?? '#' + it.tmdbId}>
           <div class="aspect-[2/3] w-full bg-charcoal">
             {b?.poster ? (
               <img src={b.poster} srcset={b.posterSrcset ?? undefined} sizes="(min-width: 1024px) 8vw, (min-width: 640px) 16vw, 25vw" alt={b.title} loading="lazy" decoding="async" class="h-full w-full object-cover" />
             ) : (
-              <div class="film-grain h-full w-full"></div>
+              <div class="film-grain flex h-full w-full items-center justify-center overflow-hidden break-words p-1 text-center font-mono text-meta-data text-white">{b?.title ?? '#' + it.tmdbId}</div>
             )}
           </div>
           {details && (

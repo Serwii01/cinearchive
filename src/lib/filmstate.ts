@@ -65,7 +65,7 @@ export function aplicarReglas(m: Marcas): Marcas {
 export function fechaVista(iso: string, ahora: number = Date.now()): Date | null {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
   const d = new Date(`${iso}T12:00:00.000Z`);
-  if (Number.isNaN(d.getTime())) return null;
+  if (Number.isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== iso) return null;
   if (d.getTime() > ahora + 24 * 60 * 60 * 1000) return null;
   return d;
 }

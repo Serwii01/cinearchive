@@ -237,7 +237,7 @@ const ld = target.isPrivate
     if (shareBtn) shareStoryImage(shareBtn);
 
     const byId = (id: string) => document.getElementById(id);
-    const post = (tmdbId: number, rating: number | null, note: string | null, reviewedAt?: string) =>
+    const post = (tmdbId: number, rating: number | null | undefined, note: string | null, reviewedAt?: string) =>
       fetch('/api/me/films', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
@@ -329,6 +329,7 @@ const ld = target.isPrivate
           // Sin fecha, el servidor la sella con la de hoy: se pinta esa.
           const n = new Date();
           const hoy = new Date(n.getTime() - n.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+          if (res.ok && !note) { window.location.href = redirect; return; }
           if (res.ok) { updateView(rating, note, dateEl?.value || hoy); close(); }
           else fallo();
           saveBtn.disabled = false;
@@ -354,7 +355,8 @@ const ld = target.isPrivate
       confirmBtn?.addEventListener('click', async () => {
         confirmBtn.disabled = true;
         try {
-          const res = await post(tmdbId, null, null);
+          // El botón elimina únicamente el texto. Las estrellas se editan por separado.
+          const res = await post(tmdbId, undefined, null);
           if (res.ok) window.location.href = redirect;
           else confirmBtn.disabled = false;
         } catch {

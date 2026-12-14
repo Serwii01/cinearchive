@@ -15,7 +15,7 @@ export const prerender = false;
  * escribe están en mergeFilm (src/lib/letterboxd.ts): lo que ya hay aquí gana.
  */
 const rating = z.number().min(0.5).max(5).multipleOf(0.5).nullable();
-const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+const day = z.string().date();
 const schema = z.object({
   likesAsFavorites: z.boolean(),
   // De dónde viene, para la columna source de los visionados.
@@ -52,20 +52,26 @@ export const POST: APIRoute = async ({ locals, request }) => {
     .where(and(eq(userFilms.userId, userId), inArray(userFilms.tmdbId, films.map((f) => f.tmdbId))));
   const prev = new Map(prevRows.map((r) => [r.tmdbId, r]));
 
-  let written = 0;
+  const written = new Set<number>();
   let clipped = 0;
   let viewings = 0;
   const now = new Date();
   await db.transaction(async (tx) => {
     for (const f of films) {
-      const patch = mergeFilm(prev.get(f.tmdbId) ?? null, f, { likesAsFavorites });
-      if (patch) {
+      const before = prev.get(f.tmdbId);
+      const patch = mergeFilm(before ?? null, f, { likesAsFavorites });
+      // Reimportar sin cambios no altera el orden de «Recientes».
+      if (patch && (!before || before.status !== patch.status || before.favorite !== patch.favorite ||
+          before.rating !== patch.rating || before.note !== patch.note ||
+          before.reviewedAt?.getTime() !== patch.reviewedAt?.getTime())) {
         const { clipped: c, ...values } = patch;
         await tx
           .insert(userFilms)
           .values({ userId, tmdbId: f.tmdbId, ...values, updatedAt: now })
           .onConflictDoUpdate({ target: [userFilms.userId, userFilms.tmdbId], set: { ...values, updatedAt: now } });
-        written++;
+        // Dos filas del lote pueden haberse emparejado con la misma película.
+        prev.set(f.tmdbId, {userId, tmdbId:f.tmdbId, ...values, updatedAt:now});
+        written.add(f.tmdbId);
         if (c) clipped++;
       }
       if (f.viewings.length) {
@@ -93,5 +99,5 @@ export const POST: APIRoute = async ({ locals, request }) => {
   // primera visita al diario tras importar esperaría a TMDB por cientos de
   // ellas. No se espera a que acabe.
   void getFilmsBrief(films.map((f) => f.tmdbId), 'es').catch(() => {});
-  return Response.json({ ok: true, films: written, viewings, clipped });
+  return Response.json({ ok: true, films: written.size, viewings, clipped });
 };

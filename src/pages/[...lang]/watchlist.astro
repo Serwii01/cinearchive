@@ -5,10 +5,10 @@ import Stars from '../../components/Stars.astro';
 import { normalizeLang, useTranslations, localizePath, type Lang } from '../../i18n/ui';
 import { filmSlug } from '../../lib/slug';
 import { db } from '../../db/client';
-import { userFilms, userLists, userListFilms, filmsCache } from '../../db/schema';
-import { getWatchPrefs, canWatchNow } from '../../lib/myplatforms';
-import type { WatchAvailability } from '../../lib/tmdb';
-import { eq, desc, count, inArray } from 'drizzle-orm';
+import { userFilms, userLists, userListFilms } from '../../db/schema';
+import PlatformOffers from '../../components/PlatformOffers.astro';
+import { getWatchPrefs, platformOptions } from '../../lib/myplatforms';
+import { eq, desc, sql, inArray } from 'drizzle-orm';
 import { getFilmsBrief } from '../../lib/films';
 
 const lang = normalizeLang(Astro.params.lang);
@@ -46,16 +46,9 @@ const byStatus = (key: 'favorite' | 'want' | 'seen') =>
 // de JustWatch ya están en films_cache: no se pide nada fuera.
 const prefs = await getWatchPrefs(userId);
 const pendientes = rows.filter((r) => r.status === 'want').map((r) => r.tmdbId);
-const yaPuedo = new Set<number>();
-if (pendientes.length) {
-  const cache = await db
-    .select({ tmdbId: filmsCache.tmdbId, providers: filmsCache.providers })
-    .from(filmsCache)
-    .where(inArray(filmsCache.tmdbId, pendientes));
-  for (const c of cache) {
-    if (canWatchNow(c.providers as Record<string, WatchAvailability> | null, prefs.region, prefs.providers)) yaPuedo.add(c.tmdbId);
-  }
-}
+const options = await platformOptions(pendientes, prefs);
+const available = [...options.values()].filter(o => o.now.length);
+const providers = new Map(available.flatMap(o => o.now.map(p => [p.id, p.name] as const)));
 const nowLabel = prefs.providers.length ? t('watchlist.onMyPlatforms') : t('watchlist.streamingNow');
 
 // Listas personalizadas del usuario (junto a las de estado).
@@ -66,13 +59,19 @@ const lists = await db
   .orderBy(userLists.createdAt);
 const listIds = lists.map((l) => l.id);
 const countMap = new Map<string, number>();
+const covers = new Map<string, number[]>();
 if (listIds.length) {
-  const counts = await db
-    .select({ listId: userListFilms.listId, c: count() })
-    .from(userListFilms)
-    .where(inArray(userListFilms.listId, listIds))
-    .groupBy(userListFilms.listId);
-  for (const r of counts) countMap.set(r.listId, Number(r.c));
+  const ranked = db.select({
+    listId: userListFilms.listId, id: userListFilms.tmdbId,
+    n: sql<number>`count(*) over(partition by list_id)::int`.as('n'),
+    pos: sql<number>`row_number() over(partition by list_id order by position, added_at, tmdb_id)`.as('pos'),
+  }).from(userListFilms).where(inArray(userListFilms.listId, listIds)).as('ranked');
+  const first = await db.select().from(ranked).where(sql`${ranked.pos} <= 4`).orderBy(ranked.pos);
+  for (const r of first) {
+    countMap.set(r.listId, r.n);
+    covers.set(r.listId, [...(covers.get(r.listId) ?? []), r.id]);
+  }
+  for (const [id, b] of await getFilmsBrief(first.map(r => r.id).filter(id => !briefs.has(id)), lang)) briefs.set(id, b);
 }
 const detailBase = localizePath(lang, 'lists');
 const isEmpty = rows.length === 0 && lists.length === 0;
@@ -111,11 +110,16 @@ const isEmpty = rows.length === 0 && lists.length === 0;
           <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{g.label} <span class="label">· {items.length}</span></h2>
           {g.key === 'want' && (
             <div class="mt-4 flex flex-wrap items-center gap-3">
-              {yaPuedo.size > 0 && (
+              {available.length === 0 && <span class="label">{nowLabel} · 0</span>}
+              {available.length > 0 && (
                 <button type="button" id="want-now" aria-pressed="false" class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">
-                  {nowLabel} · {yaPuedo.size}
+                  {nowLabel} · {available.length}
                 </button>
               )}
+              {providers.size > 0 && <select id="want-provider" aria-label={nowLabel} class="max-w-full border border-ink bg-surface p-2 font-mono text-meta-data">
+                <option value="">{t('discover.all')}</option>
+                {[...providers].map(([id,name]) => <option value={id}>{name} · {available.filter(o => o.now.some(p => p.id === id)).length}</option>)}
+              </select>}
               <a href={`${localizePath(lang, 'account')}#alerts`} class="font-mono text-meta-data text-ink underline decoration-ochre underline-offset-2 hover:text-ochre">
                 {t('film.choosePlatforms')}
               </a>
@@ -124,8 +128,11 @@ const isEmpty = rows.length === 0 && lists.length === 0;
           <div class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3" data-group={g.key}>
             {items.map((r) => {
               const b = briefs.get(r.tmdbId);
+              const href = localizePath(lang, `film/${filmSlug(r.tmdbId, b?.title)}`);
+              const data = options.get(r.tmdbId);
               return (
-                <a href={localizePath(lang, `film/${filmSlug(r.tmdbId, b?.title)}`)} data-now={g.key === 'want' && yaPuedo.has(r.tmdbId) ? '1' : undefined} class="flex gap-3 bg-surface p-3 no-underline hover:bg-film-white">
+                <div data-now={data?.now.map(p => p.id).join(',')} class="min-w-0 bg-surface p-3 hover:bg-film-white">
+                <a href={href} class="flex gap-3 no-underline">
                   <div class="h-24 w-16 shrink-0 border border-ink bg-charcoal">
                     {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
                     {b?.poster && <img src={b.poster} srcset={posterSet(b.poster)} sizes="64px" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover" />}
@@ -137,6 +144,8 @@ const isEmpty = rows.length === 0 && lists.length === 0;
                     {r.note && <p class="mt-1 line-clamp-2 text-body-md text-charcoal/80">{r.note}</p>}
                   </div>
                 </a>
+                {g.key === 'want' && <PlatformOffers {data} {href} {lang} />}
+                </div>
               );
             })}
           </div>
@@ -157,6 +166,7 @@ const isEmpty = rows.length === 0 && lists.length === 0;
             placeholder={t('lists.namePlaceholder')}
             class="w-full max-w-xs border border-ink bg-white px-3 py-2 font-body text-body-md text-ink placeholder:text-muted focus:bg-film-white focus:outline-none"
           />
+          <textarea name="description" rows="2" maxlength="1000" aria-label={t('lists.description')} placeholder={t('lists.description')} class="w-full max-w-xs border border-ink bg-white p-2 text-body-md"></textarea>
           <button type="submit" class="btn btn-primary">{t('lists.create')}</button>
         </form>
       </div>
@@ -169,10 +179,12 @@ const isEmpty = rows.length === 0 && lists.length === 0;
           {lists.map((l) => (
             <li class="flex flex-col gap-3 bg-surface p-4 sm:flex-row sm:items-center sm:justify-between" data-id={l.id} data-is-public={l.isPublic ? '1' : '0'}>
               <a href={`${detailBase}/${l.id}`} class="min-w-0 flex-1 no-underline">
+                <span class="flex gap-1">{covers.get(l.id)?.map(id => briefs.get(id)?.poster && <img loading="lazy" class="h-14 w-9 object-cover" alt="" src={briefs.get(id)?.poster ?? ''} />)}</span>
                 <span class="block truncate font-display text-headline-md text-ink hover:text-muted" data-name>{l.name}</span>
+                {l.description && <span class="line-clamp-2 break-words text-body-md">{l.description}</span>}
                 <span class="font-mono text-meta-data text-muted">{countMap.get(l.id) ?? 0} {t('lists.count')}</span>
               </a>
-              <div class="flex flex-wrap gap-2 sm:shrink-0 sm:justify-end">
+              <div class="flex flex-wrap gap-2 sm:max-w-[45%] sm:justify-end">
                 <button type="button" data-public-btn class:list={['label border border-ink px-3 py-2 transition-colors sm:px-2 sm:py-1', l.isPublic ? 'bg-ochre text-on-accent hover:bg-ink hover:text-white' : 'hover:bg-ink hover:text-white']}>{l.isPublic ? t('lists.public') : t('lists.private')}</button>
                 <button type="button" data-rename-btn class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-white sm:px-2 sm:py-1">{t('lists.rename')}</button>
                 <button type="button" data-delete-btn class="label border border-ink px-3 py-2 transition-colors hover:bg-error hover:text-white sm:px-2 sm:py-1">{t('lists.delete')}</button>
@@ -217,16 +229,15 @@ const isEmpty = rows.length === 0 && lists.length === 0;
       const res = await fetch('/api/me/lists', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ name }),
+        body: JSON.stringify({ name, description: new FormData(form).get('description') }),
       });
       if (res.ok) {
         location.reload();
         return;
       }
-      const data = await res.json().catch(() => ({}));
-      showCreateError(`Error (${res.status}): ${data.error ?? res.statusText}`);
+      showCreateError(L.error);
     } catch (err) {
-      showCreateError('Error de red al crear la lista.');
+      showCreateError(L.error);
     }
   });
 
@@ -295,11 +306,18 @@ const isEmpty = rows.length === 0 && lists.length === 0;
   // «Puedo verla ya»: deja en Pendientes solo las que están en tus plataformas.
   const boton = document.getElementById('want-now');
   const grupo = document.querySelector<HTMLElement>('[data-group="want"]');
-  boton?.addEventListener('click', () => {
-    const activo = boton.getAttribute('aria-pressed') !== 'true';
-    boton.setAttribute('aria-pressed', String(activo));
-    grupo?.querySelectorAll<HTMLElement>(':scope > a').forEach((a) => {
-      a.hidden = activo && a.dataset.now !== '1';
+  const provider = document.querySelector<HTMLSelectElement>('#want-provider');
+  function filter(active: boolean) {
+    boton?.setAttribute('aria-pressed', String(active));
+    const selected = provider?.value;
+    grupo?.querySelectorAll<HTMLElement>(':scope > div').forEach(cell => {
+      const ids = cell.dataset.now;
+      cell.hidden = selected ? !ids?.split(',').includes(selected) : active && !ids;
     });
+  }
+  boton?.addEventListener('click', () => {
+    if (provider) provider.value = '';
+    filter(boton.getAttribute('aria-pressed') !== 'true');
   });
+  provider?.addEventListener('change', () => filter(!!provider.value));
 </script>

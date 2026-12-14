@@ -3,6 +3,7 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+Cine Archive 2.1.0 · Perfiles y listas desde main (7b72509). Migración 0039 probada en local. Despliegue en el VPS pendiente de confirmar. El trabajo del Lab sigue en fabrica-lab.
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.19 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
@@ -47,6 +48,12 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] (Opcional) CRM: arreglar el instalador 0.5.0 (NSIS no puede ejecutar el desinstalador temporal; probar sin firma o con Defender/Smart App Control revisado)
 
 ## Última sesión
+### 2026-12-14 · Perfiles, pendientes y listas (rama perfiles-y-listas)
+- /u/<usuario>/seen muestra el catálogo completo, con filtros, orden y comparación de estrellas. El diario conserva solo fechas conocidas. Afinidad por diferencia media y /shared para pendientes en común, con los permisos del perfil y las plataformas del visitante.
+- Mi lista distingue disponibilidad sin coste adicional, alquiler y compra según la cuenta y la caché regional. Descripciones opcionales, portadas y posiciones manuales en las listas. Migración aditiva 0039.
+- Letterboxd conserva la reseña más reciente y aprovecha las fechas de visionado explícitas. Reimportar sin cambios no reordena las películas. Puntuar conserva el borrador y borrar el texto conserva las estrellas.
+- Comprobado en PostgreSQL temporal y Chrome con datos ficticios (48 vistas y 3 visionados, perfiles privados, filtros, edición de listas, reseñas y reimportación). Sin tocar producción.
+
 
 ### 2026-12-13 · Cine Archive 2.0.0 · La Fábrica
 

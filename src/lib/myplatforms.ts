@@ -7,9 +7,9 @@
  * en la cuenta). Igual que los avisos, sin plataformas elegidas cuenta
  * cualquiera con suscripción o gratis.
  */
-import { eq } from 'drizzle-orm';
+import { eq, inArray } from 'drizzle-orm';
 import { db } from '../db/client';
-import { userPreferences } from '../db/schema';
+import { filmsCache, userPreferences } from '../db/schema';
 import { isWatchRegion } from '../data/countries';
 import type { WatchAvailability, WatchProvider, WatchType } from './tmdb';
 
@@ -54,4 +54,23 @@ export function watchNow(watch: Pick<WatchAvailability, 'providers'> | null | un
 /** ¿Se puede ver ya en ese país? `byRegion` es la columna providers de films_cache. */
 export function canWatchNow(byRegion: Record<string, WatchAvailability> | null | undefined, region: string, mine: number[]): boolean {
   return watchNow(byRegion?.[region], mine).length > 0;
+}
+
+/** Una lectura por página. Nunca se consultan las preferencias del otro perfil. */
+export async function platformOptions(ids: number[], prefs: WatchPrefs) {
+  const options = new Map<number, ReturnType<typeof offers>>();
+  if (!ids.length) return options;
+  const rows = await db.select({ id: filmsCache.tmdbId, providers: filmsCache.providers })
+    .from(filmsCache).where(inArray(filmsCache.tmdbId, ids));
+  for (const row of rows) {
+    const region = (row.providers as Record<string, WatchAvailability> | null)?.[prefs.region];
+    options.set(row.id, offers(region, prefs.providers));
+  }
+  return options;
+}
+
+export function offers(region: WatchAvailability | undefined, mine: number[]) {
+  const now = watchNow(region, mine);
+  const paid = (region?.providers ?? []).filter(p => (p.type === 'buy' || p.type === 'rent') && (!mine.length || mine.includes(p.id)));
+  return { now, paid, other: !!region?.providers.length && !now.length && !paid.length, link: region?.link };
 }

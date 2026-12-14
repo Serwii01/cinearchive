@@ -23,7 +23,7 @@ if (!canViewActivity(viewer?.id ?? null, target, state)) return new Response(nul
 
 // Todas las reseñas con texto, de 24 en 24 (el perfil solo enseña las últimas).
 const PER_PAGE = 24;
-const conTexto = and(eq(userFilms.userId, target.userId), isNotNull(userFilms.note), sql`btrim(${userFilms.note}) <> ''`);
+const conTexto = and(eq(userFilms.userId, target.userId), isNotNull(userFilms.note), sql`${userFilms.note} ~ '[^[:space:]]'`);
 const [{ n: total }] = await db.select({ n: sql<number>`count(*)::int` }).from(userFilms).where(conTexto);
 const pages = Math.max(1, Math.ceil(total / PER_PAGE));
 const asked = Number(Astro.url.searchParams.get('page'));
@@ -33,7 +33,7 @@ const rows = await db
   .select({ tmdbId: userFilms.tmdbId, rating: userFilms.rating, note: userFilms.note, reviewedAt: userFilms.reviewedAt, updatedAt: userFilms.updatedAt })
   .from(userFilms)
   .where(conTexto)
-  .orderBy(desc(sql`coalesce(${userFilms.reviewedAt}, ${userFilms.updatedAt})`))
+  .orderBy(desc(sql`coalesce(${userFilms.reviewedAt}, ${userFilms.updatedAt})`), userFilms.tmdbId)
   .limit(PER_PAGE)
   .offset((page - 1) * PER_PAGE);
 const briefs = await getFilmsBrief(rows.map((r) => r.tmdbId), lang);

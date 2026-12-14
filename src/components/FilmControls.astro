@@ -128,21 +128,20 @@ const t = useTranslations(lang);
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ tmdbId, ...body }),
-        });
+        }).catch(() => null);
+        if (!res || res.status !== 401 && !res.ok) {
+          const msg = this.querySelector('[data-msg]');
+          if (msg) msg.textContent = L.error;
+          return false;
+        }
         if (res.status === 401) {
           window.location.href = `${d.loginUrl}?next=${encodeURIComponent(window.location.pathname + window.location.search)}`;
           return false;
         }
         // Puntuar apunta el primer visionado en el servidor: se avisa para que
         // «Tus visionados» (ViewingsPanel) se repinte sin recargar la ficha.
-        if (res.ok) document.dispatchEvent(new CustomEvent('film:saved', { detail: { tmdbId } }));
-        // Si no se guarda, se dice. Antes no pasaba nada en pantalla y quien
-        // había escrito una reseña la daba por guardada.
-        else {
-          const msg = this.querySelector('[data-msg]');
-          if (msg) msg.textContent = L.error;
-        }
-        return res.ok;
+        document.dispatchEvent(new CustomEvent('film:saved', { detail: { tmdbId } }));
+        return true;
       };
 
       const borrar = async () => {
@@ -167,6 +166,11 @@ const t = useTranslations(lang);
       };
 
       const wire = () => {
+        // Al puntuar o cambiar de estado se vuelve a dibujar el formulario.
+        // Conservamos el borrador sin publicarlo hasta pulsar Guardar.
+        this.querySelector<HTMLTextAreaElement>('[data-note]')?.addEventListener('input', event => {
+          note = (event.currentTarget as HTMLTextAreaElement).value;
+        });
         // Estado: pendiente y vista son excluyentes, y pulsar el que ya está
         // puesto lo quita. «Pendiente» además deja de ser favorita, porque no
         // se puede tener de favorita algo que no has visto (la regla completa
@@ -178,7 +182,8 @@ const t = useTranslations(lang);
             // película de la colección es cosa de «quitar»: que un segundo clic
             // se llevara por delante la nota y la puntuación sería una trampa.
             if (status === next) return;
-            if (await post({ status: next })) {
+            const fecha = leerFecha();
+            if (await post({ status: next, ...(next === 'seen' && fecha ? {reviewedAt:fecha} : {}) })) {
               status = next;
               if (next === 'want') favorite = false;
               render();
@@ -190,7 +195,8 @@ const t = useTranslations(lang);
         // a pendiente: solo deja de ser favorita.
         this.querySelector<HTMLButtonElement>('[data-fav]')?.addEventListener('click', async () => {
           const next = !favorite;
-          if (await post({ favorite: next })) {
+          const fecha = leerFecha();
+          if (await post({ favorite: next, ...(next && fecha ? {reviewedAt:fecha} : {}) })) {
             favorite = next;
             if (next) status = 'seen';
             render();
@@ -220,7 +226,7 @@ const t = useTranslations(lang);
           // vista en el servidor (filmstate.ts), y guardar sin texto no la mete
           // en «Pendientes». Antes se mandaba «pendiente» por defecto.
           if (await post({ note, ...(fecha ? { reviewedAt: fecha } : {}) })) {
-            if (!status && note.trim()) status = 'seen';
+            if (note.trim()) status = 'seen';
             if (fecha) reviewed = fecha;
             render();
             flash();
@@ -231,6 +237,7 @@ const t = useTranslations(lang);
         this.querySelector<HTMLInputElement>('[data-reviewed]')?.addEventListener('change', async () => {
           const fecha = leerFecha();
           if (!fecha) return;
+          if (!status || status === 'want') { reviewed = fecha; return; }
           if (await post({ reviewedAt: fecha })) { reviewed = fecha; flash(); }
         });
         // Quitar borra también la reseña y los visionados (sale del diario):

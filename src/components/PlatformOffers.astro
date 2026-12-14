@@ -1,0 +1,18 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+import type { offers } from '../lib/myplatforms';
+interface Props { data?: ReturnType<typeof offers>; lang: Lang; href: string }
+const { data, lang, href } = Astro.props;
+const t = useTranslations(lang);
+const options = [...(data?.now ?? []), ...(data?.paid ?? [])];
+---
+<div class="mt-2 flex flex-wrap items-center gap-2 font-mono text-meta-data">
+  {options.map(p => (
+    <span class:list={['inline-flex items-center gap-1 px-1 py-1', p.type === 'buy' || p.type === 'rent' ? 'text-muted' : 'bg-ochre text-on-accent']}>
+      {p.logo && <img src={`https://image.tmdb.org/t/p/w92${p.logo}`} width="20" height="20" alt="" loading="lazy" />}
+      {p.name} · {t(`film.${p.type}`)}
+    </span>
+  ))}
+  {!options.length && <span class="text-muted">{t(data?.other ? 'watchlist.other' : 'watchlist.unknown')}</span>}
+  <a class="underline decoration-ochre underline-offset-2" href={data?.link || href + '#watch-section'}>{t('film.whereToWatch')} ↗</a>
+</div>

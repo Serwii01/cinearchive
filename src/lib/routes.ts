@@ -114,7 +114,7 @@ const API_ROUTES: ReadonlySet<string> = new Set([
  * /u/ana/diary servía la página privada /diary (y fallaba sin sesión) y
  * /u/ana/films, la filmoteca entera con otra URL.
  */
-const PROFILE_SUBPAGES: ReadonlySet<string> = new Set(['review', 'reviews', 'year', 'viewings', 'favorites', 'pending']);
+const PROFILE_SUBPAGES: ReadonlySet<string> = new Set(['review', 'reviews', 'year', 'viewings', 'favorites', 'pending', 'seen', 'shared']);
 
 /**
  * ¿La ruta apunta a una sección que existe?

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { watchNow, canWatchNow, NOW_TYPES } from '../src/lib/myplatforms';
+import { offers, watchNow, canWatchNow, NOW_TYPES } from '../src/lib/myplatforms';
 import type { WatchProvider } from '../src/lib/tmdb';
 
 const P = (id: number, name: string, type: WatchProvider['type']): WatchProvider => ({ id, name, logo: null, type });
@@ -10,6 +10,13 @@ const ES = {
 };
 
 describe('mis plataformas', () => {
+  it('distingue pago, otras plataformas y falta de datos', () => {
+    expect(offers(ES, [2]).paid.map(p => p.type)).toEqual(['rent', 'buy']);
+    expect(offers(ES, [2]).now).toEqual([]);
+    expect(offers(ES, [8]).paid).toEqual([]);
+    expect(offers(ES, [99]).other).toBe(true);
+    expect(offers(undefined, [8]).other).toBe(false);
+  });
   it('se ve ya con suscripción, gratis o anuncios; alquilar o comprar no cuenta', () => {
     expect(NOW_TYPES).toEqual(['sub', 'free', 'ads']);
     expect(watchNow(ES, []).map((p) => p.name)).toEqual(['Netflix', 'Pluto TV']);

@@ -274,6 +274,13 @@
       "when": 1797119295583,
       "tag": "0038_progreso_aprender",
       "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1797263153415,
+      "tag": "0039_listas_descripcion_orden",
+      "breakpoints": true
     }
   ]
 }

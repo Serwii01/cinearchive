@@ -28,7 +28,7 @@ const upsertSchema = z.object({
   favorite: z.boolean().optional(),
   // De ½ en ½ estrella, de 0,5 a 5 (ver src/lib/stars.ts).
   rating: z.number().min(0.5).max(5).multipleOf(0.5).nullable().optional(),
-  note: z.string().max(2000).nullable().optional(),
+  note: z.string().trim().max(2000).nullable().optional(),
   /** Cuándo la vio, en YYYY-MM-DD. Es el usuario quien la fija; no puede ser futura. */
   reviewedAt: z
     .string()
@@ -88,6 +88,13 @@ export const POST: APIRoute = async ({ locals, request }) => {
     invalidateRecommendations(locals.user.id);
     invalidateStats(locals.user.id);
     return Response.json({ ok: true });
+  }
+
+  // Una fecha o un desmarcado aislados no crean una pendiente.
+  if (!status && !favorite && rating == null && !note) {
+    const [existing] = await db.select({id:userFilms.tmdbId}).from(userFilms)
+      .where(and(eq(userFilms.userId, locals.user.id), eq(userFilms.tmdbId, tmdbId)));
+    if (!existing) return Response.json({ok:true});
   }
 
   await db

@@ -77,6 +77,8 @@ describe('fechaVista', () => {
   });
 
   it('rechaza lo que no sea una fecha', () => {
+    expect(fechaVista('2026-02-29', AHORA)).toBeNull();
+    expect(fechaVista('2026-04-31', AHORA)).toBeNull();
     expect(fechaVista('ayer', AHORA)).toBeNull();
     expect(fechaVista('2026-13-40', AHORA)).toBeNull();
     expect(fechaVista('', AHORA)).toBeNull();

@@ -22,9 +22,10 @@ async function ownedList(userId: string, id: string) {
 const patchSchema = z
   .object({
     name: z.string().trim().min(1).max(80).optional(),
+    description: z.string().trim().max(1000).optional(),
     isPublic: z.boolean().optional(),
   })
-  .refine((d) => d.name !== undefined || d.isPublic !== undefined, { message: 'empty' });
+  .refine((d) => d.name !== undefined || d.description !== undefined || d.isPublic !== undefined, { message: 'empty' });
 
 /** PATCH — renombrar la lista y/o cambiar su visibilidad (pública/privada). */
 export const PATCH: APIRoute = async ({ locals, request, params }) => {
@@ -33,8 +34,9 @@ export const PATCH: APIRoute = async ({ locals, request, params }) => {
   if (!(await ownedList(locals.user.id, id))) return notFound();
   const parsed = patchSchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return new Response(JSON.stringify({ error: 'invalid' }), { status: 400 });
-  const patch: { name?: string; isPublic?: boolean } = {};
+  const patch: { name?: string; description?: string | null; isPublic?: boolean } = {};
   if (parsed.data.name !== undefined) patch.name = parsed.data.name;
+  if (parsed.data.description !== undefined) patch.description = parsed.data.description || null;
   if (parsed.data.isPublic !== undefined) patch.isPublic = parsed.data.isPublic;
   await db.update(userLists).set(patch).where(eq(userLists.id, id));
   return Response.json({ ok: true });
