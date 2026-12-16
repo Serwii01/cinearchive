@@ -3,7 +3,7 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
-Cine Archive 2.0.0 · La Fábrica, perfiles y listas. En mejoras-experiencia desde main (2a463ae). Migraciones 0040 y 0041 probadas en PostgreSQL temporal. Despliegue en el VPS pendiente de confirmar. El trabajo del Lab sigue en fabrica-lab.
+Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Artículo especial de los Goya 2027 sobre la base de 05b1f35. Navegación nueva visible en producción, portada original. Migraciones 0040 y 0041 probadas en PostgreSQL temporal. El trabajo del Lab sigue en fabrica-lab.
 En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 nov, respuestas en árbol, citas del archivo como tarjetas, votos, editar, spoilers, menciones, seguir hilos, no leídos, avisos (también por correo), denuncias con /foro/moderacion y conversaciones en las fichas (v1.19 del changelog, migraciones 0030 y 0031; todo comprobado en producción el 17 nov: citas de TMDB, respuestas, votos, avisos, correo del foro y /foro/moderacion); «¿Qué echaban el día que…?», juegos Reparto y ¿En qué año?, 20 colecciones, Cine abierto con 159 películas, diario con una sola regla (vista = visionado con fecha) y correos a usuarios desde /admin (probados por Sergio el 17 nov). Astro 7, despliegue desde GHCR, films_cache con tope.
 
 ## Siguientes pasos
@@ -48,6 +48,9 @@ En producción en cinearchive.es: Foro con cineclub sincronizado y, desde el 17 
 - [ ] (Opcional) CRM: arreglar el instalador 0.5.0 (NSIS no puede ejecutar el desinstalador temporal; probar sin firma o con Defender/Smart App Control revisado)
 
 ## Última sesión
+
+**16 de diciembre de 2026** · Artículo de actualidad sobre las nominaciones de los Goya 2027 en cinco idiomas con seis fichas y fuentes oficiales. Fecha del 16 para conservar el cine negro del jueves 17. Incluido en 2.0.0. Verificar la CI de main antes del despliegue en el VPS.
+
 ### 2026-12-14 · Coherencia, navegación y portada (mejoras-experiencia)
 - Bloques 1 y 3. El bloque 2 de perfiles y listas queda aplazado. La versión sigue siendo 2.0.0.
 - «Quiero volver a verla» es una marca privada independiente en vistas. Al registrar otro visionado se limpia. La 0040 añade watch_again y la 0041 repara pendientes con evidencia de visionado (diario, nota, reseña o favorita) sin asignar fechas. No se modifican las migraciones anteriores.

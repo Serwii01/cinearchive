@@ -1,4 +1,5 @@
 import type { Article } from '../articles';
+import goya2027 from './nominaciones-goya-2027';
 import expresionismoAleman from './expresionismo-aleman';
 import busterKeaton from './buster-keaton';
 import cineNegro from './cine-negro-serie-b';
@@ -22,6 +23,7 @@ import monstruosDelMudo from './monstruos-del-mudo';
 export const programados: Article[] = [
   expresionismoAleman,
   busterKeaton,
+  goya2027,
   cineNegro,
   pionerosAnimacion,
   montajeSovietico,
