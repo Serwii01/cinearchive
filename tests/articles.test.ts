@@ -48,6 +48,29 @@ describe('renderParagraph', () => {
     expect(renderParagraph('se llevó **catorce** Emmy')).toBe('se llevó <strong>catorce</strong> Emmy');
     expect(renderParagraph('<script>x</script> **a**')).toBe('&lt;script&gt;x&lt;/script&gt; <strong>a</strong>');
   });
+  it('enlaza las fichas locales y escapa los títulos sin aceptar enlaces externos', () => {
+    const links = new Map([['A & B', '/gl/film/a-b-42'], ['Otra', '//otro.es/film/3']]);
+    const html = renderParagraph('**A & B** y **Otra**', links);
+    expect(html).toContain('href="/gl/film/a-b-42"');
+    expect(html).toContain('<strong>A &amp; B</strong></a> y <strong>Otra</strong>');
+  });
+
+  it('incluye una ficha por candidatura de los Goya en cada idioma', () => {
+    const a = articles.find(a => a.slug === 'nominaciones-goya-2027')!;
+    const links = new Map(Object.entries(a.filmIds!).map(([title, id]) => [title, `/film/${id}`] as const));
+    for (const lang of LANGS) {
+      const body = a.copy[lang].body;
+      const start = body.findIndex(p => heading(p));
+      for (let i = 0; i < 28; i++) {
+        const pos = start + i * 6;
+        expect(heading(body[pos])).toBeTruthy();
+        for (const p of body.slice(pos + 1, pos + 6)) {
+          expect(renderParagraph(p, links).match(/<a href=/g), p).toHaveLength(1);
+        }
+      }
+    }
+  });
+
   it('un asterisco suelto se queda como está', () => {
     expect(renderParagraph('2 * 3 ** sin cerrar')).toBe('2 * 3 ** sin cerrar');
   });

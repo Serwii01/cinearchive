@@ -4,7 +4,7 @@
 
 ## Estado actual
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El plató 3D sigue en fabrica-lab.
-main y origin/main en baa7475 con CI verde. El artículo de los Goya aún devuelve 404 en producción.
+El artículo original de los Goya ya está en producción. La ampliación con las 28 categorías está en codex/goya-lista-completa.
 
 ## Siguientes pasos
 - [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 21-01-2027. Para el 28-01 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1). Ideas que quedaron fuera el 12-12: Go West, Salomé (1923), El estudiante de Praga (1913), The Big Parade, The Crowd, Neighbors, Greed; libros: Motion Picture Problems (Seabury, 1929), Modern Photoplay Writing (Dimick, 1922); revistas: Exhibitors Herald 1920-21, Motion Picture News 1927 y 1929, Photoplay 1922 y 1924.
@@ -46,11 +46,12 @@ main y origin/main en baa7475 con CI verde. El artículo de los Goya aún devuel
 - [ ] (Opcional) YouTube: en los vídeos del canal ruso con pista de subtítulos, activarlos solos (cc_lang_pref); antes hay que distinguir en youtube.json los subtítulos grabados de las pistas
 - [ ] (Opcional) npm run solo-contenido: comprobación que falle si un cambio toca archivos fuera de los de contenido
 - [ ] (Opcional) CRM: arreglar el instalador 0.5.0 (NSIS no puede ejecutar el desinstalador temporal; probar sin firma o con Defender/Smart App Control revisado)
-- [ ] Desplegar baa7475 en el VPS con git pull && docker compose up -d y verificar que https://cinearchive.es/articles/nominaciones-goya-2027 devuelve 200 y muestra el artículo.
+- [ ] Subir y desplegar la ampliación de /articles/nominaciones-goya-2027 y comprobar las 140 candidaturas en producción.
 
 ## Última sesión
 
 ### 2026-12-16
+- Ampliado el artículo de los Goya en los cinco idiomas con las 140 candidaturas de la Academia. Las 140 candidaturas enlazan a las 62 fichas en los cinco idiomas. La guía de las cinco películas pasa al final.
 - Subido a main el especial de los Goya 2027 en cinco idiomas con seis fichas y fuentes oficiales. Se mantiene el artículo de cine negro del jueves 17.
 - Verificados los enlaces y la vista móvil. Pasaron npm run comprobar y GitHub Actions para baa7475.
 - Eliminadas seis ramas integradas y la propuesta de WordPress. Se conservan main, fabrica-lab y la rama local codex/goya-2027 ya integrada.

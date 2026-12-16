@@ -27,13 +27,16 @@ export const articleCopy = (a: Article, lang: Lang): ArticleCopy => a.copy[lang]
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
-/**
- * Un párrafo del artículo a HTML. Solo se admite **negrita**: se escapa todo
- * y luego se marcan las parejas de asteriscos, así el texto no puede colar
- * etiquetas aunque alguien las escriba en el fichero.
- */
-export function renderParagraph(p: string): string {
-  return esc(p).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+/** Solo se enlazan títulos destacados con una ficha interna elegida por la redacción. */
+export function renderParagraph(p: string, links?: ReadonlyMap<string, string>): string {
+  return p.split(/\*\*(.+?)\*\*/g).map((text, i) => {
+    if (i % 2 === 0) return esc(text);
+    const href = links?.get(text);
+    const bold = `<strong>${esc(text)}</strong>`;
+    return href && /^\/(?:[a-z]{2}\/)?film\/[a-z0-9-]*\d+$/.test(href)
+      ? `<a href="${esc(href)}" class="underline underline-offset-4 hover:decoration-2">${bold}</a>`
+      : bold;
+  }).join('');
 }
 
 /** ¿Es un subtítulo («## …»)? Devuelve el texto sin la marca, o null. */

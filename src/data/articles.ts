@@ -40,6 +40,8 @@ export interface Article {
   gallery?: { kind: TmdbKind; items: ArticleGalleryItem[] };
   /** Películas relacionadas, para enlazar a sus fichas al pie. */
   related?: number[];
+  /** Títulos en negrita que enlazan a su ficha, con el id verificado para evitar homónimos. */
+  filmIds?: Record<string, number>;
   /**
    * Imagen de cabecera propia (en public/), para lo que no está en TMDB: un
    * videojuego, un festival. Si está, gana a `cover`.

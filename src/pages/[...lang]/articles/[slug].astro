@@ -5,6 +5,7 @@ import { publishedArticles, articleBySlug, articleCopy, renderParagraph, heading
 import { getFilmsBrief } from '../../../lib/films';
 import { getMovie, getTv, backdropUrl, posterUrl, posterSrcset } from '../../../lib/tmdb';
 import { normalizeLang, useTranslations, localizePath, formatDate } from '../../../i18n/ui';
+import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
 import { filmSlug } from '../../../lib/slug';
 import { articleLd, breadcrumbLd } from '../../../lib/seo';
 
@@ -19,6 +20,13 @@ if (!article) {
   return Astro.rewrite('/404');
 }
 const c = articleCopy(article, lang);
+const links = new Map<string, string>();
+if (article.filmIds) {
+  const titles = await savedTitles(Object.values(article.filmIds));
+  for (const [title, id] of Object.entries(article.filmIds)) {
+    links.set(title, localizePath(lang, filmPathFor(id, lang, titles, title)));
+  }
+}
 
 // Imagen de cabecera: el fondo de una película de TMDB. Si TMDB no responde,
 // la página sale sin imagen; un artículo no puede caerse por un fondo.
@@ -96,7 +104,7 @@ const jsonLd = [
         {c.stats.map((st) => (
           <div class="bg-surface p-4 max-sm:flex max-sm:items-baseline max-sm:gap-4 max-sm:py-3">
             <p class="font-display text-display-mobile leading-none text-ink max-sm:w-[5.5rem] max-sm:shrink-0 max-sm:text-headline-lg">{st.value}</p>
-            <p class="mt-2 font-mono text-meta-data text-muted max-sm:mt-0">{st.label}</p>
+            <p class="mt-2 font-mono text-meta-data text-muted max-sm:mt-0" set:html={renderParagraph(st.label, links)} />
           </div>
         ))}
       </div>
@@ -150,7 +158,7 @@ const jsonLd = [
       {
         c.body.map((p) => {
           const h = heading(p);
-          return h ? <h2>{h}</h2> : <p set:html={renderParagraph(p)} />;
+          return h ? <h2>{h}</h2> : <p set:html={renderParagraph(p, links)} />;
         })
       }
     </div>
