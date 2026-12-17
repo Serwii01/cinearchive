@@ -117,7 +117,9 @@ export function pdCopyInfo(f: Pick<PdFilm, 'copy' | 'runtime'>): { minutes: numb
 /** Todas, también las programadas: solo para comprobar los datos. */
 export const todasPdFilms = data.items as PdFilm[];
 /** Las que ya han salido (ver lib/alta.ts): la que usa la web. */
-export const pdFilms = listaDelDia(todasPdFilms);
+// Las altas de cada jueves se añaden al final del JSON, pero el catálogo
+// público mantiene el orden cronológico incluso al cambiar de día.
+export const pdFilms = listaDelDia([...todasPdFilms].sort((a, b) => a.year - b.year));
 
 export const pdFilmById = (id: string): PdFilm | undefined => pdFilms.find((f) => f.id === id);
 

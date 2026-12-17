@@ -144,7 +144,29 @@
        llevan el fondo de la página para taparlo; una celda con su propio
        fondo (bg-ochre, bg-ink…) lo conserva, porque las utilidades van
        después. */
-    background-image: repeating-linear-gradient(45deg, var(--c-outline-variant) 0 1px, transparent 1px 7px);
+    --rayado: repeating-linear-gradient(45deg, var(--c-outline-variant) 0 1px, transparent 1px 7px);
+    background-image: var(--rayado);
+  }
+
+  /* Las tarjetas de texto pueden repartirse la última fila, incluso después
+     de filtrar. El cartel pequeño que llevan al lado conserva su tamaño. */
+  .ruled-flow {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .ruled-flow > * {
+    flex: 1 0 calc(100% / var(--cols, 1));
+    min-width: 0;
+  }
+
+  /* Los carteles grandes deben mantener el ancho de los de la fila anterior.
+     Dibujamos los filetes también en el hueco, sin añadir elementos a la
+     lista que interfieran con la paginación, los filtros o la ordenación. */
+  .ruled.ruled-slots {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    background-image: linear-gradient(to left, var(--rule, var(--c-ink)) 1px, transparent 1px), var(--rayado);
+    background-size: calc(100% / var(--cols)) 100%, auto;
   }
   .ruled > * {
     background-color: var(--c-background);

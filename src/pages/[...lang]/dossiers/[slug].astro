@@ -79,9 +79,9 @@ const jsonLd = [
     <ol class="border border-ink bg-surface">
       {
         c.chronology.map((h, i) => (
-          <li class:list={['grid grid-cols-1 gap-1 p-4 md:grid-cols-12 md:gap-6', i > 0 && 'border-t border-ink']}>
-            <span class="font-mono text-meta-data text-muted md:col-span-1">{h.year}</span>
-            <div class="md:col-span-11">
+          <li class:list={['grid grid-cols-1 gap-1 p-4 md:grid-cols-[minmax(7rem,max-content)_minmax(0,1fr)] md:gap-6', i > 0 && 'border-t border-ink']}>
+            <span class="font-mono text-meta-data text-muted">{h.year}</span>
+            <div>
               <h3 class="font-display text-headline-md leading-tight text-ink">{h.title}</h3>
               <p class="mt-1 text-body-md text-charcoal">{h.text}</p>
             </div>
@@ -127,7 +127,7 @@ const jsonLd = [
     </div>
     <p class="mb-8 max-w-2xl text-body-md text-charcoal">{c.filmsIntro}</p>
 
-    <div class="grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3">
+    <div class="ruled ruled-flow border border-ink sm:[--cols:2] lg:[--cols:3]">
       {
         peliculas.map(({ note, brief }) => (
           <a

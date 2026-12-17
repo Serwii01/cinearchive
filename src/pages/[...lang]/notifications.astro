@@ -102,7 +102,7 @@ await markNotificationsSeen(userId);
       {alertRows.length === 0 ? (
         <p class="mt-3 max-w-2xl font-mono text-body-md text-muted">{t('alerts.none')}</p>
       ) : (
-        <ul class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
+        <ul class="mt-4 ruled ruled-flow border border-ink sm:[--cols:2]">
           {alertRows.map((r) => {
             const b = alertBriefs.get(r.tmdbId);
             return (
@@ -156,7 +156,7 @@ await markNotificationsSeen(userId);
         </p>
       )}
       {avisosPersonas.length > 0 && (
-        <ul class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
+        <ul class="mt-4 ruled ruled-flow border border-ink sm:[--cols:2]">
           {avisosPersonas.map((a) => {
             const b = personaBriefs.get(a.tmdbId);
             return (
@@ -287,7 +287,7 @@ await markNotificationsSeen(userId);
           {followers.length === 0 ? (
             <p class="mt-3 font-mono text-body-md text-muted">{t('profile.noFollowers')}</p>
           ) : (
-            <ul class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2">
+            <ul class="mt-4 ruled ruled-flow border border-ink sm:[--cols:2]">
               {followers.map((r) => (
                 <li class="bg-surface">
                   <a href={localizePath(lang, `u/${r.username}`)} class="flex items-center gap-3 p-3 no-underline hover:bg-film-white">

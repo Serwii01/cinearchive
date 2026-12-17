@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import { coverUrl, periodicals, recentIssues, showcaseIssues, CLASSIC_UNTIL, type Periodical } from '../src/lib/periodicals';
 import { pdFilms, pdLicenseLabel, pdThumbUrl } from '../src/lib/pdfilms';
+import { entrada } from '../src/lib/novedades';
 import { books, bookCoverUrl } from '../src/lib/library';
 
 const PUBLIC = join(process.cwd(), 'public');
@@ -38,21 +39,31 @@ describe('recentIssues', () => {
   });
 
   it('pone primero lo último que ha entrado, aunque sea de un año viejo', () => {
-    // Un Shock Cinema de 1997 dado de alta hoy va antes que un Jump Cut de
-    // 2021 sin fecha de alta: la portada enseña novedades, no fechas de
-    // publicación.
-    const conAlta = periodicals.filter((p) => p.added);
-    if (conAlta.length === 0) return;
-    const ultimaAlta = conAlta.map((p) => p.added!).sort().at(-1)!;
-    const primeros = recentIssues(3);
-    for (const p of primeros) expect(p.added, p.id).toBe(ultimaAlta);
+    // Un jueves pueden entrar solo dos cabeceras. La tercera debe ser
+    // la siguiente más reciente, aunque haya entrado en otra fecha.
+    const fechas = new Map<string, string>();
+    for (const p of periodicals) {
+      if (!fechas.has(p.title) || entrada(p) > fechas.get(p.title)!) fechas.set(p.title, entrada(p));
+    }
+    expect(recentIssues(3).map(entrada)).toEqual([...fechas.values()].sort().reverse().slice(0, 3));
+  });
+
+  it('combina altas programadas y manuales sin repetir cabecera', () => {
+    const base = periodicals[0];
+    const lista = [
+      { ...base, title: 'A', year: 2021, added: '2026-11-28', alta: undefined },
+      { ...base, title: 'B', year: 1997, added: '2026-12-10', alta: undefined },
+      { ...base, title: 'A', year: 1923, added: undefined, alta: '2026-12-17' },
+      { ...base, title: 'C', year: 1927, added: undefined, alta: '2026-12-17' },
+    ];
+    expect(recentIssues(3, lista)).toEqual([lista[3], lista[2], lista[1]]);
   });
 
   it('a igual día de alta, el de año más reciente va antes', () => {
     const out = recentIssues(50);
     for (let i = 1; i < out.length; i++) {
       const a = out[i - 1], b = out[i];
-      if ((a.added ?? '') === (b.added ?? '')) expect(a.year, `${a.id} → ${b.id}`).toBeGreaterThanOrEqual(b.year);
+      if (entrada(a) === entrada(b)) expect(a.year, `${a.id} → ${b.id}`).toBeGreaterThanOrEqual(b.year);
     }
   });
 });

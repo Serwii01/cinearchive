@@ -57,7 +57,7 @@ const isEmpty = !stats || stats.total === 0;
     ) : (
       <div class="mt-10 flex flex-col gap-12">
         {/* TOTALES */}
-        <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-5">
+        <div class="ruled ruled-flow border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:5]">
           {totals.map((c) => (
             <div class="bg-surface p-4">
               <span class="label">{c.label}</span>

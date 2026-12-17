@@ -90,7 +90,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
           <button id="h-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
           <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="h-n">{issues.length}</span> / {issues.length}</p>
         </form>
-        <div id="issue-grid" class="mt-6 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4">
+        <div id="issue-grid" class="mt-6 ruled ruled-slots border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:4]">
           {issues.map((item, i) => (
             <div
               data-idx={i}
@@ -112,7 +112,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
         <div class="mt-12 border-t border-ink pt-8">
           <h3 class="text-headline-md text-ink">{t('archive.current')} <span class="label">· {journals.length}</span></h3>
           <p class="mt-2 max-w-2xl text-body-md text-charcoal">{t('archive.currentIntro')}</p>
-          <div class="mt-6 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3">
+          <div class="mt-6 ruled ruled-flow border border-ink sm:[--cols:2] lg:[--cols:3]">
             {journals.map((j) => <JournalCard item={j} lang={lang} />)}
           </div>
           <p class="mt-4 font-mono text-meta-data text-muted">{t('archive.currentCredit')}</p>
@@ -145,7 +145,7 @@ const sections: { id?: string; href?: string; label: string }[] = [
           <button id="b-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
           <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="b-n">{libItems.length}</span> / {libItems.length}</p>
         </form>
-        <div id="lib-grid" class="mt-6 grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4">
+        <div id="lib-grid" class="mt-6 ruled ruled-slots border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:4]">
           {libItems.map((b, i) => (
             <article
               class="ajusta-titulo group flex h-full flex-col bg-surface"

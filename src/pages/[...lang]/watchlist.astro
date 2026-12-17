@@ -143,7 +143,7 @@ const tabs = [
               </a>
             </div>
           )}
-          <div class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2 lg:grid-cols-3" data-group={g.key} data-filter={selected ?? ''}>
+          <div class="mt-4 ruled ruled-flow border border-ink sm:[--cols:2] lg:[--cols:3]" data-group={g.key} data-filter={selected ?? ''}>
             {items.map((r) => {
               const b = briefs.get(r.tmdbId);
               const href = localizePath(lang, `film/${filmSlug(r.tmdbId, b?.title)}`);
@@ -194,7 +194,7 @@ const tabs = [
       {lists.length === 0 ? (
         <p class="mt-4 font-mono text-body-md text-muted">{t('lists.empty')}</p>
       ) : (
-        <ul id="lists" class="mt-4 grid ruled grid-cols-1 border border-ink sm:grid-cols-2" data-base={detailBase} data-public={t('lists.public')} data-private={t('lists.private')}>
+        <ul id="lists" class="mt-4 ruled ruled-flow border border-ink sm:[--cols:2]" data-base={detailBase} data-public={t('lists.public')} data-private={t('lists.private')}>
           {lists.map((l) => (
             <li class="flex flex-col gap-3 bg-surface p-4 sm:flex-row sm:items-center sm:justify-between" data-id={l.id} data-is-public={l.isPublic ? '1' : '0'}>
               <a href={`${detailBase}/${l.id}`} class="min-w-0 flex-1 no-underline">

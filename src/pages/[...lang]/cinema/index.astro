@@ -62,7 +62,7 @@ const selectCls =
         filas.map((r, i) => (
           <section class={`mt-10 ${i > 0 ? 'hidden sm:block' : ''}`}>
             <h2 class="label mb-3">{r.titulo}</h2>
-            <div class="grid ruled grid-cols-2 border border-ink sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+            <div class="ruled ruled-slots border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:4] xl:[--cols:6]">
               {r.films.map((f, j) => (
                 <CinemaCard film={f} lang={lang} compacta clase={j >= 4 ? 'hidden sm:flex' : ''} />
               ))}
@@ -157,7 +157,7 @@ const selectCls =
         </p>
       </form>
 
-      <div id="cinema-grid" class="mt-6 grid ruled grid-cols-2 border border-ink lg:grid-cols-3">
+      <div id="cinema-grid" class="mt-6 ruled ruled-slots border border-ink [--cols:2] lg:[--cols:3]">
         {items.map((f) => <CinemaCard film={f} lang={lang} filtrable />)}
       </div>
       <p id="cinema-empty" class="mt-10 hidden font-mono text-body-md text-muted">{t('cinema.empty')}</p>
@@ -202,7 +202,7 @@ const selectCls =
           </p>
         </form>
 
-        <div id="yt-lista" class="mt-6 grid ruled grid-cols-2 border border-ink lg:grid-cols-3">
+        <div id="yt-lista" class="mt-6 ruled ruled-slots border border-ink [--cols:2] lg:[--cols:3]">
           {yt.map(({ p, titulo }, idx) => (
             <article
               class="group flex h-full flex-col bg-surface"

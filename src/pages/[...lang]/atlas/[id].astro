@@ -127,12 +127,13 @@ const cover = posterUrl(m.films[0]?.poster ?? null, 'w500') ?? undefined;
 <style>
   .mv-hero {
     position: relative;
+    /* Dejar sitio a las esquinas de los carteles al girar. */
     height: 15rem;
   }
   .mv-hero img {
     position: absolute;
     bottom: 0;
-    width: 42%;
+    width: 36%;
     aspect-ratio: 2 / 3;
     object-fit: cover;
     border: 1px solid var(--c-ink);
@@ -140,19 +141,19 @@ const cover = posterUrl(m.films[0]?.poster ?? null, 'w500') ?? undefined;
     transform-origin: 50% 100%;
   }
   .mv-hero .p0 {
-    left: 0;
+    left: 8%;
     transform: rotate(-8deg);
   }
   .mv-hero .p1 {
-    left: 19%;
+    left: 24%;
     transform: rotate(-3deg) translateY(-8px);
   }
   .mv-hero .p2 {
-    left: 38%;
+    left: 40%;
     transform: rotate(3deg) translateY(-4px);
   }
   .mv-hero .p3 {
-    left: 57%;
+    left: 56%;
     transform: rotate(8deg);
   }
   .mv-tile img {

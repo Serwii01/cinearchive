@@ -24,7 +24,7 @@ const members: { name: string; role: string; bio?: string; href?: string }[] = [
       <p class="mt-5 max-w-2xl text-body-lg text-charcoal">{t('team.intro')}</p>
     </header>
 
-    <ul class="mt-10 grid ruled grid-cols-1 border border-ink md:grid-cols-2 lg:grid-cols-3">
+    <ul class="mt-10 ruled ruled-flow border border-ink md:[--cols:2] lg:[--cols:3]">
       {members.map((m) => (
         <li class="bg-surface">
           {m.href ? (

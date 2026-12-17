@@ -4,7 +4,7 @@
 
 ## Estado actual
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El plató 3D sigue en fabrica-lab.
-El artículo original de los Goya ya está en producción. La ampliación con las 28 categorías está en codex/goya-lista-completa.
+Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue en el VPS pendiente de confirmar.
 
 ## Siguientes pasos
 - [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 21-01-2027. Para el 28-01 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1). Ideas que quedaron fuera el 12-12: Go West, Salomé (1923), El estudiante de Praga (1913), The Big Parade, The Crowd, Neighbors, Greed; libros: Motion Picture Problems (Seabury, 1929), Modern Photoplay Writing (Dimick, 1922); revistas: Exhibitors Herald 1920-21, Motion Picture News 1927 y 1929, Photoplay 1922 y 1924.
@@ -46,9 +46,14 @@ El artículo original de los Goya ya está en producción. La ampliación con la
 - [ ] (Opcional) YouTube: en los vídeos del canal ruso con pista de subtítulos, activarlos solos (cc_lang_pref); antes hay que distinguir en youtube.json los subtítulos grabados de las pistas
 - [ ] (Opcional) npm run solo-contenido: comprobación que falle si un cambio toca archivos fuera de los de contenido
 - [ ] (Opcional) CRM: arreglar el instalador 0.5.0 (NSIS no puede ejecutar el desinstalador temporal; probar sin firma o con Defender/Smart App Control revisado)
-- [ ] Subir y desplegar la ampliación de /articles/nominaciones-goya-2027 y comprobar las 140 candidaturas en producción.
+- [ ] Verificar en producción que /articles/nominaciones-goya-2027 incluye las 140 candidaturas enlazadas.
 
 ## Última sesión
+
+### 2026-12-17 · Cuadrículas adaptables
+- Las tarjetas de texto reparten el ancho de la última fila. Los carteles conservan su proporción y los huecos rayados quedan divididos en casillas. Corregidos desbordamientos en Buscar, Accesibilidad, Atlas, dosieres y revistas.
+- Chrome local con y sin sesión, 101 rutas y variantes en 22 anchos (320–1920 px). Revisados los filtros de catálogo y Pendientes. Sin comprobación visual del panel de administración.
+- Las altas del jueves desordenaban Cine abierto. Se ordena por año antes de filtrar por fecha. Pruebas de hemeroteca adaptadas a las altas programadas y manuales. Pasan las 972 pruebas y comprobar.
 
 ### 2026-12-16
 - Ampliado el artículo de los Goya en los cinco idiomas con las 140 candidaturas de la Academia. Las 140 candidaturas enlazan a las 62 fichas en los cinco idiomas. La guía de las cinco películas pasa al final.
