@@ -1,0 +1,50 @@
+---
+import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<section class="my-8" aria-labelledby="programa" id="programa-fabrica">
+  <a href={localizePath(lang,'aprender')+'?lab=studio'} class="flex flex-wrap items-center justify-between gap-4 bg-[#172728] p-5 text-[#fff5dd] no-underline md:p-7">
+    <div>
+      <span class="label text-[#f1c74a]">LAB / 01—09</span>
+      <h2 class="mt-2 text-headline-lg text-[#fff5dd]">{t('lab.title')}</h2>
+      <p class="mt-2 max-w-2xl">{t('lab.intro')}</p>
+    </div>
+    <span class="bg-ochre px-4 py-3 font-medium text-on-accent">{t('lab.enter')} →</span>
+  </a>
+  <h2 class="mb-3 mt-7 text-headline-md" id="programa">{t('lab.soon')}</h2>
+  <div class="grid gap-4 md:grid-cols-3">
+    {(['documentary','actors','archive'] as const).map((id,i)=>
+      <article class="min-w-0 border border-ink bg-surface">
+        <svg class="block w-full" aria-hidden="true" viewBox="0 0 360 156" fill="#16292a">
+          <rect width="360" height="156" fill={['#edb83d','#da6244','#89b2a7'][i]}/>
+          {i===0 && <>
+            <circle cx="255" cy="48" r="36" fill="#fff1cd"/>
+            {[28,59,12,76,93,65].map((y,n)=><g transform={'translate('+n*60+' '+y+')'}>
+              <path d="M0 0h60v150H0z"/>
+              {Array.from({length:12},(_,k)=><rect x={9+k%3*16} y={12+Math.floor(k/3)*26} width="10" height="16" fill={(k+n)%4?'#a16a38':'#fff1cd'}/>)}
+            </g>)}
+          </>}
+          {i===1 && <>
+            <path d="M0 156L79 126L90 96Q38 3 133 9L154 40L150 50L165 72L151 75L145 100L120 98L127 131L173 156Z"/>
+            <path fill="#fff1cd" d="M360 156L283 124L275 102Q320 5 228 15L205 48L196 66L209 69L214 94L234 93L226 123L177 156Z"/>
+            <path stroke="#fff1cd" stroke-dasharray="4 5" stroke-width="2" d="M134 48H204"/>
+            <circle cx="220" cy="48" r="4"/>
+          </>}
+          {i===2 && <>
+            <path d="M0 156V78L76 43V78L151 43V78L230 43V78H291V5H323V78H360V156Z"/>
+            <g transform="rotate(-9 180 95)">
+              <rect x="-20" y="75" width="410" height="64" fill="#fff1cd"/>
+              {Array.from({length:7},(_,k)=><rect x={k*65-24} y="86" width="59" height="42" fill="#ba482f"/>)}
+              <path d="M-20 80H380M-20 134H380" stroke="#16292a" stroke-width="5" stroke-dasharray="6 6"/>
+            </g>
+          </>}
+        </svg>
+        <div class="flex items-start gap-3 p-4">
+          <span class="font-mono">0{i+2}</span>
+          <h3 class="font-display text-headline-md">{t(`lab.${id}`)}</h3>
+        </div>
+      </article>)}
+  </div>
+</section>

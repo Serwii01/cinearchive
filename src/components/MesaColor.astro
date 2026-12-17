@@ -1,0 +1,75 @@
+---
+import PlanosCine from './PlanosCine.astro';
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<section id="mesa-color">
+  <PlanosCine />
+  <h2 class="text-headline-lg">{t('lab.color')}</h2>
+  <p class="mb-5 mt-2 max-w-3xl text-body-lg">{t('lab.task')}</p>
+  <noscript>{t('learn.fallback')}</noscript>
+  <div class="grid items-start border border-ink bg-surface lg:grid-cols-[minmax(0,2fr)_minmax(18rem,1fr)]">
+    <div class="min-w-0 bg-[#16292a] text-[#fff1cd]">
+      <div class="flex justify-between gap-2 p-3 font-mono text-meta-data">
+        <span>← {t('lab.before')}</span><span>{t('lab.after')} →</span>
+      </div>
+      <div class="relative overflow-hidden">
+        <svg class="block w-full" aria-hidden="true" viewBox="0 0 640 360"><use href="#plano-0"/></svg>
+        <svg class="absolute inset-0 w-full" id="ajuste-color" aria-hidden="true" viewBox="0 0 640 360"><use href="#plano-0"/></svg>
+        <div class="absolute inset-y-0 w-px bg-white" id="linea-color"></div>
+      </div>
+      <div class="flex flex-wrap gap-2 p-3">
+        {(['face','clock','queue'] as const).map((id,i)=>
+          <button type="button" class="min-h-11 border border-current px-3 py-2 aria-pressed:bg-[#f1c74a] aria-pressed:text-[#16292a]" data-foto={i} aria-pressed={i===0?'true':'false'}>{t(`learn.${id}`)}</button>)}
+      </div>
+    </div>
+    <form class="min-w-0 p-4">
+      {(['split','brightness','contrast','saturation'] as const).map(id=>
+        <div>
+          <div class="flex justify-between gap-2">
+            <label for={'color-'+id}>{t(`lab.${id}`)}</label>
+            <output class="font-mono" for={'color-'+id}></output>
+          </div>
+          <input id={'color-'+id} type="range" min="0" max={id==='split'?100:200} value={id==='split'?50:100} class="block h-11 w-full accent-ink"/>
+        </div>)}
+      <button type="reset" class="mt-3 min-h-11 border border-ink px-4">{t('learn.reset')}</button>
+    </form>
+  </div>
+  <details class="mt-4 max-w-3xl">
+    <summary class="cursor-pointer py-3 underline">{t('learn.verifyBook')}</summary>
+    <p class="border-l-4 border-ochre pl-4">{t('lab.check')}</p>
+  </details>
+</section>
+<style>
+  #ajuste-color { clip-path:inset(0 0 0 50%); }
+  #linea-color { left:50%; }
+</style>
+<script>
+  const mesa = document.getElementById('mesa-color');
+  if (mesa) {
+    const ajuste = mesa.querySelector<SVGElement>('#ajuste-color')!;
+    const linea = mesa.querySelector<HTMLElement>('#linea-color')!;
+    const fotos = mesa.querySelectorAll<HTMLButtonElement>('[data-foto]');
+    const entradas = Array.from(mesa.querySelectorAll('input'));
+    const salidas = mesa.querySelectorAll('output');
+    function actualizar() {
+      const [corte, brillo, contraste, color] = entradas.map((input,i) => {
+        salidas[i].value = input.value + '%';
+        return input.valueAsNumber;
+      });
+      ajuste.style.clipPath = `inset(0 0 0 ${corte}%)`;
+      ajuste.style.filter = `brightness(${brillo}%) contrast(${contraste}%) saturate(${color}%)`;
+      linea.style.left = corte + '%';
+    }
+    fotos.forEach(b => b.onclick = () => {
+      fotos.forEach(f => f.setAttribute('aria-pressed',String(f===b)));
+      mesa.querySelectorAll('use').forEach(u => u.setAttribute('href','#plano-'+b.dataset.foto));
+    });
+    mesa.addEventListener('input',actualizar);
+    mesa.addEventListener('reset',()=>{ fotos[0].click(); requestAnimationFrame(actualizar); });
+    window.addEventListener('pageshow',actualizar);
+    actualizar();
+  }
+</script>

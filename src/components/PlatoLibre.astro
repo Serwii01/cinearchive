@@ -1,0 +1,191 @@
+---
+import { createHash } from 'node:crypto';
+import { useTranslations, type Lang } from '../i18n/ui';
+import { piezas, limites } from '../lib/ui/plato3d';
+interface Props { lang: Lang }
+const {lang}=Astro.props;
+const t=useTranslations(lang);
+const clave=createHash('sha256').update('plato-v1/'+Astro.locals.user!.id).digest('hex').slice(0,24);
+const gestos=[['mirada',t('actor.look')],['barbilla',t('actor.chin')]] as const;
+const ajustes=[
+  ['x','X',' m'],['z','Z',' m'],['giro',t('studio.turn'),'°'],['escala',t('studio.size'),'%'],
+  ['lens',t('learn.lens'),' mm'],['height',t('learn.height'),' m'],['tilt',t('studio.tilt'),'°'],
+  ['direction',t('learn.direction'),'°'],['fill',t('learn.fill'),'%'],
+] as const;
+---
+<section id="estudio" data-key={clave}>
+  <h2 class="text-headline-lg">{t('studio.studio')}</h2>
+  <p class="my-3 hidden max-w-3xl sm:block">{t('studio.intro')}</p>
+  <details class="sm:hidden">
+    <summary class="cursor-pointer py-3 underline">{t('learn.guide')}</summary>
+    <p>{t('studio.intro')}</p>
+  </details>
+  <noscript>{t('learn.javascript')}</noscript>
+  <div class="mb-4 flex flex-wrap gap-2 sm:mt-4">
+    <button id="undo">↶ {t('studio.undo')}</button>
+    <button id="redo">↷ {t('studio.redo')}</button>
+    <button id="reiniciar">{t('learn.reset')}</button>
+    <button id="png" class="bg-ochre text-on-accent">{t('studio.png')} ↓</button>
+  </div>
+  <div class="grid items-start gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+    <div class="visor">
+      <div id="pantalla-toma" class="bg-[#152728] p-2 text-[#fff1cd]">
+        <div class="flex justify-between gap-2 px-1 pb-2 font-mono text-meta-data">
+          <span>{t('learn.finder')} / 16:9</span><span id="optica"></span>
+        </div>
+        <div id="marco"><canvas class="block h-auto w-full" width="1280" height="720" aria-label={t('learn.finder')}></canvas></div>
+        <p hidden id="sin-gl" class="p-3">{t('learn.flat')}</p>
+        <div class="mt-1 flex flex-wrap items-center justify-between gap-1">
+        <label class="flex min-h-11 items-center gap-2 px-2"><input type="checkbox" class="h-4 w-4"/>{t('learn.grid')}</label>
+          <button id="ir-interprete" hidden class="bg-ochre text-on-accent">{t('actor.title')} ↓</button>
+        </div>
+      </div>
+      <section id="secuencia" aria-labelledby="tit-secuencia" class="border border-t-0 border-ink bg-surface p-3">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 id="tit-secuencia" class="text-headline-md">{t('take.title')}</h3>
+          <span id="codigo" class="font-mono text-meta-data"></span>
+        </div>
+        <p id="ayuda-toma" class="my-2 text-body-md">{t('take.help')}</p>
+        <div class="flex gap-2 overflow-x-auto py-1" id="marcas" data-label={t('take.key')}></div>
+        <div id="transporte">
+          <input id="cursor-toma" class="block h-11 w-full accent-ink" type="range" min="0" step="1" value="0" aria-label={t('take.frame')}/>
+          <div class="flex flex-wrap gap-2">
+            <button id="rodar" data-play={t('learn.play')} data-pause={t('learn.pause')}>{t('learn.play')}</button>
+            <button id="anterior" aria-label={t('take.prev')}>−1</button>
+            <button id="posterior" aria-label={t('take.next')}>+1</button>
+            <button id="editar" class="bg-ochre text-on-accent" hidden>{t('take.edit')}</button>
+            <button id="video" hidden data-save={t('take.video')} data-cancel={t('take.stop')}>{t('take.video')} ↓</button>
+          </div>
+          <p role="status" id="exportacion" data-fallo={t('take.failed')} data-rec={t('take.recording')}></p>
+        </div>
+        <div id="operaciones" class="mt-2 flex flex-wrap gap-2">
+          <button id="anadir-marca" class="bg-ochre text-on-accent">＋ {t('take.add')}</button>
+          <button id="quitar-marca">{t('take.remove')}</button>
+          <button id="demo-toma">{t('take.demo')}</button>
+          <button id="dialogo">{t('actor.demo')}</button>
+        </div>
+        <div id="tramo" class="mt-3 flex flex-wrap items-center gap-2">
+          <label for="duracion-toma" class="text-meta-data">{t('take.duration')}</label>
+          <select class="min-h-11 border border-ink bg-surface px-2" id="duracion-toma">
+            {Array.from({length:8},(_,i)=><option value={i+1}>{i+1} s</option>)}
+          </select>
+          <select class="min-h-11 max-w-full border border-ink bg-surface px-2" id="curva" aria-label={t('learn.moves')}>
+            {(['smooth','linear','cut'] as const).map(m=><option value={m}>{t(`take.${m}`)}</option>)}
+          </select>
+        </div>
+      </section>
+      <aside class="mt-4 hidden border-l-4 border-ochre pl-4 lg:block">{t('studio.guide')}</aside>
+    </div>
+    <div id="mesa-direccion" class="min-w-0">
+      <div class="flex items-center justify-between gap-2 pb-2">
+        <h3 class="label">{t('learn.set')} / 1 m</h3><span class="font-mono" id="cantidad"></span>
+      </div>
+      <div id="planta">
+        <svg class="absolute inset-0 h-full w-full" aria-hidden="true" viewBox="0 0 120 110">
+          <path fill="#f1c74a" opacity=".27" id="cono"/>
+          <path id="trayecto" stroke="#ffe0a6" stroke-dasharray="1 1" stroke-width=".65" fill="none"/>
+          <path id="lineas-mirada" fill="none" stroke="#96eedd" stroke-width=".6" stroke-dasharray="1.5 1"/>
+          <path stroke="#f1c74a" stroke-dasharray="2 2" stroke-width=".45" id="eje"/>
+          <path d="M43 0H77" stroke="#f1c74a" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="mb-2 mt-4 flex justify-between gap-2">
+        <h3 class="label">{t('studio.add')}</h3>
+        <span hidden id="tope" class="text-meta-data">{t('studio.limit')}</span>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        {piezas.map((id,i)=><button data-crear={id}><span aria-hidden="true">{['●','⑁','▰','■','▬','◉','✳'][i]} </span><span>{t(`studio.${id}`)}</span></button>)}
+      </div>
+      <div class="mt-5 border-t border-ink pt-4">
+        <label class="label" for="seleccion">{t('studio.select')}</label>
+        <select id="seleccion" data-cam={t('learn.controls')} class="my-2 block min-h-11 w-full border border-ink bg-surface px-2"></select>
+        <div id="acciones" class="my-2 flex flex-wrap gap-2">
+          <button id="centrar">{t('learn.controls')}</button>
+          <button id="apuntar">{t('take.aim')}</button>
+          <button id="duplicar">{t('studio.copy')}</button>
+          <button id="retirar">{t('studio.remove')}</button>
+        </div>
+        <fieldset id="interprete" hidden class="my-4 min-w-0 border border-ink p-3">
+          <legend class="label px-1">{t('actor.title')}</legend>
+          <div class="grid gap-2 sm:grid-cols-2">
+            {(['towards','sitting'] as const).map(k=><select id={k} aria-label={t(`actor.${k}`)} class="min-h-11 w-full min-w-0 border border-ink bg-surface px-2">
+              <option value="">{t(`actor.${k}`)}</option>
+            </select>)}
+            <button id="levantar">{t('actor.stand')}</button>
+          </div>
+          {gestos.map(([k,n])=><div data-param={k} class="mt-3">
+            <div class="flex flex-wrap justify-between gap-2"><label for={'obj-'+k}>{n}</label><output class="font-mono" data-unit="°" for={'obj-'+k}/></div>
+            <input id={'obj-'+k} type="range" min={limites[k][0]} max={limites[k][1]} step="1" class="block h-11 w-full accent-ink"/>
+          </div>)}
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label={t('actor.shirt')}>
+            <span class="mr-1">{t('actor.shirt')}</span>
+            {(['blue','red','green','yellow'] as const).map((k,i)=><button data-traje={i} aria-label={t(`actor.${k}`)} title={t(`actor.${k}`)} class="w-11 p-1">
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill={['#346378','#a23424','#286440','#dea63c'][i]} d="M2 9L11 3Q16 10 21 3L30 9L26 16L23 14V29H9V14L6 16Z"/></svg>
+            </button>)}
+          </div>
+          <p class="mt-3 text-meta-data">{t('actor.tip')}</p>
+        </fieldset>
+        {ajustes.map(([k,n,u])=><div data-param={k} class="mt-3">
+          <div class="flex justify-between gap-2">
+            <label for={'obj-'+k}>{n}</label><output class="font-mono" data-unit={u} for={'obj-'+k}></output>
+          </div>
+          <input class="block h-11 w-full accent-ink" type="range" min={limites[k][0]} max={limites[k][1]} step={limites[k][2]} id={'obj-'+k}/>
+        </div>)}
+        <p id="estado" role="status" data-ok={t('studio.local')} data-error={t('studio.fail')} class="my-3 text-meta-data"></p>
+        <aside class="mt-4 border-l-4 border-ochre pl-4 lg:hidden">{t('studio.guide')}</aside>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  #estudio [hidden] {display:none}
+  button {min-height:44px; border:1px solid currentColor; padding:.45rem .7rem; font-size:.9rem}
+  [data-traje] {padding:5px}
+  [data-traje][aria-pressed=true] {outline:2px solid currentColor;outline-offset:1px}
+  button:disabled {opacity:.45}
+  button:enabled:hover {text-decoration:underline}
+  #interprete {scroll-margin-top:1rem}
+  #marco {position:relative}
+  canvas {cursor:grab;touch-action:none}
+  canvas:active {cursor:grabbing}
+  #marco::before {pointer-events:none}
+  #marco.guias {background:#16292a}
+  #marco.guias::before {content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 33.25%,#fff9 33.25% 33.45%,transparent 33.45% 66.55%,#fff9 66.55% 66.75%,transparent 66.75%),linear-gradient(transparent 33.2%,#fff9 33.2% 33.5%,transparent 33.5% 66.5%,#fff9 66.5% 66.8%,transparent 66.8%)}
+  #planta {position:relative;aspect-ratio:12/11;background-color:#243536;background-image:linear-gradient(#fff2 1px,transparent 1px),linear-gradient(90deg,#fff2 1px,transparent 1px);background-size:calc(100% / 12) calc(100% / 11);user-select:none;touch-action:none}
+  #planta :global(button) {position:absolute;width:clamp(26px,7%,40px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #152728;background:#f8edd3;color:#152728;font: bold 13px monospace;touch-action:none;cursor:grab}
+  #planta :global(button[aria-pressed=true]) {background:#f1c74a;outline:2px solid white;z-index:1}
+  #planta :global(button::before) {content:'';position:absolute;inset:-1px;border-top:5px solid #c33c24;border-radius:50%;transform:rotate(var(--giro))}
+  #planta :global(button:active) {cursor:grabbing}
+  [data-crear] {touch-action:none}
+  .visor {position:sticky;top:0;z-index:3;min-width:0}
+  #marcas :global(button) {min-height:44px;flex:none;padding:4px;border:1px solid currentColor;font:12px monospace}
+  #marcas :global(canvas) {display:block;width:104px;height:auto;margin-bottom:4px;pointer-events:none}
+  #marcas :global(button:focus-visible) {outline-offset:-3px}
+  #marcas :global(button[data-cursor]) {box-shadow:inset 0 -4px 0 #d84e2a}
+  #marcas :global(button[aria-pressed=true]) {background:#f1c74a;color:#152728}
+  #secuencia button {min-width:44px}
+  @media(max-width:1023px), (max-height:850px) {
+    .visor {display:contents}
+    #pantalla-toma {position:sticky;top:0;z-index:3}
+  }
+  @media(min-width:1024px) and (max-height:850px) {
+    .visor {display:block;position:static;grid-column:1;align-self:stretch}
+    #secuencia {position:relative}
+    #marco {max-width:60vh;margin:auto}
+  }
+  @media(max-width:1023px) {
+    #secuencia {border-top-width:1px;scroll-margin-top:calc(30vh + 6rem);scroll-margin-bottom:5rem}
+    #transporte button {padding-inline:.5rem}
+    #marcas :global(canvas) {width:86px}
+    #secuencia input {scroll-margin-bottom:8rem}
+    #marco {max-width:53.333vh;margin:auto}
+    #interprete {scroll-margin-top:calc(30vh + 9rem)}
+    #ir-interprete {font-size:13px}
+    #estudio input {scroll-margin-top:calc(30vh + 6rem)}
+  }
+  @media(max-height:560px) {.visor,#pantalla-toma,#secuencia {position:static}}
+</style>
+<script>
+  const raiz=document.getElementById('estudio');
+  if(raiz) import('../lib/ui/estudio').then(({montar})=>montar(raiz));
+</script>

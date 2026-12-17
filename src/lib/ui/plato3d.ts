@@ -6,7 +6,108 @@ export function posicion(grados: number, distancia: number): V {
   return [Math.sin(grados * rad) * distancia, 0, -Math.cos(grados * rad) * distancia];
 }
 
-export function escena() {
+export const piezas = ['actor', 'chair', 'table', 'box', 'panel', 'lamp', 'plant'] as const;
+export type Pieza = (typeof piezas)[number];
+export type Marca = {
+  id?: string;
+  asiento?: number;
+  mirada?: number;
+  barbilla?: number;
+  traje?: number;
+  paso?: number;
+  alza?: number;
+  tipo: Pieza;
+  x: number;
+  z: number;
+  giro: number;
+  escala: number;
+};
+export const limites = {
+  mirada: [-75, 75, 1],
+  barbilla: [-30, 30, 1],
+  x: [-5.5, 5.5, 0.1],
+  z: [-7.5, 2.4, 0.1],
+  giro: [-180, 180, 1],
+  escala: [50, 180, 5],
+  lens: [18, 100, 1],
+  height: [0.3, 3, 0.1],
+  tilt: [-45, 45, 1],
+  direction: [-180, 180, 1],
+  fill: [0, 100, 1],
+} as const;
+export const MAX_PIEZAS = 24;
+export function inicioPlato() {
+  const objetos: Marca[] = [
+    { tipo: 'actor', x: -0.7, z: 0, giro: 25, escala: 100 },
+    { tipo: 'chair', x: 1.2, z: 0.3, giro: -32, escala: 100 },
+    { tipo: 'lamp', x: 1.9, z: 1.1, giro: 0, escala: 100 },
+    { tipo: 'box', x: -1.9, z: -0.6, giro: 25, escala: 100 },
+  ];
+  return {
+    cam: { x: 0, z: -5, giro: 0, lens: 32, height: 1.4, tilt: -5, direction: -40, fill: 35 },
+    objetos,
+  };
+}
+export type Decorado = ReturnType<typeof inicioPlato>;
+// Los datos del navegador pueden pertenecer a otra versión del editor.
+export function leerPlato(json: string): Decorado | null {
+  try {
+    const { cam, objetos } = JSON.parse(json);
+    const valido = (o: Record<string, number>, campos: string[]) =>
+      campos.every((k) => {
+        const [min, max] = limites[k as keyof typeof limites];
+        return Number.isFinite(o[k]) && o[k] >= min && o[k] <= max;
+      });
+    if (
+      !valido(cam, Object.keys(inicioPlato().cam)) ||
+      !Array.isArray(objetos) ||
+      objetos.length > MAX_PIEZAS
+    )
+      return null;
+    if (!objetos.every((o) => piezas.includes(o.tipo) && valido(o, ['x', 'z', 'giro', 'escala'])))
+      return null;
+    for (const o of objetos) {
+      if (o.tipo !== 'actor') continue;
+      if (
+        !valido({ mirada: o.mirada ?? 0, barbilla: o.barbilla ?? 0 }, ['mirada', 'barbilla']) ||
+        ![0, 1].includes(o.asiento ?? 0) ||
+        ![0, 1, 2, 3].includes(o.traje ?? 0)
+      )
+        return null;
+      delete o.paso;
+      delete o.alza;
+    }
+    return { cam, objetos };
+  } catch {
+    return null;
+  }
+}
+export function limitar(k: keyof typeof limites, n: number) {
+  const [min, max, paso] = limites[k];
+  return Math.max(min, Math.min(max, Number((Math.round(n / paso) * paso).toFixed(2))));
+}
+
+// Las dos articulaciones se resuelven una vez por pierna, no por vértice.
+// El tobillo sigue una trayectoria en metros y la rodilla flexiona hacia delante.
+export function postura(o: Marca) {
+  const asiento = o.asiento ?? 0;
+  const paso = o.paso ?? 0;
+  const alza = o.alza ?? 0;
+  const baja = 0.325 * asiento + Math.abs(paso) * 0.035;
+  function lado(s: number): [number, number, number, number] {
+    const avance = 0.405 * asiento + s * paso * 0.204;
+    const vertical = 0.83 - baja - Math.max(0, s * alza) * 0.105;
+    const longitud = Math.min(0.83, Math.hypot(avance, vertical));
+    const a = Math.atan2(avance, vertical);
+    const angulo = (l: number, r: number) =>
+      Math.acos(Math.min(1, Math.max(-1, (l * l + longitud * longitud - r * r) / (2 * l * longitud))));
+    const hombro = 0.1 * asiento - s * paso * 0.37;
+    return [a + angulo(0.41, 0.42), a - angulo(0.42, 0.41), hombro, 0.81 * asiento + 0.14 * Math.abs(paso)];
+  }
+  return { izq: lado(-1), der: lado(1), baja };
+}
+
+export function escena(libre = false) {
   const vertices: number[] = [];
   function cara(color: number, a: V, b: V, c: V, d?: V) {
     const rgb = [color >> 16, (color >> 8) & 255, color & 255].map((n) => n / 255);
@@ -50,6 +151,7 @@ export function escena() {
     azul = 0x346378,
     rojo = 0xd74227,
     tinta = 0x1e2c36;
+  const cortes: number[] = [];
   for (const s of [-1, 1]) {
     const x = s * 0.103;
     volumen(
@@ -64,6 +166,7 @@ export function escena() {
       12,
     );
     ovalo(0x392c2b, x, 0.064, -0.046, 0.088, 0.071, 0.155);
+    cortes.push(vertices.length / 6);
     volumen(
       azul,
       s * 0.227,
@@ -79,6 +182,7 @@ export function escena() {
     );
     ovalo(piel, s * 0.258, 0.78, -0.06, 0.041, 0.093, 0.05);
     ovalo(0x264960, s * 0.259, 0.849, -0.059, 0.057, 0.037, 0.063);
+    cortes.push(vertices.length / 6);
   }
   volumen(azul, 0, 0, [
     [0.8, 0, 0],
@@ -102,6 +206,7 @@ export function escena() {
     [1.458, 0.067, 0.067],
   ]);
   cara(rojo, [-0.11, 1.42, -0.071], [0.09, 1.41, -0.106], [-0.057, 1.241, -0.158]);
+  const cabeza = vertices.length / 6;
   ovalo(pelo, 0, 1.609, 0.036, 0.129, 0.15, 0.126, 20);
   ovalo(pelo, 0, 1.586, 0.162, 0.09, 0.086, 0.084);
   volumen(
@@ -195,27 +300,139 @@ export function escena() {
   caja(0x21373c, -1.79, 2.76, 2.78, 3.58, 0.22, 0.46);
   caja(rojo, 0.68, 1.28, 2.89, 0.56, 0.74, 0.05);
   for (let i = 0; i < 4; i++) caja(0xffdfa7, 0.745, 1.85 - i * 0.062, 2.88, 0.43, 0.024, 0.01);
-  return { datos: new Float32Array(vertices), personaje };
+  const fin = vertices.length / 6;
+  const rangos: Record<Pieza, [number, number]> = {
+    actor: [0, personaje],
+    chair: [0, 0],
+    table: [0, 0],
+    box: [0, 0],
+    panel: [0, 0],
+    lamp: [0, 0],
+    plant: [0, 0],
+  };
+  function modelo(tipo: Pieza, construir: () => void) {
+    const inicio = vertices.length / 6;
+    construir();
+    rangos[tipo] = [inicio, vertices.length / 6 - inicio];
+  }
+  if (libre) {
+    const madera = 0xb36a3e,
+      metal = 0x20343b;
+    modelo('chair', () => {
+      for (const x of [-0.22, 0.18])
+        for (const z of [-0.22, 0.18]) caja(metal, x, 0, z, 0.04, z > 0 ? 0.94 : 0.43, 0.04);
+      caja(madera, -0.25, 0.42, -0.24, 0.5, 0.055, 0.49);
+      caja(madera, -0.25, 0.73, 0.18, 0.5, 0.2, 0.05);
+    });
+    modelo('table', () => {
+      for (const x of [-0.65, 0.58]) for (const z of [-0.32, 0.25]) caja(metal, x, 0, z, 0.07, 0.74, 0.07);
+      caja(madera, -0.75, 0.74, -0.4, 1.5, 0.075, 0.8);
+    });
+    modelo('box', () => {
+      caja(0x93532e, -0.35, 0, -0.35, 0.7, 0.7, 0.7);
+      for (const x of [-0.36, 0.27]) caja(0xd59a58, x, 0, -0.36, 0.09, 0.715, 0.72);
+      for (const y of [0.04, 0.57]) caja(0xd59a58, -0.365, y, -0.365, 0.73, 0.09, 0.73);
+    });
+    modelo('panel', () => {
+      caja(0x277678, -0.85, 0.04, -0.045, 1.7, 2.3, 0.09);
+      for (const x of [-0.72, 0.66]) caja(metal, x, 0, -0.3, 0.06, 0.05, 0.6);
+    });
+    modelo('lamp', () => {
+      caja(metal, -0.19, 0, -0.19, 0.38, 0.04, 0.38);
+      caja(metal, -0.02, 0, -0.02, 0.04, 1.62, 0.04);
+      volumen(0xf1ad37, 0, 0, [
+        [1.36, 0.34, 0.34],
+        [1.68, 0.17, 0.17],
+        [1.68, 0, 0],
+      ]);
+      ovalo(0xffedb5, 0, 1.37, 0, 0.085, 0.09, 0.085);
+    });
+    modelo('plant', () => {
+      volumen(0xbe5830, 0, 0, [
+        [0, 0.16, 0.16],
+        [0.38, 0.22, 0.22],
+        [0.38, 0, 0],
+      ]);
+      for (let i = 0; i < 9; i++) {
+        const [x, , z] = posicion(i * 137, 0.3);
+        volumen(
+          i % 2 ? 0x30654b : 0x688743,
+          0,
+          0,
+          [
+            [0.34, 0.025, 0.025],
+            [0.65 + i * 0.05, 0.09, 0.085, x * 0.65, z * 0.65],
+            [0.74 + i * 0.07, 0, 0, x, z],
+          ],
+          7,
+        );
+      }
+    });
+  }
+  return { datos: new Float32Array(vertices), personaje, fin, rangos, cortes, cabeza };
 }
 
 // El eje Z crece hacia el fondo del decorado. La cámara orbita manteniendo el punto de mira.
 const vertice = `#version 300 es
 layout(location=0) in vec3 punto;
 layout(location=1) in vec3 color;
-uniform vec3 ojo, luz;
-uniform float centro, focal, objetivoX;
+uniform vec3 ojo, luz, mirada;
+uniform vec4 modelo;
+uniform bool interprete;
+uniform ivec4 cortes;
+uniform int cabeza;
+uniform vec4 izq, der;
+uniform vec3 gesto;
+uniform vec3 vestuario;
+mat2 rotar(float a){float c=cos(a), s=sin(a);return mat2(c,s,-s,c);}
+vec3 articular(vec3 p){
+  bool izquierda=gl_VertexID<cortes.y;
+  vec4 ang=izquierda?izq:der;
+  if(gl_VertexID>=cabeza){
+    p.y-=1.46;
+    p.yz=rotar(gesto.y)*p.yz;
+    p.xz=rotar(gesto.x)*p.xz;
+    p.y+=1.46;
+  }else if(gl_VertexID<cortes.w){
+    if(gl_VertexID<(izquierda?cortes.x:cortes.z)){
+      vec2 cadera=vec2(.89,0.);
+      vec2 rodilla=cadera+rotar(ang.x)*vec2(-.41,0.);
+      if(p.y<.18){
+        // El calzado permanece horizontal durante el apoyo.
+        vec2 pie=rodilla+rotar(ang.y)*vec2(-.42,0.);
+        p.yz=pie+p.yz-vec2(.06,0.);
+      }else if(p.y<.65){
+        p.yz=rodilla+rotar((ang.x+ang.y)*.5)*(p.yz-vec2(.48,0.));
+      }
+    }else{
+      vec2 hombro=vec2(1.33,0.);
+      vec2 codo=vec2(1.08,0.);
+      if(p.y<1.08){
+        p.x-=sign(p.x)*min(1.,(1.08-p.y)/.29)*gesto.z*.43;
+        p.yz=codo+rotar(ang.w)*(p.yz-codo);
+      }
+      p.yz=hombro+rotar(ang.z)*(p.yz-hombro);
+    }
+  }
+  p.y-=gesto.z;
+  return p;
+}
+uniform float focal;
 uniform bool sombra;
 out vec3 mundo, base;
 void main(){
-  mundo = punto;
-  if(sombra) mundo = vec3(punto.xz-punto.y*luz.xz/luz.y,0.005).xzy;
-  vec3 frente=normalize(vec3(objetivoX,centro,0.)-ojo);
+  vec3 local=interprete?articular(punto):punto;
+  mundo = vec3(modelo.z*local.x-modelo.w*local.z, length(modelo.zw)*local.y,
+               modelo.w*local.x+modelo.z*local.z).xyz + vec3(modelo.x,0.,modelo.y);
+  if(sombra) mundo = vec3(mundo.xz-mundo.y*luz.xz/luz.y,0.005).xzy;
+  vec3 frente=normalize(mirada);
   vec3 derecha=normalize(cross(vec3(0.,1.,0.),frente));
   vec3 arriba=cross(frente,derecha);
   vec3 v=mundo-ojo;
   float z=dot(v,frente);
   gl_Position=vec4(dot(v,derecha)*focal/18.,dot(v,arriba)*focal/10.125,1.001*z-.1,z);
   base=color;
+  if(interprete && distance(color,vec3(52.,99.,120.)/255.)<.001)base=vestuario;
 }`;
 const fragmento = `#version 300 es
 precision highp float;
@@ -223,8 +440,10 @@ in vec3 mundo, base;
 uniform vec3 luz;
 uniform float relleno;
 uniform bool sombra;
+uniform float indice;
 out vec4 pixel;
 void main(){
+  if(indice>=0.) { pixel=vec4(indice/255.,1.,0.,1.); return; }
   vec3 normal=normalize(cross(dFdy(mundo),dFdx(mundo)));
   vec3 foco=normalize(luz);
   float incidencia=max(0.,dot(normal,foco));
@@ -241,7 +460,7 @@ void main(){
   pixel=vec4(mix(color,vec3(.97,.82,.59),smoothstep(3.,35.,length(mundo))*.6),1.);
 }`;
 
-export function crearVisor(canvas: HTMLCanvasElement) {
+export function crearVisor(canvas: HTMLCanvasElement, libre = false) {
   const gl = canvas.getContext('webgl2', { alpha: false, antialias: true });
   if (!gl) return null;
   const programa = gl.createProgram();
@@ -260,7 +479,7 @@ export function crearVisor(canvas: HTMLCanvasElement) {
   gl.linkProgram(programa);
   if (!gl.getProgramParameter(programa, gl.LINK_STATUS)) return null;
   gl.useProgram(programa);
-  const { datos, personaje } = escena();
+  const { datos, personaje, fin, rangos, cortes, cabeza } = escena(libre);
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
   gl.bufferData(gl.ARRAY_BUFFER, datos, gl.STATIC_DRAW);
   for (const atributo of [0, 1]) {
@@ -272,11 +491,25 @@ export function crearVisor(canvas: HTMLCanvasElement) {
   const parametro = (nombre: string) => gl.getUniformLocation(programa, nombre);
   const ojo = parametro('ojo'),
     focal = parametro('focal'),
-    centro = parametro('centro'),
-    objetivoX = parametro('objetivoX'),
+    mirada = parametro('mirada'),
+    modelo = parametro('modelo'),
+    indice = parametro('indice'),
     luz = parametro('luz'),
     relleno = parametro('relleno'),
-    sombra = parametro('sombra');
+    sombra = parametro('sombra'),
+    interprete = parametro('interprete'),
+    izq = parametro('izq'),
+    der = parametro('der'),
+    gesto = parametro('gesto'),
+    vestuario = parametro('vestuario');
+  gl.uniform4iv(parametro('cortes'), cortes);
+  gl.uniform1i(parametro('cabeza'), cabeza);
+  const telas = [
+    [52, 99, 120],
+    [162, 52, 36],
+    [40, 100, 64],
+    [222, 166, 60],
+  ];
   return (
     f: number,
     d: number,
@@ -286,19 +519,57 @@ export function crearVisor(canvas: HTMLCanvasElement) {
     direccion: number,
     intensidad: number,
     destinoX = 0,
+    decorado?: Decorado,
+    pulsacion?: [number, number],
   ) => {
     const [x, , z] = posicion(angulo, d);
     const [lx, , lz] = posicion(angulo + direccion, 1);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-    gl.uniform3f(ojo, x, h, z);
+    const cam = decorado?.cam;
+    gl.uniform3f(ojo, cam?.x ?? x, h, cam?.z ?? z);
     gl.uniform1f(focal, f);
-    gl.uniform1f(centro, objetivo);
-    gl.uniform1f(objetivoX, destinoX);
+    if (cam)
+      gl.uniform3f(mirada, Math.sin(cam.giro * rad), Math.tan(cam.tilt * rad), Math.cos(cam.giro * rad));
+    else gl.uniform3f(mirada, destinoX - x, objetivo - h, -z);
     gl.uniform3f(luz, lx, 0.62, lz);
     gl.uniform1f(relleno, intensidad / 100);
+    gl.uniform1f(indice, pulsacion ? 0 : -1);
     gl.uniform1i(sombra, 0);
-    gl.drawArrays(gl.TRIANGLES, 0, datos.length / 6);
-    gl.uniform1i(sombra, 1);
-    gl.drawArrays(gl.TRIANGLES, 0, personaje);
+    gl.uniform4f(modelo, 0, 0, 1, 0);
+    gl.uniform1i(interprete, 0);
+    if (!decorado) {
+      gl.drawArrays(gl.TRIANGLES, 0, fin);
+      gl.uniform1i(sombra, 1);
+      gl.drawArrays(gl.TRIANGLES, 0, personaje);
+      return;
+    }
+    // Una sola copia de cada malla en la GPU para todas las instancias y sus sombras.
+    gl.drawArrays(gl.TRIANGLES, personaje, fin - personaje);
+    const poses = decorado.objetos.map((o) => (o.tipo === 'actor' ? postura(o) : null));
+    for (const pase of pulsacion ? [0] : [0, 1]) {
+      gl.uniform1i(sombra, pase);
+      for (const [i, o] of decorado.objetos.entries()) {
+        if (pulsacion) gl.uniform1f(indice, i + 1);
+        const a = o.giro * rad,
+          k = o.escala / 100;
+        gl.uniform4f(modelo, o.x, o.z, k * Math.cos(a), k * Math.sin(a));
+        const pose = poses[i];
+        gl.uniform1i(interprete, pose ? 1 : 0);
+        if (pose) {
+          gl.uniform4fv(izq, pose.izq);
+          gl.uniform4fv(der, pose.der);
+          gl.uniform3f(gesto, (o.mirada ?? 0) * rad, (o.barbilla ?? 0) * rad, pose.baja);
+          const [r, g, b] = telas[o.traje ?? 0];
+          gl.uniform3f(vestuario, r / 255, g / 255, b / 255);
+        }
+        gl.drawArrays(gl.TRIANGLES, ...rangos[o.tipo]);
+      }
+    }
+    // Solo al pulsar. El búfer de profundidad descarta objetos que tapa el decorado.
+    if (pulsacion) {
+      const pixel = new Uint8Array(4);
+      gl.readPixels(pulsacion[0], pulsacion[1], 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel);
+      return pixel[1] === 255 && pixel[2] === 0 && pixel[0] <= decorado.objetos.length ? pixel[0] - 1 : -1;
+    }
   };
 }

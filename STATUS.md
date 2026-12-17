@@ -3,10 +3,11 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
-Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El plató 3D sigue en fabrica-lab.
+Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El Laboratorio incorpora las nueve mesas y el plató 3D de fabrica-lab con mejoras de navegación y grabación.
 Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue en el VPS pendiente de confirmar.
 
 ## Siguientes pasos
+- [ ] Probar /aprender?lab=studio en Safari y móvil físico con WebGL 2, arrastre y exportación.
 - [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 21-01-2027. Para el 28-01 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1). Ideas que quedaron fuera el 12-12: Go West, Salomé (1923), El estudiante de Praga (1913), The Big Parade, The Crowd, Neighbors, Greed; libros: Motion Picture Problems (Seabury, 1929), Modern Photoplay Writing (Dimick, 1922); revistas: Exhibitors Herald 1920-21, Motion Picture News 1927 y 1929, Photoplay 1922 y 1924.
 - [ ] Gemini CLI: instalarlo, registrar ProjectHub con `npm run instalar -- --clientes gemini` y probar una tarea pequeña siguiendo docs/trabajar-con-gemini.md.
 - [ ] (Opcional) GitHub: proteger `main` para que no acepte cambios con la CI en rojo (Settings → Branches → regla para main → exigir la comprobación «test-y-build»).
@@ -49,6 +50,11 @@ Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar).
 - [ ] Verificar en producción que /articles/nominaciones-goya-2027 incluye las 140 candidaturas enlazadas.
 
 ## Última sesión
+
+### 2026-12-17 · La Fábrica
+- Reunidas en una rama de revisión las nueve mesas y las tres portadas de próximos cursos con los cambios recientes de main. Se conserva el historial de main.
+- El plató espera a que arranque el codificador antes de reproducir la toma. Corregido el primer vídeo vacío de Chrome. Menú móvil desplazable con mesa activa visible y manual plegable.
+- 981 pruebas y comprobar en verde. Curso completo en Chrome. Lab en Chrome, Firefox y WebKit 2388, con vídeo WebM verificado en los dos primeros. WebKit 2405 no arrancó en Windows. Revisados cinco idiomas y seis anchos.
 
 ### 2026-12-17 · Cuadrículas adaptables
 - Las tarjetas de texto reparten el ancho de la última fila. Los carteles conservan su proporción y los huecos rayados quedan divididos en casillas. Corregidos desbordamientos en Buscar, Accesibilidad, Atlas, dosieres y revistas.
