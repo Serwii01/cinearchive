@@ -61,9 +61,19 @@ const articlePicks = articles.slice(0, 4).map((a) => ({ slug: a.slug, date: a.da
 // de los cuatro siguientes que lleva a todos los artículos. Las imágenes salen
 // de TMDB (cacheadas): si alguna falla, esa casilla va con grano y su título.
 const carouselArticles = articlePicks.slice(0, 3);
-const collage = await Promise.all(
-  articles.slice(3, 7).map(async (a) => ({ title: articleCopy(a, lang).title, img: await articleImage(a, lang) })),
-);
+// Las imágenes, la película del día y el foro no dependen entre sí.
+// Solo el enlace canónico tiene que esperar a conocer la película.
+const [collage, { film, filmHref }, foroHilos] = await Promise.all([
+  Promise.all(
+    articles.slice(3, 7).map(async (a) => ({ title: articleCopy(a, lang).title, img: await articleImage(a, lang) })),
+  ),
+  getFilmOfDay(lang).then(async (film) => {
+    if (!film) return { film, filmHref: null };
+    const titles = await savedTitles([film.tmdbId]);
+    return { film, filmHref: localizePath(lang, filmPathFor(film.tmdbId, lang, titles, film.title)) };
+  }),
+  listThreads({ limit: 3 }).catch(() => []),
+]);
 const slideCount = carouselArticles.length + (collage.length ? 1 : 0);
 const figurePicks = sample(figures, 6);
 const bookPicks = escaparate(books, sample(books, 8), 4);
@@ -72,14 +82,10 @@ const bookPicks = escaparate(books, sample(books, 8), 4);
 
 const manifestoCopy = manifesto[lang];
 
-const film = await getFilmOfDay(lang);
-
 // Foro en portada: las dos próximas sesiones del cineclub y los tres hilos con
 // movimiento más reciente. Si la base de datos falla, sale solo el cineclub.
 const foroAhora = Date.now();
 const foroSesiones = upcomingSessions(foroAhora, 2);
-const foroHilos = await listThreads({ limit: 3 }).catch(() => []);
-const filmHref = film ? localizePath(lang, filmPathFor(film.tmdbId, lang, await savedTitles([film.tmdbId]), film.title)) : null;
 
 // Datos estructurados de la home: WebSite (con cuadro de búsqueda) + Organization.
 // El logo va en PNG: Google no garantiza leer el SVG del favicon como logo.
@@ -301,7 +307,7 @@ const homeJsonLd = [
         bookPicks.map((b) => (
           <a href={localizePath(lang, `library/${b.id}`)} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
             <div class="aspect-[3/4] overflow-hidden border-b border-ink bg-charcoal">
-              <img src={bookCoverUrl(b.id)} alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-top" />
+              <img src={bookCoverUrl(b.id)} srcset={`/cinema/mini${bookCoverUrl(b.id)} 400w, ${bookCoverUrl(b.id)} 600w`} sizes="auto, (min-width: 768px) 25vw, 44vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-top" />
             </div>
             <div class="p-3">
               {esNovedad(b) && <span class="label mb-1 inline-block bg-ochre px-1.5 text-on-accent">{t('home.new')}</span>}
@@ -326,7 +332,7 @@ const homeJsonLd = [
           <a href={localizePath(lang, `cinema/${f.id}`)} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
             <div class="aspect-video overflow-hidden border-b border-ink bg-charcoal">
               {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
-              <img src={pdThumbUrl(f.id)} alt="" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+              <img src={pdThumbUrl(f.id)} srcset={`/cinema/mini${pdThumbUrl(f.id)} 400w, ${pdThumbUrl(f.id)} 800w`} sizes="auto, (min-width: 768px) 25vw, 72vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
             </div>
             <div class="p-3">
               {esNovedad(f) && <span class="label mb-1 inline-block bg-ochre px-1.5 text-on-accent">{t('home.new')}</span>}

@@ -40,20 +40,24 @@ export function montar(root: HTMLElement) {
   let base = foto();
   function persistir() {
     try {
-      localStorage.setItem(clave, foto());
+      localStorage.setItem(clave, base);
       estado.textContent = estado.dataset.ok!;
     } catch {
       estado.textContent = estado.dataset.error!;
     }
   }
-  function confirmar() {
-    if (foto() !== base) {
+  function guardar() {
+    const actual = foto();
+    if (actual !== base) {
       anterior.push(base);
       if (anterior.length > 60) anterior.shift();
       siguiente.length = 0;
-      base = foto();
+      base = actual;
       persistir();
     }
+  }
+  function confirmar() {
+    guardar();
     tabla();
   }
   function recuperar(de: string[], a: string[]) {
@@ -450,21 +454,31 @@ export function montar(root: HTMLElement) {
   function tabla() {
     const desplazamiento = marcas.scrollLeft;
     const nuevas = new Map<string, HTMLCanvasElement>();
+    const copias = new Map<string, HTMLCanvasElement>();
+    let ultimoPlano: Decorado | undefined;
     marcas.replaceChildren();
     toma.forEach(({ plato }, j) => {
       const b = document.createElement('button');
       b.textContent = '0' + (j + 1) + ' · ' + plato.cam.lens + ' mm';
       if (visor) {
-        const id = j + JSON.stringify(plato);
+        const plano = JSON.stringify(plato);
+        const id = j + plano;
         let mini = miniaturas.get(id);
         if (!mini) {
           mini = document.createElement('canvas');
           mini.width = 208;
           mini.height = 117;
-          const c = plato.cam;
-          visor(c.lens, 1, c.height, 0, 0, c.direction, c.fill, 0, plato);
-          mini.getContext('2d')?.drawImage(canvas, 0, 0, 208, 117);
+          // Al duplicar una marca basta copiar su miniatura. Cada botón
+          // necesita su propio canvas, pero no otro renderizado en WebGL.
+          const copia = copias.get(plano);
+          if (!copia) {
+            const c = plato.cam;
+            visor(c.lens, 1, c.height, 0, 0, c.direction, c.fill, 0, plato);
+            ultimoPlano = plato;
+          }
+          mini.getContext('2d')?.drawImage(copia ?? canvas, 0, 0, 208, 117);
         }
+        copias.set(plano, mini);
         nuevas.set(id, mini);
         b.prepend(mini);
       }
@@ -473,7 +487,14 @@ export function montar(root: HTMLElement) {
       marcas.append(b);
     });
     miniaturas = nuevas;
-    if (visor) pintar();
+    // Si la última miniatura ya dejó en pantalla la marca activa, no
+    // repetir el dibujo pendiente. Si no hubo miniaturas nuevas, actualizar()
+    // ya se encarga del visor en el próximo fotograma.
+    if (ultimoPlano) {
+      cancelAnimationFrame(raf);
+      raf = 0;
+      if (ultimoPlano !== escena) pintar();
+    }
     marcas.scrollLeft = desplazamiento;
     const activa = marcas.children[indice] as HTMLElement;
     const borde = activa.getBoundingClientRect(),
@@ -548,13 +569,13 @@ export function montar(root: HTMLElement) {
   rodar.onclick = () => (reloj ? parar() : reproducir());
   boton('anadir-marca').onclick = () => {
     toma.splice(indice + 1, 0, structuredClone(toma[indice]));
+    guardar();
     editar(indice + 1);
-    confirmar();
   };
   boton('quitar-marca').onclick = () => {
     toma.splice(indice, 1);
+    guardar();
     editar(Math.min(indice, toma.length - 1));
-    confirmar();
   };
   duracion.onchange = () => {
     toma[indice].segundos = Number(duracion.value);
