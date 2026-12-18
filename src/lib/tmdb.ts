@@ -194,10 +194,20 @@ registerCache({
   clear: () => translationsMemo.clear(),
 });
 
+// Para es y en solo se consultan los títulos. Importan todas las regiones,
+// incluso las que traen el título vacío (titlesFrom usa entonces el original).
+export function slimTranslations(rows: TmdbTranslation[]): TmdbTranslation[] {
+  const titles = rows
+    .filter((t) => t.iso_639_1 === 'es' || t.iso_639_1 === 'en')
+    .map(({ iso_639_1, iso_3166_1, data }) => ({ iso_639_1, iso_3166_1, data: { title: data?.title } }));
+  return [...titles, ...nativeTranslations(rows)];
+}
+
 export function getTranslations(id: number): Promise<TmdbTranslation[]> {
-  return translationsMemo.get(String(id), async () =>
-    (await tmdbFetch<{ translations?: TmdbTranslation[] }>(`/movie/${id}/translations`)).translations ?? [],
-  );
+  return translationsMemo.get(String(id), async () => {
+    const data = await tmdbFetch<{ translations?: TmdbTranslation[] }>(`/movie/${id}/translations`);
+    return slimTranslations(data.translations ?? []);
+  });
 }
 
 /**

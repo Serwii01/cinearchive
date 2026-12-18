@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
+import { titlesFrom } from '../src/lib/titles';
 import {
   posterUrl,
   posterSrcset,
@@ -8,12 +9,29 @@ import {
   toTmdbLang,
   director,
   slimMovie,
+  slimTranslations,
   discoverMovies,
   TMDB_IMG,
   localizeMovie,
   nativeLang,
   type TmdbMovie,
 } from '../src/lib/tmdb';
+
+it('al guardar traducciones mantiene las variantes regionales y los textos de los cinco idiomas', () => {
+  const rows = ['es-ES', 'es-MX', 'en-AU', 'ca-ES', 'gl-ES', 'eu-ES', 'de-DE'].map((code) => ({
+    iso_639_1: code.slice(0, 2),
+    iso_3166_1: code.slice(3),
+    data: { title: code === 'es-ES' ? '' : code, overview: 'Texto ' + code, tagline: 'Lema ' + code },
+  }));
+  const cached = slimTranslations(rows);
+  const movie = { original_title: 'Original' } as TmdbMovie;
+  expect(titlesFrom(movie, cached)).toEqual(titlesFrom(movie, rows));
+  expect(cached.map(t => t.iso_3166_1)).toEqual(['ES', 'MX', 'AU', 'ES', 'ES', 'ES']);
+  expect(cached[0].data).toEqual({ title: '' });
+  for (const lang of ['ca', 'gl', 'eu'] as const) {
+    expect(localizeMovie(movie, cached, lang)).toEqual(localizeMovie(movie, rows, lang));
+  }
+});
 
 describe('URLs de imágenes', () => {
   it('devuelve null si no hay ruta', () => {

@@ -37,8 +37,35 @@ export async function getPersonCached(id: number, locale: string): Promise<TmdbP
   return pendiente;
 }
 
+// Una persona puede tener cientos de créditos. Solo las recomendaciones por
+// director utilizan la sinopsis, el fondo y los géneros de cada película.
+export function slimPerson(person: TmdbPerson): TmdbPerson {
+  const { cast, crew } = person.movie_credits;
+  function credito(c: TmdbPersonCredit): TmdbPersonCredit {
+    return {
+      id: c.id,
+      title: c.title,
+      poster_path: c.poster_path,
+      release_date: c.release_date,
+      vote_count: c.vote_count,
+      vote_average: c.vote_average,
+      character: c.character,
+      order: c.order,
+      job: c.job,
+      department: c.department,
+    };
+  }
+  return {
+    ...person,
+    movie_credits: {
+      cast: cast.map(credito),
+      crew: crew.map((c) => c.job === 'Director' ? c : credito(c)),
+    },
+  };
+}
+
 async function cargaPersona(id: number, locale: string, key: string): Promise<TmdbPerson> {
-  const data = await getPerson(id, locale);
+  const data = slimPerson(await getPerson(id, locale));
   // «芥川龍之介» → Ryunosuke Akutagawa, con el original debajo del título.
   const latin = (await latinNames([data], 1)).get(id);
   if (latin) {

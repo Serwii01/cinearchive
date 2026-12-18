@@ -4,10 +4,14 @@
 
 ## Estado actual
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El Laboratorio incorpora las nueve mesas y el plató 3D de fabrica-lab con mejoras de navegación y grabación.
-Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue en el VPS pendiente de confirmar.
+Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue de 6e8a7da confirmado por Sergio y miniatura verificada en producción.
+
+### 18-12-2026 · RAM en codex/ram-cache-tmdb
+En rama local. Se conservan las 500 entradas y la caducidad de cada caché. Las traducciones retienen lo necesario para los cinco idiomas y los créditos conservan los datos completos de dirección para recomendaciones. Pasaron 984 pruebas y npm run comprobar.
+Medición local de memoria de objetos en Node con diez respuestas de TMDB por grupo repetidas diez veces. Traducciones de 4,61 a 0,17 MiB y personas de 15,83 a 6,34 MiB. Pendiente medir el efecto en el VPS con tráfico comparable. El CRM mostraba 444 MiB disponibles, 640 MiB de swap ocupados, app 171 MiB y dockerd 353 MB. Sin cambios de infraestructura.
 
 ### 17-12-2026 · Optimización en codex/optimizar-carga
-Pendiente de integrar. La compilación genera 325 miniaturas WebP para cine, revistas y libros. En Chrome local a 1280 × 840, las imágenes de la carga inicial de Cine abierto bajaron de 1,25 MB a 460 KB y las de Archivo de 845 a 391 KB. La portada consulta en paralelo el foro, las imágenes y la película del día.
+Integrado en main con CI verde. La compilación genera 325 miniaturas WebP para cine, revistas y libros. En Chrome local a 1280 × 840, las imágenes de la carga inicial de Cine abierto bajaron de 1,25 MB a 460 KB y las de Archivo de 845 a 391 KB. La portada consulta en paralelo el foro, las imágenes y la película del día.
 El plató reutiliza miniaturas de planos idénticos. Al duplicar cinco marcas, los repintados bajaron de 20 a 5. Pasaron npm run comprobar (982 pruebas), la revisión visual en Chrome con ancho móvil y las pruebas del Laboratorio con exportación WebM en Chrome y Firefox.
 
 ## Siguientes pasos
