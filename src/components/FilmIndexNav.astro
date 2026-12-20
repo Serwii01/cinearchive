@@ -1,0 +1,22 @@
+---
+import { filmGroups, groupLabel } from '../lib/filmindex';
+import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; active?: string }
+const { lang, active } = Astro.props;
+const t = useTranslations(lang);
+---
+<p class="mt-2 text-body-md text-charcoal">{t('films.indexHint')}</p>
+<nav aria-label={t('films.index')} class="mt-4 grid grid-cols-4 border-l border-t border-ink sm:grid-cols-7">
+  {filmGroups.map((key, i) => (
+    <a
+      href={localizePath(lang, 'films/' + key)}
+      aria-current={active === key ? 'page' : undefined}
+      class:list={[
+        'flex min-h-11 items-center justify-center border-b border-r border-ink font-mono text-sm no-underline hover:bg-ochre hover:text-on-accent',
+        i >= 12 && 'col-span-2 sm:col-span-1',
+        active === key ? 'bg-ink text-white' : 'bg-surface text-ink',
+      ]}
+    >{groupLabel(key)}</a>
+  ))}
+</nav>

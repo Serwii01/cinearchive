@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FilmIndexNav from '../../../components/FilmIndexNav.astro';
+import { filmGroups, groupLabel, indexFilms, filmsInGroup } from '../../../lib/filmindex';
+import { normalizeLang, localizePath, useTranslations } from '../../../i18n/ui';
+
+const lang = normalizeLang(Astro.params.lang);
+const t = useTranslations(lang);
+const group = Astro.params.group ?? '';
+if (!filmGroups.includes(group)) {
+  Astro.locals.notFound = true;
+  return Astro.rewrite('/404');
+}
+const films = filmsInGroup(await indexFilms(), lang, group);
+const title = t('films.index') + ' · ' + groupLabel(group);
+---
+<BaseLayout title={title} description={title + ' · ' + films.slice(0, 6).map(f => f.title).join(', ')} noindex={!films.length}>
+  <section class="frame py-8 md:py-12">
+    <a class="label" href={localizePath(lang, 'films')}>← {t('nav.films')}</a>
+    <h1 class="mt-5 text-display-mobile md:text-display-lg">{title}</h1>
+    <FilmIndexNav lang={lang} active={group} />
+    <p class="label mb-3 mt-8">{t('films.catalog')} · {films.length}</p>
+    <ul class="gap-x-8 sm:columns-2 lg:columns-3">
+      {films.map(f => (
+        <li class="break-inside-avoid border-t border-ink">
+          <a class="group flex items-baseline justify-between gap-3 py-3 text-ink no-underline" href={localizePath(lang, 'film/' + f.slug)}>
+            <span class="min-w-0 break-words font-display text-headline-md leading-tight underline-offset-4 group-hover:underline">{f.title}</span>
+            {f.year && <span class="font-mono text-meta-data text-muted">{f.year}</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+    {!films.length && <p>{t('films.noResults')}</p>}
+  </section>
+</BaseLayout>

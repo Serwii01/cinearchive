@@ -1,14 +1,14 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { savedTitles, filmPathFor } from '../../lib/filmlinks';
-import { getCatalog, localTitle } from '../../lib/catalog';
-import { normalizeLang, useTranslations, localizePath, type Lang } from '../../i18n/ui';
-import { filmSlug } from '../../lib/slug';
-import { pdFilms } from '../../lib/pdfilms';
-import { collections } from '../../lib/collections';
-import { figures } from '../../lib/figures';
-import { countryLabel } from '../../lib/atlas';
-import { getMovements } from '../../lib/movements';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
+import { getCatalog, localTitle } from '../../../lib/catalog';
+import { normalizeLang, useTranslations, localizePath, type Lang } from '../../../i18n/ui';
+import FilmIndexNav from '../../../components/FilmIndexNav.astro';
+import { pdFilms } from '../../../lib/pdfilms';
+import { collections } from '../../../lib/collections';
+import { figures } from '../../../lib/figures';
+import { countryLabel } from '../../../lib/atlas';
+import { getMovements } from '../../../lib/movements';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
@@ -66,7 +66,10 @@ const secciones = [
       }
     </nav>
 
-    <!-- Catálogo curado (filtro local sobre las 122 fichas del archivo) -->
+    <h2 class="mt-10 text-headline-lg text-ink">{t('films.index')}</h2>
+    <FilmIndexNav lang={lang} />
+
+    <!-- El filtro local solo afecta a la selección de la tabla. -->
     <div class="mt-12 flex flex-col gap-3 border-b border-ink pb-3 sm:flex-row sm:items-end sm:justify-between">
       <h2 class="text-headline-lg text-ink">{t('films.catalog')}</h2>
       <input

@@ -28,6 +28,8 @@ export const ui = {
     'films.intro':
       'Índice de referencia: {count} obras de cine catalogadas. Busca cualquier película arriba.',
     'films.catalog': 'Catálogo',
+    'films.index': 'Películas de la A a la Z',
+    'films.indexHint': 'Busca por la primera palabra sin contar el artículo. El padrino está en la P.',
     'films.search': 'Filtrar por título o director…',
     'films.colTitle': 'Título',
     'films.colDirector': 'Dirección',
@@ -1944,6 +1946,8 @@ export const ui = {
     'films.intro':
       'A reference index: {count} catalogued films. Search any film above.',
     'films.catalog': 'Catalogue',
+    'films.index': 'Films A to Z',
+    'films.indexHint': 'Skip the opening article. Look for The Godfather under G.',
     'films.search': 'Filter by title or director…',
     'films.colTitle': 'Title',
     'films.colDirector': 'Director',
@@ -3860,6 +3864,8 @@ export const ui = {
     'films.intro':
       'Índice de referencia: {count} obras de cine catalogadas. Busca calquera película arriba.',
     'films.catalog': 'Catálogo',
+    'films.index': 'Películas do A ao Z',
+    'films.indexHint': 'Busca pola primeira palabra sen contar o artigo. O padriño está no P.',
     'films.search': 'Filtrar por título ou dirección…',
     'films.colTitle': 'Título',
     'films.colDirector': 'Dirección',
@@ -5776,6 +5782,8 @@ export const ui = {
     'films.intro':
       'Erreferentziazko aurkibidea: {count} film katalogatuta. Bilatu edozein film goian.',
     'films.catalog': 'Katalogoa',
+    'films.index': 'Filmak A-tik Z-ra',
+    'films.indexHint': 'Hasierako artikulua ez da kontuan hartzen. El padrino P letran dago.',
     'films.search': 'Iragazi izenburuz edo zuzendariz…',
     'films.colTitle': 'Izenburua',
     'films.colDirector': 'Zuzendaritza',
@@ -7692,6 +7700,8 @@ export const ui = {
     'films.intro':
       'Índex de referència: {count} obres de cinema catalogades. Cerca qualsevol pel·lícula a dalt.',
     'films.catalog': 'Catàleg',
+    'films.index': 'Pel·lícules de la A a la Z',
+    'films.indexHint': 'Busca per la primera paraula sense comptar l’article. El padrí és a la P.',
     'films.search': 'Filtra per títol o direcció…',
     'films.colTitle': 'Títol',
     'films.colDirector': 'Direcció',

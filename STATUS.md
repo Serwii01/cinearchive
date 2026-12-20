@@ -6,6 +6,10 @@
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El Laboratorio incorpora las nueve mesas y el plató 3D de fabrica-lab con mejoras de navegación y grabación.
 Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue de 6e8a7da confirmado por Sergio y miniatura verificada en producción.
 
+### 20-12-2026 · Filmoteca y Search Console
+Índice A–Z integrado con los enlaces editoriales. Confirmado el SEO de 59e27cf en producción. La inspección de Todo sobre mi madre indicaba que Google la rastreó el 26 de septiembre sin indexarla. Google aceptó la solicitud de rastreo prioritario. En el informe del 14 de diciembre del sitemap de películas figuraban 178 URL indexadas, 4.359 descubiertas, 461 rastreadas sin indexar y dos redirecciones que ya responden 200. Revisar la evolución tras publicar el índice.
+El catálogo de 122 obras se conserva y se añaden 14 tramos A–Z por idioma con la misma selección y caché de seis horas del sitemap. En local, con datos de prueba derivados del sitemap, se comprobaron las 5.000 URL en español e inglés y los 70 tramos en cinco idiomas. Chrome y npm run comprobar en verde con 996 pruebas. Falta medir la primera consulta en frío en el VPS.
+
 ### 18-12-2026 · SEO de películas en codex/seo-fichas
 En rama local. Las fichas destacan título, año y Cine Archive. La descripción incluye dirección, reparto y disponibilidad o sinopsis. Dos artículos sobre los Óscar enlazan a Todo sobre mi madre en los cinco idiomas. La ficha de producción ya figuraba en el sitemap con URL canónica e indexación permitida.
 Comprobados en Chrome los diez enlaces y los metadatos de los cinco idiomas. Revisadas otras cuatro fichas y la disponibilidad por plan. npm run comprobar en verde con 993 pruebas. Tras publicar, comprobar en Search Console la URL /film/todo-sobre-mi-madre-99 y las consultas de título más marca.
@@ -20,7 +24,7 @@ El plató reutiliza miniaturas de planos idénticos. Al duplicar cinco marcas, l
 
 ### 20-12-2026 · Enlaces editoriales en codex/enlaces-editoriales
 Bloque independiente del índice A–Z, sobre 59e27cf. Las fichas enlazan a los artículos publicados que las citan mediante filmIds. El sitemap y las fichas comparten esa selección por día de Madrid. Se evita mezclar series y películas de TMDB con el mismo identificador. Se recuperan 56 enlaces al especial de los Goya y dos a artículos de los Óscar desde Todo sobre mi madre por idioma.
-Verificadas las 320 relaciones de los artículos con filmIds en los cinco idiomas. Pasan las 997 pruebas y npm run comprobar. Pendiente de integrar con codex/filmoteca-indice y comprobar ambos bloques juntos.
+Verificadas las 320 relaciones de los artículos con filmIds en los cinco idiomas. Pasan las 997 pruebas y npm run comprobar. Incluido en codex/filmoteca-indice junto con el índice A–Z.
 
 ## Siguientes pasos
 - [ ] Probar /aprender?lab=studio en Safari y móvil físico con WebGL 2, arrastre y exportación.
