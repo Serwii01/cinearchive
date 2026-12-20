@@ -55,6 +55,17 @@ describe('renderParagraph', () => {
     expect(html).toContain('<strong>A &amp; B</strong></a> y <strong>Otra</strong>');
   });
 
+  it.each(['la-bola-negra-oscar', 'oscar-pelicula-internacional'])('enlaza la película de Almodóvar desde %s', (slug) => {
+    const a = articleBySlug(slug)!;
+    for (const lang of LANGS) {
+      const title = lang === 'en' ? 'All About My Mother' : 'Todo sobre mi madre';
+      expect(a.filmIds?.[title]).toBe(99);
+      const links = new Map([[title, '/film/99']]);
+      const html = a.copy[lang].body.map(p => renderParagraph(p, links)).join('');
+      expect(html.match(/href="\/film\/99"/g)).toHaveLength(1);
+    }
+  });
+
   it('incluye una ficha por candidatura de los Goya en cada idioma', () => {
     const a = articles.find(a => a.slug === 'nominaciones-goya-2027')!;
     const links = new Map(Object.entries(a.filmIds!).map(([title, id]) => [title, `/film/${id}`] as const));

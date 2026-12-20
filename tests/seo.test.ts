@@ -126,7 +126,38 @@ describe('datos estructurados de Biblioteca, Hemeroteca y Glosario', () => {
   });
 });
 
-import { metaDescription } from '../src/lib/seo';
+import { filmMeta, metaDescription } from '../src/lib/seo';
+import { useTranslations, languages, type Lang } from '../src/i18n/ui';
+
+describe('metadatos de película', () => {
+  const ficha = {
+    title: 'Todo sobre mi madre', year: '1999', director: 'Pedro Almodóvar',
+    cast: ['Cecilia Roth', 'Marisa Paredes', 'Candela Peña'], country: 'España',
+    platforms: ['Netflix ', 'Netflix', 'Netflix Standard with Ads', 'Movistar Plus+'], overview: 'Manuela viaja a Barcelona.',
+  };
+
+  it('identifica la película sin repetir la marca que añade la plantilla', () => {
+    const meta = filmMeta({ ...ficha, lang: 'es', t: useTranslations('es') });
+    expect(meta.title).toBe('Todo sobre mi madre (1999)');
+    expect(meta.description).toBe('Todo sobre mi madre (1999), de Pedro Almodóvar. Con Cecilia Roth y Marisa Paredes. En España puedes verla en Netflix y Movistar Plus+.');
+  });
+
+  it('mantiene el plan concreto cuando no se ofrece la suscripción general', () => {
+    const meta = filmMeta({ ...ficha, lang: 'es', t: useTranslations('es'), platforms: ['Movistar Plus+ Ficción Total'] });
+    expect(meta.description).toContain('Movistar Plus+ Ficción Total');
+  });
+
+  it.each(Object.keys(languages) as Lang[])('conserva los datos disponibles en %s', (lang) => {
+    const t = useTranslations(lang);
+    const full = filmMeta({ ...ficha, lang, t });
+    expect(full.description).not.toMatch(/[{}]/);
+    expect(full.description).toContain('Pedro Almodóvar');
+    expect(full.description).toContain('Netflix');
+    const sparse = filmMeta({ ...ficha, lang, t, year: '', director: null, cast: [], platforms: [] });
+    expect(sparse.title).toBe(ficha.title);
+    expect(sparse.description).toBe(ficha.title + '. ' + ficha.overview);
+  });
+});
 
 describe('metaDescription', () => {
   it('deja igual lo corto, salvo espacios y comas con espacio delante', () => {

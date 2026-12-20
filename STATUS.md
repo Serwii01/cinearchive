@@ -6,6 +6,10 @@
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El Laboratorio incorpora las nueve mesas y el plató 3D de fabrica-lab con mejoras de navegación y grabación.
 Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue de 6e8a7da confirmado por Sergio y miniatura verificada en producción.
 
+### 18-12-2026 · SEO de películas en codex/seo-fichas
+En rama local. Las fichas destacan título, año y Cine Archive. La descripción incluye dirección, reparto y disponibilidad o sinopsis. Dos artículos sobre los Óscar enlazan a Todo sobre mi madre en los cinco idiomas. La ficha de producción ya figuraba en el sitemap con URL canónica e indexación permitida.
+Comprobados en Chrome los diez enlaces y los metadatos de los cinco idiomas. Revisadas otras cuatro fichas y la disponibilidad por plan. npm run comprobar en verde con 993 pruebas. Tras publicar, comprobar en Search Console la URL /film/todo-sobre-mi-madre-99 y las consultas de título más marca.
+
 ### 18-12-2026 · RAM en codex/ram-cache-tmdb
 En rama local. Se conservan las 500 entradas y la caducidad de cada caché. Las traducciones retienen lo necesario para los cinco idiomas y los créditos conservan los datos completos de dirección para recomendaciones. Pasaron 984 pruebas y npm run comprobar.
 Medición local de memoria de objetos en Node con diez respuestas de TMDB por grupo repetidas diez veces. Traducciones de 4,61 a 0,17 MiB y personas de 15,83 a 6,34 MiB. Pendiente medir el efecto en el VPS con tráfico comparable. El CRM mostraba 444 MiB disponibles, 640 MiB de swap ocupados, app 171 MiB y dockerd 353 MB. Sin cambios de infraestructura.

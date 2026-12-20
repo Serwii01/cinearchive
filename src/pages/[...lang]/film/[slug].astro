@@ -13,7 +13,7 @@ import { normalizeLang, locales, useTranslations, localizePath, type Lang } from
 import { resolveBackLink } from '../../../lib/backlink';
 import { getFilm } from '../../../lib/films';
 import { translateAwards } from '../../../lib/omdb';
-import { movieLd, breadcrumbLd } from '../../../lib/seo';
+import { movieLd, breadcrumbLd, filmMeta } from '../../../lib/seo';
 import { pdFilmByTmdbId, pdThumbUrl } from '../../../lib/pdfilms';
 import { filmIndexable, isAdult } from '../../../lib/indexable';
 import { getWatchPrefs, watchNow } from '../../../lib/myplatforms';
@@ -152,23 +152,13 @@ const chip = enMias.length
     ? { ...watchGroups[0], mia: false }
     : null;
 
-// Título y descripción para buscadores. «Dónde ver Up» es de lo que más se
-// busca sobre una película, y la ficha ya tiene la respuesta: va en el título
-// y, si está en alguna plataforma, al principio de la descripción (con el
-// país, que es el que ve quien llega sin sesión). Luego, la sinopsis.
-const seoTitle = year ? t('film.seoTitle').replace('{title}', tmdb.title).replace('{year}', year) : tmdb.title;
-const seoPlataformas = watchNow(watch, []).map((p) => p.name.trim());
-const seoDesc = [
-  seoPlataformas.length
-    ? t('film.seoWatch')
-        .replace('{title}', tmdb.title)
-        .replace('{country}', countryName(DEFAULT_REGION, lang))
-        .replace('{list}', seoPlataformas.slice(0, 4).join(', '))
-    : '',
-  tmdb.overview ?? '',
-]
-  .filter(Boolean)
-  .join(' ');
+const { title: seoTitle, description: seoDesc } = filmMeta({
+  lang, t, title: tmdb.title, year, director: dir,
+  cast: (tmdb.credits?.cast ?? []).slice(0, 2).map((c) => c.name),
+  country: countryName(DEFAULT_REGION, lang),
+  platforms: watchNow(watch, []).map((p) => p.name),
+  overview: tmdb.overview,
+});
 
 // Estado actual del usuario para esta película (si hay sesión).
 let userState: {

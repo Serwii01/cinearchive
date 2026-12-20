@@ -2,7 +2,48 @@
 // que BaseLayout serializa en <script type="application/ld+json">. Todas las URLs deben
 // ser absolutas: las páginas las resuelven con new URL(path, Astro.site).
 
+import type { Lang, UIKey } from '../i18n/ui';
+
 type Json = Record<string, unknown>;
+
+const filmLists = new Map<Lang, Intl.ListFormat>();
+
+/** La ficha se identifica por título y año incluso si cambia de plataforma.
+ * BaseLayout añade la marca. Se priorizan datos propios de la película antes
+ * de las plataformas y se usa la sinopsis si no hay disponibilidad. */
+export function filmMeta(opts: {
+  lang: Lang;
+  t: (key: UIKey) => string;
+  title: string;
+  year: string;
+  director: string | null;
+  cast: string[];
+  country: string;
+  platforms: string[];
+  overview?: string | null;
+}) {
+  const { t, lang, director, country } = opts;
+  const title = opts.year ? `${opts.title} (${opts.year})` : opts.title;
+  let list = filmLists.get(lang);
+  if (!list) {
+    list = new Intl.ListFormat(lang, { type: 'conjunction' });
+    filmLists.set(lang, list);
+  }
+  const pair = (names: string[]) => list.format([...new Set(names.map(s => s.trim()).filter(Boolean))].slice(0, 2));
+  const actors = pair(opts.cast);
+  // Si figuran Netflix y Netflix Standard with Ads, basta con la primera.
+  // Si solo está disponible un plan concreto, conservamos su nombre completo.
+  const names = opts.platforms.map(name => name.trim()).filter(Boolean);
+  const platforms = pair(names.filter(name => !names.some(base => name.startsWith(base + ' '))));
+  const description = [
+    director ? t('film.seoDirected').replace('{title}', () => title).replace('{director}', () => director) : title + '.',
+    actors && t('film.seoCast').replace('{cast}', () => actors),
+    platforms
+      ? t('film.seoWatch').replace('{country}', () => country).replace('{list}', () => platforms)
+      : opts.overview,
+  ].filter(Boolean).join(' ');
+  return { title, description };
+}
 
 /**
  * WebSite + cuadro de búsqueda de sitio (sitelinks searchbox) para la home.
