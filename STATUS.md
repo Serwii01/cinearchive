@@ -18,6 +18,10 @@ Medición local de memoria de objetos en Node con diez respuestas de TMDB por gr
 Integrado en main con CI verde. La compilación genera 325 miniaturas WebP para cine, revistas y libros. En Chrome local a 1280 × 840, las imágenes de la carga inicial de Cine abierto bajaron de 1,25 MB a 460 KB y las de Archivo de 845 a 391 KB. La portada consulta en paralelo el foro, las imágenes y la película del día.
 El plató reutiliza miniaturas de planos idénticos. Al duplicar cinco marcas, los repintados bajaron de 20 a 5. Pasaron npm run comprobar (982 pruebas), la revisión visual en Chrome con ancho móvil y las pruebas del Laboratorio con exportación WebM en Chrome y Firefox.
 
+### 20-12-2026 · Enlaces editoriales en codex/enlaces-editoriales
+Bloque independiente del índice A–Z, sobre 59e27cf. Las fichas enlazan a los artículos publicados que las citan mediante filmIds. El sitemap y las fichas comparten esa selección por día de Madrid. Se evita mezclar series y películas de TMDB con el mismo identificador. Se recuperan 56 enlaces al especial de los Goya y dos a artículos de los Óscar desde Todo sobre mi madre por idioma.
+Verificadas las 320 relaciones de los artículos con filmIds en los cinco idiomas. Pasan las 997 pruebas y npm run comprobar. Pendiente de integrar con codex/filmoteca-indice y comprobar ambos bloques juntos.
+
 ## Siguientes pasos
 - [ ] Probar /aprender?lab=studio en Safari y móvil físico con WebGL 2, arrastre y exportación.
 - [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 21-01-2027. Para el 28-01 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1). Ideas que quedaron fuera el 12-12: Go West, Salomé (1923), El estudiante de Praga (1913), The Big Parade, The Crowd, Neighbors, Greed; libros: Motion Picture Problems (Seabury, 1929), Modern Photoplay Writing (Dimick, 1922); revistas: Exhibitors Herald 1920-21, Motion Picture News 1927 y 1929, Photoplay 1922 y 1924.

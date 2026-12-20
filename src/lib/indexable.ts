@@ -21,7 +21,7 @@ import timeline from '../data/timeline.json';
 import catalog from '../data/films.json';
 import awards from '../data/awards.json';
 import figures from '../data/figures.json';
-import { articles } from '../data/articles';
+import { articlesByFilm } from './articles';
 import type { Lang } from '../i18n/ui';
 
 /**
@@ -50,16 +50,15 @@ function recoger(nodo: unknown, out: Set<number>, claves = ['tmdbId', 'tmdbIds',
 }
 
 let peliculas: Set<number> | null = null;
+let ultimasCitas: ReturnType<typeof articlesByFilm> | undefined;
 /** Películas que el archivo trata por su cuenta: Cine abierto, colecciones, atlas, artículos, palmarés… */
 export function curatedFilmIds(): Set<number> {
-  if (!peliculas) {
+  const citas = articlesByFilm();
+  if (!peliculas || citas !== ultimasCitas) {
     peliculas = new Set<number>();
     for (const d of [pdfilms, collections, movements, timeline, catalog, awards]) recoger(d, peliculas);
-    for (const a of articles) {
-      recoger(a.related ?? [], peliculas);
-      if (a.cover?.tmdbId && (a.cover.kind ?? 'movie') === 'movie') peliculas.add(a.cover.tmdbId);
-      if (a.gallery?.kind === 'movie') for (const it of a.gallery.items) peliculas.add(it.tmdbId);
-    }
+    for (const id of citas.keys()) peliculas.add(id);
+    ultimasCitas = citas;
   }
   return peliculas;
 }
@@ -87,10 +86,6 @@ export function filmIndexable(
   return (m.vote_count ?? 0) >= MIN_VOTOS;
 }
 
-/** ¿Cuenta esta película para dar peso a quien la dirige o la encabeza? */
-const peliConPeso = (c: { id: number; vote_count?: number }): boolean =>
-  curatedFilmIds().has(c.id) || (c.vote_count ?? 0) >= MIN_VOTOS;
-
 /**
  * ¿Ha dirigido o encabezado el reparto de alguna película que ofrecemos? Es el
  * mismo criterio con el que sitemap-people.xml elige a quién listar.
@@ -99,6 +94,9 @@ export function personaConPeso(credits: {
   cast: { id: number; vote_count?: number; order?: number }[];
   crew: { id: number; vote_count?: number; job?: string }[];
 }): boolean {
+  const curadas = curatedFilmIds();
+  const peliConPeso = (c: { id: number; vote_count?: number }) =>
+    curadas.has(c.id) || (c.vote_count ?? 0) >= MIN_VOTOS;
   return (
     credits.crew.some((c) => c.job === 'Director' && peliConPeso(c)) ||
     credits.cast.some((c) => (c.order ?? 99) <= MAX_PUESTO && peliConPeso(c))

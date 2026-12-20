@@ -1,6 +1,6 @@
 import { collections, collectionTitle } from './collections';
 import { dossiers, dossierCopy } from './dossiers';
-import { publishedArticles, articleCopy } from './articles';
+import { articlesByFilm, articleCopy } from './articles';
 import { getMovements } from './movements';
 import { localizePath, type Lang } from '../i18n/ui';
 
@@ -8,13 +8,10 @@ import { localizePath, type Lang } from '../i18n/ui';
  * Dónde aparece una película dentro del trabajo de la casa.
  *
  * Las colecciones guardan `tmdbIds`, los dosieres una lista de películas con su
- * nota y los artículos sus `related` (más la portada y la galería). Las tres
+ * nota y los artículos sus películas citadas. Las tres
  * apuntan a la ficha, pero la ficha no apuntaba a ninguna: quien llegaba a «El
  * séptimo sello» por una búsqueda no se enteraba de que hay una colección
  * entera sobre Bergman. Esto es el enlace de vuelta.
- *
- * Es una pasada sobre listas cortas (41 movimientos del atlas, 20 colecciones, 2 dosieres, 15
- * artículos): no hace falta índice ni caché.
  */
 export type MentionKind = 'movement' | 'collection' | 'dossier' | 'article';
 
@@ -65,18 +62,12 @@ export function mentionsOf(tmdbId: number, lang: Lang): Mention[] {
     }
   }
 
-  for (const a of publishedArticles()) {
-    const citada =
-      a.related?.includes(tmdbId) ||
-      a.cover?.tmdbId === tmdbId ||
-      a.gallery?.items.some((g) => g.tmdbId === tmdbId);
-    if (citada) {
-      salida.push({
-        kind: 'article',
-        href: localizePath(lang, `articles/${a.slug}`),
-        title: articleCopy(a, lang).title,
-      });
-    }
+  for (const a of articlesByFilm().get(tmdbId) ?? []) {
+    salida.push({
+      kind: 'article',
+      href: localizePath(lang, `articles/${a.slug}`),
+      title: articleCopy(a, lang).title,
+    });
   }
 
   return salida;
