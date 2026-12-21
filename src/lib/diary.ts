@@ -23,3 +23,13 @@ export function monthLabel(month: string, lang: string): string {
   const s = fechaFmt(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d);
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
+
+/** La ficha necesita una fecha válida después de borrar un pase del diario.
+ * Las filas vienen bloqueadas, de la más reciente a la más antigua. */
+export function viewingRemoval<T extends { id: number }>(dates: T[], id: number) {
+  const target = dates.find(v => v.id === id);
+  if (!target) return { error: 'not_found' } as const;
+  const latest = dates.find(v => v.id !== id);
+  if (!latest) return { error: 'last_viewing' } as const;
+  return { target, latest } as const;
+}

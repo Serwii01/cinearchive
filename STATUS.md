@@ -3,6 +3,11 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 21-12-2026 · Diario y caché de Cine abierto en codex/diario-cache-cine
+Sergio confirmó el despliegue de cc15425. Se permiten emojis en cualquier texto de los usuarios, incluidas reseñas y biografías. La regla de los SVG es para la interfaz y el contenido propio.
+El único visionado se conserva mientras la película esté vista. Para eliminarla entera se usa «Quitar» con confirmación. El diario, los perfiles, la actividad, la exportación y el resumen anual calculan los revisionados por fecha, conservando las marcas previas de Letterboxd. Sin migración ni cambios en producción. Los filtros de Pendientes y Para volver a ver muestran el recuento filtrado y permiten quitar el filtro incluso con cero resultados.
+Cine abierto comparte los estilos de las tarjetas. Con el build local, en castellano baja de 547.442 a 373.209 bytes de HTML y en los cinco idiomas la segunda petición anónima da HIT. Siguen las 333 tarjetas, verificadas en Chrome de 320 a 1366 px. El palmarés reutiliza el SVG de enlace. Sin subir los límites de caché. Probados en PostgreSQL local los borrados simultáneos, las fechas desordenadas, la importación, la exportación y los filtros al cambiar de plataforma. npm run comprobar en verde con 1.015 pruebas. Sergio autorizó integrar los cambios en main. Despliegue manual tras comprobar la CI.
+
 ### 21-12-2026 · Iconos en codex/iconos-sin-emoji
 Sergio confirmó el despliegue de f72c69d (Archivo y palmarés). En la interfaz y el contenido de Cine Archive se usan iconos SVG, sin emojis. Para nuevos controles reutilizar src/lib/ui/icons.ts. tests/icons.test.ts revisa src y public, incluidos textos traducidos y entidades numéricas. No se filtran aportaciones de usuarios ni datos de terceros en tiempo de ejecución.
 Probados en Chrome local el menú, palmarés, fichas, portada y varias páginas privadas con cuenta de prueba. npm run comprobar en verde con 1.011 pruebas. Sergio autorizó integrar los cambios en main. Despliegue manual tras comprobar la CI.

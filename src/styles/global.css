@@ -109,6 +109,22 @@
 }
 
 @layer components {
+  /* Cine abierto y YouTube comparten cientos de tarjetas. Mantener el estilo
+     aquí ahorra repetir las mismas utilidades en cada respuesta HTML. */
+  .cine-card { @apply h-full flex-col bg-surface; }
+  .cine-card > a { @apply flex h-full flex-col no-underline; }
+  .cine-head { @apply flex items-center justify-between gap-2 border-b border-ink px-3 py-2; }
+  .cine-head > :last-child { @apply shrink-0 font-mono text-meta-data text-muted; }
+  .cine-frame { @apply aspect-video overflow-hidden border-b border-ink bg-charcoal; }
+  .cine-frame img { @apply h-full w-full object-cover transition-transform duration-300; }
+  .cine-card:hover img { @apply scale-105; }
+  .cine-body { @apply flex flex-1 flex-col p-3; }
+  .cine-title { @apply font-display text-body-lg font-medium leading-tight text-ink transition-colors; }
+  .cine-card:hover h3 { @apply text-muted; }
+  .cine-meta { @apply mt-1 font-mono text-meta-data text-muted; }
+  .cine-blurb { @apply mt-2 text-body-md text-charcoal; }
+  .cine-tags { @apply mt-auto pt-3 font-mono text-meta-data uppercase tracking-[0.06em] text-muted; }
+
   /*
    * Cuadrícula con filetes de 1 px entre celdas (el sello de la casa).
    *

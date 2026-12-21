@@ -44,10 +44,11 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
           {fecha(v.watchedOn)}
           {v.rewatch && <span class="ml-2 text-muted"><Fragment set:html={iconSvg('again')} /> {t('diary.rewatch')}</span>}
         </span>
-        <button type="button" data-del class="tap px-2 font-mono text-meta-data text-muted hover:text-error" aria-label={t('diary.delete')}>×</button>
+        <button hidden={viewings.length < 2} type="button" data-del class="tap px-2 font-mono text-meta-data text-muted hover:text-error" aria-label={t('diary.delete')}>×</button>
       </li>
     ))}
   </ul>
+  <p data-only class="px-3 py-2 text-meta-data text-muted" hidden={viewings.length !== 1}>{t('diary.onlyViewing')}</p>
   {/* Sin visionados, en vez de un formulario: cómo se apunta. */}
   <p data-empty class="px-3 py-2 font-mono text-meta-data text-muted" hidden={viewings.length > 0}>{t('diary.rateToLog')}</p>
   {/* Volver a verla: solo si ya hay un visionado (el primero sale de puntuar). */}
@@ -68,6 +69,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
       const tmdbId = Number(d.tmdbId);
       const list = this.querySelector<HTMLUListElement>('[data-list]')!;
       const count = this.querySelector('[data-count]')!;
+      const only = this.querySelector<HTMLElement>('[data-only]')!;
       const empty = this.querySelector<HTMLElement>('[data-empty]')!;
       const msg = this.querySelector('[data-msg]')!;
       const lang = document.documentElement.lang || 'es';
@@ -87,6 +89,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
       dayInput.max = hoyLocal();
       const recount = () => {
         count.textContent = String(list.children.length);
+        only.hidden = list.children.length !== 1;
         empty.hidden = list.children.length > 0;
         again.hidden = list.children.length === 0;
       };
@@ -111,23 +114,39 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
         document.dispatchEvent(new CustomEvent('film:saved', { detail: { tmdbId, logged: true } }));
       });
 
-      const wireDelete = (li: HTMLElement) =>
-        li.querySelector('[data-del]')?.addEventListener('click', async () => {
-          const res = await fetch('/api/me/viewings', {
-            method: 'DELETE',
-            headers: { 'content-type': 'application/json' },
-            body: JSON.stringify({ id: Number(li.dataset.id) }),
-          });
-          if (res.ok) { li.remove(); recount(); } else say(d.lError!);
+      const wireDelete = (li: HTMLElement) => {
+        const button = li.querySelector<HTMLButtonElement>('[data-del]')!;
+        button.addEventListener('click', async () => {
+          button.disabled = true;
+          try {
+            const res = await fetch('/api/me/viewings', {
+              method: 'DELETE',
+              headers: { 'content-type': 'application/json' },
+              body: JSON.stringify({ id: Number(li.dataset.id) }),
+            });
+            // Otra pestaña puede haber borrado un pase. Volver a leer también
+            // actualiza la marca de revisionado al borrar la primera fecha.
+            if (!res.ok && res.status !== 409 && res.status !== 404) return say(d.lError!);
+            const { reviewedAt } = await res.json();
+            document.dispatchEvent(new CustomEvent('film:saved', { detail: { tmdbId, reviewedAt } }));
+          } catch {
+            say(d.lError!);
+          } finally {
+            button.disabled = false;
+          }
         });
+      };
       list.querySelectorAll<HTMLElement>('li').forEach(wireDelete);
 
       // Al puntuar en FilmControls el servidor apunta el primer visionado: se
       // vuelve a pedir la lista (es corta) y se repinta con lo que diga él.
+      let revision = 0;
       document.addEventListener('film:saved', async (e) => {
         if ((e as CustomEvent<{ tmdbId: number }>).detail?.tmdbId !== tmdbId) return;
-        const all = await fetch(`/api/me/viewings?tmdbId=${tmdbId}`).then((r) => r.json()).catch(() => null);
-        if (!all) return;
+        const request = ++revision;
+        const all = await fetch(`/api/me/viewings?tmdbId=${tmdbId}`).then(r => r.ok ? r.json() : null).catch(() => null);
+        if (request !== revision) return;
+        if (!all) return say(d.lError!);
         const mine: { id: number; watchedOn: string; rewatch: boolean }[] = all.viewings ?? [];
         list.replaceChildren(
           ...mine.map((v) => {
@@ -147,6 +166,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
             }
             const del = document.createElement('button');
             del.type = 'button';
+            del.hidden = mine.length < 2;
             del.dataset.del = '';
             del.className = 'tap px-2 font-mono text-meta-data text-muted hover:text-error';
             del.setAttribute('aria-label', d.lDelete!);

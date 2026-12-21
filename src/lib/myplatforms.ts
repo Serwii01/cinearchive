@@ -88,7 +88,7 @@ export function filterPlatforms<T extends {tmdbId: number}>(
       providers.set(p.id, {name:p.name, count:(providers.get(p.id)?.count ?? 0) + 1});
     }
   }
-  const selected = requested === 'now' || providers.has(Number(requested)) ? requested : null;
+  const selected = requested === 'now' || (providers.has(Number(requested)) && String(Number(requested)) === requested) ? requested : null;
   const matches = !selected ? items : items.filter(item => {
     const now = options.get(item.tmdbId)?.now ?? [];
     return selected === 'now' ? now.length > 0 : now.some(p => p.id === Number(selected));

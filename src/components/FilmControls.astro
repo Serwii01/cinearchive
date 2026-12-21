@@ -270,7 +270,12 @@ const t = useTranslations(lang);
 
       document.addEventListener('film:saved', event => {
         const detail = (event as CustomEvent).detail;
-        if (detail?.logged && detail.tmdbId === tmdbId) {
+        if (detail?.tmdbId !== tmdbId) return;
+        if (detail.reviewedAt) {
+          reviewed = detail.reviewedAt;
+          this.querySelector<HTMLInputElement>('[data-reviewed]')!.value = reviewed;
+        }
+        if (detail.logged) {
           again = false;
           status = 'seen';
           render();

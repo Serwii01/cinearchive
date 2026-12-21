@@ -8,6 +8,7 @@
  * en cine».
  */
 import { and, desc, eq, gte, lt, sql } from 'drizzle-orm';
+import { viewingRemoval } from './diary';
 import { db } from '../db/client';
 import { userFilms, userGoals, userViewings } from '../db/schema';
 import { invalidateRecommendations } from './recs';
@@ -26,11 +27,23 @@ export interface Viewing {
   source: string;
 }
 
-const cols = {
+// El orden es el de las fechas incluso al filtrar por año o paginar. El índice
+// (usuario, película, día) permite comprobarlo sin cargar el historial entero.
+// Letterboxd puede marcar una repetición cuyo primer pase no está en el diario.
+export const isRewatch = sql<boolean>`(
+  (${userViewings.source} = 'letterboxd' and ${userViewings.rewatch}) or exists (
+    select 1 from ${userViewings} anterior
+    where anterior.user_id = ${userViewings}.user_id
+      and anterior.tmdb_id = ${userViewings}.tmdb_id
+      and anterior.watched_on < ${userViewings}.watched_on
+  )
+)`;
+
+export const viewingColumns = {
   id: userViewings.id,
   tmdbId: userViewings.tmdbId,
   watchedOn: userViewings.watchedOn,
-  rewatch: userViewings.rewatch,
+  rewatch: isRewatch,
   rating: userViewings.rating,
   source: userViewings.source,
 };
@@ -40,13 +53,13 @@ export async function listViewings(userId: string, year?: number): Promise<Viewi
   const where = year
     ? and(eq(userViewings.userId, userId), gte(userViewings.watchedOn, `${year}-01-01`), lt(userViewings.watchedOn, `${year + 1}-01-01`))
     : eq(userViewings.userId, userId);
-  return db.select(cols).from(userViewings).where(where).orderBy(desc(userViewings.watchedOn), desc(userViewings.id));
+  return db.select(viewingColumns).from(userViewings).where(where).orderBy(desc(userViewings.watchedOn), desc(userViewings.id));
 }
 
 /** Visionados de una película, para su ficha. */
 export async function filmViewings(userId: string, tmdbId: number): Promise<Viewing[]> {
   return db
-    .select(cols)
+    .select(viewingColumns)
     .from(userViewings)
     .where(and(eq(userViewings.userId, userId), eq(userViewings.tmdbId, tmdbId)))
     .orderBy(desc(userViewings.watchedOn));
@@ -73,17 +86,12 @@ export async function addViewing(
   watchedOn: string,
   opts: { rating?: number | null; source?: string } = {},
 ): Promise<boolean> {
-  const [prev] = await db
-    .select({ n: sql<number>`count(*)::int` })
-    .from(userViewings)
-    .where(and(eq(userViewings.userId, userId), eq(userViewings.tmdbId, tmdbId), lt(userViewings.watchedOn, watchedOn)));
   const inserted = await db
     .insert(userViewings)
     .values({
       userId,
       tmdbId,
       watchedOn,
-      rewatch: Number(prev?.n ?? 0) > 0,
       rating: opts.rating ?? null,
       source: opts.source ?? 'manual',
     })
@@ -166,14 +174,29 @@ export async function moveOnlyViewing(userId: string, tmdbId: number, watchedOn:
   invalidateViewer(userId);
 }
 
-/** Borra un visionado del usuario. Devuelve false si no era suyo o no existía. */
-export async function deleteViewing(userId: string, id: number): Promise<boolean> {
-  const del = await db
-    .delete(userViewings)
-    .where(and(eq(userViewings.id, id), eq(userViewings.userId, userId)))
-    .returning({ id: userViewings.id });
-  if (del.length) invalidateViewer(userId);
-  return del.length > 0;
+/** «Quitar» en la ficha es la única acción que elimina el último pase y la película. */
+export async function deleteViewing(userId: string, id: number) {
+  const result = await db.transaction(async tx => {
+    // Bloquear en el mismo orden evita que dos pestañas borren a la vez los dos últimos pases.
+    const film = tx.select({ tmdbId: userViewings.tmdbId }).from(userViewings)
+      .where(and(eq(userViewings.userId, userId), eq(userViewings.id, id)));
+    const dates = await tx.select({ id: userViewings.id, day: userViewings.watchedOn, tmdbId: userViewings.tmdbId })
+      .from(userViewings)
+      .where(and(eq(userViewings.userId, userId), eq(userViewings.tmdbId, film)))
+      .orderBy(desc(userViewings.watchedOn)).for('update');
+    const removal = viewingRemoval(dates, id);
+    if ('error' in removal) return removal;
+    const { target, latest } = removal;
+    await tx.delete(userViewings).where(and(eq(userViewings.userId, userId), eq(userViewings.id, id)));
+    // No reenviar desde la ficha la fecha borrada al puntuar el pase que queda.
+    const updated = await tx.update(userFilms).set({ reviewedAt: new Date(latest.day + 'T12:00:00Z') })
+      .where(and(eq(userFilms.userId, userId), eq(userFilms.tmdbId, target.tmdbId),
+        sql`${userFilms.reviewedAt}::date = ${target.day}::date`))
+      .returning({ id: userFilms.tmdbId });
+    return { ok: true, reviewedAt: updated.length ? latest.day : undefined } as const;
+  });
+  if ('ok' in result) invalidateViewer(userId);
+  return result;
 }
 
 /** Lo que depende de los visionados y hay que recalcular al cambiarlos. */

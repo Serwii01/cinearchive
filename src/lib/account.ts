@@ -5,6 +5,7 @@
  * (para ofrecer cambiarla o pedirla al borrar).
  */
 import { and, eq, inArray, or } from 'drizzle-orm';
+import { viewingColumns } from './viewings';
 import { db } from '../db/client';
 import {
   account,
@@ -96,7 +97,7 @@ export async function exportUserData(userId: string) {
   const [p] = await db.select().from(profile).where(eq(profile.userId, userId)).limit(1);
   const [prefs] = await db.select().from(userPreferences).where(eq(userPreferences.userId, userId)).limit(1);
   const films = await db.select().from(userFilms).where(eq(userFilms.userId, userId));
-  const viewings = await db.select().from(userViewings).where(eq(userViewings.userId, userId)).orderBy(userViewings.watchedOn);
+  const viewings = await db.select(viewingColumns).from(userViewings).where(eq(userViewings.userId, userId)).orderBy(userViewings.watchedOn);
   const lists = await db.select().from(userLists).where(eq(userLists.userId, userId));
   const listFilms = lists.length
     ? await db.select().from(userListFilms).where(inArray(userListFilms.listId, lists.map((l) => l.id)))
@@ -140,7 +141,7 @@ export async function exportUserData(userId: string) {
     profile: (p as Row) ?? null,
     preferences: (prefs as Row) ?? null,
     films: films as Row[],
-    viewings: viewings as Row[],
+    viewings,
     lists: lists as Row[],
     listFilms: listFilms as Row[],
     following,

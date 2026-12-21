@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
-import { and, eq, inArray, sql } from 'drizzle-orm';
+import { and, eq, inArray } from 'drizzle-orm';
 import { db } from '../../../../db/client';
 import { userFilms, userViewings } from '../../../../db/schema';
 import { mergeFilm } from '../../../../lib/letterboxd';
@@ -83,15 +83,7 @@ export const POST: APIRoute = async ({ locals, request }) => {
         viewings += ins.length;
       }
     }
-    // Revisionado = Letterboxd lo dice o hay un visionado anterior aquí. Se
-    // recalcula al final porque una tanda puede traer visionados más antiguos
-    // que los que ya había.
-    await tx.execute(sql`
-      UPDATE ${userViewings} v SET rewatch = true
-      WHERE v.user_id = ${userId} AND v.rewatch = false AND EXISTS (
-        SELECT 1 FROM ${userViewings} w
-        WHERE w.user_id = v.user_id AND w.tmdb_id = v.tmdb_id AND w.watched_on < v.watched_on
-      )`);
+    // Solo se almacena la marca del archivo. isRewatch resuelve las fechas al leer.
   });
 
   invalidateViewer(userId);

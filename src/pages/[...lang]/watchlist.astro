@@ -50,7 +50,8 @@ const briefs = await getFilmsBrief(current.map(r => r.tmdbId), lang);
 const prefs = await getWatchPrefs(userId);
 const withPlatforms = active === 'want' || active === 'again';
 const options = await platformOptions(withPlatforms ? current.map(r => r.tmdbId) : [], prefs);
-const {available, providers, selected} = filterPlatforms(current, options, Astro.url.searchParams.get('provider'));
+const requestedProvider = withPlatforms ? Astro.url.searchParams.get('provider') : null;
+const {available, providers, selected, matches} = filterPlatforms(current, options, requestedProvider);
 const nowLabel = prefs.providers.length ? t('watchlist.onMyPlatforms') : t('watchlist.streamingNow');
 
 // Listas personalizadas del usuario (junto a las de estado).
@@ -126,7 +127,7 @@ const tabs = [
       const items = current;
       return items.length > 0 ? (
         <div class="mt-6">
-          <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{g.label} <span class="label">· {items.length}</span></h2>
+          <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{g.label} <span class="label">· <span id="visible-count" aria-live="polite">{matches.length}</span></span></h2>
           {withPlatforms && (
             <div class="mt-4 flex flex-wrap items-center gap-3">
               {available === 0 && <span class="label">{nowLabel} · 0</span>}
@@ -139,11 +140,13 @@ const tabs = [
                 <option value="">{t('discover.all')}</option>
                 {[...providers].map(([id,p]) => <option value={id} selected={selected === String(id)}>{p.name} · {p.count}</option>)}
               </select>}
+              <a id="clear-provider" hidden={!selected} href={active === 'again' ? base+'?tab=again' : base} class="label underline">{t('cinema.clearFilters')}</a>
               <a href={`${localizePath(lang, 'account')}#alerts`} class="font-mono text-meta-data text-ink underline decoration-ochre underline-offset-2 hover:text-ochre">
                 {t('film.choosePlatforms')}
               </a>
             </div>
           )}
+          {selected && !matches.length && <p class="mt-4 text-body-md">{t('films.noResults')}</p>}
           <div class="mt-4 ruled ruled-flow border border-ink sm:[--cols:2] lg:[--cols:3]" data-group={g.key} data-filter={selected ?? ''}>
             {items.map((r) => {
               const b = briefs.get(r.tmdbId);
@@ -327,6 +330,8 @@ const tabs = [
   const boton = document.getElementById('want-now');
   const grupo = document.querySelector<HTMLElement>('[data-filter]');
   const provider = document.querySelector<HTMLSelectElement>('#want-provider');
+  const clear = document.getElementById('clear-provider');
+  const count = document.getElementById('visible-count');
   function filter(active: boolean) {
     boton?.setAttribute('aria-pressed', String(active));
     const selected = provider?.value;
@@ -334,10 +339,14 @@ const tabs = [
     if (active) url.searchParams.set('provider', selected || 'now');
     else url.searchParams.delete('provider');
     history.replaceState(history.state, '', url);
+    if (clear) clear.hidden = !active;
+    let visible = 0;
     grupo?.querySelectorAll<HTMLElement>(':scope > div').forEach(cell => {
       const ids = cell.dataset.now;
       cell.hidden = selected ? !ids?.split(',').includes(selected) : active && !ids;
+      if (!cell.hidden) visible++;
     });
+    if (count) count.textContent = String(visible);
   }
   boton?.addEventListener('click', () => {
     if (provider) provider.value = '';

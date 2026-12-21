@@ -42,6 +42,7 @@ export const DELETE: APIRoute = async ({ locals, request }) => {
   if (!locals.user) return unauthorized();
   const parsed = deleteSchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return bad('invalid');
-  const ok = await deleteViewing(locals.user.id, parsed.data.id);
-  return ok ? Response.json({ ok: true }) : new Response(JSON.stringify({ error: 'not_found' }), { status: 404 });
+  const result = await deleteViewing(locals.user.id, parsed.data.id);
+  if ('error' in result) return Response.json(result, { status: result.error === 'last_viewing' ? 409 : 404 });
+  return Response.json(result);
 };

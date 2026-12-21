@@ -1,5 +1,5 @@
 ---
-import { iconSvg } from '../../../lib/ui/icons';
+import { externalPath, iconSvg } from '../../../lib/ui/icons';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { normalizeLang, localizePath, useTranslations } from '../../../i18n/ui';
 import { creditText, prizePaths, decades, decade } from '../../../lib/goya';
@@ -47,10 +47,17 @@ const principal = groups.find(g=>g.key===top);
 const spotlight = principal?.entries.filter(e=>e.win) ?? [];
 const sections = ['main','cast','craft','music','shorts','special','science','selection'] as const;
 const expand = t(cannes?'prize.expand':'prize.open');
+// La flecha se repite cientos de veces en una década de Cannes.
+const arrow = '<svg aria-hidden="true" class="prize-arrow"><use href="#prize-link"/></svg>';
 const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
 ---
 <BaseLayout title={title} description={title+' · '+t(cannes?'prize.cannesIntro':'prize.browse')}>
   <section class="frame py-8 md:py-12">
+    {groups.length > 0 && <svg width="0" height="0" class="absolute" aria-hidden="true">
+      <symbol id="prize-link" viewBox="0 0 24 24">
+        <path d={externalPath} stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" />
+      </symbol>
+    </svg>}
     <nav class="label flex flex-wrap gap-3">
       <a href={localizePath(lang,'awards')}>← {t('nav.awards')}</a>
       {segment && <a href={link(festival)}>/ {name}</a>}
@@ -95,7 +102,7 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
       {e.poster && <img width="92" height="138" class="w-20 sm:w-24" alt="" src={posterUrl(e.poster,'w185')} />}
       <div>
         <p class="label">{label(top,principal?.name)}</p>
-        <h2 class="mt-2 text-headline-lg"><a class="no-underline hover:underline" href={film(e)}>{display(e)} <Fragment set:html={iconSvg('external')} /></a></h2>
+        <h2 class="mt-2 text-headline-lg"><a class="no-underline hover:underline" href={film(e)}>{display(e)} <Fragment set:html={arrow} /></a></h2>
         <p class="mt-2 text-body-md">{creditText(e.credit,lang)}</p>
       </div>
     </div>)}
@@ -133,15 +140,15 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
               {e.poster && <img loading="lazy" width="56" height="84" class="w-14 shrink-0" alt="" src={posterUrl(e.poster,'w154')} />}
               <div class="min-w-0 break-words">
                 {e.win && <span class="label mb-1 inline-block bg-ochre px-2 py-1 text-ink">{t('prize.winner')}</span>}
-                {e.title && <a class="block text-headline-md" href={film(e)}>{display(e)} <Fragment set:html={iconSvg(e.id || e.external ? 'external' : 'search')} /></a>}
-                {e.also?.map(m=><a class="block text-headline-md" href={film(m)}>{m.title} <Fragment set:html={iconSvg('external')} /></a>)}
+                {e.title && <a class="block text-headline-md" href={film(e)}>{display(e)} <Fragment set:html={e.id || e.external ? arrow : iconSvg('search')} /></a>}
+                {e.also?.map(m=><a class="block text-headline-md" href={film(m)}>{m.title} <Fragment set:html={arrow} /></a>)}
                 <p class="text-body-md text-charcoal">{creditText(e.credit,lang)}</p>
               </div>
             </div>)}
           </div>
           <div class="flex flex-wrap justify-between gap-3 pb-5">
             <a class="label" href={link(year ? festival+'/category/'+g.key+'?decade='+active+'#y'+g.date.code : festival+'/'+g.date.code+'#'+g.key)}>{year?t('prize.categories'):t('prize.editions')} →</a>
-            <a class="label" href={official(festival,g.date,g.key)}>{t('prize.official')} <Fragment set:html={iconSvg('external')} /></a>
+            <a class="label" href={official(festival,g.date,g.key)}>{t('prize.official')} <Fragment set:html={arrow} /></a>
           </div>
         </details>;
       })}
@@ -149,6 +156,7 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
   </section>
 </BaseLayout>
 <style>
+  :global(.prize-arrow) { display:inline-block; width:1em; height:1em; vertical-align:-.125em }
   .chip { font: 0.875rem 'Space Mono', monospace; padding: .5rem .75rem; border: 1px solid var(--c-ink); text-decoration:none }
   .selected, .chip:hover { background:var(--c-ink); color:var(--c-background,white) }
   .tab { padding:.75rem 0; text-decoration:none; border-bottom:4px solid transparent }

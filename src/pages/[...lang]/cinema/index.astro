@@ -205,7 +205,7 @@ const selectCls =
         <div id="yt-lista" class="mt-6 ruled ruled-slots border border-ink [--cols:2] lg:[--cols:3]">
           {yt.map(({ p, titulo }, idx) => (
             <article
-              class="group flex h-full flex-col bg-surface"
+              class="cine-card flex"
               data-idx={String(idx)}
               data-search={[titulo, p.titulo, p.title_en, p.original, p.director, p.year].filter(Boolean).join(' ')}
               data-subs={enCastellano(p) ? 'es' : 'otros'}
@@ -213,22 +213,22 @@ const selectCls =
               data-year={String(p.year ?? '')}
               data-title={titulo}
             >
-              <a href={localizePath(lang, `film/${filmSlug(p.tmdbId, titulo)}`)} class="flex h-full flex-col no-underline">
-                <div class="flex items-center justify-between gap-2 border-b border-ink px-3 py-2">
+              <a href={localizePath(lang, `film/${filmSlug(p.tmdbId, titulo)}`)}>
+                <div class="cine-head">
                   <span class="label truncate">YouTube<span class="max-sm:hidden"> · {p.canal}</span></span>
-                  <span class="shrink-0 font-mono text-meta-data text-muted">{p.year}</span>
+                  <span>{p.year}</span>
                 </div>
-                <div class="aspect-video overflow-hidden border-b border-ink bg-charcoal">
+                <div class="cine-frame">
                   {p.backdrop && (
-                    <img src={backdropUrl(p.backdrop, 'w300')} alt="" width="300" height="169" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                    <img src={backdropUrl(p.backdrop, 'w300')} alt="" width="300" height="169" loading="lazy" decoding="async" />
                   )}
                 </div>
-                <div class="flex flex-1 flex-col p-3">
-                  <h3 class="font-display text-body-lg font-medium leading-tight text-ink transition-colors group-hover:text-muted sm:text-headline-md">{titulo}</h3>
-                  <p class="mt-1 font-mono text-meta-data text-muted">
+                <div class="cine-body">
+                  <h3 class="cine-title sm:text-headline-md">{titulo}</h3>
+                  <p class="cine-meta">
                     {p.director}{p.runtime && ` · ${p.runtime}′`}
                   </p>
-                  <p class="mt-auto pt-3 font-mono text-meta-data uppercase tracking-[0.06em] text-muted">
+                  <p class="cine-tags">
                     {p.sinDialogos ? t('film.ytNoDialog') : t('film.ytSubs').replace('{list}', idiomasTexto(p.subtitulos, lang))}
                   </p>
                 </div>

@@ -5,7 +5,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Stars from '../../../components/Stars.astro';
 import PosterGrid from '../../../components/PosterGrid.astro';
 import GoalCard from '../../../components/GoalCard.astro';
-import { yearGoal } from '../../../lib/viewings';
+import { isRewatch, yearGoal } from '../../../lib/viewings';
 import { reviewGrid, fillers } from '../../../lib/grid';
 import Avatar from '../../../components/Avatar.astro';
 import Badges from '../../../components/Badges.astro';
@@ -128,7 +128,7 @@ if (canView) {
       watchedOn: userViewings.watchedOn,
       vRating: userViewings.rating,
       fRating: userFilms.rating,
-      rewatch: userViewings.rewatch,
+      rewatch: isRewatch,
     })
     .from(userViewings)
     .leftJoin(userFilms, and(eq(userFilms.userId, userViewings.userId), eq(userFilms.tmdbId, userViewings.tmdbId)))

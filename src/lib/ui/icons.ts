@@ -48,6 +48,8 @@ const paths = {
   plant: 'M6 15h12l-2 7H8ZM12 15V8Q12 2 21 2q0 8-9 8M12 13Q3 13 3 5q9 0 9 8',
 };
 
+export const externalPath = paths.external;
+
 export function iconSvg(name: keyof typeof paths): string {
   const fill = name === 'star' || name === 'play' || name === 'diamond' || name === 'live';
   return `<svg aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" style="display:inline-block;vertical-align:-.125em"><path d="${paths[name]}"></path></svg>`;

@@ -47,6 +47,17 @@ describe('filtro de pendientes', () => {
     expect(all.providers.has(2)).toBe(false);
     expect(filterPlatforms(items, options, '300').matches).toEqual([items[48]]);
   });
+  it('distingue un filtro sin coincidencias de una plataforma que ya no existe', () => {
+    const empty = filterPlatforms(items, new Map(), 'now');
+    expect(empty.selected).toBe('now');
+    expect(empty.matches).toEqual([]);
+    expect(filterPlatforms(items, new Map(), null).matches).toHaveLength(51);
+    for (const key of ['08','8.0','8e0','999']) {
+      const result = filterPlatforms(items, options, key);
+      expect(result.selected).toBeNull();
+      expect(result.matches).toEqual(items);
+    }
+  });
   it('mantiene la lista completa sin filtro o con una plataforma desconocida', () => {
     for (const key of [null, '999', '']) expect(filterPlatforms(items, options, key).matches).toEqual(items);
   });

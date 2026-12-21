@@ -1,3 +1,4 @@
+import { isRewatch } from './viewings';
 import { and, count, desc, eq, gt, isNotNull, isNull, lt, lte, or, sql } from 'drizzle-orm';
 import { db } from '../db/client';
 import { profile, follows, user, userFilms, userViewings, streamAlerts, personAlerts } from '../db/schema';
@@ -298,7 +299,7 @@ export async function loadActivity(viewerId: string, before: string | null): Pro
         ...who,
         tmdbId: userViewings.tmdbId,
         watchedOn: userViewings.watchedOn,
-        rewatch: userViewings.rewatch,
+        rewatch: isRewatch,
         vRating: userViewings.rating,
         fRating: userFilms.rating,
         createdAt: userViewings.createdAt,
