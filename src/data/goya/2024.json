@@ -1,0 +1,1145 @@
+{
+  "year": 2024,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Lara Izagirre Garizurieta, Valérie Delpierre",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Agustín Bossi, Cristina Zumárraga, José Alba, Maximiliano Lasansky, Odile Antonio-Baez, Pablo E. Bossi, Pol Bossi, Víctor Erice",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Belén Atienza, J.A. Bayona, Sandra Hermida Muñiz",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Edmon Roch, Jaime Ortiz de Artiñano",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Marisa Fernández Armenteros, Sandra Hermida Muñiz",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Víctor Erice",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "Creatura",
+          "credit": "Elena Martín",
+          "win": false,
+          "id": 1071846,
+          "poster": "/vjqcpN6hP5wVYdVFFuv88yq7kmF.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "J.A. Bayona",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "David Trueba",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Estibaliz Urresola Solaguren",
+          "win": true,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Las chicas están bien",
+          "credit": "Itsaso Arana",
+          "win": false,
+          "id": 1002711,
+          "poster": "/pAbPUBBpNF5ea3Qy0dLF3Qru9il.jpg"
+        },
+        {
+          "title": "Matria",
+          "credit": "Álvaro Gago",
+          "win": false,
+          "id": 936368,
+          "poster": "/oZyib5v9fnT8ahucfVkrf1EKcna.jpg"
+        },
+        {
+          "title": "Te estoy amando locamente",
+          "credit": "Alejandro Marín",
+          "win": false,
+          "id": 1045862,
+          "poster": "/uDx3YfFDEAZfK8wMZ1MzvXsnywF.jpg"
+        },
+        {
+          "title": "Upon Entry (La llegada)",
+          "credit": "Alejandro Rojas, Juan Sebastián Vásquez",
+          "win": false,
+          "id": 1051547,
+          "poster": "/yWEkwq2FgCT3LYUflXqotzTzWfQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Estibaliz Urresola Solaguren",
+          "win": true,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Michel Gaztambide, Víctor Erice",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "Te estoy amando locamente",
+          "credit": "Alejandro Marín, Carmen Garrido",
+          "win": false,
+          "id": 1045862,
+          "poster": "/uDx3YfFDEAZfK8wMZ1MzvXsnywF.jpg"
+        },
+        {
+          "title": "Una vida no tan simple",
+          "credit": "Félix Viscarret",
+          "win": false,
+          "id": 814309,
+          "poster": "/qLrM6HGtnE6H7hpdgGDTGmYL1Rx.jpg"
+        },
+        {
+          "title": "Upon Entry (La llegada)",
+          "credit": "Alejandro Rojas, Juan Sebastián Vásquez",
+          "win": false,
+          "id": 1051547,
+          "poster": "/yWEkwq2FgCT3LYUflXqotzTzWfQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El maestro que prometió el mar",
+          "credit": "Albert Val",
+          "win": false,
+          "id": 1024541,
+          "poster": "/ue59lTGTYzyv6I1lBYlFuHtYy6n.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Bernat Vilaplana, J.A. Bayona, Jaime Marques-Olarreaga, Nicolás Casariego",
+          "win": false,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Robot Dreams",
+          "credit": "Pablo Berger",
+          "win": true,
+          "id": 838240,
+          "poster": "/qLtK6DFeuJNuB3THGVDklirhQ8u.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Albert Espinosa, David Trueba",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Isabel Coixet, Laura Ferrero",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El maestro que prometió el mar",
+          "credit": "Natasha Arizu",
+          "win": false,
+          "id": 1024541,
+          "poster": "/ue59lTGTYzyv6I1lBYlFuHtYy6n.jpg"
+        },
+        {
+          "title": "La paradoja de Antares",
+          "credit": "Arnau Bataller",
+          "win": false,
+          "id": 1002515,
+          "poster": "/5cvxTGDi56ZZeuycUm1lomFNzN6.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Michael Giacchino",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Robot Dreams",
+          "credit": "Alfonso de Vilallonga",
+          "win": false,
+          "id": 838240,
+          "poster": "/qLtK6DFeuJNuB3THGVDklirhQ8u.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Andrea Motis",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Amigos hasta la muerte",
+          "credit": "Eco - Compositores: Xoel López",
+          "win": false,
+          "id": 1151238,
+          "poster": "/qcADsvCZuq7zm644zukH5Bv5M0n.jpg"
+        },
+        {
+          "title": "Chinas",
+          "credit": "Chinas - Compositores: Marina Herlop",
+          "win": false,
+          "id": 1034387,
+          "poster": "/xjW4jbnqPq3sNH6SLzHgwi778CV.jpg"
+        },
+        {
+          "title": "El amor de Andrea",
+          "credit": "El amor de Andrea - Compositores: Álvaro Benito Baglietto, David \"El Indio\", Guille Galván, Jorge González, Juanma Latorre y Pucho (Vetusta Morla), Valeria Castro",
+          "win": false,
+          "id": 1053995,
+          "poster": "/5Yt3hmD6bROe87FoSzBx4p1HjO9.jpg"
+        },
+        {
+          "title": "La imatge permanent",
+          "credit": "La gallinita - Compositores: Fernando Moresi Haberman,Sergio Bertran",
+          "win": false,
+          "id": 1079042,
+          "poster": "/sxM1dAdTTxiMCoNDazbsolFEzsO.jpg"
+        },
+        {
+          "title": "Te estoy amando locamente",
+          "credit": "Yo solo quiero amor - Compositores: Rigoberta Bandini",
+          "win": true,
+          "id": 1045862,
+          "poster": "/uDx3YfFDEAZfK8wMZ1MzvXsnywF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Manolo Solo",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "El maestro que prometió el mar",
+          "credit": "Enric Auquer",
+          "win": false,
+          "id": 1024541,
+          "poster": "/ue59lTGTYzyv6I1lBYlFuHtYy6n.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "David Verdaguer",
+          "win": true,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Hovik Keuchkerian",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        },
+        {
+          "title": "Upon Entry (La llegada)",
+          "credit": "Alberto Ammann",
+          "win": false,
+          "id": 1051547,
+          "poster": "/yWEkwq2FgCT3LYUflXqotzTzWfQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Patricia Lopez Arnaiz",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Matria",
+          "credit": "María Vázquez",
+          "win": false,
+          "id": 936368,
+          "poster": "/oZyib5v9fnT8ahucfVkrf1EKcna.jpg"
+        },
+        {
+          "title": "Que nadie duerma",
+          "credit": "Malena Alterio",
+          "win": true,
+          "id": 828936,
+          "poster": "/lIPC1FM9KBX8vXRG40iSJoKsZsv.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Carolina Yuste",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Laia Costa",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Martxelo Rubio",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Bajo terapia",
+          "credit": "Juan Carlos Vellido",
+          "win": false,
+          "id": 1008003,
+          "poster": "/kVgDCprjUrxW7paQDo477g1pzAw.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Jose Coronado",
+          "win": true,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "Creatura",
+          "credit": "Álex Brendemühl",
+          "win": false,
+          "id": 1071846,
+          "poster": "/vjqcpN6hP5wVYdVFFuv88yq7kmF.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Hugo Silva",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Ane Gabarain",
+          "win": true,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Itziar Lazkano",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Ana Torrent",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "Creatura",
+          "credit": "Clara Segura",
+          "win": false,
+          "id": 1071846,
+          "poster": "/vjqcpN6hP5wVYdVFFuv88yq7kmF.jpg"
+        },
+        {
+          "title": "El maestro que prometió el mar",
+          "credit": "Luisa Gavasa",
+          "win": false,
+          "id": 1024541,
+          "poster": "/ue59lTGTYzyv6I1lBYlFuHtYy6n.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Campeonex",
+          "credit": "Brianeitor",
+          "win": false,
+          "id": 1074080,
+          "poster": "/juLIGT2tbLqVFoVVnGEKj6YRZp1.jpg"
+        },
+        {
+          "title": "Chinas",
+          "credit": "Julio Hu Chen",
+          "win": false,
+          "id": 1034387,
+          "poster": "/xjW4jbnqPq3sNH6SLzHgwi778CV.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Matías Recalt",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Te estoy amando locamente",
+          "credit": "La Dani",
+          "win": false,
+          "id": 1045862,
+          "poster": "/uDx3YfFDEAZfK8wMZ1MzvXsnywF.jpg"
+        },
+        {
+          "title": "Te estoy amando locamente",
+          "credit": "Omar Banana",
+          "win": false,
+          "id": 1045862,
+          "poster": "/uDx3YfFDEAZfK8wMZ1MzvXsnywF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Chinas",
+          "credit": "Xinyi Ye",
+          "win": false,
+          "id": 1034387,
+          "poster": "/xjW4jbnqPq3sNH6SLzHgwi778CV.jpg"
+        },
+        {
+          "title": "Chinas",
+          "credit": "Yeju Ji",
+          "win": false,
+          "id": 1034387,
+          "poster": "/xjW4jbnqPq3sNH6SLzHgwi778CV.jpg"
+        },
+        {
+          "title": "Creatura",
+          "credit": "Clàudia Malagelada",
+          "win": false,
+          "id": 1071846,
+          "poster": "/vjqcpN6hP5wVYdVFFuv88yq7kmF.jpg"
+        },
+        {
+          "title": "La contadora de películas",
+          "credit": "Sara Becker",
+          "win": false,
+          "id": 928118,
+          "poster": "/qCyMdwaiebq6QKEnKRVuYmm0ths.jpg"
+        },
+        {
+          "title": "O corno",
+          "credit": "Janet Novás",
+          "win": true,
+          "id": 816888,
+          "poster": "/uaFgJcgmHniHPZdjkNE5zfhhIcQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Pablo Vidal",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "María José Díez",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Margarita Huguet",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Eduard Vallès",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Valle de sombras",
+          "credit": "Leire Aurrekoetxea, Luis Gutiérrez",
+          "win": false,
+          "id": 1145857,
+          "poster": "/fxmHrv2dCSoULvkT3jfStNKJeOw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Gina Ferrer García",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Valentín Álvarez",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Pedro Luque",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Un amor",
+          "credit": "Bet Rourich",
+          "win": false,
+          "id": 1087571,
+          "poster": "/34VeLVwFihUvhlqk8U7QiNlbbkU.jpg"
+        },
+        {
+          "title": "Una noche con Adela",
+          "credit": "Diego Trenas",
+          "win": false,
+          "id": 1117676,
+          "poster": "/4gEGY23iNhWoBd7BzlwTN6vr1ip.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Raúl Barreras",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Ascen Marchena",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Andrés Gil, Jaume Martí",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Mamacruz",
+          "credit": "Fátima de los Santos",
+          "win": false,
+          "id": 1058634,
+          "poster": "/nui8ysMc2eoudU6Go6JXpICE0tf.jpg"
+        },
+        {
+          "title": "Robot Dreams",
+          "credit": "Fernando Franco",
+          "win": false,
+          "id": 838240,
+          "poster": "/qLtK6DFeuJNuB3THGVDklirhQ8u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-arte",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Izaskun Urkijo",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Curru Garabal",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "La contadora de películas",
+          "credit": "Carlos Conti",
+          "win": false,
+          "id": 928118,
+          "poster": "/qCyMdwaiebq6QKEnKRVuYmm0ths.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Alain Bainée",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Marc Pou",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Nerea Torrijos",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "El maestro que prometió el mar",
+          "credit": "Maria Armengol",
+          "win": false,
+          "id": 1024541,
+          "poster": "/ue59lTGTYzyv6I1lBYlFuHtYy6n.jpg"
+        },
+        {
+          "title": "La contadora de películas",
+          "credit": "Mercè Paloma",
+          "win": false,
+          "id": 928118,
+          "poster": "/qCyMdwaiebq6QKEnKRVuYmm0ths.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Julio Suárez",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Lala Huete",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Ainhoa Eskisabel, Jone Gabarain",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Ana López-Puigcerver, Belén López-Puigcerver, Montse Ribé",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "La ternura",
+          "credit": "Eli Adánez, Juan Begara",
+          "win": false,
+          "id": 1053996,
+          "poster": "/dXodb9g1HBCjlFDLhRSDyyyPWRV.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Caitlin Acheson, Benjamín Pérez, Nacho Díaz",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        },
+        {
+          "title": "Valle de sombras",
+          "credit": "Sarai Rodríguez, Noé Montes, Óscar del Monte",
+          "win": false,
+          "id": 1145857,
+          "poster": "/fxmHrv2dCSoULvkT3jfStNKJeOw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Eva Valiño, Koldo Corella, Xanti Salvador",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "Campeonex",
+          "credit": "Tamara Arévalo, Fabiola Ordoyo, Yasmina Praderas",
+          "win": false,
+          "id": 1074080,
+          "poster": "/juLIGT2tbLqVFoVVnGEKj6YRZp1.jpg"
+        },
+        {
+          "title": "Cerrar los ojos",
+          "credit": "Iván Marín, Juan Ferro, Candela Palencia",
+          "win": false,
+          "id": 997294,
+          "poster": "/1lx8cw1c1j2RTlQHgjR4phQBmVB.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Jorge Adrados, Oriol Tarragó, Marc Orts",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Saben aquell",
+          "credit": "Xavi Mas, Eduardo Castro, Yasmina Praderas",
+          "win": false,
+          "id": 1138248,
+          "poster": "/43OFnIfH09qwj8uTDNKEvgAGa73.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "20.000 especies de abejas",
+          "credit": "Mariano García Marty, Jon Serrano, David Heras, Fran Belda, Indira Martín",
+          "win": false,
+          "id": 1053600,
+          "poster": "/xsmddONe1QoHaMQS8ilyKA9OPtr.jpg"
+        },
+        {
+          "title": "La ermita",
+          "credit": "Eneritz Zapiain, Iñaki Gil \"Ketxu\"",
+          "win": false,
+          "id": 1078928,
+          "poster": "/4hUc6E3akm7vWtEvUzY8Z5TaD02.jpg"
+        },
+        {
+          "title": "La sociedad de la nieve",
+          "credit": "Pau Costa, Félix Bergés, Laura Pedro",
+          "win": true,
+          "id": 906126,
+          "poster": "/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg"
+        },
+        {
+          "title": "Tin & Tina",
+          "credit": "Mariano García Marty, Jon Serrano, Juan Ventura, Amparo Martínez",
+          "win": false,
+          "id": 943930,
+          "poster": "/gwVAb3hMYl5F68mvKGl2eqDOj0G.jpg"
+        },
+        {
+          "title": "Valle de sombras",
+          "credit": "Raúl Romanillos, Míriam Piquer",
+          "win": false,
+          "id": 1145857,
+          "poster": "/fxmHrv2dCSoULvkT3jfStNKJeOw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Dispararon al pianista (They Shot The Piano Player)",
+          "credit": "Cristina Huete, Fernando Trueba, Javier Mariscal",
+          "win": false,
+          "id": 646265,
+          "poster": "/sBKM8nYqYWB7IGISfOvUdEBeGAC.jpg"
+        },
+        {
+          "title": "El sueño de la Sultana",
+          "credit": "Chelo Loureiro, Diego Herguera, Fabian Driehorst, Isabel Herguera, Iván Miñambres, Mariano Baratech",
+          "win": false,
+          "id": 947643,
+          "poster": "/GxE5wbU7xd5d3m9irnZ0KEcoUx.jpg"
+        },
+        {
+          "title": "Hanna y los monstruos",
+          "credit": "Ángeles Hernández, David Matamoros, Lorena Ares",
+          "win": false,
+          "id": 814778,
+          "poster": "/vwYAads76I5nu1G1ryB9Jr8UOIC.jpg"
+        },
+        {
+          "title": "Momias",
+          "credit": "Cleber Beretta, Francisco Celma, Jordi Gasull, Juan Jesús García Galocha \"Galo\", Marc Sabé, Pedro Solís, Toni Novella",
+          "win": false,
+          "id": 816904,
+          "poster": "/nqt0jrqBG2zEScNkTuuRAd11Unc.jpg"
+        },
+        {
+          "title": "Robot Dreams",
+          "credit": "Ángel Durández, Ibon Cormenzana, Ignasi Estapé, Pablo Berger, Sandra Tapia",
+          "win": true,
+          "id": 838240,
+          "poster": "/qLtK6DFeuJNuB3THGVDklirhQ8u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Caleta Palace",
+          "credit": "José Antonio Hergueta, Leticia Salvago Soto",
+          "win": false,
+          "id": 1119965,
+          "poster": "/mNGP2Gw9yXABj3ptOWFP38RNjPB.jpg"
+        },
+        {
+          "title": "Contigo, contigo y sin mí",
+          "credit": "Amaya Villar Navascués, Carlo D'Ursi",
+          "win": false,
+          "id": 1202833,
+          "poster": "/5ILDnPkGbcPMmanzqEtw7hIbCnx.jpg"
+        },
+        {
+          "title": "Esta ambición desmedida",
+          "credit": "Antón Álvarez, Cristina Trenas, Isabel Utrera Alfaro, María Rubio, Patricia Alfaro, Rogelio González, Santos Bacana",
+          "win": false,
+          "id": 1243936,
+          "poster": "/wPjrEUnpmSO3FciOMiLsg53L7AR.jpg"
+        },
+        {
+          "title": "Iberia, naturaleza infinita",
+          "credit": "Arturo Menor, Cristina Menor",
+          "win": false,
+          "id": 1100052,
+          "poster": "/sLW5lb2YF4Y66UOkSdviztlJj4G.jpg"
+        },
+        {
+          "title": "Mientras seas tú, el aquí y ahora de Carme Elias",
+          "credit": "Claudia Pinto Emperador, Iván Rufat Martínez, Joana M. Ortueta, Jordi Llorca, Óscar Bernàcer, Pilar Llorca",
+          "win": true,
+          "id": 1171406,
+          "poster": "/wJ8DDxuuRS5Xpm4Dqk0lcyhK785.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Alma viva",
+          "credit": "Portugal",
+          "win": false,
+          "id": 958192,
+          "poster": "/oCxLdRJAiPEv4kWItaadfDoZcJs.jpg"
+        },
+        {
+          "title": "La memoria infinita",
+          "credit": "Chile",
+          "win": true,
+          "id": 1032760,
+          "poster": "/vEptDugaobbwXmAWhv766bI6YTO.jpg"
+        },
+        {
+          "title": "La pecera",
+          "credit": "Puerto Rico",
+          "win": false,
+          "id": 960853,
+          "poster": "/qHOD4pwfHu5rYfN42H7JDSCQPXK.jpg"
+        },
+        {
+          "title": "Puan",
+          "credit": "Argentina",
+          "win": false,
+          "id": 764442,
+          "poster": "/z0jLa2Ke2JASn21C2idntTnMmfF.jpg"
+        },
+        {
+          "title": "Simón",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 1105832,
+          "poster": "/sllxb3Ydr9Rgjl1MuL7tT37ap35.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Aftersun",
+          "credit": "Reino Unido",
+          "win": false,
+          "id": 965150,
+          "poster": "/zJd2NwGzciSMppCHividNSROIZR.jpg"
+        },
+        {
+          "title": "Anatomía de una caída",
+          "credit": "Francia",
+          "win": true,
+          "id": 915935,
+          "poster": "/vGzjaQyv4NPjhgI0hHmKXz3Orjs.jpg"
+        },
+        {
+          "title": "Las ocho montañas",
+          "credit": "Italia",
+          "win": false,
+          "id": 803700,
+          "poster": "/k005afxR9TZSFRcFN5XiPEjNQ8C.jpg"
+        },
+        {
+          "title": "Safe Place",
+          "credit": "Croacia",
+          "win": false,
+          "id": 997659,
+          "poster": "/rGwEBsmCgfPCgj6IYKsUen3HZJW.jpg"
+        },
+        {
+          "title": "Sala de profesores (The Teachers’ Lounge)",
+          "credit": "Alemania",
+          "win": false,
+          "id": 998022,
+          "poster": "/3xFWOPWzN4mwFx0js8bDvHOUIO0.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Aunque es de noche",
+          "credit": "Dirección: Guillermo Galoe · Producción: Damien Megherbi, David Casas Riesco, Justin Pechberty, Marina García López, Pablo de la Chica",
+          "win": true,
+          "id": 1120881,
+          "poster": "/oNYGh6WgkAUHmpkK3dYlUGBZCj6.jpg"
+        },
+        {
+          "title": "Carta a mi madre para mi hijo",
+          "credit": "Dirección: Carla Simón · Producción: María Zamora",
+          "win": false,
+          "id": 1005766,
+          "poster": "/rNPlwJWp5El2qmlrvrtfchvH6Es.jpg"
+        },
+        {
+          "title": "Cuentas divinas",
+          "credit": "Dirección: Eulàlia Ramon · Producción: Anna Saura",
+          "win": false,
+          "id": 1178649,
+          "poster": "/4mnewzvljhfjqAqwAMFKmYKVq71.jpg"
+        },
+        {
+          "title": "La loca y el feminista",
+          "credit": "Dirección: Sandra Gallego · Producción: María del Puy Alvarado, Penélope Cristóbal",
+          "win": false,
+          "id": 1056232,
+          "poster": "/f8P3ENd3XfsWFEoguoOSNOiyKqS.jpg"
+        },
+        {
+          "title": "París 70",
+          "credit": "Dirección: Dani Feixas · Producción: Alba Forn, Dani Feixas",
+          "win": false,
+          "id": 1177139,
+          "poster": "/7MSZveQTnyH9os0JRSfpTwXtCW4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Ava",
+          "credit": "Dirección: Mabel Lozano · Producción: Mabel Lozano",
+          "win": true,
+          "id": 1211711,
+          "poster": "/7m3M9zgPsATBNX6mGGGfIX3KeBy.jpg"
+        },
+        {
+          "title": "BLOW!",
+          "credit": "Dirección: Neus Ballús · Producción: Miriam Porté, Neus Ballús",
+          "win": false,
+          "id": 1197042,
+          "poster": "/cPQxFG9TzlIX7CDyey3L3aXNdRe.jpg"
+        },
+        {
+          "title": "El bus",
+          "credit": "Dirección: Sandra Reina · Producción: Jaume Fargas Coll, Valérie Delpierre",
+          "win": false,
+          "id": 1098568,
+          "poster": "/tziqfYcTJkN2lVxJRnmy26PDXAr.jpg"
+        },
+        {
+          "title": "Herederas",
+          "credit": "Dirección: Silvia Venegas Venegas · Producción: Juan Antonio Moreno Amador, Silvia Venegas Venegas",
+          "win": false,
+          "id": 1190188,
+          "poster": "/v9gD2sbn7ZO9NLjW4ZJHZeWPUIi.jpg"
+        },
+        {
+          "title": "Una terapia de mierda",
+          "credit": "Dirección: Javier Polo · Producción: Javier Polo, Jorge Acosta, Juanjo Moscardó Rius, Maxi Valero, Nathalie Martínez",
+          "win": false,
+          "id": 1207321,
+          "poster": "/iPnViNeGlwoGcI9ItETJvpBwxcJ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Becarias",
+          "credit": "Dirección: Marina Cortón, Marina Donderis, Núria Poveda · Producción: Iván Madolell, Leticia Montalvá, Pablo Muñoz Naharro, Vicente Mallols",
+          "win": false,
+          "id": 1107074,
+          "poster": "/4yRJD2h9ArpoPLDdf88uqOH84w9.jpg"
+        },
+        {
+          "title": "To bird or not to bird",
+          "credit": "Dirección: Martín Romero · Producción: Chelo Loureiro, Iván Miñambres",
+          "win": true,
+          "id": 1181273,
+          "poster": "/aJJos5CtRX0ib4kBrrA9e8QBp2j.jpg"
+        },
+        {
+          "title": "Todo bien",
+          "credit": "Dirección: Diana Acién Manzorro · Producción: Diana Acién Manzorro, Rocío Benavent Méndez",
+          "win": false,
+          "id": 1211708,
+          "poster": "/2wjrHYVJSz1sUjN0fgSETy8ZjIq.jpg"
+        },
+        {
+          "title": "Todo está perdido",
+          "credit": "Dirección: Carla Pereira, Juanfran Jacinto · Producción: Álvaro Díaz, David Castro González, Jorge Acosta",
+          "win": false,
+          "id": 1038995,
+          "poster": "/jUlQYsIIITyul1UrE4tTBUTsYpt.jpg"
+        },
+        {
+          "title": "Txotxongiloa",
+          "credit": "Dirección: Sonia Estévez · Producción: Sonia Estévez",
+          "win": false,
+          "id": 1211710,
+          "poster": "/5DH7FECRnHxwYpxhKrUyFNaNDdI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Juan Mariné",
+          "win": true
+        }
+      ]
+    },
+    {
+      "key": "internacional",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Sigourney Weaver",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

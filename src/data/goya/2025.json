@@ -1,0 +1,1145 @@
+{
+  "year": 2025,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Alberto Aranda, Ana Eiras, Ariens Damsi, Bernat Saumell, Dani de la Orden, Jaime Ortiz de Artiñano, Kike Maíllo, Toni Carrizosa",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "Javier Méndez, Laura Fernández Espeso",
+          "win": true,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Amelia Hernández, Hernán Musaluppi, Simón de Santiago",
+          "win": false,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Álvaro Ariza, María Luisa Gutiérrez, Mercedes Gamero, Pablo Nogueroles",
+          "win": true,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Cristóbal García",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Arantxa Echevarría",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Paula Ortiz",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Marco",
+          "credit": "Aitor Arregi, Jon Garaño",
+          "win": false,
+          "id": 1195100,
+          "poster": "/sMZttB5qElocPPhs0MqydmnK4K7.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Isaki Lacuesta, Pol Rodríguez",
+          "win": true,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Calladita",
+          "credit": "Miguel Faus",
+          "win": false,
+          "id": 1188853,
+          "poster": "/rUxbklEr8ukGeQHbQOmXFkWyTtV.jpg"
+        },
+        {
+          "title": "El llanto",
+          "credit": "Pedro Martín-Calero",
+          "win": false,
+          "id": 1299372,
+          "poster": "/sO8kPwslPK5iXWDS1RKZvXkO95T.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Javier Macipe",
+          "win": true,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "Por donde pasa el silencio",
+          "credit": "Sandra Romero",
+          "win": false,
+          "id": 1172267,
+          "poster": "/2aKtm3aePdpThS2cWx6z4ohr95l.jpg"
+        },
+        {
+          "title": "Rita",
+          "credit": "Paz Vega",
+          "win": false,
+          "id": 1141126,
+          "poster": "/drytcDXJxCfmLjqcRl6I4qI4axW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Eduard Sola",
+          "win": true,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "Alberto Marini, Marcel Barrena",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Javier Macipe",
+          "win": false,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Amèlia Mora, Arantxa Echevarría",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Marco",
+          "credit": "Aitor Arregi, Jon Garaño, Jorge Gil Munarriz, Jose Mari Goenaga",
+          "win": false,
+          "id": 1195100,
+          "poster": "/sMZttB5qElocPPhs0MqydmnK4K7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "La casa",
+          "credit": "Álex Montoya, Joana M. Ortueta",
+          "win": false,
+          "id": 1244869,
+          "poster": "/codBdsgGKrRTdf8UTZuhgZCCpO5.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Pedro Almodóvar",
+          "win": true,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "Los destellos",
+          "credit": "Pilar Palomero",
+          "win": false,
+          "id": 1214107,
+          "poster": "/7B5S5NoyHDAoXt18SE9MOoCwyO8.jpg"
+        },
+        {
+          "title": "Salve Maria",
+          "credit": "Mar Coll, Valentina Viso",
+          "win": false,
+          "id": 1247597,
+          "poster": "/c1vxdtbIyKE31mX9znwIsrHJ30S.jpg"
+        },
+        {
+          "title": "Soy Nevenka",
+          "credit": "Iciar Bollain, Isa Campo",
+          "win": false,
+          "id": 1235922,
+          "poster": "/ax7yyYIfRQtKCPo39yibUJFsmAG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Arnau Bataller",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "Guardiana de Dragones - Dragonkeeper",
+          "credit": "Arturo Cardelús",
+          "win": false,
+          "id": 588648,
+          "poster": "/rgBHNpiLZMPzFHyTJruQQ3IT7Lp.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Fernando Velázquez",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Verano en diciembre",
+          "credit": "Sergio de la Puente",
+          "win": false,
+          "id": 1360733,
+          "poster": "/xUJecKzNuaL5CCqO6MS7V4S7oBI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Buffalo Kids",
+          "credit": "Show me - Compositores: Fernando Velázquez",
+          "win": false,
+          "id": 1154304,
+          "poster": "/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "El borde del mundo - Compositores: Valeria Castro",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La guitarra flamenca de Yerai Cortés",
+          "credit": "Los Almendros - Compositores: Antón Álvarez, Yerai Cortés, La Tania",
+          "win": true,
+          "id": 1317099,
+          "poster": "/s1t3dpcwcVSNzas4AyCjLTV9ufL.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "La Virgen Roja - Compositores: Maria Arnal",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Love is the worst - Compositores: Alondra Bentley,Isaki Lacuesta",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Alberto San Juan",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "Marco",
+          "credit": "Eduard Fernández",
+          "win": true,
+          "id": 1195100,
+          "poster": "/sMZttB5qElocPPhs0MqydmnK4K7.jpg"
+        },
+        {
+          "title": "Polvo serán",
+          "credit": "Alfredo Castro",
+          "win": false,
+          "id": 1224666,
+          "poster": "/UR3cOvqPJSMsAiaebAIZUd6jGR.jpg"
+        },
+        {
+          "title": "Soy Nevenka",
+          "credit": "Urko Olazabal",
+          "win": false,
+          "id": 1235922,
+          "poster": "/ax7yyYIfRQtKCPo39yibUJFsmAG.jpg"
+        },
+        {
+          "title": "Volveréis",
+          "credit": "Vito Sanz",
+          "win": false,
+          "id": 1214118,
+          "poster": "/7rV3HefM0MU0TNQtK0VdZHn5lsO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Emma Vilarasau",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Julianne Moore",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Tilda Swinton",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Carolina Yuste",
+          "win": true,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Los destellos",
+          "credit": "Patricia Lopez Arnaiz",
+          "win": false,
+          "id": 1214107,
+          "poster": "/7B5S5NoyHDAoXt18SE9MOoCwyO8.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Enric Auquer",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "Salva Reina",
+          "win": true,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La casa",
+          "credit": "Óscar de la Fuente",
+          "win": false,
+          "id": 1244869,
+          "poster": "/codBdsgGKrRTdf8UTZuhgZCCpO5.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Los destellos",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 1214107,
+          "poster": "/7B5S5NoyHDAoXt18SE9MOoCwyO8.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Macarena García",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "Casa en flames",
+          "credit": "Maria Rodríguez Soto",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "Clara Segura",
+          "win": true,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Nausicaa Bonnín",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Aixa Villagrán",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "¿Es el enemigo? La película de Gila",
+          "credit": "Óscar Lasarte",
+          "win": false,
+          "id": 1275209,
+          "poster": "/hETrPWqSyw3Kui3yiZIPausbwD8.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Cuti Carabajal",
+          "win": false,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Pepe Lorente",
+          "win": true,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Cristalino",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Daniel Ibáñez",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Zoe Bonafonte",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Mariela Carabajal",
+          "win": false,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "Los destellos",
+          "credit": "Marina Guerola",
+          "win": false,
+          "id": 1214107,
+          "poster": "/7B5S5NoyHDAoXt18SE9MOoCwyO8.jpg"
+        },
+        {
+          "title": "Salve Maria",
+          "credit": "Laura Weissmahr",
+          "win": true,
+          "id": 1247597,
+          "poster": "/c1vxdtbIyKE31mX9znwIsrHJ30S.jpg"
+        },
+        {
+          "title": "Soy Nevenka",
+          "credit": "Lucía Veiga",
+          "win": false,
+          "id": 1235922,
+          "poster": "/ax7yyYIfRQtKCPo39yibUJFsmAG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Casa en flames",
+          "credit": "Laia Gómez",
+          "win": false,
+          "id": 1218193,
+          "poster": "/2qhOJFZRgXr4Q8ua8NwhNCTFv8i.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "Carlos Apolinario",
+          "win": true,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Axier Pérez Serrano",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Kati Martí Donoghue",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Carlos Amoedo",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Isaac Vila",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Edu Grau",
+          "win": true,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Javier Salmones",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Takuro Takeuchi",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        },
+        {
+          "title": "Soy Nevenka",
+          "credit": "Gris Jordana",
+          "win": false,
+          "id": 1235922,
+          "poster": "/ax7yyYIfRQtKCPo39yibUJFsmAG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La estrella azul",
+          "credit": "Javier Macipe, Nacho Blasco",
+          "win": false,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Victoria Lammers",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "Los pequeños amores",
+          "credit": "Fernando Franco",
+          "win": false,
+          "id": 1088851,
+          "poster": "/uMRX4kI4zYXsCqiC0MJJsM2PPce.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Javi Frutos",
+          "win": true,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-arte",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Marta Bazaco",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Inbal Weinberg",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Javier Alvariño",
+          "win": true,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Pepe Domínguez del Olmo",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        },
+        {
+          "title": "Volveréis",
+          "credit": "Miguel Ángel Rebollo",
+          "win": false,
+          "id": 1214118,
+          "poster": "/7rV3HefM0MU0TNQtK0VdZHn5lsO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Disco, Ibiza, Locomía",
+          "credit": "Ester Palaudàries, Vinyet Escobar",
+          "win": false,
+          "id": 1151262,
+          "poster": "/veNhSeNyJN1ZXXqtDYdPhoxE9DR.jpg"
+        },
+        {
+          "title": "El 47",
+          "credit": "Irantzu Ortiz, Olga Rodal",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Bina Daigeler",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Arantxa Ezquerro",
+          "win": true,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Lourdes Fuentes",
+          "win": false,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Karol Tornaría",
+          "win": false,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Morag Ross, Manolo García",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Patricia Rodríguez, Tono Garzón",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Eli Adánez, Paco Rodríguez Frías",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Marco",
+          "credit": "Karmele Soler, Sergio Pérez Berbel, Nacho Díaz",
+          "win": true,
+          "id": 1195100,
+          "poster": "/sMZttB5qElocPPhs0MqydmnK4K7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "La estrella azul",
+          "credit": "Amanda Villavieja, Joaquín Rajadel, Víctor Puertas, Mayte Cabrera, Nicolas de Poulpiquet",
+          "win": false,
+          "id": 1160878,
+          "poster": "/okIqQayPcdYJUwC4qq1ALxMTgV.jpg"
+        },
+        {
+          "title": "La habitación de al lado (The Room Next Door)",
+          "credit": "Sergio Bürmann, Anna Harrington, Marc Orts",
+          "win": false,
+          "id": 1088514,
+          "poster": "/aFeEXvKtKZ9wY3EMsR7yp9Izfej.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Fabio Huete, Jorge Castillo Ballesteros, Miriam Lisón, Mayte Cabrera",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Coque F. Lahera, Álex F Capilla, Nacho Royo-Villanova",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Segundo premio",
+          "credit": "Diana Sagrista, Eva Valiño, Alejandro Castillo, Antonin Dalmasso",
+          "win": true,
+          "id": 977548,
+          "poster": "/e2eQxBsDxoqpaYUy5yZosvrBuVz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El 47",
+          "credit": "Laura Canals, Iván López Hernández",
+          "win": true,
+          "id": 1174481,
+          "poster": "/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg"
+        },
+        {
+          "title": "Guardiana de Dragones - Dragonkeeper",
+          "credit": "Li Xin",
+          "win": false,
+          "id": 588648,
+          "poster": "/rgBHNpiLZMPzFHyTJruQQ3IT7Lp.jpg"
+        },
+        {
+          "title": "La infiltrada",
+          "credit": "Mariano García Marty, Jon Serrano, Juliana Lasunción",
+          "win": false,
+          "id": 1215185,
+          "poster": "/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg"
+        },
+        {
+          "title": "La Virgen Roja",
+          "credit": "Raúl Romanillos, Juanma Nogales",
+          "win": false,
+          "id": 1118028,
+          "poster": "/bG0EV4nQcSTsdI0RfC9RbvUGnCg.jpg"
+        },
+        {
+          "title": "Marco",
+          "credit": "Jon Serrano, Mariano García Marty, David Heras",
+          "win": false,
+          "id": 1195100,
+          "poster": "/sMZttB5qElocPPhs0MqydmnK4K7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Buffalo Kids",
+          "credit": "Producción: Cleber Beretta, Francisco Celma, Ignacio Salazar-Simpson, Jaime Ortiz de Artiñano, Jordi Gasull, Marc Sabé, Pedro Solís, Ricardo Marco Budé, Toni Novella · Dirección: Juan Jesús García Galocha \"Galo\", Pedro Solís",
+          "win": false,
+          "id": 1154304,
+          "poster": "/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg"
+        },
+        {
+          "title": "Guardiana de Dragones - Dragonkeeper",
+          "credit": "Producción: Aurora de Cos, Fu Ruoqing, Larry Levene, Pedro Pérez, Peng Mingyu, Song Weiwei, Tro Juanyu, Yang Lihe · Dirección: Li Jiangping, Salvador Simó",
+          "win": false,
+          "id": 588648,
+          "poster": "/rgBHNpiLZMPzFHyTJruQQ3IT7Lp.jpg"
+        },
+        {
+          "title": "Mariposas Negras",
+          "credit": "Producción: César Zelada, David Baute, Edmon Roch, Marc Sabé · Dirección: David Baute",
+          "win": true,
+          "id": 1280400,
+          "poster": "/csifAGt9yVtA8pbVj1lceNn2ZKI.jpg"
+        },
+        {
+          "title": "Rock Bottom",
+          "credit": "Producción: Adán Aliaga, Alba Sotorra, Anna Mroczek, Dani Bagur, Kiko Domínguez, Lukasz Kacprowicz, Marcin Wasilewski, Miguel Molina Carmona, Robert Jaszczurowski, Wojciech Leszczynski · Dirección: María Trénor",
+          "win": false,
+          "id": 947595,
+          "poster": "/6ZDzGsPZEGsLwDeBQBb8omTQyDk.jpg"
+        },
+        {
+          "title": "SuperKlaus",
+          "credit": "Producción: Dario Sanchez, François Trudel, Nacho La Casa · Dirección: Andrea Sebastiá, Steven Majaury",
+          "win": false,
+          "id": 1100998,
+          "poster": "/uUxQwTjKwXl1U8si5F6xlmf3XOk.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Domingo Domingo",
+          "credit": "Producción: Arunas Matelis, Pepe Andreu, Rafa Molés · Dirección: Laura García Andreu",
+          "win": false,
+          "id": 874511,
+          "poster": "/8xkTYgSXEdVw7Tj3HNSMOEbgeUE.jpg"
+        },
+        {
+          "title": "La guitarra flamenca de Yerai Cortés",
+          "credit": "Producción: Antón Álvarez, Cristina Trenas, Santos Bacana · Dirección: Antón Álvarez",
+          "win": true,
+          "id": 1317099,
+          "poster": "/s1t3dpcwcVSNzas4AyCjLTV9ufL.jpg"
+        },
+        {
+          "title": "Marisol, llámame Pepa",
+          "credit": "Producción: Chema de la Peña, José Carlos de Isla Troncoso, Paco Ortiz · Dirección: Blanca Torres",
+          "win": false,
+          "id": 1245300,
+          "poster": "/pFQ1hwx84w1d8k5VMA8NFJVLMmS.jpg"
+        },
+        {
+          "title": "Mi hermano Ali",
+          "credit": "Producción: Paula Palacios · Dirección: Paula Palacios",
+          "win": false,
+          "id": 1341008,
+          "poster": "/otXCfX7ud628akiOhdvC3G32D1K.jpg"
+        },
+        {
+          "title": "No estás sola",
+          "credit": "Producción: Almudena Carracedo, Robert Bahar · Dirección: Almudena Carracedo, Robert Bahar",
+          "win": false,
+          "id": 1238400,
+          "poster": "/dyBbqOz12qvmYvTmfv2D1DYXJgj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Agarrame fuerte",
+          "credit": "Uruguay",
+          "win": false,
+          "id": 1275987,
+          "poster": "/vBMJgJYptS36ZyHBb8HfTbrWUpg.jpg"
+        },
+        {
+          "title": "Ainda estou aqui (Aún estoy aquí)",
+          "credit": "Brasil",
+          "win": true,
+          "id": 1000837,
+          "poster": "/pnhi5LYyTY1p9cgug0XwC13xVtk.jpg"
+        },
+        {
+          "title": "El Jockey",
+          "credit": "Argentina",
+          "win": false,
+          "id": 1104937,
+          "poster": "/lDQYDhoScX4txsXacE4nG62pYdd.jpg"
+        },
+        {
+          "title": "El lugar de la otra",
+          "credit": "Chile",
+          "win": false,
+          "id": 1247458,
+          "poster": "/brkRBj3RsNgk8ZKADEodSM4l2TX.jpg"
+        },
+        {
+          "title": "Memorias de un cuerpo que arde",
+          "credit": "Costa Rica y España",
+          "win": false,
+          "id": 1232350,
+          "poster": "/7nhzCZhe67wPwAcK2RKxn8TBQM1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "El Conde de Montecristo",
+          "credit": "Francia",
+          "win": false,
+          "id": 1084736,
+          "poster": "/r2PGzaGA7bgcuy6PX7nx0BfDYsK.jpg"
+        },
+        {
+          "title": "Emilia Pérez",
+          "credit": "Francia",
+          "win": true,
+          "id": 974950,
+          "poster": "/Al1cL3oPBgnmzm0EqIRcOT6JHFg.jpg"
+        },
+        {
+          "title": "Flow",
+          "credit": "Letonia",
+          "win": false,
+          "id": 823219,
+          "poster": "/337MqZW7xii2evUDVeaWXAtopff.jpg"
+        },
+        {
+          "title": "La Quimera",
+          "credit": "Italia",
+          "win": false,
+          "id": 837335,
+          "poster": "/dPg43t9EJuy9ny2iAj6IitktYc5.jpg"
+        },
+        {
+          "title": "La zona de interés",
+          "credit": "Reino Unido",
+          "win": false,
+          "id": 467244,
+          "poster": "/jjBgrAsz0vFerjesnM3NnyU3Bm5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Betiko gaua (La noche eterna)",
+          "credit": "Producción: Ander Barinaga-Rementeria Arano, Ander Sagardoy Múgica, Carmen Lacasa Aguinaga, Eneko Sagardoy, Paul Urkijo Alijo · Dirección: Eneko Sagardoy",
+          "win": false,
+          "id": 1204156,
+          "poster": "/2vfSqTSS3aDc5dKATXrmpOgFiw5.jpg"
+        },
+        {
+          "title": "Cuarentena",
+          "credit": "Producción: María del Puy Alvarado · Dirección: Celia de Molina",
+          "win": false,
+          "id": 1258675,
+          "poster": "/7ZekFd4XExMSqcoDa5YntOjWMhh.jpg"
+        },
+        {
+          "title": "El Trono",
+          "credit": "Producción: Arturo Valls, Carmela Martínez Oliart, Félix Tusell Sánchez, Lucía Jiménez · Dirección: Lucía Jiménez",
+          "win": false,
+          "id": 1257437,
+          "poster": "/1lhMcKQVoqg5w5sv2A74bd3H7m4.jpg"
+        },
+        {
+          "title": "La gran obra",
+          "credit": "Producción: Lluís Quílez Sala · Dirección: Àlex Lora",
+          "win": true,
+          "id": 1217174,
+          "poster": "/jc5rdnVXJ8MCAOuqVi7YDc1uFAI.jpg"
+        },
+        {
+          "title": "Mamántula",
+          "credit": "Producción: Ion de Sosa, Leire Apellaniz, Paola Alvarez, Tasio · Dirección: Ion de Sosa",
+          "win": false,
+          "id": 1162791,
+          "poster": "/iodTtVpD5iNqejWrXSPYtVrvewr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Ciao Bambina",
+          "credit": "Producción: Carlo D'Ursi, Jorge Garrido · Dirección: Afioco Gnecco, Carolina Yuste",
+          "win": false,
+          "id": 1258670,
+          "poster": "/wwTewNLM8te9xYXyV9TbUHcH9z4.jpg"
+        },
+        {
+          "title": "Els Buits",
+          "credit": "Producción: Carlotta Schiavon, Ian de la Rosa, Laura Rubirola Sala · Dirección: Isa Luengo, Marina Freixa Roca, Sofía Esteve",
+          "win": false,
+          "id": 1245563,
+          "poster": "/4DhbIDZwqKdqct4j60x9VudhxCV.jpg"
+        },
+        {
+          "title": "Las novias del sur",
+          "credit": "Producción: David Epiney, Eugenia Mumenthaler, Pepe Andreu, Rafa Molés · Dirección: Elena López Riera",
+          "win": false,
+          "id": 1277937,
+          "poster": "/trT2XV6EBuPXSh7NF4C89yqRlSB.jpg"
+        },
+        {
+          "title": "Los 30 (no) son los nuevos 20",
+          "credit": "Producción: Alfonso Palazón, Juan Vicente Castillejo Navarro · Dirección: Juan Vicente Castillejo Navarro",
+          "win": false,
+          "id": 1178794,
+          "poster": "/7GY433s73p5frJdXE2hpCJIhX9b.jpg"
+        },
+        {
+          "title": "Semillas de Kivu",
+          "credit": "Producción: Carlos Valle, David Pérez Sañudo, Iván Miñambres, Néstor López, Pepe Castro, Pilar Sancho · Dirección: Carlos Valle, Néstor López",
+          "win": true,
+          "id": 1393865,
+          "poster": "/mMquEf64BfDvCWUAGl1kXy9VTnP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Cafunè",
+          "credit": "Producción: Carlos Fernández de Vigo, Damián Perea, Mintxo Díaz, Sergy Moreno · Dirección: Carlos Fernández de Vigo, Lorena Ares",
+          "win": true,
+          "id": 1258603,
+          "poster": "/eamNlVYU5829iIBXUCOiBS0zR1J.jpg"
+        },
+        {
+          "title": "El cambio de rueda",
+          "credit": "Producción: Ainhoa Ramírez Lucendo, Fernando Franco, León Siminiani · Dirección: Begoña Arostegui",
+          "win": false,
+          "id": 1285503,
+          "poster": "/rDdJWzqlrW8CUVjlFssbjhH7fDp.jpg"
+        },
+        {
+          "title": "La mujer ilustrada",
+          "credit": "Producción: Diego Herguera · Dirección: Isabel Herguera",
+          "win": false,
+          "id": 1185389,
+          "poster": "/725XoIEGbTFhDeQJt0uje9pXVxm.jpg"
+        },
+        {
+          "title": "Lola, Lolita, Lolaza",
+          "credit": "Producción: Chelo Loureiro, Mabel Lozano, Pablo Jimeno, Raúl Berdonés · Dirección: Mabel Lozano",
+          "win": false,
+          "id": 1360246,
+          "poster": "/pdRdPx4rZ03gBncD9wSwffkx2ot.jpg"
+        },
+        {
+          "title": "Wan",
+          "credit": "Producción: Carlos Ayerbe · Dirección: Víctor Monigote",
+          "win": false,
+          "id": 1258469,
+          "poster": "/xjZaSxA7WuTRqPT3mlgSrjxgh6A.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Aitana Sánchez-Gijón",
+          "win": true
+        }
+      ]
+    },
+    {
+      "key": "internacional",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Richard Gere",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

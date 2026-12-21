@@ -412,6 +412,19 @@
           }
         },
         {
+          "year": 1995,
+          "title": "Forrest Gump",
+          "director": "Robert Zemeckis",
+          "tmdbId": 13,
+          "titles": {
+            "es": "Forrest Gump",
+            "en": "Forrest Gump",
+            "gl": "Forrest Gump",
+            "eu": "Forrest Gump",
+            "ca": "Forrest Gump"
+          }
+        },
+        {
           "year": 1994,
           "title": "Schindler's List",
           "director": "Steven Spielberg",
@@ -2616,13 +2629,13 @@
           "year": 2008,
           "title": "La soledad",
           "director": "Jaime Rosales",
-          "tmdbId": 797227,
+          "tmdbId": 39489,
           "titles": {
-            "es": "La Soledad",
-            "en": "La Soledad",
-            "gl": "La Soledad",
-            "eu": "La Soledad",
-            "ca": "La Soledad"
+            "es": "La soledad",
+            "en": "Solitary Fragments",
+            "gl": "La soledad",
+            "eu": "La soledad",
+            "ca": "La soledat"
           }
         },
         {

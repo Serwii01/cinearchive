@@ -1,0 +1,827 @@
+{
+  "year": 1990,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Ion Producciones",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "Ganesh, S.A.",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "X Y Z Desarrollos, S.A. French Production International Production Sofica Valor",
+          "win": true,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Sabre Films",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "C.V.C",
+          "win": false,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Fernando Fernán-Gómez",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "Agustín Villaronga",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Fernando Trueba",
+          "win": true,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Josefina Molina",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Ander y Yul",
+          "credit": "Ana Díez",
+          "win": true,
+          "id": 189330,
+          "poster": "/mbsKEq4G345Z51kLhMTrIgisCL0.jpg"
+        },
+        {
+          "title": "Brumal",
+          "credit": "Cristina Andreu",
+          "win": false,
+          "id": 103897,
+          "poster": "/wKHybbnaVrqtheqaUVyRfXnaBmL.jpg"
+        },
+        {
+          "title": "Continental",
+          "credit": "Xavier Villaverde",
+          "win": false,
+          "id": 305261,
+          "poster": "/lN2tdD1JRCDpx9RqL5nyN1TvW1E.jpg"
+        },
+        {
+          "title": "Demasiado viejo para morir joven",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 581777,
+          "poster": "/kflAaWfBpgRhuNWbkJ3tlUfiIIQ.jpg"
+        },
+        {
+          "title": "Guarapo",
+          "credit": "Santiago Ríos y Teodoro Ríos",
+          "win": false,
+          "id": 269611,
+          "poster": "/mxnDh4SmYF9grkldDP3OVF3qK79.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Amanece, que no es poco",
+          "credit": "José Luis Cuerda",
+          "win": false,
+          "id": 20607,
+          "poster": "/n3jOgwNCrUZd9vcFi17XAWn4e6s.jpg"
+        },
+        {
+          "title": "El baile del pato",
+          "credit": "Manuel Iborra",
+          "win": false,
+          "id": 189326,
+          "poster": "/xRelh7dLmyStYCWi8JkkX1YseVZ.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "Agustín Villaronga",
+          "win": true,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El vuelo de la paloma",
+          "credit": "José Luis García Sánchez, Rafael Azcona",
+          "win": false,
+          "id": 189329,
+          "poster": "/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "Antonio Larreta, Fernando Colomo, Jaime Chávarri, Lázaro Irazábal",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Bajarse al moro",
+          "credit": "José Luis Alonso de Santos, Fernando Colomo, Joaquín Oristrell",
+          "win": false,
+          "id": 149459,
+          "poster": "/wFKevdpxGtQc9ShVAF5MPG2Zq6l.jpg"
+        },
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Fernando Fernán-Gómez",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Fernando Trueba, Manolo Matji, Menno Meyjes",
+          "win": true,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Joaquín Oristrell, José Sámano, Josefina Molina",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Bajarse al moro",
+          "credit": "Pata Negra",
+          "win": false,
+          "id": 149459,
+          "poster": "/wFKevdpxGtQc9ShVAF5MPG2Zq6l.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Antoine Duhamel",
+          "win": false,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "José Nieto",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "Gregorio García Segura",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "Paco de Lucía",
+          "win": true,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Fernando Fernán-Gómez",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El río que nos lleva",
+          "credit": "Alfredo Landa",
+          "win": false,
+          "id": 208173,
+          "poster": "/t8pOp79dXP9KZZf2HoAc7Lm50bc.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Fernando Fernán-Gómez",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Juan Diego",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Jorge Sanz",
+          "win": true,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Bajarse al moro",
+          "credit": "Verónica Forqué",
+          "win": false,
+          "id": 149459,
+          "poster": "/wFKevdpxGtQc9ShVAF5MPG2Zq6l.jpg"
+        },
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Rafaela Aparicio",
+          "win": true,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El vuelo de la paloma",
+          "credit": "Ana Belén",
+          "win": false,
+          "id": 189329,
+          "poster": "/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "Ángela Molina",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El baile del pato",
+          "credit": "Enrique San Francisco",
+          "win": false,
+          "id": 189326,
+          "poster": "/xRelh7dLmyStYCWi8JkkX1YseVZ.jpg"
+        },
+        {
+          "title": "El vuelo de la paloma",
+          "credit": "Juan Echanove",
+          "win": false,
+          "id": 189329,
+          "poster": "/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg"
+        },
+        {
+          "title": "El vuelo de la paloma",
+          "credit": "Juan Luis Galiardo",
+          "win": false,
+          "id": 189329,
+          "poster": "/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg"
+        },
+        {
+          "title": "El vuelo de la paloma",
+          "credit": "Manuel Huete",
+          "win": false,
+          "id": 189329,
+          "poster": "/vmCoUhUe5BDG3tfjkEVzeUdxC6M.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Adolfo Marsillach",
+          "win": true,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Fernando Guillén",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Bajarse al moro",
+          "credit": "Chus Lampreave",
+          "win": false,
+          "id": 149459,
+          "poster": "/wFKevdpxGtQc9ShVAF5MPG2Zq6l.jpg"
+        },
+        {
+          "title": "El mar y el tiempo",
+          "credit": "María Asquerino",
+          "win": true,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Amparo Rivelles",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Concha Velasco",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "María Barranco",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Bajarse al moro",
+          "credit": "Andrés Santana",
+          "win": false,
+          "id": 149459,
+          "poster": "/wFKevdpxGtQc9ShVAF5MPG2Zq6l.jpg"
+        },
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Andrés Santana",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "Adolfo Cora, Chihab Gharbi, Francisco Villar, Jaime Fernández-Cid, Selma Beccar",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "José López Rodero",
+          "win": true,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Marisol Carnicero",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El niño de la luna",
+          "credit": "Jaume Peracaula",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "José Luis Alcaine",
+          "win": true,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Juan Amorós",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Teo Escamilla",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "Teo Escamilla",
+          "win": false,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Pablo del Amo",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "Raúl Román",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Carmen Frías",
+          "win": true,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Pablo del Amo",
+          "win": false,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Pedro del Rey",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "José Antonio Rojo",
+          "win": false,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El niño de la luna",
+          "credit": "Francisco Candini",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Pierre-Louis Thévenet",
+          "win": false,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "Esquilache",
+          "credit": "Javier Artiñano y Ramiro Gómez",
+          "win": true,
+          "id": 160492,
+          "poster": "/8jZ2pzdklFvIuOI8rLDy2sK41hs.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "Luis Sanz",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Josep Rosell",
+          "win": false,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El niño de la luna",
+          "credit": "Isidro Prunes, Montse Amenos",
+          "win": true,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Ana Alvargonzález",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "José María García Montes, María Luisa Zabala",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "Alfonso López Barajas",
+          "win": false,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Marcelo Grandes",
+          "win": false,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Jesús Moncusi, Juan Pedro Hernández",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "José Antonio Sánchez, Paquita Núñez",
+          "win": true,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "José Antonio Sánchez, Paquita Núñez",
+          "win": false,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "José Antonio Sánchez, Josefa Morales, Mercedes Guillot, Romana González",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        },
+        {
+          "title": "Las cosas del querer",
+          "credit": "Gregorio Ros, Jesús Moncusi",
+          "win": false,
+          "id": 77451,
+          "poster": "/7k0fjD9deRAVBUvVXyMrpf7jDbh.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "Josefa Morales, Romana González",
+          "win": false,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        },
+        {
+          "title": "Si te dicen que caí",
+          "credit": "Chass Llach, Poli López",
+          "win": false,
+          "id": 59877,
+          "poster": "/x38o0ySRw4BJ1YbikwhHhaHS0gD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Amanece, que no es poco",
+          "credit": "Carlos Faruolo, Enrique Molinero",
+          "win": false,
+          "id": 20607,
+          "poster": "/n3jOgwNCrUZd9vcFi17XAWn4e6s.jpg"
+        },
+        {
+          "title": "Bajarse al moro",
+          "credit": "Enrique Molinero, Miguel Ángel Polo",
+          "win": false,
+          "id": 149459,
+          "poster": "/wFKevdpxGtQc9ShVAF5MPG2Zq6l.jpg"
+        },
+        {
+          "title": "El mar y el tiempo",
+          "credit": "Eduardo Fernández, Gilles Ortion",
+          "win": false,
+          "id": 160457,
+          "poster": "/yO4wzOAXAabQSlkERrUn5BizXLz.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Eduardo Fernández, Georges Prat, Pablo Blanco",
+          "win": false,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Carlos Faruolo, Gilles Ortion",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        },
+        {
+          "title": "Montoyas y Tarantos",
+          "credit": "Antonio Bloch, Manuel Cora, Paco Peramos",
+          "win": true,
+          "id": 189323,
+          "poster": "/9dBp0KmtCvIHop3XCbKXkMOJ96o.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Amanece, que no es poco",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 20607,
+          "poster": "/n3jOgwNCrUZd9vcFi17XAWn4e6s.jpg"
+        },
+        {
+          "title": "El niño de la luna",
+          "credit": "Ángel Alonso, Basilio Cortijo, Emilio Ruiz del Río, Reyes Abades",
+          "win": false,
+          "id": 120133,
+          "poster": "/zOjSbm7quS4twcq7wmY1mgI75xL.jpg"
+        },
+        {
+          "title": "El sueño del mono loco",
+          "credit": "Christian Bourqui",
+          "win": false,
+          "id": 110928,
+          "poster": "/hzGUR8va3LVuxLiijpYNQ5V7crh.jpg"
+        },
+        {
+          "title": "La grieta",
+          "credit": "Colin Arthur, Basilio Cortijo, Carlos de Marchis",
+          "win": true,
+          "id": 28450,
+          "poster": "/yLCBx2OQEorXyonpzrC2gA8TZCz.jpg"
+        },
+        {
+          "title": "La noche oscura",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 189325,
+          "poster": "/b5Hv9CUI8SO0NDVjuL0gFkAjnyH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Los 4 músicos de Bremen",
+          "credit": "Estudios Cruz Delgado",
+          "win": true,
+          "id": 498280,
+          "poster": "/4D6b7uzEnQDjtiKeLiF8OYvpIfd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje",
+      "entries": [
+        {
+          "title": "El número marcado",
+          "credit": "Juan Manuel Chumilla",
+          "win": false,
+          "id": 1226868,
+          "poster": "/dR1I4lf5oiNrAxvqXnb5XwJJXlk.jpg"
+        },
+        {
+          "title": "El reino de Víctor",
+          "credit": "Juanma Bajo Ulloa",
+          "win": true,
+          "id": 419820,
+          "poster": "/bxmRC75w81FONbeIqnZS17pJDoS.jpg"
+        },
+        {
+          "title": "Kilómetro cero: la partida",
+          "credit": "Juan Luis Mendiaraz",
+          "win": false,
+          "id": 1226862,
+          "poster": "/viFCjHRhFomE4yrTAhzCgdaTB2d.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Aventurera",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 340938,
+          "poster": "/eeM7f7m2NRjL8wBfAhCzeDMQjEo.jpg"
+        },
+        {
+          "title": "La bella del Alhambra",
+          "credit": "España, Cuba",
+          "win": true,
+          "id": 144330,
+          "poster": "/rvSO5m643ie1saBOfc3tduXzUDg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Victoriano López García",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

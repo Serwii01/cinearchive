@@ -1,0 +1,646 @@
+{
+  "year": 1996,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Boca a Boca Producciones, Sogetel",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Sogetel, Iberoamericana Films, M.G. S.R.L.",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Flamenco Films, Xaloc, S.A.",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Manuel Gómez Pereira",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Álex de la Iglesia",
+          "win": true,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Antártida",
+          "credit": "Manuel Huerga",
+          "win": false,
+          "id": 186620,
+          "poster": "/4outfivtI5FXgflythE85bPMLNI.jpg"
+        },
+        {
+          "title": "Hola, ¿estás sola?",
+          "credit": "Icíar Bollaín",
+          "win": false,
+          "id": 2538,
+          "poster": "/vAeqRXgYrCJF9LkC4dEQRI0N5s4.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Agustín Díaz Yanes",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Joaquín Oristrell, Juan Luis Iborra, Manuel Gómez Pereira, Naomi Wise",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Jorge Guerricaechevarría, Álex de la Iglesia",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Agustín Díaz Yanes",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El palomo cojo",
+          "credit": "Jaime de Armiñán",
+          "win": false,
+          "id": 303791,
+          "poster": "/sU7lpgnJCRtTNfP96cLjLFlmAgP.jpg"
+        },
+        {
+          "title": "El porqué de las cosas",
+          "credit": "Ventura Pons",
+          "win": false,
+          "id": 49976,
+          "poster": "/ndbH7YzdPNiSva6qJCcOoqeZjCB.jpg"
+        },
+        {
+          "title": "Historias del Kronen",
+          "credit": "Monto Armendáriz y José Ángel Mañas",
+          "win": true,
+          "id": 98600,
+          "poster": "/vulTVwoMoy1IE1IRJhihHYQ6H2H.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El día de la bestia",
+          "credit": "Battista Lena",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "El porqué de las cosas",
+          "credit": "Carles Cases",
+          "win": false,
+          "id": 49976,
+          "poster": "/ndbH7YzdPNiSva6qJCcOoqeZjCB.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Bernardo Bonezzi",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Javier Bardem",
+          "win": true,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Álex Angulo",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Federico Luppi",
+          "win": false,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Antártida",
+          "credit": "Ariadna Gil",
+          "win": false,
+          "id": 186620,
+          "poster": "/4outfivtI5FXgflythE85bPMLNI.jpg"
+        },
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Marisa Paredes",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Victoria Abril",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Así en el cielo como en la tierra",
+          "credit": "Luis Ciges",
+          "win": true,
+          "id": 36505,
+          "poster": "/oAwllE6TZePksJyC5mwiz3Eqa7J.jpg"
+        },
+        {
+          "title": "Boca a boca",
+          "credit": "Fernando Guillén Cuervo",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "La ley de la frontera",
+          "credit": "Federico Luppi",
+          "win": false,
+          "id": 423175,
+          "poster": "/asF3zo1at4td3lBC8TlfF0sBgwV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Chus Lampreave",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        },
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Rossy de Palma",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Pilar Bardem",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Antártida",
+          "credit": "Carlos Fuentes",
+          "win": false,
+          "id": 186620,
+          "poster": "/4outfivtI5FXgflythE85bPMLNI.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Santiago Segura",
+          "win": true,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Historias del Kronen",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 98600,
+          "poster": "/vulTVwoMoy1IE1IRJhihHYQ6H2H.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Alma gitana",
+          "credit": "Amara Carmona",
+          "win": false,
+          "id": 186709,
+          "poster": "/rOAOWjSZxHvJ5lFxOSoLcW4Z44Q.jpg"
+        },
+        {
+          "title": "Entre rojas",
+          "credit": "María Pujalte",
+          "win": false,
+          "id": 186621,
+          "poster": "/sxOqsqy4lJCa8ayzUesy6QuF0pt.jpg"
+        },
+        {
+          "title": "Tierra y libertad",
+          "credit": "Rosana Pastor",
+          "win": true,
+          "id": 38884,
+          "poster": "/bD39pf9AJYqKswfHLRiG2VntyDJ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Josean Gómez",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Carmen Martínez",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "José Luis Escolar",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Antártida",
+          "credit": "Javier Aguirresarobe",
+          "win": true,
+          "id": 186620,
+          "poster": "/4outfivtI5FXgflythE85bPMLNI.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Flavio Martínez Labiano",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Flamenco",
+          "credit": "Vittorio Storaro",
+          "win": false,
+          "id": 26824,
+          "poster": "/y5ARP9mrtud1OB1e7q0Wcm8x7hp.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Guillermo Represa",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Teresa Font",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "José Salcedo",
+          "win": true,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El día de la bestia",
+          "credit": "Arturo García \"Biafra\", José Luis Arrizabalaga",
+          "win": true,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Wolfgang Burmann",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        },
+        {
+          "title": "La leyenda de Balthasar el castrado",
+          "credit": "Javier Fernández",
+          "win": false,
+          "id": 581801,
+          "poster": "/vTTFuNQsRfJwhjt54N9HqbYkUL4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El día de la bestia",
+          "credit": "Estíbaliz Markiegi",
+          "win": false,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "La ley de la frontera",
+          "credit": "María José Iglesias",
+          "win": false,
+          "id": 423175,
+          "poster": "/asF3zo1at4td3lBC8TlfF0sBgwV.jpg"
+        },
+        {
+          "title": "La leyenda de Balthasar el castrado",
+          "credit": "Pablo Gago",
+          "win": true,
+          "id": 581801,
+          "poster": "/vTTFuNQsRfJwhjt54N9HqbYkUL4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El día de la bestia",
+          "credit": "José Antonio Sánchez, José Quetglás, Mercedes Guillot",
+          "win": true,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Antonio Panizza, Juan Pedro Hernández",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        },
+        {
+          "title": "Nadie hablará de nosotras cuando hayamos muerto",
+          "credit": "Ana Lozano, Carlos Paradela, Jesús Moncusi",
+          "win": false,
+          "id": 74840,
+          "poster": "/4TRueKhLu8stnwPoBWGy6H6ohmB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Boca a boca",
+          "credit": "Brian Saunders, Carlos Faruolo, James Muñoz",
+          "win": false,
+          "id": 62364,
+          "poster": "/oqFqURO6lsJfSYYcR3qV26VJwbP.jpg"
+        },
+        {
+          "title": "El día de la bestia",
+          "credit": "Carlos Garrido, Gilles Ortion, José Antonio Bermúdez, Miguel Rejas, Ray Gillon",
+          "win": true,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "La flor de mi secreto",
+          "credit": "Bernardo Menz, Graham V. Hartstone",
+          "win": false,
+          "id": 4307,
+          "poster": "/zyubZkd8Kuq4tsyF7DNJ8qMqx5M.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El día de la bestia",
+          "credit": "Juan Tomicic, Manuel Horrillo, Reyes Abades",
+          "win": true,
+          "id": 10722,
+          "poster": "/zSyv4UqdJIjyGZ5xBrpENET8MI.jpg"
+        },
+        {
+          "title": "El niño invisible",
+          "credit": "Juan Ramón Molina, Juan Tomicic, Manuel Horrillo",
+          "win": false,
+          "id": 186623,
+          "poster": "/9miNKhe4tdaPaCEIWlxL4Mxy6KA.jpg"
+        },
+        {
+          "title": "la ciudad de los niños perdidos",
+          "credit": "Jean-Baptiste Bonetto, Jean-Christophe Spadaccini, Olivier Gleyze, Yves Domenjoud",
+          "win": false,
+          "id": 902,
+          "poster": "/gZWry2QAKoDCUw965vomZAzIN0b.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Carrington",
+          "credit": "Christopher Hampton",
+          "win": false,
+          "id": 47018,
+          "poster": "/8NmeBTkC4UQa8XT2GGsBN2R8Bqo.jpg"
+        },
+        {
+          "title": "La locura del rey Jorge",
+          "credit": "Nicholas Hytner",
+          "win": false,
+          "id": 11318,
+          "poster": "/v8pKmGcALy5sCQQ8eNGy9pe5Jou.jpg"
+        },
+        {
+          "title": "Lamerica",
+          "credit": "Gianni Amelio",
+          "win": true,
+          "id": 49133,
+          "poster": "/1oeLiGLbjXi32ZPIrzTrYIsKFd5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Entre vías",
+          "credit": "Juan Vicente Córdoba",
+          "win": false,
+          "id": 1227296,
+          "poster": "/yNb3cw0LTAEPFGF6gyYy8s8dkUf.jpg"
+        },
+        {
+          "title": "Escrito en la piel",
+          "credit": "Judith Colell",
+          "win": false,
+          "id": 1227301,
+          "poster": "/f81AfguReJawnxzJV4J2frXmSbl.jpg"
+        },
+        {
+          "title": "Hábitos",
+          "credit": "Juan Flahn",
+          "win": false,
+          "id": 1227304,
+          "poster": "/a8trESpzIzq1kFsqaNbVA6Z4CEk.jpg"
+        },
+        {
+          "title": "La madre",
+          "credit": "Miguel Bardem",
+          "win": true,
+          "id": 517851,
+          "poster": "/2LtZJG5G0P02j8R5RQpI4YOsd1d.jpg"
+        },
+        {
+          "title": "Sólo amor",
+          "credit": "José Javier Rodríguez",
+          "win": false,
+          "id": 1651340,
+          "poster": "/eunzaadjpk45GkHQ95KOkAnN3Zh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Caracol, col, col",
+          "credit": "Pablo Llorens",
+          "win": true,
+          "id": 438237,
+          "poster": "/428URDwMzHholPMexgDlBtgqUXy.jpg"
+        },
+        {
+          "title": "Las partes de mí que te aman son seres vacíos",
+          "credit": "Mercedes Gaspar",
+          "win": false,
+          "id": 438223,
+          "poster": "/ooIbd2ou5s0JDQw0QUavVE4jhKl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "El callejón de los milagros",
+          "credit": "México",
+          "win": true,
+          "id": 18205,
+          "poster": "/hzaHshC9PktaoSIiUmtnRyM9EYP.jpg"
+        },
+        {
+          "title": "El elefante y la bicicleta",
+          "credit": "Cuba",
+          "win": false,
+          "id": 360040,
+          "poster": "/6uv7ZSSSwXznIJ1kcX69yvzHpl6.jpg"
+        },
+        {
+          "title": "Sicario, la ley de la calle",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 95700,
+          "poster": "/gFs9f9cksIg0ukzdD1w7YlPFo3v.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Federico G. Larraya",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

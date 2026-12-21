@@ -1,0 +1,932 @@
+{
+  "year": 2021,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Un Mundo Prohibido, A.I.E., Telecinco Cinema, S.A.U., Ikiru Films, S.L., La Terraza Films, S.L.",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Ane",
+          "credit": "Amania Films",
+          "win": false,
+          "id": 736203,
+          "poster": "/5wJenOoHZbWXWGvPXoqYOZM3LVd.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "La Boda de Rosa La Película, A.I.E., Turanga Films, S.L.U., Setembro Cine, S.L., Tandem Films, S.L.",
+          "win": false,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Las Niñas Majicas, A.I.E., Inicia Films, S.L., Bteam Prods., S.L.",
+          "win": true,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        },
+        {
+          "title": "Sentimental",
+          "credit": "Sentimentalfilm, A.I.E., Imposible Films, S.L.",
+          "win": false,
+          "id": 717675,
+          "poster": "/6ZGVXcxPzaJGH0KVvacHOqUiG6u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Salvador Calvo",
+          "win": true,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Baby",
+          "credit": "Juanma Bajo Ulloa",
+          "win": false,
+          "id": 751496,
+          "poster": "/fRFwCddmRZbOTeuIZ4mLTDgNeUI.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Iciar Bollain",
+          "win": false,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "Nieva en Benidorm",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 645693,
+          "poster": "/haxULWxuggMZbKl3fh5xyYgHjzn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Ane",
+          "credit": "David Pérez Sañudo",
+          "win": false,
+          "id": 736203,
+          "poster": "/5wJenOoHZbWXWGvPXoqYOZM3LVd.jpg"
+        },
+        {
+          "title": "El inconveniente",
+          "credit": "Bernabé Rico",
+          "win": false,
+          "id": 677574,
+          "poster": "/1Wpofdybiqlgh2ISsez2rviHHWc.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Pilar Palomero",
+          "win": true,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        },
+        {
+          "title": "My Mexican Bretzel",
+          "credit": "Nuria Giménez Lorang",
+          "win": false,
+          "id": 662922,
+          "poster": "/23CxfKLM0vI9mhSm6i6rtPbDkTL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Alejandro Hernández",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Historias lamentables",
+          "credit": "Claro García, Javier Fesser",
+          "win": false,
+          "id": 650747,
+          "poster": "/vijoU09NBYoQ5VpawXj2AfGOmCw.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Alicia Luna, Iciar Bollain",
+          "win": false,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Pilar Palomero",
+          "win": true,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Ane",
+          "credit": "David Pérez Sañudo, Marina Parés Pulido",
+          "win": true,
+          "id": 736203,
+          "poster": "/5wJenOoHZbWXWGvPXoqYOZM3LVd.jpg"
+        },
+        {
+          "title": "Los europeos",
+          "credit": "Bernardo Sánchez, Marta Libertad Castillo",
+          "win": false,
+          "id": 737411,
+          "poster": "/6WXmuDyrWB8kwMSG3yFgA1rTCBu.jpg"
+        },
+        {
+          "title": "Orígenes secretos",
+          "credit": "David Galán Galindo, Fernando Navarro",
+          "win": false,
+          "id": 438396,
+          "poster": "/9NkIvN0A602Y4Ewa2h2dHSl8n9A.jpg"
+        },
+        {
+          "title": "Sentimental",
+          "credit": "Cesc Gay",
+          "win": false,
+          "id": 717675,
+          "poster": "/6ZGVXcxPzaJGH0KVvacHOqUiG6u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Akelarre",
+          "credit": "Aránzazu Calleja, Maite Arroitajauregi",
+          "win": true,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Baby",
+          "credit": "Bingen Mendizábal, Koldo Uriarte",
+          "win": false,
+          "id": 751496,
+          "poster": "/fRFwCddmRZbOTeuIZ4mLTDgNeUI.jpg"
+        },
+        {
+          "title": "El verano que vivimos",
+          "credit": "Federico Jusid",
+          "win": false,
+          "id": 588656,
+          "poster": "/oxbnkrC2GWEVbkUPzwFi1QX1qbP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Sababoo - Compositores: Cherif Badua,Roque Baños",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "El verano que vivimos",
+          "credit": "El verano que vivimos - Compositores: Alejandro Sanz,Alfonso Pérez Arias",
+          "win": false,
+          "id": 588656,
+          "poster": "/oxbnkrC2GWEVbkUPzwFi1QX1qbP.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Que no, que no - Compositores: Rozalén",
+          "win": true,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Lunas de papel - Compositores: Carlos Naya",
+          "win": false,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "No matarás",
+          "credit": "Mario Casas",
+          "win": true,
+          "id": 681580,
+          "poster": "/nyu5ze6jlO2BksTu0npMK1NxO3l.jpg"
+        },
+        {
+          "title": "Sentimental",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 717675,
+          "poster": "/6ZGVXcxPzaJGH0KVvacHOqUiG6u.jpg"
+        },
+        {
+          "title": "Un mundo normal",
+          "credit": "Ernesto Alterio",
+          "win": false,
+          "id": 679891,
+          "poster": "/8NYA5ji6jcBjodTXJBWJo6ttB6m.jpg"
+        },
+        {
+          "title": "Uno para todos",
+          "credit": "David Verdaguer",
+          "win": false,
+          "id": 651391,
+          "poster": "/qEeeKPi8THwpjy6HsNqkUQk70xj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Akelarre",
+          "credit": "Amaia Aberasturi",
+          "win": false,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Ane",
+          "credit": "Patricia Lopez Arnaiz",
+          "win": true,
+          "id": 736203,
+          "poster": "/5wJenOoHZbWXWGvPXoqYOZM3LVd.jpg"
+        },
+        {
+          "title": "El inconveniente",
+          "credit": "Kiti Mánver",
+          "win": false,
+          "id": 677574,
+          "poster": "/1Wpofdybiqlgh2ISsez2rviHHWc.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Candela Peña",
+          "win": false,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Álvaro Cervantes",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Sergi López",
+          "win": false,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "Los europeos",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 737411,
+          "poster": "/6WXmuDyrWB8kwMSG3yFgA1rTCBu.jpg"
+        },
+        {
+          "title": "Sentimental",
+          "credit": "Alberto San Juan",
+          "win": true,
+          "id": 717675,
+          "poster": "/6ZGVXcxPzaJGH0KVvacHOqUiG6u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El inconveniente",
+          "credit": "Juana Acosta",
+          "win": false,
+          "id": 677574,
+          "poster": "/1Wpofdybiqlgh2ISsez2rviHHWc.jpg"
+        },
+        {
+          "title": "Explota explota",
+          "credit": "Verónica Echegui",
+          "win": false,
+          "id": 681509,
+          "poster": "/4GvZ2HFBe7URP3ByCsBYwmDnmzG.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Nathalie Poza",
+          "win": true,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Natalia de Molina",
+          "win": false,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Adam Nourou",
+          "win": true,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "El plan",
+          "credit": "Chema del Barco",
+          "win": false,
+          "id": 619090,
+          "poster": "/7WU3ACz95EOi6QUph0zKy3dbvAs.jpg"
+        },
+        {
+          "title": "Historias lamentables",
+          "credit": "Janick",
+          "win": false,
+          "id": 650747,
+          "poster": "/vijoU09NBYoQ5VpawXj2AfGOmCw.jpg"
+        },
+        {
+          "title": "No matarás",
+          "credit": "Fernando Valdivielso",
+          "win": false,
+          "id": 681580,
+          "poster": "/nyu5ze6jlO2BksTu0npMK1NxO3l.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Ane",
+          "credit": "Jone Laspiur",
+          "win": true,
+          "id": 736203,
+          "poster": "/5wJenOoHZbWXWGvPXoqYOZM3LVd.jpg"
+        },
+        {
+          "title": "La boda de Rosa",
+          "credit": "Paula Usero",
+          "win": false,
+          "id": 679888,
+          "poster": "/vfdLR3EE8yD2gdl3Dt4antltiga.jpg"
+        },
+        {
+          "title": "No matarás",
+          "credit": "Milena Smit",
+          "win": false,
+          "id": 681580,
+          "poster": "/nyu5ze6jlO2BksTu0npMK1NxO3l.jpg"
+        },
+        {
+          "title": "Sentimental",
+          "credit": "Griselda Siciliani",
+          "win": false,
+          "id": 717675,
+          "poster": "/6ZGVXcxPzaJGH0KVvacHOqUiG6u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Ana Parra, Luis Fernández Lago",
+          "win": true,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Akelarre",
+          "credit": "Guadalupe Balaguer Trelles",
+          "win": false,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Black Beach",
+          "credit": "Carmen Martínez Muñoz",
+          "win": false,
+          "id": 735129,
+          "poster": "/kjUID3gWmwoElxCzW5RqCRtFvgm.jpg"
+        },
+        {
+          "title": "Nieva en Benidorm",
+          "credit": "Toni Novella",
+          "win": false,
+          "id": 645693,
+          "poster": "/haxULWxuggMZbKl3fh5xyYgHjzn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Sergi Vilanova Claudín",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Akelarre",
+          "credit": "Javier Agirre Erauso",
+          "win": false,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Black Beach",
+          "credit": "Ángel Amorós",
+          "win": false,
+          "id": 735129,
+          "poster": "/kjUID3gWmwoElxCzW5RqCRtFvgm.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Daniela Cajías",
+          "win": true,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Jaime Colis",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Black Beach",
+          "credit": "Fernando Franco, Miguel Doblado",
+          "win": false,
+          "id": 735129,
+          "poster": "/kjUID3gWmwoElxCzW5RqCRtFvgm.jpg"
+        },
+        {
+          "title": "El año del descubrimiento",
+          "credit": "Sergio Jiménez",
+          "win": true,
+          "id": 655720,
+          "poster": "/axBDtMngdYdEOOLNcnozM7l2WD3.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Sofi Escudé",
+          "win": false,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "César Macarrón",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Akelarre",
+          "credit": "Mikel Serrano",
+          "win": true,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Black Beach",
+          "credit": "Montse Sanz",
+          "win": false,
+          "id": 735129,
+          "poster": "/kjUID3gWmwoElxCzW5RqCRtFvgm.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Mónica Bernuy",
+          "win": false,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Akelarre",
+          "credit": "Nerea Torrijos",
+          "win": true,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Explota explota",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 681509,
+          "poster": "/4GvZ2HFBe7URP3ByCsBYwmDnmzG.jpg"
+        },
+        {
+          "title": "Las niñas",
+          "credit": "Arantxa Ezquerro",
+          "win": false,
+          "id": 619443,
+          "poster": "/scOJksJRHE9oExMMRlHJa5khm9Z.jpg"
+        },
+        {
+          "title": "Los europeos",
+          "credit": "Lena Mossum",
+          "win": false,
+          "id": 737411,
+          "poster": "/6WXmuDyrWB8kwMSG3yFgA1rTCBu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Elena Cuevas, Mara Collazo, Sergio López",
+          "win": false,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Akelarre",
+          "credit": "Beatushka Wojtowicz, Ricardo Molina",
+          "win": true,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Explota explota",
+          "credit": "Milu Cabrer, Benjamín Pérez",
+          "win": false,
+          "id": 681509,
+          "poster": "/4GvZ2HFBe7URP3ByCsBYwmDnmzG.jpg"
+        },
+        {
+          "title": "Orígenes secretos",
+          "credit": "Paula Cruz, Jesús Guerra, Nacho Díaz",
+          "win": false,
+          "id": 438396,
+          "poster": "/9NkIvN0A602Y4Ewa2h2dHSl8n9A.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Adú",
+          "credit": "Eduardo Esquide, Jamaica Ruíz García, Juan Ferro, Nicolas de Poulpiquet",
+          "win": true,
+          "id": 588009,
+          "poster": "/tigbVfTJ4mJccucmov2UThgOQbJ.jpg"
+        },
+        {
+          "title": "Akelarre",
+          "credit": "Urko Garai, Josefina Rodriguez, Frédéric Hamelin, Leandro de Loredo",
+          "win": false,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Black Beach",
+          "credit": "Coque Lahera, Nacho Royo-Villanova, Sergio Testón",
+          "win": false,
+          "id": 735129,
+          "poster": "/kjUID3gWmwoElxCzW5RqCRtFvgm.jpg"
+        },
+        {
+          "title": "El plan",
+          "credit": "Mar González, Francesco Lucarelli, Nacho Royo-Villanova",
+          "win": false,
+          "id": 619090,
+          "poster": "/7WU3ACz95EOi6QUph0zKy3dbvAs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Akelarre",
+          "credit": "Mariano García Marty, Ana Rubio",
+          "win": true,
+          "id": 655187,
+          "poster": "/264La5Mle4UOq03Aem9u5xqAAD6.jpg"
+        },
+        {
+          "title": "Black Beach",
+          "credit": "Raúl Romanillos, Jean-Louis Billard",
+          "win": false,
+          "id": 735129,
+          "poster": "/kjUID3gWmwoElxCzW5RqCRtFvgm.jpg"
+        },
+        {
+          "title": "Historias lamentables",
+          "credit": "Raúl Romanillos, Míriam Piquer",
+          "win": false,
+          "id": 650747,
+          "poster": "/vijoU09NBYoQ5VpawXj2AfGOmCw.jpg"
+        },
+        {
+          "title": "Orígenes secretos",
+          "credit": "Lluis Rivera Jove, Helmuth Barnert",
+          "win": false,
+          "id": 438396,
+          "poster": "/9NkIvN0A602Y4Ewa2h2dHSl8n9A.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "La gallina Turuleca",
+          "credit": "Brown Films, A.I.E., Gloriamundi Producciones, S.L., Producions A Fonsagrada, Tandem Films, S.L.",
+          "win": true,
+          "id": 653247,
+          "poster": "/cTZb36ZHSGWX12GZj6mIE3TAXfe.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Anatomía de un dandy",
+          "credit": "Malvalanda, S.L.U., Por amor al arte producciones SL, RTVE, Dada Films and Entertainment SL",
+          "win": false,
+          "id": 761514,
+          "poster": "/pnNfA4OXQCPoGWjYvZ7du3SmEG5.jpg"
+        },
+        {
+          "title": "Cartas Mojadas",
+          "credit": "Morada Films",
+          "win": false,
+          "id": 737858,
+          "poster": "/cAxVU4wvUiUEOtJVgezPpn21lY8.jpg"
+        },
+        {
+          "title": "El año del descubrimiento",
+          "credit": "Lacima Producciones, S.L.",
+          "win": true,
+          "id": 655720,
+          "poster": "/axBDtMngdYdEOOLNcnozM7l2WD3.jpg"
+        },
+        {
+          "title": "My Mexican Bretzel",
+          "credit": "Bretzel & Tequila, S.L., Avalon Productora Cinematográfica, S.L.",
+          "win": false,
+          "id": 662922,
+          "poster": "/23CxfKLM0vI9mhSm6i6rtPbDkTL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "El Agente Topo",
+          "credit": "Chile",
+          "win": false,
+          "id": 653756,
+          "poster": "/eMqU1NkCKTceTwN6t7bQy75D7zb.jpg"
+        },
+        {
+          "title": "El olvido que seremos",
+          "credit": "Colombia",
+          "win": true,
+          "id": 660943,
+          "poster": "/38ZpJoyVkM0nCiBPvZMqtQjAnrY.jpg"
+        },
+        {
+          "title": "La Llorona",
+          "credit": "Guatemala",
+          "win": false,
+          "id": 617708,
+          "poster": "/yVsINl4Aa9vvQ9lE2LF77qNj7AP.jpg"
+        },
+        {
+          "title": "Ya no estoy aquí",
+          "credit": "México",
+          "win": false,
+          "id": 582927,
+          "poster": "/min2PJ67s9HUD5ZeCSKTfSgniSC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Corpus Christi",
+          "credit": "Jan Komasa",
+          "win": false,
+          "id": 471707,
+          "poster": "/131TxpRZPGfBPfB6xdL813DuO6C.jpg"
+        },
+        {
+          "title": "El oficial y el espía",
+          "credit": "Roman Polanski",
+          "win": false,
+          "id": 399121,
+          "poster": "/uQCZY0JGa5c5Plku7rtcyIcXip7.jpg"
+        },
+        {
+          "title": "El padre",
+          "credit": "Florian Zeller",
+          "win": true,
+          "id": 600354,
+          "poster": "/oOYti9KmH3MP5R2rtXrRL06t8i0.jpg"
+        },
+        {
+          "title": "Falling",
+          "credit": "Viggo Mortensen",
+          "win": false,
+          "id": 554761,
+          "poster": "/zYEu3SzvFg2McUyt22zTFxa2Qqf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "16 de decembro",
+          "credit": "Dirección: Álvaro Gago · Producción: Álvaro Gago, Mireia Graell Vivancos",
+          "win": false,
+          "id": 616256,
+          "poster": "/wrf15zhIq61wHVYKQuPN1JNLeRW.jpg"
+        },
+        {
+          "title": "A la cara",
+          "credit": "Dirección: Javier Marco Rico · Producción: Javier Marco Rico",
+          "win": true,
+          "id": 740537,
+          "poster": "/kdvQLdQX9tsXZLu7fqThjIwYms5.jpg"
+        },
+        {
+          "title": "Beef",
+          "credit": "Dirección: Ingride Santos · Producción: Carla Sospedra",
+          "win": false,
+          "id": 749810,
+          "poster": "/fmdkRGwXCDCljO6TJvag8D2G73g.jpg"
+        },
+        {
+          "title": "Gastos incluidos",
+          "credit": "Dirección: Javier Macipe · Producción: Amelia Hernández, Javier Macipe",
+          "win": false,
+          "id": 752596,
+          "poster": "/jKb6J7UIBFqO7jnm8pl8TjM0WrP.jpg"
+        },
+        {
+          "title": "Lo efímero",
+          "credit": "Dirección: Jorge Muriel · Producción: Jaime Bartolomé, Jorge Muriel",
+          "win": false,
+          "id": 757133,
+          "poster": "/vW1THxsrhgXycF9c6IbiUiPaPue.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Biografía del cadáver de una mujer",
+          "credit": "Dirección: Mabel Lozano · Producción: Mabel Lozano",
+          "win": true,
+          "id": 770121,
+          "poster": "/17JlwzAHFOWHBwRgLy3B4IZuFIG.jpg"
+        },
+        {
+          "title": "Paraíso",
+          "credit": "Dirección: Mateo Cabeza · Producción: Mateo Cabeza",
+          "win": false,
+          "id": 781884,
+          "poster": "/hqYpoZlpuu3ZkER1lA1wVbqaal1.jpg"
+        },
+        {
+          "title": "Paraíso en llamas",
+          "credit": "Dirección: José Antonio Hergueta · Producción: José Antonio Hergueta",
+          "win": false,
+          "id": 787209,
+          "poster": "/2croepuMaH3J6Ql3EwPXNw3JUiT.jpg"
+        },
+        {
+          "title": "Sólo son peces",
+          "credit": "Dirección: Ana Serna, Paula Iglesias · Producción: Olatz Alonso",
+          "win": false,
+          "id": 787214,
+          "poster": "/jet0eRzYvwbR4OEBZh2PoDP2rcQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Blue & Malone: Casos Imposibles",
+          "credit": "Dirección: Abraham López Guerrero · Producción: Emilio Luján, Gerardo Álvarez, Manuel Carbajo Martín, Nathalie Martínez, Pablo de la Chica",
+          "win": true,
+          "id": 749435,
+          "poster": "/kfnuAz9WuXbLgb6cNfeKuuaGwZB.jpg"
+        },
+        {
+          "title": "Homeless Home",
+          "credit": "Dirección: Alberto Vázquez · Producción: Iván Miñambres, Nicolás Schmerkin",
+          "win": false,
+          "id": 712061,
+          "poster": "/mZQUvFEnTYfixHkWimu3T350Gh8.jpg"
+        },
+        {
+          "title": "Metamorphosis",
+          "credit": "Dirección: Carla Pereira, Juanfran Jacinto · Producción: Nicolás Schmerkin, Ramón Alós",
+          "win": false,
+          "id": 622542,
+          "poster": "/5qGslOAVwVXNHPZzKmKFOGmQ1PV.jpg"
+        },
+        {
+          "title": "Vuela",
+          "credit": "Dirección: Carlos Gómez-Mira Sagrado · Producción: Rossana Giacomelli",
+          "win": false,
+          "id": 789928,
+          "poster": "/lZOclm6TZ9Hakq4cMpPMMy1eG7o.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Ángela Molina",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

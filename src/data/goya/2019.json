@@ -1,0 +1,953 @@
+{
+  "year": 2019,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Rey de Babia, A.I.E., Morena Films, Películas Pendelton, Telefónica Studios, S.L.U.",
+          "win": true,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Tvtec Servicios Audiovisuales",
+          "win": false,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Trianera Producciones Cinematográficas, A.I.E., Atresmedia Cine, S.L., Bowfinger International Pictures, S.L., Tornasol Films, S.A.",
+          "win": false,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Entre dos aguas",
+          "credit": "La Termita Films",
+          "win": false,
+          "id": 536808,
+          "poster": "/93A3FYbKv7NSbw5Nxw7DzURLjjr.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Memento Films, Lucky Red, Morena Films",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Javier Fesser",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Rodrigo Sorogoyen",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Entre dos aguas",
+          "credit": "Isaki Lacuesta",
+          "win": false,
+          "id": 536808,
+          "poster": "/93A3FYbKv7NSbw5Nxw7DzURLjjr.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Asghar Farhadi",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Ana de día",
+          "credit": "Andrea Jaurrieta",
+          "win": false,
+          "id": 437032,
+          "poster": "/3XsKRqMZJI2GgnYpsfjJXrpiNXy.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Arantxa Echevarría",
+          "win": true,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "Sin fin",
+          "credit": "César Esteban Alenda, José Esteban Alenda",
+          "win": false,
+          "id": 517999,
+          "poster": "/7KVfHK3dujgFocsPD8YkSuMgWto.jpg"
+        },
+        {
+          "title": "Viaje al cuarto de una madre",
+          "credit": "Celia Rico",
+          "win": false,
+          "id": 533989,
+          "poster": "/nzzTJ9KCmnnEL61BCFSYH2l4Dra.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "David Marqués, Javier Fesser",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Arantxa Echevarría",
+          "win": false,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Isabel Peña, Rodrigo Sorogoyen",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Asghar Farhadi",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Jefe",
+          "credit": "Marta Sofía Martins, Natxo López",
+          "win": false,
+          "id": 517298,
+          "poster": "/xR9kYBmJ5JZBdDtS9CIziHdKTSD.jpg"
+        },
+        {
+          "title": "La noche de 12 años",
+          "credit": "Álvaro Brechner",
+          "win": true,
+          "id": 514575,
+          "poster": "/mPipNlgQ63KmDEmKzMtKgF9cgBw.jpg"
+        },
+        {
+          "title": "Superlópez",
+          "credit": "Borja Cobeaga, Diego San José",
+          "win": false,
+          "id": 457915,
+          "poster": "/7doCBDNnEITiRg4LPI7wK1jdb4p.jpg"
+        },
+        {
+          "title": "Yuli",
+          "credit": "Paul Laverty",
+          "win": false,
+          "id": 537021,
+          "poster": "/zN3Iw47whkgo9fhgGRHULcc39gs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El reino",
+          "credit": "Olivier Arson",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "En las estrellas",
+          "credit": "Iván Palomares",
+          "win": false,
+          "id": 533983,
+          "poster": "/bmgTms5K40z4xHQyx8Y6B3JiooP.jpg"
+        },
+        {
+          "title": "La sombra de la ley",
+          "credit": "Manuel Riveiro, Xavi Font",
+          "win": false,
+          "id": 529210,
+          "poster": "/bl8QscB46amHszOcZaL1vH43ei6.jpg"
+        },
+        {
+          "title": "Yuli",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 537021,
+          "poster": "/zN3Iw47whkgo9fhgGRHULcc39gs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Este es el momento - Compositores: Coque Malla",
+          "win": true,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Me vas a extrañar - Compositores: Paco de la Rosa",
+          "win": false,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "El hombre que mató a Don Quijote",
+          "credit": "Tarde azul de abril - Compositores: Roque Baños,Tessy Díez Martín",
+          "win": false,
+          "id": 297725,
+          "poster": "/5TqXxziTk8zaTE5xzNWdBBzu53J.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Una de esas noches sin final - Compositores: Javier Limón",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Javier Gutiérrez",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Antonio de la Torre",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Javier Bardem",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        },
+        {
+          "title": "Tu hijo",
+          "credit": "Jose Coronado",
+          "win": false,
+          "id": 534939,
+          "poster": "/9Vgo3nlgjGFGj57Pm51GZx8uNly.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "La enfermedad del domingo",
+          "credit": "Susi Sánchez",
+          "win": true,
+          "id": 442811,
+          "poster": "/vGcKedYXda262TpNkV7vKQ0fm22.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Najwa Nimri",
+          "win": false,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        },
+        {
+          "title": "Viaje al cuarto de una madre",
+          "credit": "Lola Dueñas",
+          "win": false,
+          "id": 533989,
+          "poster": "/nzzTJ9KCmnnEL61BCFSYH2l4Dra.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Juan Margallo",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Luis Zahera",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "La noche de 12 años",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 514575,
+          "poster": "/mPipNlgQ63KmDEmKzMtKgF9cgBw.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Carmen y Lola",
+          "credit": "Carolina Yuste",
+          "win": true,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Ana Wagener",
+          "win": false,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Natalia de Molina",
+          "win": false,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        },
+        {
+          "title": "Viaje al cuarto de una madre",
+          "credit": "Anna Castillo",
+          "win": false,
+          "id": 533989,
+          "poster": "/nzzTJ9KCmnnEL61BCFSYH2l4Dra.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Jesús Vidal",
+          "win": true,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Moreno Borja",
+          "win": false,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Francisco Reyes",
+          "win": false,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Yuli",
+          "credit": "Carlos Acosta",
+          "win": false,
+          "id": 537021,
+          "poster": "/zN3Iw47whkgo9fhgGRHULcc39gs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Gloria Ramos",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Rosy Rodríguez",
+          "win": false,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "Carmen y Lola",
+          "credit": "Zaira Romero",
+          "win": false,
+          "id": 519091,
+          "poster": "/lVZjTmho5OsJjQwNJ7D5QDak3Lc.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Eva Llorach",
+          "win": true,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Luis Fernández Lago",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "El fotógrafo de Mauthausen",
+          "credit": "Eduard Vallès, Hanga Kurucz",
+          "win": false,
+          "id": 528949,
+          "poster": "/1GzwDodNHSQM7Wu8VIbvTmYXJQB.jpg"
+        },
+        {
+          "title": "El hombre que mató a Don Quijote",
+          "credit": "Yousaf Bokhari",
+          "win": true,
+          "id": 297725,
+          "poster": "/5TqXxziTk8zaTE5xzNWdBBzu53J.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Iñaki Ros",
+          "win": false,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El reino",
+          "credit": "Alejandro de Pablo",
+          "win": false,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "La sombra de la ley",
+          "credit": "Josu Incháustegui",
+          "win": true,
+          "id": 529210,
+          "poster": "/bl8QscB46amHszOcZaL1vH43ei6.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Eduard Grau",
+          "win": false,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        },
+        {
+          "title": "Yuli",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 537021,
+          "poster": "/zN3Iw47whkgo9fhgGRHULcc39gs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Javier Fesser",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Alberto del Campo",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Todos lo saben",
+          "credit": "Hayedeh Safiyari",
+          "win": false,
+          "id": 401545,
+          "poster": "/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg"
+        },
+        {
+          "title": "Viaje al cuarto de una madre",
+          "credit": "Fernando Franco",
+          "win": false,
+          "id": 533989,
+          "poster": "/nzzTJ9KCmnnEL61BCFSYH2l4Dra.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El fotógrafo de Mauthausen",
+          "credit": "Rosa Ros",
+          "win": false,
+          "id": 528949,
+          "poster": "/1GzwDodNHSQM7Wu8VIbvTmYXJQB.jpg"
+        },
+        {
+          "title": "El hombre que mató a Don Quijote",
+          "credit": "Benjamín Fernández",
+          "win": false,
+          "id": 297725,
+          "poster": "/5TqXxziTk8zaTE5xzNWdBBzu53J.jpg"
+        },
+        {
+          "title": "La sombra de la ley",
+          "credit": "Juan Pedro de Gaspar",
+          "win": true,
+          "id": 529210,
+          "poster": "/bl8QscB46amHszOcZaL1vH43ei6.jpg"
+        },
+        {
+          "title": "Superlópez",
+          "credit": "Balter Gallart",
+          "win": false,
+          "id": 457915,
+          "poster": "/7doCBDNnEITiRg4LPI7wK1jdb4p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El fotógrafo de Mauthausen",
+          "credit": "Mercè Paloma",
+          "win": false,
+          "id": 528949,
+          "poster": "/1GzwDodNHSQM7Wu8VIbvTmYXJQB.jpg"
+        },
+        {
+          "title": "El hombre que mató a Don Quijote",
+          "credit": "Lena Mossum",
+          "win": false,
+          "id": 297725,
+          "poster": "/5TqXxziTk8zaTE5xzNWdBBzu53J.jpg"
+        },
+        {
+          "title": "La sombra de la ley",
+          "credit": "Clara Bilbao",
+          "win": true,
+          "id": 529210,
+          "poster": "/bl8QscB46amHszOcZaL1vH43ei6.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Ana López Cobos",
+          "win": false,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El fotógrafo de Mauthausen",
+          "credit": "Caitlin Acheson, Jesús Martos, Pablo Perona",
+          "win": false,
+          "id": 528949,
+          "poster": "/1GzwDodNHSQM7Wu8VIbvTmYXJQB.jpg"
+        },
+        {
+          "title": "El hombre que mató a Don Quijote",
+          "credit": "Sylvie Imbert, Amparo Sánchez, Pablo Perona",
+          "win": true,
+          "id": 297725,
+          "poster": "/5TqXxziTk8zaTE5xzNWdBBzu53J.jpg"
+        },
+        {
+          "title": "La sombra de la ley",
+          "credit": "Raquel Fidalgo, Noé Montes, Alberto Hortas",
+          "win": false,
+          "id": 529210,
+          "poster": "/bl8QscB46amHszOcZaL1vH43ei6.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Rafael Mora, Anabel Beato",
+          "win": false,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Arman Ciudad, Charly Schmukler, Alfonso Raposo",
+          "win": false,
+          "id": 456929,
+          "poster": "/lXLKmT6mtizYvweAgPXVHs0ApvR.jpg"
+        },
+        {
+          "title": "El reino",
+          "credit": "Roberto Fernández, Alfonso Raposo",
+          "win": true,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Quién te cantará",
+          "credit": "Daniel de Zayas, Eduardo Castro, Mario González",
+          "win": false,
+          "id": 438373,
+          "poster": "/sHiwX3sXVFoM5Hj8yfkysmMGs9p.jpg"
+        },
+        {
+          "title": "Yuli",
+          "credit": "Eva Valiño, Pelayo Gutiérrez, Alberto Ovejero",
+          "win": false,
+          "id": 537021,
+          "poster": "/zN3Iw47whkgo9fhgGRHULcc39gs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El reino",
+          "credit": "Óscar Abades, Helmuth Barnert",
+          "win": false,
+          "id": 517331,
+          "poster": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg"
+        },
+        {
+          "title": "Errementari (El herrero y el Diablo)",
+          "credit": "Jon Serrano, David Heras",
+          "win": false,
+          "id": 477033,
+          "poster": "/5qaVTcP2Sl0rxc3xY0UFK1QV2h6.jpg"
+        },
+        {
+          "title": "La sombra de la ley",
+          "credit": "Lluís Rivera, Félix Bergés",
+          "win": false,
+          "id": 529210,
+          "poster": "/bl8QscB46amHszOcZaL1vH43ei6.jpg"
+        },
+        {
+          "title": "Superlópez",
+          "credit": "Lluís Rivera, Laura Pedro",
+          "win": true,
+          "id": 457915,
+          "poster": "/7doCBDNnEITiRg4LPI7wK1jdb4p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Azahar",
+          "credit": "Granada Film Factory",
+          "win": false,
+          "id": 568064,
+          "poster": "/kPsD15uOZh74CXlcqJzHEn2h93w.jpg"
+        },
+        {
+          "title": "Bikes The Movie",
+          "credit": "Animation Bikes, A.I.E.",
+          "win": false,
+          "id": 568066,
+          "poster": "/sq6COkSpQOFuMyOFKURXcxJVzYr.jpg"
+        },
+        {
+          "title": "Memorias de un hombre en pijama",
+          "credit": "Dream Team Concept, Ézaro Films, S.A., Hampa Studio",
+          "win": false,
+          "id": 516355,
+          "poster": "/kbbJ2ebeZ2c7dh9fThxgaNGV26C.jpg"
+        },
+        {
+          "title": "Un día más con vida",
+          "credit": "Kanaki Films, Platige Films",
+          "win": true,
+          "id": 378107,
+          "poster": "/wSad9zfGit2X7Qz4AgMOvkVpynR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Apuntes para una película de atracos",
+          "credit": "Avalon Productora Cinematográfica, S.L.",
+          "win": false,
+          "id": 544918,
+          "poster": "/ajHRqgqxKLFvQYpixvbmbkFHKMH.jpg"
+        },
+        {
+          "title": "Camarón: flamenco y revolución",
+          "credit": "Media Events, Lolita Films",
+          "win": false,
+          "id": 527664,
+          "poster": "/eJX8jGcubxSY2iPgSwbweFBFzZj.jpg"
+        },
+        {
+          "title": "Desenterrando Sad Hill",
+          "credit": "Sadhill Desenterrado, A.I.E., Zapruder Pictures",
+          "win": false,
+          "id": 508466,
+          "poster": "/hD5KOgzcji8Scpi0uOYuE3apps6.jpg"
+        },
+        {
+          "title": "El silencio de otros",
+          "credit": "Semilla Verde Productions, Lucernam Films",
+          "win": true,
+          "id": 500850,
+          "poster": "/yji89RudI5fK3QD04oE5vpampqa.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "El Ángel",
+          "credit": "Argentina",
+          "win": false,
+          "id": 507505,
+          "poster": "/oX0CwV677gyZFApZxTkAWcBcyOE.jpg"
+        },
+        {
+          "title": "La noche de 12 años",
+          "credit": "Uruguay",
+          "win": false,
+          "id": 514575,
+          "poster": "/mPipNlgQ63KmDEmKzMtKgF9cgBw.jpg"
+        },
+        {
+          "title": "Los perros",
+          "credit": "Chile",
+          "win": false,
+          "id": 453362,
+          "poster": "/hOZo98VT6D0RZUMtSDfLJSiygeM.jpg"
+        },
+        {
+          "title": "Roma",
+          "credit": "México",
+          "win": true,
+          "id": 426426,
+          "poster": "/veWGVw33lnifG10fpkz3QmimVaI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Cold War",
+          "credit": "Pawel Pawlikowsky",
+          "win": true,
+          "id": 440298,
+          "poster": "/2MNuonmf074NuCRuVVnUMexhnyn.jpg"
+        },
+        {
+          "title": "El hilo invisible",
+          "credit": "Paul Thomas Anderson",
+          "win": false,
+          "id": 400617,
+          "poster": "/qVjtYgbhErZcF6l8fGxlgYH1KPl.jpg"
+        },
+        {
+          "title": "Girl",
+          "credit": "Lukas Dhont",
+          "win": false,
+          "id": 515916,
+          "poster": "/eRtBDVZVhnqih9dcnIj4g4xKZQ.jpg"
+        },
+        {
+          "title": "The Party",
+          "credit": "Sally Potter",
+          "win": false,
+          "id": 415401,
+          "poster": "/kO32OuAJmG2tYR5WJ2LxaYrM2q2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "9 pasos",
+          "credit": "Dirección: Marisa Crespo, Moisés Romera · Producción: Marisa Crespo, Moisés Romera",
+          "win": false,
+          "id": 553403,
+          "poster": "/b9Wyyd6aR2N80WNfdS1dnsmM6nG.jpg"
+        },
+        {
+          "title": "Bailaora",
+          "credit": "Dirección: Rubin Stein · Producción: Rubin Stein",
+          "win": false,
+          "id": 568369,
+          "poster": "/gBlHvyPizkXZHz9L4013UNO0ncY.jpg"
+        },
+        {
+          "title": "Cerdita",
+          "credit": "Dirección: Carlota Pereda · Producción: Luis Ángel Ramírez, Mario Madueño",
+          "win": true,
+          "id": 508152,
+          "poster": "/aHSUTQeB4bjo8D3eb5AZPFTplGf.jpg"
+        },
+        {
+          "title": "El niño que quería volar",
+          "credit": "Dirección: Jorge Muriel · Producción: Jaime Bartolomé, Jorge Muriel",
+          "win": false,
+          "id": 568371,
+          "poster": "/9ixOPMjzrD551KttUyTScianq2Y.jpg"
+        },
+        {
+          "title": "Matria",
+          "credit": "Dirección: Álvaro Gago · Producción: Alberto Gago, Álvaro Gago, José Gago",
+          "win": false,
+          "id": 500487,
+          "poster": "/ixNzovXHq9gAmVCQgypFHnE27Ao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "El tesoro",
+          "credit": "Dirección: Marisa Lafuente, Néstor Del Castillo · Producción: Marisa Lafuente, Néstor Del Castillo",
+          "win": false,
+          "id": 568435,
+          "poster": "/67k3ViGjYJ7GHLp27bTEVPaN49d.jpg"
+        },
+        {
+          "title": "Gaza",
+          "credit": "Dirección: Carles Bover Martínez, Julio Pérez del Campo · Producción: Carles Bover Martínez, Julio Pérez del Campo",
+          "win": true,
+          "id": 569694,
+          "poster": "/bU9FkXeRxbvJVD71X3EaJEv9xZk.jpg"
+        },
+        {
+          "title": "Kyoko",
+          "credit": "Dirección: Joan Bover, Marcos Cabotá · Producción: Joan Bover",
+          "win": false,
+          "id": 519097,
+          "poster": "/d406u31fDoF30dw8API4OABheS5.jpg"
+        },
+        {
+          "title": "Wan Xia. La última luz del atardecer",
+          "credit": "Dirección: Silvia Rey Canudo · Producción: Silvia Rey Canudo",
+          "win": false,
+          "id": 518361,
+          "poster": "/kubeZnx4unxkJoGnJvA9oW5bPSI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Cazatalentos",
+          "credit": "Dirección: José Herrera · Producción: Manuel Sirgo González",
+          "win": true,
+          "id": 568192,
+          "poster": "/8RmULdHSv6pHLRkjnUleC3BJPQq.jpg"
+        },
+        {
+          "title": "El olvido",
+          "credit": "Dirección: Cristina Vaello, Xenia Grey · Producción: Bea Martínez, José Antonio Saura Saura",
+          "win": false,
+          "id": 568195,
+          "poster": null
+        },
+        {
+          "title": "I Wish...",
+          "credit": "Dirección: Víctor L. Pinel · Producción: Emilio Luján Canalejo",
+          "win": false,
+          "id": 568196,
+          "poster": "/i2VmiWuRjIMNWP0Z6IZpqSlvQsf.jpg"
+        },
+        {
+          "title": "Soy una tumba",
+          "credit": "Dirección: Khris Cembe · Producción: Iván Miñambres, Nicolás Schmerkin",
+          "win": false,
+          "id": 568197,
+          "poster": "/uWzh3xum5knFhGUQY4UKDyWyF2Q.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Narciso ‘Chicho’ Ibáñez Serrador",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

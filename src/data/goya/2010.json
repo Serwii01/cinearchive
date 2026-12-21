@@ -1,0 +1,939 @@
+{
+  "year": 2010,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Telecinco Cinema, S.A.U.(Álvaro Augustín), Mod Producciones, S.L.(Fernando Bovaira, Pablo Alfaro, Simón de Santiago), Himenóptero, S.L.(Alejandro amenábar)",
+          "win": false,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Telecinco Cinema, S.A.U.(Álvaro Augustín), Vaca Films(Emma Lustres, Borja Pena), Morena Films(Juan Gordon)",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Fernando Trueba P.C., S.A.(Fernando Trueba)",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "El secreto de sus ojos, A.I.E., Haddock Films(Vanesa Ragone), 100 Bares, Tornasol Films, S.A.(Gerardo Herrero)",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Alejandro Amenábar",
+          "win": false,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Daniel Monzón",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Fernando Trueba",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Juan José Campanella",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "La vergüenza",
+          "credit": "David Planell",
+          "win": false,
+          "id": 164572,
+          "poster": "/7LPcFZOA0HaQkMd8xvZCOjWFPEc.jpg"
+        },
+        {
+          "title": "Pagafantas",
+          "credit": "Borja Cobeaga",
+          "win": false,
+          "id": 20071,
+          "poster": "/6ZmQLbzOkrNfcnqUhmqKWeyDps0.jpg"
+        },
+        {
+          "title": "Tres dies amb la família",
+          "credit": "Mar Coll",
+          "win": true,
+          "id": 126185,
+          "poster": "/4jsI2oNJ6SbAMjszpyweeaiYz8I.jpg"
+        },
+        {
+          "title": "Yo, también",
+          "credit": "Antonio Naharro, Álvaro Pastor",
+          "win": false,
+          "id": 45765,
+          "poster": "/j3D131FBu5tqvdbmcGFi55XeUBF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "After",
+          "credit": "Alberto Rodríguez, Rafael Cobos",
+          "win": false,
+          "id": 39172,
+          "poster": "/4QGHuBUCz0H5HSRQ0zxTfuE6PFx.jpg"
+        },
+        {
+          "title": "Agora",
+          "credit": "Alejandro Amenábar, Mateo Gil",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Daniel Sánchez Arévalo",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        },
+        {
+          "title": "Los abrazos rotos",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 8088,
+          "poster": "/9lTYlbSbZE47YwidVtvpBNS2SBs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Celda 211",
+          "credit": "Daniel Monzón, Jorge Guerricaechevarría",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Antonio Skármeta, Fernando Trueba, Jonás Trueba",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "El cónsul de Sodoma",
+          "credit": "Joaquín Górriz Portella, Miguel Dalmau, Miguel Ángel Fernández, Sigfrid Monleón",
+          "win": false,
+          "id": 74342,
+          "poster": "/a1W5SHzPqdBb6c2I9XADKbAyM9V.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Eduardo Sacheri, Juan José Campanella",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Dario Marianelli",
+          "win": false,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Roque Baños López",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Federico Jusid",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        },
+        {
+          "title": "Los abrazos rotos",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 8088,
+          "poster": "/9lTYlbSbZE47YwidVtvpBNS2SBs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Agallas",
+          "credit": "Agallas vs. Escamas- Compositores: Letra: J Echaniz y JA Gil/ Música: X.Font y A.Vaquero",
+          "win": false,
+          "id": 34703,
+          "poster": "/yMyfwZc1yL7s28YhD0pnD1lBiNV.jpg"
+        },
+        {
+          "title": "Planet 51",
+          "credit": "Stick it to the man- Compositor: Tom Cawte",
+          "win": false,
+          "id": 16866,
+          "poster": "/vYKAExhbNvXceccU8kNUMUht8dj.jpg"
+        },
+        {
+          "title": "Spanish Movie",
+          "credit": "Spanish Song- Compositor: Gorka Hernando Menchaca",
+          "win": false,
+          "id": 35640,
+          "poster": "/u0ZFnRRWrVIWFS3nWUwykZ7QGAN.jpg"
+        },
+        {
+          "title": "Yo, también",
+          "credit": "Yo también- Compositor: Guille Milkyway",
+          "win": true,
+          "id": 45765,
+          "poster": "/j3D131FBu5tqvdbmcGFi55XeUBF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Celda 211",
+          "credit": "Luis Tosar",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El cónsul de Sodoma",
+          "credit": "Jordi Mollá",
+          "win": false,
+          "id": 74342,
+          "poster": "/a1W5SHzPqdBb6c2I9XADKbAyM9V.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Ricardo Darin",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Rachel Weisz",
+          "win": false,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Los abrazos rotos",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 8088,
+          "poster": "/9lTYlbSbZE47YwidVtvpBNS2SBs.jpg"
+        },
+        {
+          "title": "Tetro",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 11928,
+          "poster": "/aGT5XRVSazeq6tiIrHX3Tjj8P65.jpg"
+        },
+        {
+          "title": "Yo, también",
+          "credit": "Lola Dueñas",
+          "win": true,
+          "id": 45765,
+          "poster": "/j3D131FBu5tqvdbmcGFi55XeUBF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Celda 211",
+          "credit": "Carlos Bardem",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Antonio Resines",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Ricardo Darin",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Raúl Arévalo",
+          "win": true,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Celda 211",
+          "credit": "Marta Etura",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El cónsul de Sodoma",
+          "credit": "Vicky Peña",
+          "win": false,
+          "id": 74342,
+          "poster": "/a1W5SHzPqdBb6c2I9XADKbAyM9V.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Pilar Castro",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Verónica Sánchez",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Celda 211",
+          "credit": "Alberto Ammann",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Fernando Albizu",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        },
+        {
+          "title": "Pagafantas",
+          "credit": "Gorka Otxoa",
+          "win": false,
+          "id": 20071,
+          "poster": "/6ZmQLbzOkrNfcnqUhmqKWeyDps0.jpg"
+        },
+        {
+          "title": "Yo, también",
+          "credit": "Pablo Pineda",
+          "win": false,
+          "id": 45765,
+          "poster": "/j3D131FBu5tqvdbmcGFi55XeUBF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "After",
+          "credit": "Blanca Romero",
+          "win": false,
+          "id": 39172,
+          "poster": "/4QGHuBUCz0H5HSRQ0zxTfuE6PFx.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Soledad Villamil",
+          "win": true,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "Leticia Herrero",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        },
+        {
+          "title": "Tres dies amb la família",
+          "credit": "Nausicaa Bonnín",
+          "win": false,
+          "id": 126185,
+          "poster": "/4jsI2oNJ6SbAMjszpyweeaiYz8I.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "José Luis Escolar",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Alicia Tellería",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "Che. Guerrilla",
+          "credit": "Cristina Zumárraga",
+          "win": false,
+          "id": 8880,
+          "poster": "/47nErlcb9TkzNQr2P9ChG5wSq2o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Eduardo Castro",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "After",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 39172,
+          "poster": "/4QGHuBUCz0H5HSRQ0zxTfuE6PFx.jpg"
+        },
+        {
+          "title": "Agora",
+          "credit": "Xavi Giménez",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Carles Gusi",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Félix Monti",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Mapa Pastor",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Carmen Frías",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "Gordos",
+          "credit": "David Pinillos, Nacho Ruiz Capillas",
+          "win": false,
+          "id": 28478,
+          "poster": "/50PWvVJXnuZaOCthrdml01KPao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Guy Hendrix Dyas",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Antón Laguna",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Verónica Astudillo",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Marcelo Pont",
+          "win": false,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Gabriella Pescucci",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Lala Huete",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "El cónsul de Sodoma",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 74342,
+          "poster": "/a1W5SHzPqdBb6c2I9XADKbAyM9V.jpg"
+        },
+        {
+          "title": "Los abrazos rotos",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 8088,
+          "poster": "/9lTYlbSbZE47YwidVtvpBNS2SBs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Jan Sewell|Suzanne Stokes-Munton",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Raquel Fidalgo, Inés Rodríguez",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El cónsul de Sodoma",
+          "credit": "José Antonio Sánchez, Paquita Núñez",
+          "win": false,
+          "id": 74342,
+          "poster": "/a1W5SHzPqdBb6c2I9XADKbAyM9V.jpg"
+        },
+        {
+          "title": "Los abrazos rotos",
+          "credit": "Ana Lozano|Massimo Gattabrusi",
+          "win": false,
+          "id": 8088,
+          "poster": "/9lTYlbSbZE47YwidVtvpBNS2SBs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Peter Glossop|Glenn Freemantle|Glenn Freemantle",
+          "win": false,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Sergio Burmann, Jaime Fernández, Carlos Faruolo",
+          "win": true,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "El baile de la Victoria",
+          "credit": "Pierre Gamet|Nacho Royo-Villanova|Pelayo Gutiérrez",
+          "win": false,
+          "id": 35411,
+          "poster": "/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg"
+        },
+        {
+          "title": "Mapa de los sonidos de Tokio",
+          "credit": "Aitor Berenguer|Marc Orts|Fabiola Ordoyo",
+          "win": false,
+          "id": 46458,
+          "poster": "/aiilZmsb4t6FQKAeVXrlImZWyDU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Agora",
+          "credit": "Chris Reynolds|Félix Bergés",
+          "win": true,
+          "id": 26428,
+          "poster": "/9geLqKZ87tgFBS7GuivL5UWelQu.jpg"
+        },
+        {
+          "title": "Celda 211",
+          "credit": "Raúl Romanillos, Guillermo Orbe",
+          "win": false,
+          "id": 33273,
+          "poster": "/i2XCKfV81GcDbXbDNM80kK25Y0o.jpg"
+        },
+        {
+          "title": "[REC]2",
+          "credit": "Salvador Santana|Àlex Villagrasa",
+          "win": false,
+          "id": 10664,
+          "poster": "/9C7GrP6g29hklOqtGE0eEUbsPeC.jpg"
+        },
+        {
+          "title": "Spanish Movie",
+          "credit": "Pau Costa, Lluís Castells",
+          "win": false,
+          "id": 35640,
+          "poster": "/u0ZFnRRWrVIWFS3nWUwykZ7QGAN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Animal Channel",
+          "credit": "Extra Producciones Audiovisuales, S.A.(Iñigo Silva)",
+          "win": false,
+          "id": 151175,
+          "poster": "/4UtWsaW4yxjUm837dbQc7AIqYJ9.jpg"
+        },
+        {
+          "title": "Cher Ami",
+          "credit": "Acció(Acció, Euroview, Digital Dreams, TVC, Mes Films), Televisió de Catalunya, S.A., Euroview, Digital Dreams S.L., Mes Films Inversions S.L.(Màxim Mata)",
+          "win": false,
+          "id": 215408,
+          "poster": "/bypwqmcWPA1Uj6n7ZDNJ62TsHKh.jpg"
+        },
+        {
+          "title": "Pérez, el ratoncito de tus sueños 2",
+          "credit": "Castelao Pictures(Carlos Fernández / Julio Fernández), Patagonik Film Group",
+          "win": false,
+          "id": 52611,
+          "poster": "/3GQPIn1W4RQCkVWUMJzeZTiMgrF.jpg"
+        },
+        {
+          "title": "Planet 51",
+          "credit": "Ilion Studios, S.L.(Ignacio Pérez Dolset), HandMade Films Limited, Chuck & Lem, S.L., Antena 3 Films(Juan Carlos Caro)",
+          "win": true,
+          "id": 16866,
+          "poster": "/vYKAExhbNvXceccU8kNUMUht8dj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Cómicos",
+          "credit": "La Zanfoña Producciones, S.L., La voz que yo amo, Dacsa Produccions, S.L.(Xavier Crespo)",
+          "win": false,
+          "id": 1230612,
+          "poster": null
+        },
+        {
+          "title": "Garbo, el hombre que salvó el mundo",
+          "credit": "Ikiru Films, S.L.(Edmon Roch), Centuria Films, Colosé Producciones, Televisió de Catalunya, S.A.(Susanna Jimenez)",
+          "win": true,
+          "id": 81576,
+          "poster": "/inUTQPVDC9fgasxZUcn1rXRU2BN.jpg"
+        },
+        {
+          "title": "La mirada de Ouka Leele",
+          "credit": "Rafael Gordon",
+          "win": false,
+          "id": 992427,
+          "poster": "/vBj9Dy1X0SjOKT2wcUGI4Y7BX2K.jpg"
+        },
+        {
+          "title": "Últimos Testigos: Fraga Iribarne - Carrillo, Comunista",
+          "credit": "Morena Films(Juan Gordon)",
+          "win": false,
+          "id": 189248,
+          "poster": "/fxwI4zoEbHNsVcQhdko1k3OjFNd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Bienvenidos al norte",
+          "credit": "Dany Boon",
+          "win": false,
+          "id": 8265,
+          "poster": "/dmANyZfkX1fSdcK7lF6H4vTDKRR.jpg"
+        },
+        {
+          "title": "Déjame entrar",
+          "credit": "Tomas Alfredson",
+          "win": false,
+          "id": 13310,
+          "poster": "/8mw1Iv9o4BVCtfScCL0nhzolOdO.jpg"
+        },
+        {
+          "title": "La clase",
+          "credit": "Laurent Cantet",
+          "win": false,
+          "id": 8841,
+          "poster": "/7eT1tJtSZkIba8NM0lbFbFGt7Hp.jpg"
+        },
+        {
+          "title": "Slumdog millionaire ¿Quién quiere ser millonario?",
+          "credit": "Danny Boyle",
+          "win": true,
+          "id": 12405,
+          "poster": "/ub7iEniSi23Ms3RcF551Sozb1MH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Dime que yo",
+          "credit": "Mateo Gil",
+          "win": true,
+          "id": 260479,
+          "poster": "/goN1owNHoi8gET8CrM6xPeXkQ2G.jpg"
+        },
+        {
+          "title": "La Tama",
+          "credit": "Martín Costa",
+          "win": false,
+          "id": 1230654,
+          "poster": "/zsgDgn2aKwUjf2wROJvTlmzhUJI.jpg"
+        },
+        {
+          "title": "Lala",
+          "credit": "Esteban Crespo García",
+          "win": false,
+          "id": 353388,
+          "poster": "/rpqtbWGyYXnXWUE35IT3gbRsTy8.jpg"
+        },
+        {
+          "title": "Terapia",
+          "credit": "Nuria Verde",
+          "win": false,
+          "id": 1230660,
+          "poster": "/sdtb3Yph4DRog3sVCbxGAeJ3oN1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Doppelgänger",
+          "credit": "Oscar de Julián",
+          "win": false,
+          "id": 944436,
+          "poster": "/ssXreF52KNPPQm0ihGxMkT1f4Wq.jpg"
+        },
+        {
+          "title": "En un lugar del cine",
+          "credit": "Eduardo Cardoso",
+          "win": false,
+          "id": 1651568,
+          "poster": "/zSJaCNCLHgkbjn5Ek5v6f6JYaKX.jpg"
+        },
+        {
+          "title": "Flores de Ruanda",
+          "credit": "David Muñoz López",
+          "win": true,
+          "id": 1026433,
+          "poster": "/whVYESTicLhIs8pUkw47yolQ3wM.jpg"
+        },
+        {
+          "title": "Luchadoras (Mujeres en México)",
+          "credit": "Benet Román",
+          "win": false,
+          "id": 410495,
+          "poster": "/7V0DaVSMAO08nFv8ibHRXIyGf0e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Alma",
+          "credit": "Rodrigo Blaas",
+          "win": false,
+          "id": 31160,
+          "poster": "/A8U0i89nFG44qbFOGNMR4qeqKFy.jpg"
+        },
+        {
+          "title": "Margarita",
+          "credit": "Álex Cervantes",
+          "win": false,
+          "id": 292241,
+          "poster": "/b1lZy2R193fLIY3aEGD2ML7RGZC.jpg"
+        },
+        {
+          "title": "Tachaaan!",
+          "credit": "Rafael Cano, Miguel Ángel Bellot, Carlos del Olmo",
+          "win": false,
+          "id": 1034899,
+          "poster": "/9lMcNuHk4Jgnawdls4lRKRDGrMJ.jpg"
+        },
+        {
+          "title": "The Lady and the Reaper / La dama y la muerte",
+          "credit": "Javier Recio Gracia",
+          "win": true,
+          "id": 62967,
+          "poster": "/q9fbVG30661SJqhzeg3rBX7EMhR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-hispanoamericana",
+      "entries": [
+        {
+          "title": "Dawson Isla 10",
+          "credit": "Chile",
+          "win": false,
+          "id": 81536,
+          "poster": "/gYhO9LIeXaVGIyMqlYFO3mrXIrT.jpg"
+        },
+        {
+          "title": "El secreto de sus ojos",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 25376,
+          "poster": "/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg"
+        },
+        {
+          "title": "Gigante",
+          "credit": "Uruguay",
+          "win": false,
+          "id": 39488,
+          "poster": "/bAMkRRIApE2APQMttwMVzi3XFiK.jpg"
+        },
+        {
+          "title": "La teta asustada",
+          "credit": "España, Perú",
+          "win": false,
+          "id": 28644,
+          "poster": "/pjlfAZXBIZLrBK4dcYtX0WWatoo.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Antonio Mercero",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

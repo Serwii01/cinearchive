@@ -1,0 +1,932 @@
+{
+  "year": 2006,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "7 vírgenes",
+          "credit": "Tesela Producciones Cinematográficas, La Zanfoña Producciones",
+          "win": false,
+          "id": 481,
+          "poster": "/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg"
+        },
+        {
+          "title": "La vida secreta de las palabras",
+          "credit": "El Deseo, Mediapro",
+          "win": true,
+          "id": 148,
+          "poster": "/o4mjlMAtJur3HFYAVmdRBnpXcH6.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Oria Films, Pandora Film, Neue Impuls Films",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Reposado Producciones Cinematográficas",
+          "win": false,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "7 vírgenes",
+          "credit": "Alberto Rodríguez",
+          "win": false,
+          "id": 481,
+          "poster": "/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg"
+        },
+        {
+          "title": "Habana Blues",
+          "credit": "Benito Zambrano",
+          "win": false,
+          "id": 49256,
+          "poster": "/u3a2CBZmWgIMsDBh1scJ19PPKbB.jpg"
+        },
+        {
+          "title": "La vida secreta de las palabras",
+          "credit": "Isabel Coixet",
+          "win": true,
+          "id": 148,
+          "poster": "/o4mjlMAtJur3HFYAVmdRBnpXcH6.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Montxo Armendáriz",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Aupa Etxebeste!",
+          "credit": "Telmo Esnal, Asier Altuna",
+          "win": false,
+          "id": 39196,
+          "poster": "/lwcJ528h6L3psWCRvqUhCVXHpwV.jpg"
+        },
+        {
+          "title": "El habitante incierto",
+          "credit": "Guillem Morales",
+          "win": false,
+          "id": 48594,
+          "poster": "/3HsRlc2rljbUL8VoIKj4v3cXvFN.jpg"
+        },
+        {
+          "title": "Tapas",
+          "credit": "Jose Corbacho, Juan Cruz",
+          "win": true,
+          "id": 33227,
+          "poster": "/hTtUuXlfFyv3rUbgjs8BVaecjyc.jpg"
+        },
+        {
+          "title": "Vida y color",
+          "credit": "Santiago Tabernero",
+          "win": false,
+          "id": 132009,
+          "poster": "/aEzdbJf3YVkWyY3hYggvsxfEvsv.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "7 vírgenes",
+          "credit": "Alberto Rodríguez, Rafael Cobos",
+          "win": false,
+          "id": 481,
+          "poster": "/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg"
+        },
+        {
+          "title": "La vida secreta de las palabras",
+          "credit": "Isabel Coixet",
+          "win": true,
+          "id": 148,
+          "poster": "/o4mjlMAtJur3HFYAVmdRBnpXcH6.jpg"
+        },
+        {
+          "title": "Otros días vendrán",
+          "credit": "Eduard Cortés, Piti Español",
+          "win": false,
+          "id": 115366,
+          "poster": "/bbKtvMyfPAHbACZD7ktNU5T4qiS.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Fernando León de Aranoa",
+          "win": false,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El método",
+          "credit": "Mateo Gil, Marcelo Piñeyro",
+          "win": true,
+          "id": 21043,
+          "poster": "/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg"
+        },
+        {
+          "title": "El penalti más largo del mundo",
+          "credit": "Roberto Santiago",
+          "win": false,
+          "id": 43431,
+          "poster": "/hCHM8G50TUOpAf7CIdxKcKZo9Nu.jpg"
+        },
+        {
+          "title": "Ninette",
+          "credit": "José Luis Garci, Horacio Valcárcel",
+          "win": false,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Montxo Armendáriz",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Frágiles",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 11348,
+          "poster": "/76JKZR6hEPJNtj48ZzG93fmyfgA.jpg"
+        },
+        {
+          "title": "Habana Blues",
+          "credit": "Juan Antonio Leyva, José Luis Garrido, Equis Alfonso, Descemer Bueno, Dayán Abad, Kiki Ferrer, Kelvis Ochoa, Magda Rosa Galván",
+          "win": true,
+          "id": 49256,
+          "poster": "/u3a2CBZmWgIMsDBh1scJ19PPKbB.jpg"
+        },
+        {
+          "title": "La noche del hermano",
+          "credit": "Eva Gancedo",
+          "win": false,
+          "id": 136078,
+          "poster": "/ryTDSa3sneIeG4ykRmftQjb4gi0.jpg"
+        },
+        {
+          "title": "Ninette",
+          "credit": "Pablo Cervantes",
+          "win": false,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Bagdad Rap",
+          "credit": "Mario Gaitán",
+          "win": false,
+          "id": 189427,
+          "poster": "/veRRKqMxvS8zFOeMfLffINIqAGY.jpg"
+        },
+        {
+          "title": "La noche del hermano",
+          "credit": "Eva Gancedo, Yamil",
+          "win": false,
+          "id": 136078,
+          "poster": "/ryTDSa3sneIeG4ykRmftQjb4gi0.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Manu Chao",
+          "win": true,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        },
+        {
+          "title": "Sinfín, el retorno del rock",
+          "credit": "Dani Martín",
+          "win": false,
+          "id": 189429,
+          "poster": "/9roAxHsmOjrB8OFoD7xTUnz6wXY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "7 vírgenes",
+          "credit": "Juan José Ballesta",
+          "win": false,
+          "id": 481,
+          "poster": "/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg"
+        },
+        {
+          "title": "Camarón: la película",
+          "credit": "Óscar Jaenada",
+          "win": true,
+          "id": 63616,
+          "poster": "/ohEDI65H0XA9BE2rfTQoJvSjEfx.jpg"
+        },
+        {
+          "title": "El método",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 21043,
+          "poster": "/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg"
+        },
+        {
+          "title": "Elsa & Fred",
+          "credit": "Manuel Alexandre",
+          "win": false,
+          "id": 22916,
+          "poster": "/4xjfBIP8BCCkKDmSBlAfguUiW8N.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Heroína",
+          "credit": "Adriana Ozores",
+          "win": false,
+          "id": 121961,
+          "poster": "/kM5zSNRlju99uGTs9A9BKdMLa6F.jpg"
+        },
+        {
+          "title": "Malas temporadas",
+          "credit": "Nathalie Poza",
+          "win": false,
+          "id": 99387,
+          "poster": "/9TFtQFDE31pLiIP8rIiLYwvaVfL.jpg"
+        },
+        {
+          "title": "Para que no me olvides",
+          "credit": "Emma Vilarasau",
+          "win": false,
+          "id": 101041,
+          "poster": "/pfC7m0dlmugIVcPeF020pg2xCLF.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Candela Peña",
+          "win": true,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El método",
+          "credit": "Carmelo Gómez",
+          "win": true,
+          "id": 21043,
+          "poster": "/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg"
+        },
+        {
+          "title": "La vida secreta de las palabras",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 148,
+          "poster": "/o4mjlMAtJur3HFYAVmdRBnpXcH6.jpg"
+        },
+        {
+          "title": "Ninette",
+          "credit": "Enrique Villén",
+          "win": false,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        },
+        {
+          "title": "Otros días vendrán",
+          "credit": "Fernando Guillén",
+          "win": false,
+          "id": 115366,
+          "poster": "/bbKtvMyfPAHbACZD7ktNU5T4qiS.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Camarón: la película",
+          "credit": "Verónica Sánchez",
+          "win": false,
+          "id": 63616,
+          "poster": "/ohEDI65H0XA9BE2rfTQoJvSjEfx.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Pilar López de Ayala",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Para que no me olvides",
+          "credit": "Marta Etura",
+          "win": false,
+          "id": 101041,
+          "poster": "/pfC7m0dlmugIVcPeF020pg2xCLF.jpg"
+        },
+        {
+          "title": "Tapas",
+          "credit": "Elvira Mínguez",
+          "win": true,
+          "id": 33227,
+          "poster": "/hTtUuXlfFyv3rUbgjs8BVaecjyc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "7 vírgenes",
+          "credit": "Jesús Carroza",
+          "win": true,
+          "id": 481,
+          "poster": "/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg"
+        },
+        {
+          "title": "El método",
+          "credit": "Pablo Echarri",
+          "win": false,
+          "id": 21043,
+          "poster": "/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Luis Callejo",
+          "win": false,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        },
+        {
+          "title": "Segundo asalto",
+          "credit": "Álex González",
+          "win": false,
+          "id": 107041,
+          "poster": "/quCuAMYcDOQdqp7bcJigZkvmaJt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "15 días contigo",
+          "credit": "Isabel Ampudia",
+          "win": false,
+          "id": 189423,
+          "poster": "/yZnXfEu6IBn2jnt7BEQVas8DQMR.jpg"
+        },
+        {
+          "title": "7 vírgenes",
+          "credit": "Alba Rodríguez",
+          "win": false,
+          "id": 481,
+          "poster": "/g3o2jxOM3IpYuT7RPACFNeChYHR.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Bárbara Lennie",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Micaela Nevárez",
+          "win": true,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Camarón: la película",
+          "credit": "Tino Pont",
+          "win": false,
+          "id": 63616,
+          "poster": "/ohEDI65H0XA9BE2rfTQoJvSjEfx.jpg"
+        },
+        {
+          "title": "Habana Blues",
+          "credit": "Eduardo Santana, Ernesto Chao",
+          "win": false,
+          "id": 49256,
+          "poster": "/u3a2CBZmWgIMsDBh1scJ19PPKbB.jpg"
+        },
+        {
+          "title": "La vida secreta de las palabras",
+          "credit": "Esther García",
+          "win": true,
+          "id": 148,
+          "poster": "/o4mjlMAtJur3HFYAVmdRBnpXcH6.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Puy Oria",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Iberia",
+          "credit": "José Luis López-Linares",
+          "win": true,
+          "id": 102368,
+          "poster": "/rW4rdN2J0pTt9A5KitMP7u65XWW.jpg"
+        },
+        {
+          "title": "Ninette",
+          "credit": "Raúl Pérez Cubero",
+          "win": false,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Javier Aguirresarobe",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Otros días vendrán",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 115366,
+          "poster": "/bbKtvMyfPAHbACZD7ktNU5T4qiS.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El método",
+          "credit": "Iván Aledo",
+          "win": false,
+          "id": 21043,
+          "poster": "/8ZZRnXToWcPXlyKG0JND3RAfpmn.jpg"
+        },
+        {
+          "title": "Habana Blues",
+          "credit": "Fernando Pardo",
+          "win": true,
+          "id": 49256,
+          "poster": "/u3a2CBZmWgIMsDBh1scJ19PPKbB.jpg"
+        },
+        {
+          "title": "Iberia",
+          "credit": "Julia Juániz",
+          "win": false,
+          "id": 102368,
+          "poster": "/rW4rdN2J0pTt9A5KitMP7u65XWW.jpg"
+        },
+        {
+          "title": "Ninette",
+          "credit": "Miguel González Sinde",
+          "win": false,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Ninette",
+          "credit": "Gil Parrondo",
+          "win": true,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Julio Esteban, Julio Torrecilla",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Para que no me olvides",
+          "credit": "Federico G. Gambero, Félix Murcia",
+          "win": false,
+          "id": 101041,
+          "poster": "/pfC7m0dlmugIVcPeF020pg2xCLF.jpg"
+        },
+        {
+          "title": "Segundo asalto",
+          "credit": "Marta Blasco",
+          "win": false,
+          "id": 107041,
+          "poster": "/quCuAMYcDOQdqp7bcJigZkvmaJt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Camarón: la película",
+          "credit": "María José Iglesias",
+          "win": true,
+          "id": 63616,
+          "poster": "/ohEDI65H0XA9BE2rfTQoJvSjEfx.jpg"
+        },
+        {
+          "title": "El reino de los cielos",
+          "credit": "Janty Yates",
+          "win": false,
+          "id": 1495,
+          "poster": "/pIrjgBmZYnwKvx4WoTkhyhKSHTp.jpg"
+        },
+        {
+          "title": "Hormigas en la boca",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 73811,
+          "poster": "/aL24V7QHp899U6UifKSQyV0eG2t.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Sabine Daigeler",
+          "win": false,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Camarón: la película",
+          "credit": "Josefa Morales, Romana González",
+          "win": true,
+          "id": 63616,
+          "poster": "/ohEDI65H0XA9BE2rfTQoJvSjEfx.jpg"
+        },
+        {
+          "title": "El calentito",
+          "credit": "Fermín Galán y Jorge Hernández",
+          "win": false,
+          "id": 24022,
+          "poster": "/rdYp5AvCfQALUDvJ7kJPyarpg8t.jpg"
+        },
+        {
+          "title": "Los Dalton contra Lucky Luke",
+          "credit": "Annie Marandin, Paillette",
+          "win": false,
+          "id": 10870,
+          "poster": "/foZr2jOGiGZkCTf4baqaIdfOkjC.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Carlos Hernández, Manolo García",
+          "win": false,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Los nombres de Alicia",
+          "credit": "Eladio Reguero, David Calleja",
+          "win": false,
+          "id": 122157,
+          "poster": "/48MVPAVQuchfkX7m25blqFoslQz.jpg"
+        },
+        {
+          "title": "Ninette",
+          "credit": "Miguel Rejas, José Antonio Bermúdez",
+          "win": false,
+          "id": 79051,
+          "poster": "/pPmG4jJd8BMYPcJe3XxIIc5jvMe.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Carlos Bonmatí, Pelayo Gutiérrez, Alfonso Pino",
+          "win": true,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Princesas",
+          "credit": "Miguel Rejas, Alfonso Raposo, Polo Aledo",
+          "win": false,
+          "id": 1127,
+          "poster": "/4synvio5SOpXHqd11qCjOLenO4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Frágiles",
+          "credit": "David Martí, Félix Bergés, Félix Cordón, Montse Ribé, Rafael Solórzano",
+          "win": true,
+          "id": 11348,
+          "poster": "/76JKZR6hEPJNtj48ZzG93fmyfgA.jpg"
+        },
+        {
+          "title": "Las llaves de la independencia",
+          "credit": "Ana Núñez, Antonio Ojeda, Carlos Martínez, Juan Ramón Molina, Pablo Núñez",
+          "win": false,
+          "id": 1229510,
+          "poster": "/5JliBaU8ncpJUdN63HNniDrcqNt.jpg"
+        },
+        {
+          "title": "Obaba",
+          "credit": "Alberto Esteban, José María Remacha, Pablo Urrutia, Reyes Abades",
+          "win": false,
+          "id": 115508,
+          "poster": "/1g5OgUdfjYqhR6ss3eOQ6XvsURc.jpg"
+        },
+        {
+          "title": "Un rey en La Habana",
+          "credit": "Alberto Esteban, Ana Núñez, Carlos Lozano, Pablo Núñez, Reyes Abades",
+          "win": false,
+          "id": 75473,
+          "poster": "/aHn4Ed0Q6w7uK1h6z5OJAFq8w49.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "El sueño de una noche de San Juan",
+          "credit": "Dygra Films, Appia Filmes",
+          "win": true,
+          "id": 46031,
+          "poster": "/mh3yJ32Xi79EgeVYbfGivWCiiSU.jpg"
+        },
+        {
+          "title": "Gisaku",
+          "credit": "Filmax Animation, Sociedad Estatal para Exposiciones Internacionales",
+          "win": false,
+          "id": 50007,
+          "poster": "/8op96HUtPVQ22MnSo1ohSwdXQvh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Cineastas contra magnates",
+          "credit": "Producciones Kilimanjaro",
+          "win": true,
+          "id": 67285,
+          "poster": "/2AanByW21v9XFPzaG1SBsQaYRCX.jpg"
+        },
+        {
+          "title": "Iberia",
+          "credit": "Morena Films, Wild Bunch, Telemadrid",
+          "win": false,
+          "id": 102368,
+          "poster": "/rW4rdN2J0pTt9A5KitMP7u65XWW.jpg"
+        },
+        {
+          "title": "Trece entre mil",
+          "credit": "Leize Producciones, Notro Films",
+          "win": false,
+          "id": 110344,
+          "poster": "/nEH9yHZPgw0lgStReF69b82Q8pV.jpg"
+        },
+        {
+          "title": "Veinte años no es nada",
+          "credit": "Ovideo TV",
+          "win": false,
+          "id": 394933,
+          "poster": "/1q0Y3SVWQkOJ93j0MwK7Cah5spN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "El hundimiento",
+          "credit": "Oliver Hirschbiegel",
+          "win": false,
+          "id": 613,
+          "poster": "/wQRPfXAB0ORHECs589voFy71ilm.jpg"
+        },
+        {
+          "title": "El jardinero fiel",
+          "credit": "Fernando Meirelles",
+          "win": false,
+          "id": 1985,
+          "poster": "/xXvD4tPCbR5NbnbEMWctJ5ItEfZ.jpg"
+        },
+        {
+          "title": "Los chicos del coro",
+          "credit": "Christophe Barratier",
+          "win": false,
+          "id": 5528,
+          "poster": "/f0FrAsLdcnCbvbT9Ofj31UkmcNe.jpg"
+        },
+        {
+          "title": "Match Point",
+          "credit": "Woody Allen",
+          "win": true,
+          "id": 116,
+          "poster": "/4JJr9zvDxys2f7dOlDdDgEsw9Yy.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Bota de oro",
+          "credit": "Ramón Tarrés y José Luis Baringo",
+          "win": false,
+          "id": 635513,
+          "poster": "/trKZvsvgbe5iU60JIp8DI0d5PbO.jpg"
+        },
+        {
+          "title": "El examinador",
+          "credit": "José Antonio Pajares",
+          "win": false,
+          "id": 454512,
+          "poster": "/cxXuiiJoMjIMT8euhqrpgSEvulI.jpg"
+        },
+        {
+          "title": "El intruso",
+          "credit": "David Cánovas",
+          "win": false,
+          "id": 1229522,
+          "poster": "/25XLMuGY1Fpkb5H30Dlbsf6nydy.jpg"
+        },
+        {
+          "title": "Hiyab",
+          "credit": "Xavi Sala",
+          "win": false,
+          "id": 526673,
+          "poster": "/4il5QrCmqK8KiEbRHHUJY8Jo197.jpg"
+        },
+        {
+          "title": "Nana",
+          "credit": "José Javier Rodríguez Melcón",
+          "win": true,
+          "id": 189436,
+          "poster": "/g9E4ivAoyMQxT1WcsDc6mAkBHU0.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Castilla y León, Patrimonio de la Humanidad",
+          "credit": "Antonio Giménez-Rico",
+          "win": false,
+          "id": 1229519,
+          "poster": "/lrU1FzKrIjmA1l5LMhBZnY5qARF.jpg"
+        },
+        {
+          "title": "En la cuna del aire",
+          "credit": "Rodolfo Montero de Palacio",
+          "win": true,
+          "id": 1229518,
+          "poster": "/tmFktXuTOMpLJwjccrXdLgg7TvI.jpg"
+        },
+        {
+          "title": "Nenyure",
+          "credit": "Jorge Rivero",
+          "win": false,
+          "id": 824849,
+          "poster": "/zGh5F6WBfhnlO07wyRboelrQC5c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "La gallina ciega",
+          "credit": "Isabel Herguera",
+          "win": false,
+          "id": 346984,
+          "poster": "/sAgn4n5ksb0M3WER4peMcc1gaxs.jpg"
+        },
+        {
+          "title": "La leyenda del espantapájaros",
+          "credit": "Marco Besas",
+          "win": false,
+          "id": 336766,
+          "poster": "/1d2lWRqNpVBi2I3ITEVesbmwRSY.jpg"
+        },
+        {
+          "title": "La luz de la esperanza",
+          "credit": "Ricardo Puertas",
+          "win": false,
+          "id": 347080,
+          "poster": "/jPIqaY170eviHWxS56ctqOTKS9N.jpg"
+        },
+        {
+          "title": "Semilla del recuerdo",
+          "credit": "Renato Roldán Ramis",
+          "win": false,
+          "id": 639510,
+          "poster": "/A1ES8VIJYFdNHX5t51wUMP62tnh.jpg"
+        },
+        {
+          "title": "Tadeo Jones",
+          "credit": "Enrique Gato",
+          "win": true,
+          "id": 156910,
+          "poster": "/kWx3h8Bt0QVa07d1GilLjuY39lu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Alma mater",
+          "credit": "Uruguay",
+          "win": false,
+          "id": 341207,
+          "poster": "/9AeqD3651HFzHc6kxn9nHFItocE.jpg"
+        },
+        {
+          "title": "Iluminados por el fuego",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 60435,
+          "poster": "/fnJybyb0RC94fee8n5Ld4wln0Zs.jpg"
+        },
+        {
+          "title": "Mi mejor enemigo",
+          "credit": "Chile, Argentina",
+          "win": false,
+          "id": 37006,
+          "poster": "/hhOtApHWPE197cTGOkRcCdSMxy.jpg"
+        },
+        {
+          "title": "Rosario Tijeras",
+          "credit": "Colombia, España",
+          "win": false,
+          "id": 10810,
+          "poster": "/sxaKqNtcFi9qkWraecFfg50PCZt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Pedro Masó",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

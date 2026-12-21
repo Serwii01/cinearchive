@@ -1,0 +1,960 @@
+{
+  "year": 2007,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Estudios Picasso Fábrica de Ficción, Origen PC, NBC Universal Global Networks España",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Estudios Picasso Fábrica de Ficción, Tequila Gang, Esperanto Filmok",
+          "win": false,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Mediapro, Future Films",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "El Deseo",
+          "win": true,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Guillermo del Toro",
+          "win": false,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Manuel Huerga",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Pedro Almodóvar",
+          "win": true,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Azul oscuro casi negro",
+          "credit": "Daniel Sánchez Arévalo",
+          "win": true,
+          "id": 3865,
+          "poster": "/b84WFI8ffMKyexc4L7oUIenci79.jpg"
+        },
+        {
+          "title": "La noche de los girasoles",
+          "credit": "Jorge Sánchez-Cabezudo",
+          "win": false,
+          "id": 58946,
+          "poster": "/dqWdKrj8haIAMaFKHcOJw0FReu7.jpg"
+        },
+        {
+          "title": "Lo que sé de Lola",
+          "credit": "Javier Rebollo",
+          "win": false,
+          "id": 188858,
+          "poster": "/op7wghnrDHlE9LofW7NhC90MWUG.jpg"
+        },
+        {
+          "title": "Un franco, 14 pesetas",
+          "credit": "Carlos Iglesias",
+          "win": false,
+          "id": 34594,
+          "poster": "/nbxndlfCBb3jspjS1mhm1gMoT5s.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Azul oscuro casi negro",
+          "credit": "Daniel Sánchez Arévalo",
+          "win": false,
+          "id": 3865,
+          "poster": "/b84WFI8ffMKyexc4L7oUIenci79.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Guillermo del Toro",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "La noche de los girasoles",
+          "credit": "Jorge Sánchez-Cabezudo",
+          "win": false,
+          "id": 58946,
+          "poster": "/dqWdKrj8haIAMaFKHcOJw0FReu7.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El camino de los ingleses",
+          "credit": "Antonio Soler",
+          "win": false,
+          "id": 51676,
+          "poster": "/jupTnTorOfAbkLON1b38CfDLjwy.jpg"
+        },
+        {
+          "title": "La educación de las hadas",
+          "credit": "José Luis Cuerda",
+          "win": false,
+          "id": 65795,
+          "poster": "/y0zJvi2yRcBjnKfLX5PYc888Yu6.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Lluís Arcarazo",
+          "win": true,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Javier Navarrete",
+          "win": false,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Lluís Llach",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Azul oscuro casi negro",
+          "credit": "Alba Gárate (Lantana)",
+          "win": false,
+          "id": 3865,
+          "poster": "/b84WFI8ffMKyexc4L7oUIenci79.jpg"
+        },
+        {
+          "title": "Bienvenido a casa",
+          "credit": "Andrés Calamaro, David Trueba, Javier Limón",
+          "win": false,
+          "id": 63612,
+          "poster": "/fBno2PxzDTz4UuqTtL4lVs3Fzno.jpg"
+        },
+        {
+          "title": "El próximo oriente",
+          "credit": "Juan Bardem, Qazi Abdur Rahim",
+          "win": false,
+          "id": 46341,
+          "poster": "/jm7ltDaq4MDloWjSopXXrLqvOTZ.jpg"
+        },
+        {
+          "title": "La educación de las hadas",
+          "credit": "Bebe, Lucio Godoy",
+          "win": true,
+          "id": 65795,
+          "poster": "/y0zJvi2yRcBjnKfLX5PYc888Yu6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Viggo Mortensen",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Sergi López",
+          "win": false,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Daniel Brühl",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Vete de mí",
+          "credit": "Juan Diego",
+          "win": true,
+          "id": 144948,
+          "poster": "/jC4t8JUFUwvutWZHYjwz4YN3iao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Azul oscuro casi negro",
+          "credit": "Marta Etura",
+          "win": false,
+          "id": 3865,
+          "poster": "/b84WFI8ffMKyexc4L7oUIenci79.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "La dama boba",
+          "credit": "Silvia Abascal",
+          "win": false,
+          "id": 189472,
+          "poster": "/fcnXnc0NHsguiBjbiLHGoAI1nDM.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Penélope Cruz",
+          "win": true,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Juan Echanove",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "Azul oscuro casi negro",
+          "credit": "Antonio de la Torre",
+          "win": true,
+          "id": 3865,
+          "poster": "/b84WFI8ffMKyexc4L7oUIenci79.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Leonardo Sbaraglia",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Vete de mí",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 144948,
+          "poster": "/jC4t8JUFUwvutWZHYjwz4YN3iao.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Ariadna Gil",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Carmen Maura",
+          "win": true,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Blanca Portillo",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Lola Dueñas",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Azul oscuro casi negro",
+          "credit": "Quim Gutiérrez",
+          "win": true,
+          "id": 3865,
+          "poster": "/b84WFI8ffMKyexc4L7oUIenci79.jpg"
+        },
+        {
+          "title": "El camino de los ingleses",
+          "credit": "Alberto Amarilla",
+          "win": false,
+          "id": 51676,
+          "poster": "/jupTnTorOfAbkLON1b38CfDLjwy.jpg"
+        },
+        {
+          "title": "El próximo oriente",
+          "credit": "Javier Cifrián",
+          "win": false,
+          "id": 46341,
+          "poster": "/jm7ltDaq4MDloWjSopXXrLqvOTZ.jpg"
+        },
+        {
+          "title": "La noche de los girasoles",
+          "credit": "Walter Vidarte",
+          "win": false,
+          "id": 58946,
+          "poster": "/dqWdKrj8haIAMaFKHcOJw0FReu7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Cabeza de perro",
+          "credit": "Adriana Ugarte",
+          "win": false,
+          "id": 115093,
+          "poster": "/9uMk8VPBGOPGqkYZtaS5R8LDziY.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Ivana Baquero",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "La educación de las hadas",
+          "credit": "Bebe",
+          "win": false,
+          "id": 65795,
+          "poster": "/y0zJvi2yRcBjnKfLX5PYc888Yu6.jpg"
+        },
+        {
+          "title": "Yo soy la Juani",
+          "credit": "Verónica Echegui",
+          "win": false,
+          "id": 74052,
+          "poster": "/vVXnFjjiboNHsN9aE7Qy7K1k9k.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Cristina Zumárraga",
+          "win": true,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "Los Borgia",
+          "credit": "Eduardo Santana, Guido Simonetti, Ricardo García Arrojo",
+          "win": false,
+          "id": 15941,
+          "poster": "/d5o3RVl3xMQoDJv22bshc3fJyUG.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Bernat Elías",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Toni Novella",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Paco Femenía",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Guillermo Navarro",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "David Omedes",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Bernat Villaplana",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Los Borgia",
+          "credit": "Iván Aledo",
+          "win": false,
+          "id": 15941,
+          "poster": "/d5o3RVl3xMQoDJv22bshc3fJyUG.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Josep Miquel Aixalà, Santy Borricón",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Benjamín Fernández",
+          "win": true,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Eugenio Caballero",
+          "win": false,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Los Borgia",
+          "credit": "Bárbara Pérez Solero, María Stilde Ambruzzi",
+          "win": false,
+          "id": 15941,
+          "poster": "/d5o3RVl3xMQoDJv22bshc3fJyUG.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Salvador Parra",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Francesca Sartori",
+          "win": true,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "Los Borgia",
+          "credit": "Luciano Capozzi",
+          "win": false,
+          "id": 15941,
+          "poster": "/d5o3RVl3xMQoDJv22bshc3fJyUG.jpg"
+        },
+        {
+          "title": "Los fantasmas de Goya",
+          "credit": "Yvonne Blake",
+          "win": false,
+          "id": 11515,
+          "poster": "/95jG1XiMbU1rq5vpuGLGCl2mC8s.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Bina Daigeler",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "José Luis Pérez",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Blanca Sánchez, José Quetglás",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Los fantasmas de Goya",
+          "credit": "Vana Primorac, Manolo García, María Carmen Clavel, Mercedes Guillot, Susana Sánchez",
+          "win": false,
+          "id": 11515,
+          "poster": "/95jG1XiMbU1rq5vpuGLGCl2mC8s.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Ana Lozano, Massimo Gattabrusi",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Dominique Hennequin, Patrice Grisolet, Pierre Gamet",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "Martín Hernández, Miguel Polo",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Alastair Widgery, David Calleja, James Muñoz",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        },
+        {
+          "title": "Volver",
+          "credit": "Diego Garrido, José Antonio Bermúdez, Manuel Laguna, Miguel Rejas",
+          "win": false,
+          "id": 219,
+          "poster": "/m1ZUDGTFtVGE3zjTvF8OiQ9um5e.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Alatriste",
+          "credit": "Rafael Solórzano, Reyes Abades",
+          "win": false,
+          "id": 13495,
+          "poster": "/iffLhhLtTNODIiCbrIxQMtQjkNS.jpg"
+        },
+        {
+          "title": "El laberinto del fauno",
+          "credit": "David Martí, Emilio Ruíz del Río, Everett Burrell, Montse Ribé, Reyes Abades, Edward Irastorza",
+          "win": true,
+          "id": 1417,
+          "poster": "/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg"
+        },
+        {
+          "title": "Los fantasmas de Goya",
+          "credit": "Eduardo Díaz, Félix Bergés, Reyes Abades",
+          "win": false,
+          "id": 11515,
+          "poster": "/95jG1XiMbU1rq5vpuGLGCl2mC8s.jpg"
+        },
+        {
+          "title": "Salvador (Puig Antich)",
+          "credit": "Ferrán Piquer, Juan Ramón Molina",
+          "win": false,
+          "id": 1896,
+          "poster": "/4Lu4TSUIXXJpkv2uSxbRDqclxbT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "De profundis",
+          "credit": "Continental Producciones, Desembarco Producciones S.L., Televisión de Galicia, Zeppelín Filmes",
+          "win": false,
+          "id": 69796,
+          "poster": "/oVhNggoY6AIiMeqwN8zhLEiLzAn.jpg"
+        },
+        {
+          "title": "El cubo mágico",
+          "credit": "Milímetros Dibujos Animados",
+          "win": false,
+          "id": 328679,
+          "poster": "/81kC9OBf1Am2WqW0G6BYqNIf0bD.jpg"
+        },
+        {
+          "title": "Pérez, el ratoncito de tus sueños",
+          "credit": "Filmax Animation, Castelao Productions, Patagonik Film Group",
+          "win": true,
+          "id": 36617,
+          "poster": "/jpc8Zdn5Ju0tkQdkqbL4T4tKw61.jpg"
+        },
+        {
+          "title": "Teo, cazador intergaláctico",
+          "credit": "Alma Alta International Pictures, Shazam",
+          "win": false,
+          "id": 103921,
+          "poster": "/deMbqyAkuplvrDsZRChF3hSairr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Cineastas en acción",
+          "credit": "Producciones Kilimanjaro",
+          "win": true,
+          "id": 68147,
+          "poster": "/s3U0cs3VDAXhVeGLQH5xX2GIypq.jpg"
+        },
+        {
+          "title": "Hécuba, un sueño de pasión",
+          "credit": "López-Li Films",
+          "win": false,
+          "id": 335410,
+          "poster": null
+        },
+        {
+          "title": "La silla de Fernando",
+          "credit": "Buenavida Producciones",
+          "win": false,
+          "id": 189245,
+          "poster": "/vIhqCg9KAPsJG7DvQsUIbF2X2RG.jpg"
+        },
+        {
+          "title": "Más allá del espejo",
+          "credit": "Únicamente Severo, Ovideo TV",
+          "win": false,
+          "id": 138315,
+          "poster": "/7Xz0BMJ0szzjx5T0oW2fRcLCwnM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Copying Beethoven",
+          "credit": "Agnieszka Holland",
+          "win": false,
+          "id": 1590,
+          "poster": "/xplAbPXhZF9B3H4OnhjQsEKUESe.jpg"
+        },
+        {
+          "title": "El viento que agita la cebada",
+          "credit": "Ken Loach",
+          "win": false,
+          "id": 1116,
+          "poster": "/1DktK3noMCRiR7MaxOC3Ja6u3kL.jpg"
+        },
+        {
+          "title": "Scoop",
+          "credit": "Woody Allen",
+          "win": false,
+          "id": 512,
+          "poster": "/r6HRh0NRuLWLmY4nabJCPLkqRX6.jpg"
+        },
+        {
+          "title": "The Queen (La Reina)",
+          "credit": "Stephen Frears",
+          "win": true,
+          "id": 1165,
+          "poster": "/tdEg7HDTCzdAesfbWT8I8nrh2GV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "A ciegas",
+          "credit": "Salvador Gómez Cuenca",
+          "win": true,
+          "id": 1229608,
+          "poster": "/s8g43EgbXVebboQcWrYYBcaEKNQ.jpg"
+        },
+        {
+          "title": "Contracuerpo",
+          "credit": "Eduardo Chapero- Jackson",
+          "win": false,
+          "id": 107836,
+          "poster": "/plTfTuLcorgUl17zu6FoH8hZz4l.jpg"
+        },
+        {
+          "title": "Equipajes",
+          "credit": "Toni Bestard",
+          "win": false,
+          "id": 104157,
+          "poster": "/tSQGtq3NiYMiWNj3e3gss2oXcp5.jpg"
+        },
+        {
+          "title": "La guerra",
+          "credit": "Jorge C. Dorado y Luiso Berdejo",
+          "win": false,
+          "id": 450432,
+          "poster": "/tlXsqxkC8Yk5lozrm1XmKiVfDgF.jpg"
+        },
+        {
+          "title": "Propiedad privada",
+          "credit": "Ángeles Muñiz",
+          "win": false,
+          "id": 775632,
+          "poster": "/hkC7qMC1LavFVYTRc2GB66EZlPK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Abandonatti",
+          "credit": "Juan Soler",
+          "win": false,
+          "id": 1229614,
+          "poster": "/w796PtGlTKvVm3Au3XIGnsMOlvb.jpg"
+        },
+        {
+          "title": "Castañuela 70, el teatro prohibido",
+          "credit": "Olga Margallo y Manuel Calvo",
+          "win": true,
+          "id": 1229615,
+          "poster": "/zuCyjQyTdEoedfS23JVZG14yoJj.jpg"
+        },
+        {
+          "title": "Casting",
+          "credit": "Koen Suidgeest",
+          "win": false,
+          "id": 1229620,
+          "poster": "/sjdmmYj48s534ZzI4RuIXL7QOAk.jpg"
+        },
+        {
+          "title": "Joe K",
+          "credit": "Óscar de Julián",
+          "win": false,
+          "id": 1229621,
+          "poster": "/e7ohsfRGzTccftM0Mwzg0VOr4TY.jpg"
+        },
+        {
+          "title": "La Sereníssima",
+          "credit": "Gonzalo Ballester",
+          "win": false,
+          "id": 1229625,
+          "poster": "/rnjz6Jt62BpnHPrZhGyOJ2EcKt6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Another Way to Fly",
+          "credit": "Alfredo García Revuelta",
+          "win": false,
+          "id": 1229635,
+          "poster": null
+        },
+        {
+          "title": "Broken Wire",
+          "credit": "Juan Carlos Mostaza",
+          "win": false,
+          "id": 1229639,
+          "poster": null
+        },
+        {
+          "title": "El viaje de Said",
+          "credit": "Coke Riobóo",
+          "win": true,
+          "id": 588411,
+          "poster": "/kyuuV0S03tiTrfwF1o2F0dRWefx.jpg"
+        },
+        {
+          "title": "Hasta la muerte",
+          "credit": "Juan Pérez- Fajardo",
+          "win": false,
+          "id": 1229642,
+          "poster": null
+        },
+        {
+          "title": "La noche de los feos",
+          "credit": "Manuel González Mauricio",
+          "win": false,
+          "id": 1220614,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "American Visa",
+          "credit": "Bolivia, México",
+          "win": false,
+          "id": 189428,
+          "poster": "/mAaLTtKoKd0wjuEIVaUeU8dEBMu.jpg"
+        },
+        {
+          "title": "En la cama",
+          "credit": "Chile, Alemania",
+          "win": false,
+          "id": 3041,
+          "poster": "/lyaz0rE1lwXl6fw0TF44yhc14lT.jpg"
+        },
+        {
+          "title": "Las manos",
+          "credit": "Argentina",
+          "win": true,
+          "id": 127326,
+          "poster": "/22vdfWf8YZRLL2hxxK9VqZqWmVT.jpg"
+        },
+        {
+          "title": "Soñar no cuesta nada",
+          "credit": "Colombia",
+          "win": false,
+          "id": 189478,
+          "poster": "/uIqQyLgq5XmDCGeL6abNWTHbuDX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Tedy Villalba",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

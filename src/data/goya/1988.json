@@ -1,0 +1,431 @@
+{
+  "year": 1988,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Divinas palabras",
+          "credit": "Lola 2002, Ion Producciones",
+          "win": false,
+          "id": 160478,
+          "poster": "/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg"
+        },
+        {
+          "title": "El bosque animado",
+          "credit": "Classic Films",
+          "win": true,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "El Lute, camina o revienta",
+          "credit": "Multivídeo",
+          "win": false,
+          "id": 115693,
+          "poster": "/oONiv6etDkhjPfmzPjHInEDPg8p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Angustia",
+          "credit": "Bigas Luna",
+          "win": false,
+          "id": 42002,
+          "poster": "/yQUyDjCknIYA3tn11eWasrvld9.jpg"
+        },
+        {
+          "title": "Asignatura aprobada",
+          "credit": "José Luis Garci",
+          "win": true,
+          "id": 202789,
+          "poster": "/yTj7LjMguDG3ORopA0YUpZ60vSL.jpg"
+        },
+        {
+          "title": "El Lute, camina o revienta",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 115693,
+          "poster": "/oONiv6etDkhjPfmzPjHInEDPg8p.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion",
+      "entries": [
+        {
+          "title": "El bosque animado",
+          "credit": "Rafael Azcona",
+          "win": true,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "La guerra de los locos",
+          "credit": "Manolo Matji",
+          "win": false,
+          "id": 101048,
+          "poster": "/f10VU9HbVHFEUWvvfy4f9WcihEd.jpg"
+        },
+        {
+          "title": "Moros y cristianos",
+          "credit": "Luis García Berlanga y Rafael Azcona",
+          "win": false,
+          "id": 116314,
+          "poster": "/k9e0mzeeMJxp312StgYkqmCcrYs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Divinas palabras",
+          "credit": "Milladoiro",
+          "win": false,
+          "id": 160478,
+          "poster": "/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg"
+        },
+        {
+          "title": "El bosque animado",
+          "credit": "José Nieto",
+          "win": true,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "Los invitados",
+          "credit": "Raúl Alcover",
+          "win": false,
+          "id": 189314,
+          "poster": "/5Ptu1vRzt9X3cl7UwmvZ8cjcY1h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "El bosque animado",
+          "credit": "Alfredo Landa",
+          "win": true,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "El Lute, camina o revienta",
+          "credit": "Imanol Arias",
+          "win": false,
+          "id": 115693,
+          "poster": "/oONiv6etDkhjPfmzPjHInEDPg8p.jpg"
+        },
+        {
+          "title": "La guerra de los locos",
+          "credit": "José Manuel Cervino",
+          "win": false,
+          "id": 101048,
+          "poster": "/f10VU9HbVHFEUWvvfy4f9WcihEd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "El Lute, camina o revienta",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 115693,
+          "poster": "/oONiv6etDkhjPfmzPjHInEDPg8p.jpg"
+        },
+        {
+          "title": "La casa de Bernarda Alba",
+          "credit": "Irene Gutiérrez Caba",
+          "win": false,
+          "id": 98997,
+          "poster": "/3UzzZIVuy3YUe7FeUrBKfsNvdMA.jpg"
+        },
+        {
+          "title": "La vida alegre",
+          "credit": "Verónica Forqué",
+          "win": true,
+          "id": 163910,
+          "poster": "/6ZrleT4qzhOk1MfY12THyRjhyK1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Divinas palabras",
+          "credit": "Juan Echanove",
+          "win": true,
+          "id": 160478,
+          "poster": "/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg"
+        },
+        {
+          "title": "Moros y cristianos",
+          "credit": "Agustín González",
+          "win": false,
+          "id": 116314,
+          "poster": "/k9e0mzeeMJxp312StgYkqmCcrYs.jpg"
+        },
+        {
+          "title": "Moros y cristianos",
+          "credit": "Pedro Ruiz",
+          "win": false,
+          "id": 116314,
+          "poster": "/k9e0mzeeMJxp312StgYkqmCcrYs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Cara de acelga",
+          "credit": "Marisa Paredes",
+          "win": false,
+          "id": 189313,
+          "poster": "/faXONe0LyhFf2NaQ7TuzavFCbOu.jpg"
+        },
+        {
+          "title": "Laura, del cielo llega la noche",
+          "credit": "Terelel Pávez",
+          "win": false,
+          "id": 370561,
+          "poster": "/pMfP9rI6OxoVxhPt40pxliAqzrQ.jpg"
+        },
+        {
+          "title": "Moros y cristianos",
+          "credit": "Verónica Forqué",
+          "win": true,
+          "id": 116314,
+          "poster": "/k9e0mzeeMJxp312StgYkqmCcrYs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Asignatura aprobada",
+          "credit": "Mario Morales",
+          "win": false,
+          "id": 202789,
+          "poster": "/yTj7LjMguDG3ORopA0YUpZ60vSL.jpg"
+        },
+        {
+          "title": "Cara de acelga",
+          "credit": "Marisol Carnicero",
+          "win": true,
+          "id": 189313,
+          "poster": "/faXONe0LyhFf2NaQ7TuzavFCbOu.jpg"
+        },
+        {
+          "title": "Policía",
+          "credit": "Daniel Vega",
+          "win": false,
+          "id": 239869,
+          "poster": "/i42qbbdsT13q0aduCzz1YH3kQXk.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Divinas palabras",
+          "credit": "Fernando Arribas",
+          "win": true,
+          "id": 160478,
+          "poster": "/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg"
+        },
+        {
+          "title": "El bosque animado",
+          "credit": "Javier Aguirresarobe",
+          "win": false,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "La rusa",
+          "credit": "Hans Burmann",
+          "win": false,
+          "id": 189316,
+          "poster": "/7IOYs8Q3iJL717z4dG1LWNGIwOs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Divinas palabras",
+          "credit": "Pablo del Amo",
+          "win": true,
+          "id": 160478,
+          "poster": "/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg"
+        },
+        {
+          "title": "La estanquera de Vallecas",
+          "credit": "Julio Peña",
+          "win": false,
+          "id": 111708,
+          "poster": "/iTNv9ZlNFVsPevNS7yEyHvna5nf.jpg"
+        },
+        {
+          "title": "Mi general",
+          "credit": "José Luis Matesanz",
+          "win": false,
+          "id": 116919,
+          "poster": "/qEQJzgtHcVUq5iFnARYsmgDT0Aq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El bosque animado",
+          "credit": "Félix Murcia",
+          "win": false,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "La casa de Bernarda Alba",
+          "credit": "Rafael Palmero",
+          "win": true,
+          "id": 98997,
+          "poster": "/3UzzZIVuy3YUe7FeUrBKfsNvdMA.jpg"
+        },
+        {
+          "title": "La monja alférez",
+          "credit": "Eduardo Torre de la Fuente",
+          "win": false,
+          "id": 421901,
+          "poster": "/ouJgOdjoTBQnCqZ6ENEdiSx8F5g.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "A los cuatro vientos \"Lauaxeta\"",
+          "credit": "Javier Artiñano",
+          "win": false,
+          "id": 777129,
+          "poster": "/nTywLWkcv8915YQZ1z459AhIgR3.jpg"
+        },
+        {
+          "title": "El bosque animado",
+          "credit": "Javier Artiñano",
+          "win": true,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "La casa de Bernarda Alba",
+          "credit": "José Rubio",
+          "win": false,
+          "id": 98997,
+          "poster": "/3UzzZIVuy3YUe7FeUrBKfsNvdMA.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Divinas palabras",
+          "credit": "Enrique Molinero, Miguel Ángel Polo",
+          "win": true,
+          "id": 160478,
+          "poster": "/3KkymkaXsFx3IRO5Gc972r3ke4u.jpg"
+        },
+        {
+          "title": "El bosque animado",
+          "credit": "Bernardo Menz, Enrique Molinero",
+          "win": false,
+          "id": 60311,
+          "poster": "/69kMw0m4DtFmj1z96ftkdzopzKC.jpg"
+        },
+        {
+          "title": "El pecador impecable",
+          "credit": "Carlos Faruolo, Enrique Molinero",
+          "win": false,
+          "id": 146771,
+          "poster": "/2rnFEFomYxtOQHiedvPlxLbt4T0.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "A los cuatro vientos \"Lauaxeta\"",
+          "credit": "Julián Martín",
+          "win": false,
+          "id": 777129,
+          "poster": "/nTywLWkcv8915YQZ1z459AhIgR3.jpg"
+        },
+        {
+          "title": "Angustia",
+          "credit": "Francisco Teres",
+          "win": true,
+          "id": 42002,
+          "poster": "/yQUyDjCknIYA3tn11eWasrvld9.jpg"
+        },
+        {
+          "title": "Descanse en piezas",
+          "credit": "John Collins",
+          "win": false,
+          "id": 30796,
+          "poster": "/eoud5sGA6hg97yjoiW6KehgSlI0.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Hombre mirando al sudeste",
+          "credit": "Argentina",
+          "win": false,
+          "id": 48797,
+          "poster": "/nopMzXaxd2n3NJkhbWbvqf5MIY9.jpg"
+        },
+        {
+          "title": "Lo que importa es vivir",
+          "credit": "México",
+          "win": true,
+          "id": 176881,
+          "poster": "/x7bqZGm19S7ineWeLmbmymuOa0D.jpg"
+        },
+        {
+          "title": "Un hombre de éxito",
+          "credit": "Cuba",
+          "win": false,
+          "id": 191018,
+          "poster": "/zDy4Xb0qmlMW7mHOU5C0Dwy3ZGg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Rafaela Aparicio",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

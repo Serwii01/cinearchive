@@ -3,6 +3,17 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 20-12-2026 · Archivo y palmarés en codex/archivo-palmares-goya
+Integración en main dentro de 2.0.0. Archivo separa los fondos y la consulta. Hemeroteca en /magazines, Biblioteca en /library y Cronología en /timeline. Los antiguos fragmentos de /archive conservan los filtros y llevan a la nueva sección. Se mantienen las fichas de revista en /archive/<id>.
+
+Palmarés en /awards con búsqueda, décadas y enlaces de las fichas a su premio. Goya por edición y categoría desde 1987, con 4.190 candidaturas a 1.740 películas, 40 Goya de Honor y 5 internacionales. En 2027 figuran las 140 nominaciones, sin ganadores. El generador scripts/build-goya.mjs usa la Academia y TMDB fuera del servidor. Para renovar la edición abierta, usar un directorio de trabajo nuevo, actualizar el año y revisar ganadores, empates, títulos homónimos y altas de honor. Corregidos Forrest Gump (1995) y la ficha de La soledad (2008).
+
+Óscar y Cannes usan el mismo explorador por edición, década y categoría. Óscar incluye 98 ceremonias, 66 categorías y 12.137 registros del histórico de la Academia recopilado por Unanimad. Las dos ceremonias de 1930 tienen rutas 1930 y 1930-2. Cannes tiene 79 ediciones, 1.329 registros de premios y 7.128 de selección del archivo oficial. La selección va separada de los premios, incluido 1968. Las denominaciones históricas específicas se conservan en origen. Cuando falta un cruce fiable con TMDB se enlaza al archivo de origen o a la búsqueda.
+
+Para actualizar, editar o añadir el JSON de la edición en src/data/international/{oscars,cannes} y ejecutar node scripts/build-international.mjs para regenerar festivals.json y palmares.txt. Las fuentes y criterios están en el script. El índice de búsqueda se carga bajo demanda. El script regenera índices a partir de las ediciones guardadas, la importación desde las fuentes fue puntual.
+
+Chrome local en cinco idiomas con pruebas de filtros, enlaces antiguos, vista por categoría y búsqueda. npm run comprobar en verde con 1.008 pruebas. Sergio ha autorizado el push a main. Despliegue manual pendiente tras comprobar la CI.
+
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El Laboratorio incorpora las nueve mesas y el plató 3D de fabrica-lab con mejoras de navegación y grabación.
 Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue de 6e8a7da confirmado por Sergio y miniatura verificada en producción.
 

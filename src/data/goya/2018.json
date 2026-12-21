@@ -1,0 +1,946 @@
+{
+  "year": 2018,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "La Loma Blanca P.C. S.L., Lazona Producciones, S.L., Icónica Producciones, Alebrije Cine y Vídeo, Lazona Films, S.L.",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "Estiu 1993",
+          "credit": "Inicia Films, S.L., Avalon Productora Cinematográfica, S.L.",
+          "win": false,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Aundiya Film, A.I.E., Irusoin, Kowalski Films, S.L., Moriarti Produkzioak",
+          "win": false,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Green Films, A.I.E, Zephyr Films, A Contracorriente Films, S.L., Diagonal Televisió, S.L.U.",
+          "win": true,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Expediente La Película, A.I.E., Apache Films",
+          "win": false,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "Manuel Martín Cuenca",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Aitor Arregi, Jon Garaño",
+          "win": false,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Isabel Coixet",
+          "win": true,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Paco Plaza",
+          "win": false,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "El secreto de Marrowbone",
+          "credit": "Sergio G. Sánchez",
+          "win": false,
+          "id": 399366,
+          "poster": "/sQYr9634GY0ZRX68pyEh1XNXhCR.jpg"
+        },
+        {
+          "title": "Estiu 1993",
+          "credit": "Carla Simón",
+          "win": true,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "La llamada",
+          "credit": "Javier Ambrossi, Javier Calvo",
+          "win": false,
+          "id": 426338,
+          "poster": "/1HvtsruMolE6w59HETXMfInc2DA.jpg"
+        },
+        {
+          "title": "No sé decir adiós",
+          "credit": "Lino Escalera",
+          "win": false,
+          "id": 437302,
+          "poster": "/28Q9raFk8gldo9RpQLsN0MrytmL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "Pablo Berger",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "Estiu 1993",
+          "credit": "Carla Simón",
+          "win": false,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Aitor Arregi, Andoni de Carlos, Jon Garaño, Jose Mari Goenaga",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Fernando Navarro, Paco Plaza",
+          "win": false,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "Alejandro Hernández, Manuel Martín Cuenca",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "Incierta gloria",
+          "credit": "Agustí Villaronga, Coral Cruz",
+          "win": false,
+          "id": 436828,
+          "poster": "/vz2cWtIu2E2BD94nxh8XZCWUNZh.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Isabel Coixet",
+          "win": true,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "La llamada",
+          "credit": "Javier Ambrossi, Javier Calvo",
+          "win": false,
+          "id": 426338,
+          "poster": "/1HvtsruMolE6w59HETXMfInc2DA.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Handia",
+          "credit": "Pascal Gaigne",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La cordillera",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 440374,
+          "poster": "/bjrdb6VLEtBcdcKGbyhRfNe51eo.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Alfonso de Vilallonga",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Chucky Namanera (Eugenio Mira)",
+          "win": false,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "Algunas veces - Compositores: José Luis Perales",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Feeling Lonely on a Sunday Afternoon - Compositores: Alfonso de Vilallonga",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "La llamada",
+          "credit": "La llamada - Compositores: Leiva",
+          "win": true,
+          "id": 426338,
+          "poster": "/1HvtsruMolE6w59HETXMfInc2DA.jpg"
+        },
+        {
+          "title": "Zona hostil",
+          "credit": "Rap Zona Hostil - Compositores: Fenyxxx y Roque Baños",
+          "win": false,
+          "id": 437031,
+          "poster": "/v5wXuE8GeupmdikwoJvCjCYMETh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "El autor",
+          "credit": "Javier Gutiérrez",
+          "win": true,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "Loving Pablo",
+          "credit": "Javier Bardem",
+          "win": false,
+          "id": 425336,
+          "poster": "/uEEJJoZg7duAE2OOyKs77RyWU9g.jpg"
+        },
+        {
+          "title": "Morir",
+          "credit": "Andrés Gertrúdix",
+          "win": false,
+          "id": 436835,
+          "poster": "/jXz8wcwoFLmuhpX250RTOS3FX67.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Emily Mortimer",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Loving Pablo",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 425336,
+          "poster": "/uEEJJoZg7duAE2OOyKs77RyWU9g.jpg"
+        },
+        {
+          "title": "No sé decir adiós",
+          "credit": "Nathalie Poza",
+          "win": true,
+          "id": 437302,
+          "poster": "/28Q9raFk8gldo9RpQLsN0MrytmL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "José Mota",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "El autor",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "Estiu 1993",
+          "credit": "David Verdaguer",
+          "win": true,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Bill Nighy",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "Adelfa Calvo",
+          "win": true,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "La llamada",
+          "credit": "Anna Castillo",
+          "win": false,
+          "id": 426338,
+          "poster": "/1HvtsruMolE6w59HETXMfInc2DA.jpg"
+        },
+        {
+          "title": "La llamada",
+          "credit": "Belén Cuesta",
+          "win": false,
+          "id": 426338,
+          "poster": "/1HvtsruMolE6w59HETXMfInc2DA.jpg"
+        },
+        {
+          "title": "No sé decir adiós",
+          "credit": "Lola Dueñas",
+          "win": false,
+          "id": 437302,
+          "poster": "/28Q9raFk8gldo9RpQLsN0MrytmL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Amar",
+          "credit": "Pol Monen",
+          "win": false,
+          "id": 441614,
+          "poster": "/rHtmGFvnslyVuPm8cDOubSE3t7o.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Eneko Sagardoy",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "Pieles",
+          "credit": "Eloi Costa",
+          "win": false,
+          "id": 435707,
+          "poster": "/bA66jSLXsKXsMu1K0LylDWKxkNf.jpg"
+        },
+        {
+          "title": "Selfie",
+          "credit": "Santiago Alverú",
+          "win": false,
+          "id": 445840,
+          "poster": "/w1qRrnTx4y85sZUwf33ZFhlYm7H.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "Adriana Paz",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "Estiu 1993",
+          "credit": "Bruna Cusí",
+          "win": true,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "Pieles",
+          "credit": "Itziar Castro",
+          "win": false,
+          "id": 435707,
+          "poster": "/bA66jSLXsKXsMu1K0LylDWKxkNf.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Sandra Escacena",
+          "win": false,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Estiu 1993",
+          "credit": "Mireia Graell Vivancos",
+          "win": false,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Ander Sistiaga",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Alex Boyd, Jordi Berenguer",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Oro",
+          "credit": "Luis Fernández Lago",
+          "win": false,
+          "id": 436830,
+          "poster": "/hOx9xaGqubgbkTbWUacR0qZZikN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Estiu 1993",
+          "credit": "Santiago Racaj",
+          "win": false,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Javier Agirre Erauso",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Jean Claude Larrieu",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Oro",
+          "credit": "Paco Femenía",
+          "win": false,
+          "id": 436830,
+          "poster": "/hOx9xaGqubgbkTbWUacR0qZZikN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "David Gallart",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "Estiu 1993",
+          "credit": "Ana Pfaff, Didac Palou",
+          "win": false,
+          "id": 438634,
+          "poster": "/zVOZV7BwuOtuDkKOBBRDfwjHX93.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Laurent Dufreche, Raúl López",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Bernat Aragonés",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "Alain Bainée",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Mikel Serrano",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Llorenç Miquel",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Oro",
+          "credit": "Javier Fernández",
+          "win": false,
+          "id": 436830,
+          "poster": "/hOx9xaGqubgbkTbWUacR0qZZikN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "Paco Delgado",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Saioa Lara",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "La librería",
+          "credit": "Mercè Paloma",
+          "win": false,
+          "id": 444539,
+          "poster": "/4KUWhdtFclOc1FxLqI1RaK9shtc.jpg"
+        },
+        {
+          "title": "Oro",
+          "credit": "Tatiana Hernández",
+          "win": false,
+          "id": 436830,
+          "poster": "/hOx9xaGqubgbkTbWUacR0qZZikN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Abracadabra",
+          "credit": "Sylvie Imbert, Paco Rodríguez Frías",
+          "win": false,
+          "id": 402688,
+          "poster": "/bkSi1jjm2X994dgKSEcwWaA74FI.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Ainhoa Eskisabel, Olga Cruz, Gorka Aguirre",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "Oro",
+          "credit": "Eli Adánez, Sergio Pérez Berbel, Pedro de Diego",
+          "win": false,
+          "id": 436830,
+          "poster": "/hOx9xaGqubgbkTbWUacR0qZZikN.jpg"
+        },
+        {
+          "title": "Pieles",
+          "credit": "Lola Gómez, Jesús Gil, Óscar del Monte",
+          "win": false,
+          "id": 435707,
+          "poster": "/bA66jSLXsKXsMu1K0LylDWKxkNf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El autor",
+          "credit": "Daniel de Zayas, Pelayo Gutiérrez, Alberto Ovejero",
+          "win": false,
+          "id": 437036,
+          "poster": "/2GOG0cLhVVnRVyOd3j7AEEpTsh.jpg"
+        },
+        {
+          "title": "El bar",
+          "credit": "Sergio Bürmann, David Rodríguez, Nicolas de Poulpiquet",
+          "win": false,
+          "id": 420648,
+          "poster": "/fTQrMo36JzbxNdXztHIvxoheuZp.jpg"
+        },
+        {
+          "title": "Handia",
+          "credit": "Iñaki Díez, Xanti Salvador",
+          "win": false,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Aitor Berenguer, Gabriel Gutiérrez, Nicolas de Poulpiquet",
+          "win": true,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Handia",
+          "credit": "Jon Serrano, David Heras",
+          "win": true,
+          "id": 421560,
+          "poster": "/ozmAjrtZPupU5Op4epv6Qg87MY9.jpg"
+        },
+        {
+          "title": "Oro",
+          "credit": "Reyes Abades, Isidro Jiménez",
+          "win": false,
+          "id": 436830,
+          "poster": "/hOx9xaGqubgbkTbWUacR0qZZikN.jpg"
+        },
+        {
+          "title": "Verónica",
+          "credit": "Raúl Romanillos, David Heras",
+          "win": false,
+          "id": 441701,
+          "poster": "/oM2F7l8zNXV12Obe48IpQbH3crK.jpg"
+        },
+        {
+          "title": "Zona hostil",
+          "credit": "Reyes Abades, Curro Muñoz",
+          "win": false,
+          "id": 437031,
+          "poster": "/v5wXuE8GeupmdikwoJvCjCYMETh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Deep",
+          "credit": "The Kraken Films, A.I.E., The Thinklab, S.L.",
+          "win": false,
+          "id": 430474,
+          "poster": "/tfpJqV97nTgoHQGplkZkUod0joM.jpg"
+        },
+        {
+          "title": "Nur eta Herensugearen tenplua",
+          "credit": "Lotura Films, S.L., Euskaltel, S.A.",
+          "win": false,
+          "id": 459903,
+          "poster": "/31wihiU29JOvgCQsopIHA4rnOeS.jpg"
+        },
+        {
+          "title": "Tadeo Jones 2. El secreto del Rey Midas",
+          "credit": "Tadeo Jones y el Secreto de Midas, A.I.E., Telecinco Cinema, S.A.U., Telefónica Studios, S.L.U., 4 Cats Pictures, Ikiru Films, S.L., Lightbox Animation Studios",
+          "win": true,
+          "id": 452773,
+          "poster": "/zsaGcfQcGuRmSHfvQEbjj4gR9jP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Cantábrico, los dominios del oso pardo",
+          "credit": "Wanda Visión, S.A.",
+          "win": false,
+          "id": 449863,
+          "poster": "/r945YP5gtGetm8CIQnBRueMfYKf.jpg"
+        },
+        {
+          "title": "Dancing Beethoven",
+          "credit": "López-Li Films, S.L., Fondation Béjart Ballet Lausanne",
+          "win": false,
+          "id": 452299,
+          "poster": "/yFO9wacWmGW97m8i2J5DWiRU00p.jpg"
+        },
+        {
+          "title": "Muchos hijos, un mono y un castillo",
+          "credit": "Sueños Despiertos P.C.",
+          "win": true,
+          "id": 473176,
+          "poster": "/rBBsRmbht1S8hqHftzPIiidxXxA.jpg"
+        },
+        {
+          "title": "Saura(s)",
+          "credit": "Imval Madrid, S.L., Pantalla Partida, S.L.",
+          "win": false,
+          "id": 489077,
+          "poster": "/kMaYk33rXkn9DMXl4lkIhRB86Tz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Amazona",
+          "credit": "Colombia",
+          "win": false,
+          "id": 439514,
+          "poster": "/gnUyDS4y6dDVLqOsCyx48GfgxeO.jpg"
+        },
+        {
+          "title": "Tempestad",
+          "credit": "México",
+          "win": false,
+          "id": 292109,
+          "poster": "/uU14lGYBtY4FnsorF08JSlzDneU.jpg"
+        },
+        {
+          "title": "Una mujer fantástica",
+          "credit": "Chile",
+          "win": true,
+          "id": 429191,
+          "poster": "/uIlx33SKoJh3Ne0QmQDi9mlcjGx.jpg"
+        },
+        {
+          "title": "Zama",
+          "credit": "Argentina",
+          "win": false,
+          "id": 326382,
+          "poster": "/3pfgZyIJ1AyXD4JB6b0d2IHzTLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "C'est la vie!",
+          "credit": "Eric Toledano, Olivier Nakache",
+          "win": false,
+          "id": 432068,
+          "poster": "/xIRegJlrUHNX8moFqklkr9FmsrX.jpg"
+        },
+        {
+          "title": "Lady Macbeth",
+          "credit": "William Oldroyd",
+          "win": false,
+          "id": 410117,
+          "poster": "/vdzpp4Z4Zik3P7xzrg7g9uiDNOL.jpg"
+        },
+        {
+          "title": "The Square",
+          "credit": "Ruben Östlund",
+          "win": true,
+          "id": 401246,
+          "poster": "/5yhKFeJmIsRB8HRtzLCJSGQKCvp.jpg"
+        },
+        {
+          "title": "Toni Erdmann",
+          "credit": "Maren Ade",
+          "win": false,
+          "id": 374475,
+          "poster": "/3S7lwDT9pA0TbSbZGZdScaQDBSX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Australia",
+          "credit": "Dirección: Lino Escalera · Producción: Sergy Moreno, Lino Escalera, Damián París",
+          "win": false,
+          "id": 465047,
+          "poster": "/u6J4o8R8lQP9ZwkYso7vkWAnOxK.jpg"
+        },
+        {
+          "title": "Baraka",
+          "credit": "Dirección: Néstor Ruiz Medina · Producción: Fernando J. Monge",
+          "win": false,
+          "id": 503000,
+          "poster": "/wXwsliDRmLVBOPNuaLFiAzZM3bx.jpg"
+        },
+        {
+          "title": "Como yo te amo",
+          "credit": "Dirección: Fernando García-Ruiz · Producción: Fernando García-Ruiz",
+          "win": false,
+          "id": 442184,
+          "poster": "/86B9eTydx3olLqso3ufLxPJwGml.jpg"
+        },
+        {
+          "title": "Extraños en la carretera",
+          "credit": "Dirección: Carlos Solano · Producción: Juan San Román, Mikel Mas, Fello Matallana Royo, Miriam Rodríguez",
+          "win": false,
+          "id": 508286,
+          "poster": "/7U4RI2OjF4mBaXDE9SP7Dya0tWQ.jpg"
+        },
+        {
+          "title": "Madre",
+          "credit": "Rodrigo Sorogoyen, María del Puy Alvarado",
+          "win": true,
+          "id": 466874,
+          "poster": "/gGokZWQnHi69P2frwsIeyWwnvg8.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Los desheredados",
+          "credit": "Dirección: Laura Ferrés · Producción: Valérie Delpierre",
+          "win": true,
+          "id": 456946,
+          "poster": "/eFMfEeccyUzyC5ATA98teIOKWAG.jpg"
+        },
+        {
+          "title": "Primavera rosa en México",
+          "credit": "Dirección: Mario de la Torre · Producción: Rafael Linares Palomar, María del Puy Alvarado, Alfonso Palazón, Eva Patricia Fernández Manzano",
+          "win": false,
+          "id": 645034,
+          "poster": "/2ArOQjjWUegx0BMgX4gybsmkWFC.jpg"
+        },
+        {
+          "title": "The Fourth Kingdom",
+          "credit": "Dirección: Adán Aliaga, Àlex Lora · Producción: Isa Feliu, Miguel Molina Carmona",
+          "win": false,
+          "id": 486740,
+          "poster": "/xoFjx49TmnZplqbmRQbx3P44k4R.jpg"
+        },
+        {
+          "title": "Tribus de la Inquisición",
+          "credit": "Dirección: Mabel Lozano · Producción: Mabel Lozano, Roberto Navia",
+          "win": false,
+          "id": 1231906,
+          "poster": "/j6GC94c1ivTOrrikN9lkJeEEKuD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Colores",
+          "credit": "Dirección: Arly Jones, Sami Natsheh · Producción: José Antonio Saura Saura",
+          "win": false,
+          "id": 1231908,
+          "poster": "/AraDvquux3RNMw5yQT4CDlPR4JC.jpg"
+        },
+        {
+          "title": "El ermitaño",
+          "credit": "Dirección: Raúl Díez · Producción: Daniel Díez, Raúl Díez",
+          "win": false,
+          "id": 649592,
+          "poster": "/nGIZokJdosR1Sn77zxajQ2M7Z8t.jpg"
+        },
+        {
+          "title": "Un día en el parque",
+          "credit": "Dirección: Diego Porral · Producción: Diego Porral",
+          "win": false,
+          "id": 550194,
+          "poster": "/t2TdEB5x68D94uqTRzQXmkrJv5N.jpg"
+        },
+        {
+          "title": "Woody & Woody",
+          "credit": "Dirección: Jaume Carrió · Producción: Aline O. Tur, Miguel A. Santander, Jaume Carrió, Laura Gost",
+          "win": true,
+          "id": 503720,
+          "poster": "/xbOYdUbRSUYChi0iHrci7T57JBj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Marisa Paredes",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

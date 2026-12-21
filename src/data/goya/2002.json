@@ -1,0 +1,913 @@
+{
+  "year": 2002,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "Enrique Cerezo PC",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "SOGECINE, Las Producciones del Escorpión",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "SOGECINE",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Flamenco Films, Tornasol Films, Cartel, Ensueño Films, Telemadrid",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Alejandro Amenábar",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Julio Medem",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Intacto",
+          "credit": "Juan Carlos Fresnadillo",
+          "win": true,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Más pena que gloria",
+          "credit": "Víctor García León",
+          "win": false,
+          "id": 108707,
+          "poster": "/2RJSWGejX5S25ijRoH3fsf8KTn.jpg"
+        },
+        {
+          "title": "Salvajes",
+          "credit": "Carlos Molinero",
+          "win": false,
+          "id": 33911,
+          "poster": "/2HscsQClBeidGmew1hpt78g7SQJ.jpg"
+        },
+        {
+          "title": "Solo mía",
+          "credit": "Javier Balaguer",
+          "win": false,
+          "id": 2435,
+          "poster": "/mObRNyGodg9NiRmVwe259H3JrU3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Los otros",
+          "credit": "Alejandro Amenábar",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Julio Medem",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        },
+        {
+          "title": "Sin vergüenza",
+          "credit": "Joaquín Oristrell, Dominic Harari, Teresa Pelegri, Cristina Rota",
+          "win": false,
+          "id": 75688,
+          "poster": "/9A2lq7YjlnVdZwE6KgXcaiC8aH7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Anita no pierde el tren",
+          "credit": "Ventura Pons, Lluís-Antón Baulenas",
+          "win": false,
+          "id": 80434,
+          "poster": "/6Q2HeAhAwodjSR0gYSMRhrzdAPe.jpg"
+        },
+        {
+          "title": "La isla del holandés",
+          "credit": "Sigfrid Monleón, Ferrán Torrent, Teresa de Pelegrí, Dominic Harari",
+          "win": false,
+          "id": 257888,
+          "poster": "/4qZEpugtas2dzuSxBpe1BX3tr4g.jpg"
+        },
+        {
+          "title": "Salvajes",
+          "credit": "Jorge Juan Martínez, Carlos Molinero, Clara Pérez Escrivá, Salvador Maldonado",
+          "win": true,
+          "id": 33911,
+          "poster": "/2HscsQClBeidGmew1hpt78g7SQJ.jpg"
+        },
+        {
+          "title": "Son de mar",
+          "credit": "Rafael Azcona",
+          "win": false,
+          "id": 62191,
+          "poster": "/KAg8pDGj4crbR1X5w12ixgZwhz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "José Nieto",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Alejandro Amenábar",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Bernardo Bonezzi",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "El bosque animado, sentirás su magia",
+          "credit": "Luz Casal, Pablo Guerrero",
+          "win": true,
+          "id": 49612,
+          "poster": "/t6R4MBMdHjl5bIFJnVBqJ7kg0qm.jpg"
+        },
+        {
+          "title": "El cielo abierto",
+          "credit": "Olga Román",
+          "win": false,
+          "id": 93915,
+          "poster": "/ryh7cPVV2rxzbEaXUldG3F83hbu.jpg"
+        },
+        {
+          "title": "Solo mía",
+          "credit": "Eusebio Bonilla, Clara Montes",
+          "win": false,
+          "id": 2435,
+          "poster": "/mObRNyGodg9NiRmVwe259H3JrU3.jpg"
+        },
+        {
+          "title": "Torrente 2: Misión en Marbella",
+          "credit": "Joaquín Sabina",
+          "win": false,
+          "id": 1284,
+          "poster": "/fVEob5rfe855VhJfuP8F1awHYnc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Fausto 5.0",
+          "credit": "Eduard Fernández",
+          "win": true,
+          "id": 71786,
+          "poster": "/gxhwlC8hGWltPNCiLQW1blpo9im.jpg"
+        },
+        {
+          "title": "Intacto",
+          "credit": "Eusebio Poncela",
+          "win": false,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Tristán Ulloa",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Solo mía",
+          "credit": "Sergi López",
+          "win": false,
+          "id": 2435,
+          "poster": "/mObRNyGodg9NiRmVwe259H3JrU3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "Pilar López de Ayala",
+          "win": true,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Nicole Kidman",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        },
+        {
+          "title": "Solo mía",
+          "credit": "Paz Vega",
+          "win": false,
+          "id": 2435,
+          "poster": "/mObRNyGodg9NiRmVwe259H3JrU3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El cielo abierto",
+          "credit": "Emilio Gutiérrez Caba",
+          "win": true,
+          "id": 93915,
+          "poster": "/ryh7cPVV2rxzbEaXUldG3F83hbu.jpg"
+        },
+        {
+          "title": "Intacto",
+          "credit": "Antonio Dechent",
+          "win": false,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Gael García Bernal",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        },
+        {
+          "title": "Son de mar",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 62191,
+          "poster": "/KAg8pDGj4crbR1X5w12ixgZwhz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "Rosana Pastor",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Najwa Nimri",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Elena Anaya",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin vergüenza",
+          "credit": "Rosa Maria Sardà",
+          "win": true,
+          "id": 75688,
+          "poster": "/9A2lq7YjlnVdZwE6KgXcaiC8aH7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Intacto",
+          "credit": "Leonardo Sbaraglia",
+          "win": true,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "James Bentley",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Más pena que gloria",
+          "credit": "Biel Durán",
+          "win": false,
+          "id": 108707,
+          "poster": "/2RJSWGejX5S25ijRoH3fsf8KTn.jpg"
+        },
+        {
+          "title": "Silencio roto",
+          "credit": "Rubén Ochandiano",
+          "win": false,
+          "id": 115504,
+          "poster": "/nmSCRPzNklRXHCq0GEoYVSDjHzB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "El palo",
+          "credit": "Malena Alterio",
+          "win": false,
+          "id": 225691,
+          "poster": "/4n4TFjmI9kawpTimlxPtwETFlvS.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Alakina Mann",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Paz Vega",
+          "win": true,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Salvajes",
+          "credit": "María Isasi",
+          "win": false,
+          "id": 33911,
+          "poster": "/2HscsQClBeidGmew1hpt78g7SQJ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Intacto",
+          "credit": "José Luis Jiménez",
+          "win": false,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Juana la Loca",
+          "credit": "Carlos Bernases",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Emiliano Otegui, Miguel Ángel González",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Angélica Huete",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Intacto",
+          "credit": "Xavier Jiménez",
+          "win": false,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Juana la Loca",
+          "credit": "Paco Femenía",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Javier Aguirresarobe",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Kiko de la Rica",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "Teresa Font",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Nacho Ruiz Capillas",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Iván Aledo",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Intacto",
+          "credit": "César Macarrón",
+          "win": false,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Juana la Loca",
+          "credit": "Josep Rosell",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Benjamín Fernández",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Javier Fernández",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Desafinado",
+          "credit": "Alberto Luna",
+          "win": false,
+          "id": 35704,
+          "poster": "/zX6i6kwMe2BZTEsFU8NWUkNvFBY.jpg"
+        },
+        {
+          "title": "El espinazo del diablo",
+          "credit": "José Vico",
+          "win": false,
+          "id": 1433,
+          "poster": "/wKHHsu1awdIUHq6OlkMoxEPNylB.jpg"
+        },
+        {
+          "title": "Juana la Loca",
+          "credit": "Javier Artiñano",
+          "win": true,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Buñuel y la mesa del rey Salomón",
+          "credit": "Concha Martí, Ruth García",
+          "win": false,
+          "id": 30651,
+          "poster": "/vgNzIKQxGCMnmOQGC1fYI3MKKS7.jpg"
+        },
+        {
+          "title": "Juana la Loca",
+          "credit": "Miguel Sesé, Mercedes Guillot",
+          "win": true,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Ana López-Puigcerver, Belén López-Puigcerver",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Ana Lozano, Antonio Panizza, Manolo García",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Juana la Loca",
+          "credit": "Daniel Fontodrona, David Calleja, James Muñoz",
+          "win": false,
+          "id": 26165,
+          "poster": "/kgPW2uIIzkIKEIvrU7WKprJgVsI.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Ricardo Steinberg, Daniel Goldstein, Tim Cavagin, Alfonso Raposo",
+          "win": true,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        },
+        {
+          "title": "Lucía y el sexo",
+          "credit": "Agustín Peinado, Alfonso Pino, Santiago Thevenet, Polo Aledo",
+          "win": false,
+          "id": 1364,
+          "poster": "/k2cSUupLrRKCDSUocPpclspvkSd.jpg"
+        },
+        {
+          "title": "Sin noticias de Dios",
+          "credit": "Antonio Rodríguez \"Mármol\", José Antonio Bermúdez, Diego Garrido, Pelayo Gutiérrez, Nacho Royo Villanova",
+          "win": false,
+          "id": 38874,
+          "poster": "/2sRclQz5aGokXcprvlEnSVQlcTH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Buñuel y la mesa del rey Salomón",
+          "credit": "Reyes Abades, José María Aragonés, Carlos Martínez, Ana Núñez, Antonio Ojeda",
+          "win": true,
+          "id": 30651,
+          "poster": "/vgNzIKQxGCMnmOQGC1fYI3MKKS7.jpg"
+        },
+        {
+          "title": "El espinazo del diablo",
+          "credit": "Reyes Abades, Carmen Aguirre, David Martí, Alfonso Nieto, Montse Ribé, Emilio Ruiz del Río",
+          "win": false,
+          "id": 1433,
+          "poster": "/wKHHsu1awdIUHq6OlkMoxEPNylB.jpg"
+        },
+        {
+          "title": "Intacto",
+          "credit": "Raúl Romanillos, Pau Costa, Félix Bergés, Carlos Martínez, Antonio Ojeda, Ana Núñez",
+          "win": false,
+          "id": 10856,
+          "poster": "/7mU6bhGaDLtpO4Tuf7qii0HnQF6.jpg"
+        },
+        {
+          "title": "Los otros",
+          "credit": "Félix Bergés, Derek Langley, Pedro Moreno, Rafael Solórzano",
+          "win": false,
+          "id": 1933,
+          "poster": "/u03kblxsv3zar3Uqt6sRfICU9L6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "El bosque animado, sentirás su magia",
+          "credit": "Dygra Films, Megatrix",
+          "win": true,
+          "id": 49612,
+          "poster": "/t6R4MBMdHjl5bIFJnVBqJ7kg0qm.jpg"
+        },
+        {
+          "title": "La leyenda del unicornio",
+          "credit": "Extra Extremadura de Audiovisuales",
+          "win": false,
+          "id": 205417,
+          "poster": "/dqTt48aU7HslV83sYg1gtVFBFHm.jpg"
+        },
+        {
+          "title": "Manuelita",
+          "credit": "Megatrix, Producciones García Ferré",
+          "win": false,
+          "id": 65931,
+          "poster": "/w67V5qcB3yUVrq3W49NMFNL8H12.jpg"
+        },
+        {
+          "title": "Un perro llamado Dolor",
+          "credit": "Story Board",
+          "win": false,
+          "id": 132811,
+          "poster": "/dRMdc2xMWDIPatfpGgK57zmaB2V.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Asesinato en febrero",
+          "credit": "Elías Querejeta PC, Mediapro",
+          "win": false,
+          "id": 212464,
+          "poster": "/aCSuKMvkjja5xQWAEsUV14neQqq.jpg"
+        },
+        {
+          "title": "En construcción",
+          "credit": "Ovideo TV",
+          "win": true,
+          "id": 148353,
+          "poster": "/wY3wZp5JbLGWZT0XP7WO86awOOA.jpg"
+        },
+        {
+          "title": "Extranjeros de sí mismos",
+          "credit": "Cero en Conducta",
+          "win": false,
+          "id": 449600,
+          "poster": "/t0ZAOfMEVkS1ep2771ie8gChMwa.jpg"
+        },
+        {
+          "title": "Los niños de Rusia",
+          "credit": "Tibidabo Films",
+          "win": false,
+          "id": 381445,
+          "poster": "/nL3XE3kTVk0zxWu7GUpeqWK1aWx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Amelie",
+          "credit": "Jean-Pierre Jeunet",
+          "win": true,
+          "id": 194,
+          "poster": "/mYvUib00miJWxWkiXhy3QnrCj96.jpg"
+        },
+        {
+          "title": "Billy Elliot (Quiero bailar)",
+          "credit": "Stephen Daldry",
+          "win": false,
+          "id": 71,
+          "poster": "/lN6JppeFXbPFXFREickSSeHOjCz.jpg"
+        },
+        {
+          "title": "Chocolat",
+          "credit": "Lasse Hallström",
+          "win": false,
+          "id": 392,
+          "poster": "/yxaZCSXfUlkBY8WVYoeWeE8nvej.jpg"
+        },
+        {
+          "title": "El diario de Bridget Jones",
+          "credit": "Sharon Maguire",
+          "win": false,
+          "id": 634,
+          "poster": "/t31yI8BKUhepkgtofUBrffgPiE9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Bamboleho",
+          "credit": "Luis Prieto",
+          "win": false,
+          "id": 102823,
+          "poster": "/wDTFzQMctItxQeSaCynXklmM3fa.jpg"
+        },
+        {
+          "title": "Desaliñada",
+          "credit": "Gustavo Salmerón",
+          "win": true,
+          "id": 123747,
+          "poster": "/idpNzD1QEsIH4MXn8VuXYfbI9z0.jpg"
+        },
+        {
+          "title": "La mirada obliqua",
+          "credit": "Jesús Monllaó",
+          "win": false,
+          "id": 1228071,
+          "poster": "/ipWgUWH2PWvpaTCdBhOU0JdsCxp.jpg"
+        },
+        {
+          "title": "La primera vez",
+          "credit": "Borja Cobeaga",
+          "win": false,
+          "id": 72220,
+          "poster": "/yHo9SR7Et7t3efPvXcLGSrIHeHe.jpg"
+        },
+        {
+          "title": "V.O.",
+          "credit": "Antonia San Juan",
+          "win": false,
+          "id": 433452,
+          "poster": "/cNlhdobgJyaLdMKf61ExPL6mYU5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "El aparecido",
+          "credit": "Diego Agudo",
+          "win": false,
+          "id": 1228074,
+          "poster": null
+        },
+        {
+          "title": "La colección",
+          "credit": "Didac Bono",
+          "win": false,
+          "id": 1228075,
+          "poster": null
+        },
+        {
+          "title": "Pollo",
+          "credit": "Manuel Sirgo",
+          "win": true,
+          "id": 1228078,
+          "poster": null
+        },
+        {
+          "title": "W.C.",
+          "credit": "Daniel Martínez Lara",
+          "win": false,
+          "id": 1228081,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "La fuga",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 86154,
+          "poster": "/jGquF8qdPrbrXvVJCtkayK048AP.jpg"
+        },
+        {
+          "title": "Miel para Oshun",
+          "credit": "Cuba, España",
+          "win": false,
+          "id": 191409,
+          "poster": "/gqkLV8adJ0f4Rc58Csz6iV7EdQj.jpg"
+        },
+        {
+          "title": "Perfume de violetas",
+          "credit": "México",
+          "win": false,
+          "id": 105203,
+          "poster": "/gWuhAHj0vK4UNZvJZevxobkmGDq.jpg"
+        },
+        {
+          "title": "Taxi para tres",
+          "credit": "Chile",
+          "win": false,
+          "id": 86126,
+          "poster": "/1mIk07uUalwivNQ6FOvmaMmHQhg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Juan Antonio Bardem",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

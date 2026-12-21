@@ -13,11 +13,11 @@ const link = (path: string, label: string) => ({href: localizePath(lang, path), 
 const groups = [
   { title: t('nav.explore'), links: [
     link('films', t('nav.films')), link('discover', t('nav.discover')), link('estrenos', t('releases.title')),
-    link('cines', t('nav.cines')), link('figures', t('nav.figures')), link('archive#palmares', t('nav.awards')),
+    link('cines', t('nav.cines')), link('figures', t('nav.figures')), link('awards', t('nav.awards')),
   ] },
   { title: t('nav.archive'), links: [
-    link('archive', t('nav.archive')), link('cinema', t('nav.cinema')), link('archive#hemeroteca', t('archive.title')),
-    link('archive#biblioteca', t('nav.library')), link('glossary', t('nav.glossary')), link('archive#cronologia', t('nav.timeline')),
+    link('archive', t('nav.archive')), link('cinema', t('nav.cinema')), link('magazines', t('archive.title')),
+    link('library', t('nav.library')), link('glossary', t('nav.glossary')), link('timeline', t('nav.timeline')),
     link('atlas', t('nav.atlas')),
   ] },
   { title: t('nav.editorial'), links: [

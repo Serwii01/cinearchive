@@ -1,0 +1,941 @@
+{
+  "year": 2008,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Rodar y Rodar, Telecinco Cinema",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "La soledad",
+          "credit": "Fresdeval Films, Wanda Visión, In Vitro Films",
+          "win": true,
+          "id": 39489,
+          "poster": "/gWnmLBW72Z3bBWcg3YAPZSViNja.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Enrique Cerezo PC, Pedro Costa PC",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Elías Querejeta PC, Ensueño Films, Enrique Cerezo PC",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "La soledad",
+          "credit": "Jaime Rosales",
+          "win": true,
+          "id": 39489,
+          "poster": "/gWnmLBW72Z3bBWcg3YAPZSViNja.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Emilio Martínez-Lázaro",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Mataharis",
+          "credit": "Iciar Bollain",
+          "win": false,
+          "id": 34985,
+          "poster": "/lglyAszOEtTuR4wrIjUD2WufSam.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Gracia Querejeta",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Félix Viscarret",
+          "win": false,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "El orfanato",
+          "credit": "J. A. Bayona",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "La torre de Suso",
+          "credit": "Tom Fernández",
+          "win": false,
+          "id": 34916,
+          "poster": "/10jMl6LlqkzJm5FXt6bNlFhlwHU.jpg"
+        },
+        {
+          "title": "Pudor",
+          "credit": "David Ulloa, Tristán Ulloa",
+          "win": false,
+          "id": 81930,
+          "poster": "/cvFhP17NlUKDEhRCzNSddAcK1AB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Sergio G. Sánchez",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Ignacio Martínez de Pisón",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Mataharis",
+          "credit": "Iciar Bollain y Tatiana Rodríguez",
+          "win": false,
+          "id": 34985,
+          "poster": "/lglyAszOEtTuR4wrIjUD2WufSam.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Gonzalo Suárez",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "David Planell, Gracia Querejeta",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Félix Viscarret",
+          "win": true,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "Barcelona (un mapa)",
+          "credit": "Ventura Pons",
+          "win": false,
+          "id": 45516,
+          "poster": "/4BLdebrIpJy7UrVaT2bdeTbZg1F.jpg"
+        },
+        {
+          "title": "La carta esférica",
+          "credit": "Imanol Uribe",
+          "win": false,
+          "id": 21447,
+          "poster": "/s24q6D6MNejvV8hcMIeZtfm2F9T.jpg"
+        },
+        {
+          "title": "La zona",
+          "credit": "Laura Santullo",
+          "win": false,
+          "id": 15865,
+          "poster": "/tAnUU7OB6QdnmYEd0R9veXVCXBr.jpg"
+        },
+        {
+          "title": "Pudor",
+          "credit": "Tristán Ulloa",
+          "win": false,
+          "id": 81930,
+          "poster": "/cvFhP17NlUKDEhRCzNSddAcK1AB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Mikel Salas",
+          "win": false,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "El orfanato",
+          "credit": "Fernando Velázquez",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Roque Baños",
+          "win": true,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Carles Cases",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Cándida",
+          "credit": "David Broza, Jorge Drexler",
+          "win": false,
+          "id": 44007,
+          "poster": "/4MU5VhW9pufkXTRH5995ZGWXbAb.jpg"
+        },
+        {
+          "title": "Concursante",
+          "credit": "Víctor Reyes, Rodrigo Cortés",
+          "win": false,
+          "id": 48453,
+          "poster": "/mt9N1Zio4qQHBdyHtnYIuxoH9Q1.jpg"
+        },
+        {
+          "title": "El niño de barro",
+          "credit": "Daniel Melingo",
+          "win": false,
+          "id": 65145,
+          "poster": "/w5azU28rQ0maYzV1e9jXJVt1mxU.jpg"
+        },
+        {
+          "title": "Fados",
+          "credit": "Carlos Do Carmo, Fernando Pinto do Amaral",
+          "win": true,
+          "id": 25774,
+          "poster": "/i2KZGafUEXr4mi33jFzk2RCGrlN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Alberto San Juan",
+          "win": true,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "El prado de las estrellas",
+          "credit": "Álvaro de Luna",
+          "win": false,
+          "id": 99009,
+          "poster": "/6jRax51YAqlw9SsftzHpcaIVMJb.jpg"
+        },
+        {
+          "title": "Luz de domingo",
+          "credit": "Alfredo Landa",
+          "win": false,
+          "id": 189362,
+          "poster": "/jhKNyhPpSO3gHwsnCwb8d90kTkB.jpg"
+        },
+        {
+          "title": "Mataharis",
+          "credit": "Tristán Ulloa",
+          "win": false,
+          "id": 34985,
+          "poster": "/lglyAszOEtTuR4wrIjUD2WufSam.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Emma Suárez",
+          "win": false,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "El orfanato",
+          "credit": "Belén Rueda",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Maribel Verdú",
+          "win": true,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Blanca Portillo",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Julián Villagrán",
+          "win": false,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "La torre de Suso",
+          "credit": "Emilio Gutiérrez Caba",
+          "win": false,
+          "id": 34916,
+          "poster": "/10jMl6LlqkzJm5FXt6bNlFhlwHU.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "José Manuel Cervino",
+          "win": true,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Luz de domingo",
+          "credit": "Carlos Larrañaga",
+          "win": false,
+          "id": 189362,
+          "poster": "/jhKNyhPpSO3gHwsnCwb8d90kTkB.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Raúl Arévalo",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Geraldine Chaplin",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Mataharis",
+          "credit": "Nuria González",
+          "win": false,
+          "id": 34985,
+          "poster": "/lglyAszOEtTuR4wrIjUD2WufSam.jpg"
+        },
+        {
+          "title": "Mataharis",
+          "credit": "María Vázquez",
+          "win": false,
+          "id": 34985,
+          "poster": "/lglyAszOEtTuR4wrIjUD2WufSam.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Amparo Baró",
+          "win": true,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Roger Princep",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "El prado de las estrellas",
+          "credit": "Óscar Abad",
+          "win": false,
+          "id": 99009,
+          "poster": "/6jRax51YAqlw9SsftzHpcaIVMJb.jpg"
+        },
+        {
+          "title": "La soledad",
+          "credit": "José Luis Torrijo",
+          "win": true,
+          "id": 39489,
+          "poster": "/gWnmLBW72Z3bBWcg3YAPZSViNja.jpg"
+        },
+        {
+          "title": "La torre de Suso",
+          "credit": "Gonzalo de Castro",
+          "win": false,
+          "id": 34916,
+          "poster": "/10jMl6LlqkzJm5FXt6bNlFhlwHU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Las 13 rosas",
+          "credit": "Nadia de Santiago",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Lola, la película",
+          "credit": "Gala Évora",
+          "win": false,
+          "id": 156253,
+          "poster": "/csAl3sIApWOSHCmXTH5J1zXLCxh.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Bárbara Goenaga",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        },
+        {
+          "title": "[REC]",
+          "credit": "Manuela Velasco",
+          "win": true,
+          "id": 8329,
+          "poster": "/vIoBgFBJuqcIzudkFyagJuCxHZ7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Sandra Hermida",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Martín Cabañas",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Luz de domingo",
+          "credit": "Juan Carmona, Salvador Gómez Cuenca",
+          "win": false,
+          "id": 189362,
+          "poster": "/jhKNyhPpSO3gHwsnCwb8d90kTkB.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Teresa Cepeda",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Bajo las estrellas",
+          "credit": "Álvaro Gutiérrez",
+          "win": false,
+          "id": 63611,
+          "poster": "/qpNDAqWKa41sSvZP1qqLLqJxr8f.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "José Luis Alcaine",
+          "win": true,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Carlos Suárez",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Ángel Iguacel",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Elena Ruiz",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Fernando Pardo",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "[REC]",
+          "credit": "David Gallart",
+          "win": true,
+          "id": 8329,
+          "poster": "/vIoBgFBJuqcIzudkFyagJuCxHZ7.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Josep Rosell",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Edou Hydallgo",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Luz de domingo",
+          "credit": "Gil Parrondo",
+          "win": false,
+          "id": 189362,
+          "poster": "/jhKNyhPpSO3gHwsnCwb8d90kTkB.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Wolfgang Burmann",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "María Reyes",
+          "win": false,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Lena Mossum",
+          "win": true,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Lola, la película",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 156253,
+          "poster": "/csAl3sIApWOSHCmXTH5J1zXLCxh.jpg"
+        },
+        {
+          "title": "Luz de domingo",
+          "credit": "Lourdes de Orduña",
+          "win": false,
+          "id": 189362,
+          "poster": "/jhKNyhPpSO3gHwsnCwb8d90kTkB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El corazón de la Tierra",
+          "credit": "José Quetglás, Blanca Sánchez",
+          "win": false,
+          "id": 10335,
+          "poster": "/aYZmE3phYdjz5z2nUznvqKkKMw3.jpg"
+        },
+        {
+          "title": "El orfanato",
+          "credit": "Lola López, Itziar Arrieta",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Almudena Fonseca, José Juez, Mariló Osuna",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Oviedo Express",
+          "credit": "Lourdes Briones, Fermín Galán",
+          "win": false,
+          "id": 50924,
+          "poster": "/x7VO3hy8jLvCEF9i1exwfiMICHy.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El orfanato",
+          "credit": "Xavi Mas, Marc Orts, Oriol Tarragó",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Alfonso Pino, Carlos Bonmatí, Carlos Faruolo",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "Siete mesas de billar francés",
+          "credit": "Iván Marín, José Antonio Bermúdez, Polo Aledo",
+          "win": false,
+          "id": 42400,
+          "poster": "/1XC3OvBu6QaJ5McHW33c8mC5gOd.jpg"
+        },
+        {
+          "title": "Tuya siempre",
+          "credit": "Licio Marcos de Oliveira, Carlos Fesser, David Calleja",
+          "win": false,
+          "id": 257481,
+          "poster": "/cfMcEUR81zKyWdmsVzaKSo680Zn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El corazón de la Tierra",
+          "credit": "Reyes Abades, Álex G. Ortoll",
+          "win": false,
+          "id": 10335,
+          "poster": "/aYZmE3phYdjz5z2nUznvqKkKMw3.jpg"
+        },
+        {
+          "title": "El orfanato",
+          "credit": "David Martí, Montse Ribé, Pau Costa, Enric Masip, Lluís Castells, Jordi San Agustín",
+          "win": true,
+          "id": 6537,
+          "poster": "/wk95EOzZKd74NFzVVkHBo1UW46o.jpg"
+        },
+        {
+          "title": "Las 13 rosas",
+          "credit": "Carlos Lozano, Pau Costa, Raúl Romanillos",
+          "win": false,
+          "id": 27605,
+          "poster": "/nsU48KgwfXuygvY92plG5NSqalw.jpg"
+        },
+        {
+          "title": "[REC]",
+          "credit": "David Ambit, Enric Masip, Álex Villagrasa",
+          "win": false,
+          "id": 8329,
+          "poster": "/vIoBgFBJuqcIzudkFyagJuCxHZ7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Azur y Asmar",
+          "credit": "S2 International Audiovisual, Intuituin Films, Nord – Ouest",
+          "win": false,
+          "id": 19026,
+          "poster": "/bAyLfVoLLXYuOTJmf6yOF9j1mUr.jpg"
+        },
+        {
+          "title": "Betizu eta urrezko zintzarria",
+          "credit": "Baleuko",
+          "win": false,
+          "id": 810613,
+          "poster": null
+        },
+        {
+          "title": "En busca de la piedra mágica",
+          "credit": "Morena Films, Recorded Pictured Company, Ambient Entertainment",
+          "win": false,
+          "id": 10927,
+          "poster": "/jTZHhhj9dLk7P5hOZ4QWECYHDqw.jpg"
+        },
+        {
+          "title": "Nocturna, una aventura mágica",
+          "credit": "Filmax Animation, Animakids, Castelao Productions, Bren Entertainment",
+          "win": true,
+          "id": 26700,
+          "poster": "/ulAjLGPTbPtiJS9QsFosNSUhIgY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "El productor",
+          "credit": "Turner Broadcasting System España",
+          "win": false,
+          "id": 740862,
+          "poster": "/4S2bLa2la3iLS7laf2wNPppzy5s.jpg"
+        },
+        {
+          "title": "Fados",
+          "credit": "Zebra Producciones, Fadofilmes, Duvideo",
+          "win": false,
+          "id": 25774,
+          "poster": "/i2KZGafUEXr4mi33jFzk2RCGrlN.jpg"
+        },
+        {
+          "title": "Invisibles",
+          "credit": "Pinguin Films, Reposado PC",
+          "win": true,
+          "id": 73131,
+          "poster": "/dMEjJhmHxhcOutDSsmd4WeOnsub.jpg"
+        },
+        {
+          "title": "Lucio",
+          "credit": "Moriarti Produkzioak, Irusoin, ETB",
+          "win": false,
+          "id": 81458,
+          "poster": "/upabeVf5ruYgqKndWcrKthwAcDK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "El pan nuestro",
+          "credit": "Aitor Merino",
+          "win": false,
+          "id": 1229654,
+          "poster": "/f0Zz9Tqy2EaLtBTVgGWNohXB594.jpg"
+        },
+        {
+          "title": "Padam…",
+          "credit": "José Manuel Carrasco",
+          "win": false,
+          "id": 293464,
+          "poster": "/p01T8zGxWdfFJmYW2KAbY4IpZWH.jpg"
+        },
+        {
+          "title": "Paseo",
+          "credit": "Arturo Ruiz Serrano",
+          "win": false,
+          "id": 454017,
+          "poster": "/evDrCF3TmDBJG612HWxJsvIly2x.jpg"
+        },
+        {
+          "title": "Proverbio chino",
+          "credit": "Javier San Román",
+          "win": false,
+          "id": 346969,
+          "poster": "/sAg6tJtLT5zq6oveDqlQ6zRy0YJ.jpg"
+        },
+        {
+          "title": "Salvador (Historia de un milagro cotidiano)",
+          "credit": "Abdelatif Hwidar",
+          "win": true,
+          "id": 317215,
+          "poster": "/fq63PWTZ6gZie6HB4LOoR6L7ZOu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Carabanchel, un barrio de cine",
+          "credit": "Juan Carlos Zambrana",
+          "win": false,
+          "id": 1229662,
+          "poster": "/j6lI8AaHYmvZJlFrW2bCSyXfllp.jpg"
+        },
+        {
+          "title": "El anónimo Caronte",
+          "credit": "Toni Bestard",
+          "win": false,
+          "id": 1229663,
+          "poster": "/gc5hIvQBPEU32W6NeVdh8jfH4SF.jpg"
+        },
+        {
+          "title": "El hombre feliz",
+          "credit": "Lucina Gil",
+          "win": true,
+          "id": 1229666,
+          "poster": "/2oeyaMd4whLB370oXE8R3QwHYD1.jpg"
+        },
+        {
+          "title": "Valkirias",
+          "credit": "Eduardo Soler",
+          "win": false,
+          "id": 1229668,
+          "poster": "/1Hq3vY3ELtcD3EJtrxQLXMcL8WY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Atención al cliente",
+          "credit": "Marcos Valín y David Alonso",
+          "win": false,
+          "id": 290117,
+          "poster": null
+        },
+        {
+          "title": "El bufón y la infanta",
+          "credit": "Juan Galiñanes",
+          "win": false,
+          "id": 1229672,
+          "poster": null
+        },
+        {
+          "title": "La flor más grande del mundo",
+          "credit": "Juan Pablo Etcheverry",
+          "win": false,
+          "id": 176473,
+          "poster": "/zDBRx2yFAuItNfaLxMBRbvWla1q.jpg"
+        },
+        {
+          "title": "Perpetuum mobile",
+          "credit": "Raquel García-Ajofrín y Enrique García Rodríguez",
+          "win": false,
+          "id": 1229678,
+          "poster": null
+        },
+        {
+          "title": "Tadeo Jones y el sótano maldito",
+          "credit": "Enrique Gato",
+          "win": true,
+          "id": 205432,
+          "poster": "/pHpQxOAGc3CV433AdUoyB7GhXnw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "La edad de la peseta",
+          "credit": "Cuba, España",
+          "win": false,
+          "id": 25960,
+          "poster": "/b7QhG1J3KyMp7ki0fcx8ucEaIQt.jpg"
+        },
+        {
+          "title": "Mariposa negra",
+          "credit": "Perú, España",
+          "win": false,
+          "id": 119616,
+          "poster": "/l0RnAN76o230ovPnOgdg371jhrF.jpg"
+        },
+        {
+          "title": "Padre nuestro",
+          "credit": "Chile",
+          "win": false,
+          "id": 268342,
+          "poster": "/jIDgcg8jOyuMrkh9GevZ9qNZDgH.jpg"
+        },
+        {
+          "title": "XXY",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 11148,
+          "poster": "/wREgo3KR1wW6s0MxhsJO7AnKVOj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Alfredo Landa",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { normalizeLang, localizePath, useTranslations } from '../../../i18n/ui';
+import { archives, prizeLabel } from '../../../lib/palmares';
+import { creditText, searchPrizes } from '../../../lib/goya';
+import { backdropUrl } from '../../../lib/tmdb';
+
+const lang = normalizeLang(Astro.params.lang);
+const t = useTranslations(lang);
+const url = (path = '') => localizePath(lang, 'awards' + (path ? '/' + path : ''));
+const cards = [
+  { path: 'goya', key: 'goya', image: '/jVwvhKpw6a7c7JmHhMykKAn7buQ.jpg' },
+  { path: 'oscars', key: 'oscar', image: '/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg' },
+  { path: 'cannes', key: 'cannes', image: '/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg' },
+] as const;
+const q = (Astro.url.searchParams.get('q') ?? '').trim().slice(0,100);
+const matches = q ? await searchPrizes(q) : [];
+const pages = Math.ceil(matches.length/20);
+const page = Math.max(1, Math.min(pages, parseInt(Astro.url.searchParams.get('page') ?? '') || 1));
+const pageLink = (n: number) => url() + '?q=' + encodeURIComponent(q) + '&page=' + n;
+---
+<BaseLayout title={t('nav.awards')} description={t('awards.intro')} noindex={!!q}>
+  <section class="frame py-8 md:py-12">
+    <h1 class="text-display-mobile md:text-display-lg">{t('nav.awards')}</h1>
+    <form role="search" class="my-7 flex max-w-2xl border border-ink">
+      <input class="min-w-0 flex-1 bg-surface p-3" type="search" name="q" value={q} maxlength="100" placeholder={t('prize.search')} aria-label={t('prize.search')} />
+      <button class="label bg-ink px-4 text-background hover:bg-charcoal">{t('archive.search')}</button>
+    </form>
+    {q && <section class="mb-10">
+      <div class="mb-4 flex flex-wrap justify-between gap-4">
+        <h2 class="label">{matches.length ? t('prize.results') + ' · ' + matches.length : t('films.noResults')}</h2>
+        <a class="label" href={url()}>{t('cinema.clearFilters')} ×</a>
+      </div>
+      {matches.slice((page-1)*20,page*20).map(x => (
+        <a href={url(x.path)} class="grid gap-1 border-t border-ink py-3 no-underline hover:bg-film-white md:grid-cols-[minmax(16rem,1fr)_2fr]">
+          <span class="label">{x.year} · {t(`prize.${x.festival}`)} {x.key && ' · ' + prizeLabel(x.festival,x.key,lang)} {x.win && ' · '+t('prize.winner')}</span>
+          <span class="text-ink"><strong>{x.title}</strong> {x.credit && creditText(x.credit,lang)}</span>
+        </a>
+      ))}
+      {pages > 1 && <nav class="mt-4 flex flex-wrap gap-5">
+        {page>1 && <a href={pageLink(page-1)}>← {t('pager.prev')}</a>}
+        {page} / {pages}
+        {page<pages && <a href={pageLink(page+1)}>{t('pager.next')} →</a>}
+      </nav>}
+    </section>}
+    <div class="ruled ruled-slots border border-ink [--cols:1] md:[--cols:3]">
+      {cards.map(card => {
+        const dates = archives[card.path].editions;
+        return <a href={url(card.path)} class="group bg-surface no-underline hover:bg-film-white">
+          <img class="aspect-video w-full border-b border-ink object-cover grayscale-[35%] group-hover:grayscale-0" alt="" src={backdropUrl(card.image,'w780')} />
+          <div class="p-5">
+            <span class="label">{dates.at(-1)?.year} – {dates[0].year}</span>
+            <h2 class="my-2 text-headline-md text-ink">{t(`prize.${card.path}`)} →</h2>
+            <p class="text-body-md text-charcoal">{t(card.path==='cannes'?'prize.cannesIntro':'prize.browse')}</p>
+          </div>
+        </a>;
+      })}
+    </div>
+    {cards.map(card=><div>
+    <h2 class="label mb-3 mt-10">{t(`prize.${card.path}`)} · {t('prize.editions')}</h2>
+    <nav class="flex flex-wrap gap-2">
+      {archives[card.path].editions.slice(0,6).map(({year:y}) => <a class="border border-ink px-4 py-2 font-mono no-underline hover:bg-ink hover:text-background" href={url(card.path+'/'+y)}>{y} {y===2027 && t('prize.nominees')}</a>)}
+    </nav>
+    </div>)}
+  </section>
+</BaseLayout>

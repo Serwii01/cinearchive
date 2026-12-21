@@ -44,6 +44,7 @@ export const TOP_LEVEL_SECTIONS: ReadonlySet<string> = new Set([
   'library',
   'lists',
   'login',
+  'magazines',
   'newsletter',
   'notifications',
   'person',

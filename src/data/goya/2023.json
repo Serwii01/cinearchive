@@ -1,0 +1,1152 @@
+{
+  "year": 2023,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "María Zamora Morcillo, Sergi Moreno, Stefan Schmitz, Tono Folguera",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Anne-Laure Labadie, Eduardo Villanueva, Ibon Cormenzana, Ignasi Estapé, Jean Labadie, Nacho Lavilla, Rodrigo Sorogoyen, Sandra Tapia, Thomas Pibarot",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Manu Calvo, Marisa Fernández Armenteros, Nahikari Ipiña",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "La Maternal",
+          "credit": "Alex Lafuente, Valérie Delpierre",
+          "win": false,
+          "id": 884669,
+          "poster": "/3MSSx8RAkBIUPlZa4DpiDq2mxyH.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Alberto Félez, Domingo Corral, Gervasio Iglesias, José Antonio Félez",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Carla Simón",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Rodrigo Sorogoyen",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "La Maternal",
+          "credit": "Pilar Palomero",
+          "win": false,
+          "id": 884669,
+          "poster": "/3MSSx8RAkBIUPlZa4DpiDq2mxyH.jpg"
+        },
+        {
+          "title": "Mantícora",
+          "credit": "Carlos Vermut",
+          "win": false,
+          "id": 760158,
+          "poster": "/q0aBTr5powKFlD08cQ5FqKkC4VQ.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Alberto Rodríguez",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Cerdita",
+          "credit": "Carlota Pereda",
+          "win": false,
+          "id": 848058,
+          "poster": "/lb9V2uakN23fcHwI7tfRm5Jf7P1.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Alauda Ruiz de Azúa",
+          "win": true,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "El agua",
+          "credit": "Elena López Riera",
+          "win": false,
+          "id": 936386,
+          "poster": "/kUdDRXx1EaJ299Zl2kTkVJGOhm0.jpg"
+        },
+        {
+          "title": "En los márgenes",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 714339,
+          "poster": "/d5LEM0kbhLfiKX9001vjb8tYlcD.jpg"
+        },
+        {
+          "title": "Suro",
+          "credit": "Mikel Gurrea",
+          "win": false,
+          "id": 835268,
+          "poster": "/daCxO1ZV2JK4EBW6jzbjycRRX7d.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Arnau Vilaró, Carla Simón",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Isabel Peña, Rodrigo Sorogoyen",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Alauda Ruiz de Azúa",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Mantícora",
+          "credit": "Carlos Vermut",
+          "win": false,
+          "id": 760158,
+          "poster": "/q0aBTr5powKFlD08cQ5FqKkC4VQ.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Alberto Rodríguez, Rafael Cobos",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Cerdita",
+          "credit": "Carlota Pereda",
+          "win": false,
+          "id": 848058,
+          "poster": "/lb9V2uakN23fcHwI7tfRm5Jf7P1.jpg"
+        },
+        {
+          "title": "Irati",
+          "credit": "Paul Urkijo Alijo",
+          "win": false,
+          "id": 726274,
+          "poster": "/2uwbef3ip9qcoD0j36jy1Ik294J.jpg"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "credit": "Guillem Clua, Oriol Paulo",
+          "win": false,
+          "id": 890980,
+          "poster": "/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg"
+        },
+        {
+          "title": "No mires a los ojos",
+          "credit": "David Muñoz, Félix Viscarret",
+          "win": false,
+          "id": 939899,
+          "poster": "/8YHnuK9dowN47XAgSry4EtIuOBZ.jpg"
+        },
+        {
+          "title": "Un año, una noche",
+          "credit": "Fran Araújo, Isa Campo, Isaki Lacuesta",
+          "win": true,
+          "id": 769466,
+          "poster": "/1E3lYdfsiWRe3pJrSGnYWUpiZ2W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Olivier Arson",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Irati",
+          "credit": "Aránzazu Calleja, Maite Arroitajauregi \"Mursego\"",
+          "win": false,
+          "id": 726274,
+          "poster": "/2uwbef3ip9qcoD0j36jy1Ik294J.jpg"
+        },
+        {
+          "title": "Las niñas de cristal",
+          "credit": "Iván Palomares",
+          "win": false,
+          "id": 800407,
+          "poster": "/hmqocSNKCgMY5yrVOOmfCUHdXkl.jpg"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "credit": "Fernando Velázquez",
+          "win": false,
+          "id": 890980,
+          "poster": "/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Julio de la Rosa",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "En los márgenes",
+          "credit": "En los márgenes - Compositores: Eduardo Cruz, María Rozalén",
+          "win": false,
+          "id": 714339,
+          "poster": "/d5LEM0kbhLfiKX9001vjb8tYlcD.jpg"
+        },
+        {
+          "title": "Irati",
+          "credit": "Izena duena bada - Compositores: Aránzazu Calleja, Maite Arroitajauregi \"Mursego\", Paul Urkijo Alijo",
+          "win": false,
+          "id": 726274,
+          "poster": "/2uwbef3ip9qcoD0j36jy1Ik294J.jpg"
+        },
+        {
+          "title": "La vida chipén",
+          "credit": "Un paraíso en el sur - Compositores: Paloma Peñarrubia Ruiz,Vanesa Benítez Zamora",
+          "win": false,
+          "id": 1072982,
+          "poster": "/yqRQ1bgh57PI6YhVCOEzTjs9A5s.jpg"
+        },
+        {
+          "title": "Sintiéndolo mucho",
+          "credit": "Sintiéndolo mucho - Compositores: Joaquín Sabina,Leiva",
+          "win": true,
+          "id": 1007698,
+          "poster": "/lLXkjfouAr219ip130bVNCdkTJz.jpg"
+        },
+        {
+          "title": "Unicorn Wars",
+          "credit": "Batalla - Compositores: Joseba Beristain",
+          "win": false,
+          "id": 587092,
+          "poster": "/joOEYpfltqoqkaiQio24TUTntGM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Denis Ménochet",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "En los márgenes",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 714339,
+          "poster": "/d5LEM0kbhLfiKX9001vjb8tYlcD.jpg"
+        },
+        {
+          "title": "Mantícora",
+          "credit": "Nacho Sánchez",
+          "win": false,
+          "id": 760158,
+          "poster": "/q0aBTr5powKFlD08cQ5FqKkC4VQ.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Javier Gutiérrez",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Miguel Herrán",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Marina Foïs",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Laia Costa",
+          "win": true,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Girasoles silvestres",
+          "credit": "Anna Castillo",
+          "win": false,
+          "id": 766804,
+          "poster": "/tHK4c0UZKrqkmXZ2HJeGNhNetRz.jpg"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "credit": "Bárbara Lennie",
+          "win": false,
+          "id": 890980,
+          "poster": "/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg"
+        },
+        {
+          "title": "Suro",
+          "credit": "Vicky Luengo",
+          "win": false,
+          "id": 835268,
+          "poster": "/daCxO1ZV2JK4EBW6jzbjycRRX7d.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Luis Zahera",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Diego Anido",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Ramón Barea",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Fernando Tejero",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Jesús Carroza",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Marie Colomb",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cerdita",
+          "credit": "Carmen Machi",
+          "win": false,
+          "id": 848058,
+          "poster": "/lb9V2uakN23fcHwI7tfRm5Jf7P1.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Susi Sánchez",
+          "win": true,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "En los márgenes",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 714339,
+          "poster": "/d5LEM0kbhLfiKX9001vjb8tYlcD.jpg"
+        },
+        {
+          "title": "La Maternal",
+          "credit": "Ángela Cervantes",
+          "win": false,
+          "id": 884669,
+          "poster": "/3MSSx8RAkBIUPlZa4DpiDq2mxyH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Albert Bosch",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "Alcarràs",
+          "credit": "Jordi Pujol Dolcet",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Mikel Bustamante",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "En los márgenes",
+          "credit": "Christian Checa",
+          "win": false,
+          "id": 714339,
+          "poster": "/d5LEM0kbhLfiKX9001vjb8tYlcD.jpg"
+        },
+        {
+          "title": "La consagración de la primavera",
+          "credit": "Telmo Irureta",
+          "win": true,
+          "id": 1003685,
+          "poster": "/jWGiksYltgeqN7itKActKRYRqLh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Anna Otín",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "Cerdita",
+          "credit": "Laura Galán",
+          "win": true,
+          "id": 848058,
+          "poster": "/lb9V2uakN23fcHwI7tfRm5Jf7P1.jpg"
+        },
+        {
+          "title": "El agua",
+          "credit": "Luna Pamies",
+          "win": false,
+          "id": 936386,
+          "poster": "/kUdDRXx1EaJ299Zl2kTkVJGOhm0.jpg"
+        },
+        {
+          "title": "La consagración de la primavera",
+          "credit": "Valèria Sorolla",
+          "win": false,
+          "id": 1003685,
+          "poster": "/jWGiksYltgeqN7itKActKRYRqLh.jpg"
+        },
+        {
+          "title": "Mantícora",
+          "credit": "Zoe Stein",
+          "win": false,
+          "id": 760158,
+          "poster": "/q0aBTr5powKFlD08cQ5FqKkC4VQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Elisa Sirvent",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Carmen Sánchez de la Vega",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cerdita",
+          "credit": "Sara García",
+          "win": false,
+          "id": 848058,
+          "poster": "/lb9V2uakN23fcHwI7tfRm5Jf7P1.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "María José Díez",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Manuela Ocón Aburto",
+          "win": true,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Daniela Cajías",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Álex de Pablo",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Jon D. Domínguez",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Competencia oficial",
+          "credit": "Arnau Valls Colomer",
+          "win": false,
+          "id": 668640,
+          "poster": "/jVRPUtO6i13YuFf6uk4RWYHzvBh.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Ana Pfaff",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Alberto del Campo",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Andrés Gil",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "José M. G. Moyano",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        },
+        {
+          "title": "Un año, una noche",
+          "credit": "Fernando Franco, Sergi Díes",
+          "win": false,
+          "id": 769466,
+          "poster": "/1E3lYdfsiWRe3pJrSGnYWUpiZ2W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-arte",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Mónica Bernuy",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "José Tirado",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "La Piedad",
+          "credit": "Melanie Antón",
+          "win": false,
+          "id": 987578,
+          "poster": "/psoGuNBrjzVqFz9xAwmjsAoiAAQ.jpg"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "credit": "Sylvia Steinbrecht",
+          "win": false,
+          "id": 890980,
+          "poster": "/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Pepe Domínguez del Olmo",
+          "win": true,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Paola Torres",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Irati",
+          "credit": "Nerea Torrijos",
+          "win": false,
+          "id": 726274,
+          "poster": "/2uwbef3ip9qcoD0j36jy1Ik294J.jpg"
+        },
+        {
+          "title": "La Piedad",
+          "credit": "Suevia Sampelayo",
+          "win": false,
+          "id": 987578,
+          "poster": "/psoGuNBrjzVqFz9xAwmjsAoiAAQ.jpg"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "credit": "Alberto Valcárcel",
+          "win": false,
+          "id": 890980,
+          "poster": "/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg"
+        },
+        {
+          "title": "Malnazidos",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 613093,
+          "poster": "/4z9fsQTypbwzaWa4kLERtJjjM83.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Fernando García",
+          "win": true,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "As bestas",
+          "credit": "Irene Pedrosa, Jesús Gil",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cerdita",
+          "credit": "Paloma Lozano, Nacho Díaz",
+          "win": false,
+          "id": 848058,
+          "poster": "/lb9V2uakN23fcHwI7tfRm5Jf7P1.jpg"
+        },
+        {
+          "title": "La Piedad",
+          "credit": "Sarai Rodríguez, Raquel González, Óscar del Monte",
+          "win": false,
+          "id": 987578,
+          "poster": "/psoGuNBrjzVqFz9xAwmjsAoiAAQ.jpg"
+        },
+        {
+          "title": "Los renglones torcidos de Dios",
+          "credit": "Montse Sanfeliu, Carolina Atxukarro, Pablo Perona",
+          "win": false,
+          "id": 890980,
+          "poster": "/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Yolanda Piña, Félix Terrero",
+          "win": true,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Alcarràs",
+          "credit": "Eva Valiño, Thomas Giorgi, Alejandro Castillo",
+          "win": false,
+          "id": 804251,
+          "poster": "/uQYR7MNLtLWN1WdbITOqzA28eH9.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Aitor Berenguer, Fabiola Ordoyo, Yasmina Praderas",
+          "win": true,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Cinco lobitos",
+          "credit": "Asier González, Eva de la Fuente López, Roberto Fernández",
+          "win": false,
+          "id": 835504,
+          "poster": "/2VJcaYzD1gdNPpb4DaXDgmQ9VmK.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Daniel de Zayas, Miguel Huete, Pelayo Gutiérrez, Valeria Arcieri",
+          "win": false,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        },
+        {
+          "title": "Un año, una noche",
+          "credit": "Amanda Villavieja, Eva Valiño, Marc Orts, Alejandro Castillo",
+          "win": false,
+          "id": 769466,
+          "poster": "/1E3lYdfsiWRe3pJrSGnYWUpiZ2W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "13 exorcismos",
+          "credit": "Mariano García Marty, Jordi Costa",
+          "win": false,
+          "id": 1026563,
+          "poster": "/8LpnMIqpRiwxpbGR33ALCmVl7gj.jpg"
+        },
+        {
+          "title": "As bestas",
+          "credit": "Óscar Abades, Ana Rubio",
+          "win": false,
+          "id": 848685,
+          "poster": "/d5Vv89re9tBtukMUnktyseam0g7.jpg"
+        },
+        {
+          "title": "Irati",
+          "credit": "Jon Serrano, David Heras",
+          "win": false,
+          "id": 726274,
+          "poster": "/2uwbef3ip9qcoD0j36jy1Ik294J.jpg"
+        },
+        {
+          "title": "Malnazidos",
+          "credit": "Lluís Rivera, Laura Pedro",
+          "win": false,
+          "id": 613093,
+          "poster": "/4z9fsQTypbwzaWa4kLERtJjjM83.jpg"
+        },
+        {
+          "title": "Modelo 77",
+          "credit": "Esther Ballesteros, Ana Rubio",
+          "win": true,
+          "id": 913991,
+          "poster": "/2ZbWaMQEGlVJsCSt73XPkZpqKZF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Black is Beltza II: Ainhoa",
+          "credit": "Hugo Castro, Jone Unanua",
+          "win": false,
+          "id": 814773,
+          "poster": "/rKI08WhmXi3s627xQ9GkXMDNchO.jpg"
+        },
+        {
+          "title": "Inspector Sun y la maldición de la viuda negra",
+          "credit": "Adriana Malfatti Chen, Jason Kaminsky, Julio Soto Gúrpide, Karl Richards, Peter Rogers, Rocco Pucillo",
+          "win": false,
+          "id": 987750,
+          "poster": "/aGp9ghdIcw74K2VJ1Godcsb9MQo.jpg"
+        },
+        {
+          "title": "Los demonios de barro (Os demos de barro)",
+          "credit": "Carlos Juárez, Diogo Carvalho, Emmanuel Quillet, Martine Vidalenc, Nuno Beato, Xosé Zapata",
+          "win": false,
+          "id": 588555,
+          "poster": "/rjuEM62O4zH2E167adG4Ns5IL9d.jpg"
+        },
+        {
+          "title": "Tadeo Jones 3. La tabla esmeralda",
+          "credit": "Álvaro Augustin, Edmon Roch, Ghislain Barrois, Javier Ugarte, Marc Sabé, Nicolás Matji",
+          "win": false,
+          "id": 676701,
+          "poster": "/sK5e1HbxVbvzUuobpVWtaItRSSJ.jpg"
+        },
+        {
+          "title": "Unicorn Wars",
+          "credit": "Chelo Loureiro, Iván Miñambres, Nicolás Schmerkin",
+          "win": true,
+          "id": 587092,
+          "poster": "/joOEYpfltqoqkaiQio24TUTntGM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "A las mujeres de España. María Lejárraga",
+          "credit": "Guillermo Rojas",
+          "win": false,
+          "id": 962794,
+          "poster": "/2gxE0gvoIyBuwTfCKLSaMlVWmY9.jpg"
+        },
+        {
+          "title": "El sostre groc (El techo amarillo)",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 1007644,
+          "poster": "/5pVIQxY1jglfpMY8Wq2wohAFOxG.jpg"
+        },
+        {
+          "title": "Labordeta, un hombre sin más",
+          "credit": "Gaizka Urresti",
+          "win": true,
+          "id": 1024690,
+          "poster": "/vMrCdnPeiG3rqX1dY9vSy7WcDg7.jpg"
+        },
+        {
+          "title": "Oswald. El falsificador",
+          "credit": "Alberto Aranda Velasco, Bernat Saumell, Dani de la Orden, Kike Maíllo, Toni Carrizosa",
+          "win": false,
+          "id": 999462,
+          "poster": "/881zIiqOeXxoySQHrtxmwXt0nLr.jpg"
+        },
+        {
+          "title": "Sintiéndolo mucho",
+          "credit": "Fernando León de Aranoa, Francisco Cordero, Patricia de Muns, Ricardo Coeto, Sergi Reitg",
+          "win": false,
+          "id": 1007698,
+          "poster": "/lLXkjfouAr219ip130bVNCdkTJz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "1976",
+          "credit": "Chile",
+          "win": false,
+          "id": 957461,
+          "poster": "/vlL3vY9Z1mBF2Uzi4Grfl9uCKOX.jpg"
+        },
+        {
+          "title": "Argentina, 1985",
+          "credit": "Argentina",
+          "win": true,
+          "id": 714888,
+          "poster": "/isLWtcB9TK3wLlTzEny2dPH6beh.jpg"
+        },
+        {
+          "title": "La jauría",
+          "credit": "Colombia",
+          "win": false,
+          "id": 961735,
+          "poster": "/minKNZNilcu6w6KASy7l64WFHYH.jpg"
+        },
+        {
+          "title": "Noche de fuego",
+          "credit": "México",
+          "win": false,
+          "id": 670981,
+          "poster": "/uIzHQXSxD8u0iCnIxwhDHDxvWo.jpg"
+        },
+        {
+          "title": "Utama",
+          "credit": "Bolivia",
+          "win": false,
+          "id": 913820,
+          "poster": "/dVVuYKhywiwjoVZ5DIBkfjCJfHX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Belfast",
+          "credit": "Reino Unido",
+          "win": false,
+          "id": 777270,
+          "poster": "/fnpyr7ox62WQi4XgN0MoGLrQgOS.jpg"
+        },
+        {
+          "title": "Fue la mano de Dios",
+          "credit": "Italia",
+          "win": false,
+          "id": 722778,
+          "poster": "/u6m207hARVTifCHOuRebXRzRt43.jpg"
+        },
+        {
+          "title": "La peor persona del mundo",
+          "credit": "Noruega",
+          "win": true,
+          "id": 660120,
+          "poster": "/hTMRZV2kRhUlbKCph1Azd59vc3P.jpg"
+        },
+        {
+          "title": "Las ilusiones perdidas",
+          "credit": "Francia",
+          "win": false,
+          "id": 660000,
+          "poster": "/d0vjk5NATiBKKgvX15x6U2WcURn.jpg"
+        },
+        {
+          "title": "Un pequeño mundo",
+          "credit": "Bélgica",
+          "win": false,
+          "id": 785209,
+          "poster": "/7D9p5wn4gJU3lFiWejX4usL7LEn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Arquitectura Emocional 1959",
+          "credit": "Dirección: León Siminiani · Producción: Ainhoa Ramírez Lucendo, León Siminiani, María Herrera",
+          "win": true,
+          "id": 1040353,
+          "poster": "/5rG9NV3dMIHdA3jGTJ4nPgkp9rL.jpg"
+        },
+        {
+          "title": "Chaval",
+          "credit": "Dirección: Jaime Olías · Producción: Edduardo Viera, David Casas Riesco, Jiajie Yu Yan, Néstor Ruiz Medina",
+          "win": false,
+          "id": 870895,
+          "poster": "/sibvnyfaGoL2sVqqqv6N6CgjAMk.jpg"
+        },
+        {
+          "title": "Cuerdas",
+          "credit": "Dirección: Estibaliz Urresola Solaguren · Producción: Ana Angulo Umaran, Estibaliz Urresola Solaguren, Garazi Elorza, Itxaso Frau Terradillos, Lara Izagirre Garizurieta",
+          "win": false,
+          "id": 965168,
+          "poster": "/gdMCHnMeTAIxuiUcuhIZ9CnD4Ay.jpg"
+        },
+        {
+          "title": "La entrega",
+          "credit": "Dirección: Pedro Díaz · Producción: Carlos Guerrero, César Benítez, David Casas Riesco, Felipe Salas, Fran Carballal, Manuel Manrique, Pablo de la Chica, Pablo Zorrilla, Pedro Díaz",
+          "win": false,
+          "id": 1057563,
+          "poster": "/taGuulSXAG8vAzRdwVIQyhmvY3k.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Dirección: Eva Libertad, Nuria Muñoz Ortín · Producción: Nuria Muñoz Ortín",
+          "win": false,
+          "id": 1034291,
+          "poster": "/tMz09cgS277XUjHV76X4fliioZ8.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Dancing with Rosa",
+          "credit": "Dirección: Robert Muñoz Rupérez · Producción: Mar Canet Baños",
+          "win": false,
+          "id": 830642,
+          "poster": "/kFBaQKuQ13RbjirvM3lwmiyTBP3.jpg"
+        },
+        {
+          "title": "La gàbia",
+          "credit": "Dirección: Adán Aliaga · Producción: Adán Aliaga, Miguel Molina Carmona",
+          "win": false,
+          "id": 967849,
+          "poster": "/v190pwRskVLxlH3R4JYd23nfvJz.jpg"
+        },
+        {
+          "title": "Maldita. A Love Song to Sarajevo",
+          "credit": "Dirección: Amaia Remírez García, Raúl de la Fuente · Producción: Iván Zahínos",
+          "win": true,
+          "id": 1000666,
+          "poster": "/mCldvMp52sR4q4jfswbnJxEwWlG.jpg"
+        },
+        {
+          "title": "Memoria",
+          "credit": "Dirección: Nerea Barros · Producción: Hernán Zin, Nerea Barros",
+          "win": false,
+          "id": 954282,
+          "poster": "/8wjQyE977xYIqfrXOs4ViwfN5rd.jpg"
+        },
+        {
+          "title": "Trazos del alma",
+          "credit": "Dirección: Rafa Arroyo · Producción: Rafa Arroyo",
+          "win": false,
+          "id": 1025814,
+          "poster": "/wROaeim3oHVO8o9v9BgcNEDzNNU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Amanece la noche más larga",
+          "credit": "Dirección: Carlos Fernández de Vigo, Lorena Ares · Producción: Carlos Fernández de Vigo, Joaquín Calderón, Mintxo Díaz",
+          "win": false,
+          "id": 1045967,
+          "poster": "/TDzobrbkVNron0llRkUS8SJ73o.jpg"
+        },
+        {
+          "title": "Amarradas",
+          "credit": "Dirección: Carmen Córdoba González · Producción: Carmen Córdoba González",
+          "win": false,
+          "id": 1038992,
+          "poster": "/ztUgs3N6vE91w8wyqS3Yzh8deta.jpg"
+        },
+        {
+          "title": "La Prima Cosa",
+          "credit": "Dirección: Omar Al Abdul Razzak Martínez, Shira Ukrainitz · Producción: Manuel Arango, Omar Al Abdul Razzak Martínez, Shira Ukrainitz",
+          "win": false,
+          "id": 829084,
+          "poster": "/hKrSI8ha7G3j3qWeIBQbd0zsH6O.jpg"
+        },
+        {
+          "title": "La primavera siempre vuelve",
+          "credit": "Dirección: Alicia Núñez Puerto · Producción: Alicia Núñez Puerto",
+          "win": false,
+          "id": 833298,
+          "poster": "/39BnKRGD9uvsDDAdKGsN5YgaRsJ.jpg"
+        },
+        {
+          "title": "Loop",
+          "credit": "Dirección: Pablo Polledri · Producción: Iván Miñambres",
+          "win": true,
+          "id": 780054,
+          "poster": "/7VroR1J8G06B32Nd5SyFfabENmd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Carlos Saura",
+          "win": true
+        }
+      ]
+    },
+    {
+      "key": "internacional",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Juliette Binoche",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

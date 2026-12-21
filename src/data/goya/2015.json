@@ -1,0 +1,953 @@
+{
+  "year": 2015,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "El Niño La Película, A.I.E., Ikiru Films, S.L.(Edmon Roch), Telecinco Cinema, S.A.U.(Álvaro Augustin, Ghislain Barrois, Javier Ugarte), Vaca Films(Borja Pena), La Ferme Production(Franck Ribière)",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Antena 3 Films(Mikel Lejarza, Mercedes Gamero), Atípica Films, S.L.(José Antonio Félez), Sacromonte Films, S.L.(Gervasio Iglesias)",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Loreak",
+          "credit": "Irusoin (Xabier Berzosa, Fernando Larrondo, Iñigo Obeso), Moriarti Produkzioak (Aitor Arregi, Iñaki Gómez)",
+          "win": false,
+          "id": 260313,
+          "poster": "/zb4YPV97G7VKL2AfMYAGo2xFbtc.jpg"
+        },
+        {
+          "title": "Magical Girl",
+          "credit": "Aquí y Allí Films, S.L.(Pedro Hernández Santos), Films Distribution",
+          "win": false,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Kramer & Sigman Films(Hugo Sigman, Matías Mosteirín), El Deseo D.A. S.L.U.(Agustín Almodóvar, Pedro Almodóvar, Esther García)",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Daniel Monzón",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Alberto Rodríguez",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Magical Girl",
+          "credit": "Carlos Vermut",
+          "win": false,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Damián Szifron",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "10.000 Km",
+          "credit": "Carlos Marques-Marcet",
+          "win": true,
+          "id": 253251,
+          "poster": "/wxSZsYMnUR8BlS3qIp2a6zfKaOa.jpg"
+        },
+        {
+          "title": "Musarañas",
+          "credit": "Esteban Roel, Juanfer Andrés",
+          "win": false,
+          "id": 284305,
+          "poster": "/yiUCX28NUoIjjR0qVI1lRgiKzlW.jpg"
+        },
+        {
+          "title": "Paco de Lucía: la búsqueda",
+          "credit": "Curro Sánchez Varela",
+          "win": false,
+          "id": 297271,
+          "poster": "/9IQ6hKDYQQogaRPOO95FX6onwMo.jpg"
+        },
+        {
+          "title": "Todos están muertos",
+          "credit": "Beatriz Sanchis",
+          "win": false,
+          "id": 258749,
+          "poster": "/xTrIHH6AOsTPRFGDtTRKl61T6QZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Daniel Monzón, Jorge Guerricaechevarría",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Alberto Rodríguez, Rafael Cobos",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Magical Girl",
+          "credit": "Carlos Vermut",
+          "win": false,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Damián Szifron",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "A esmorga",
+          "credit": "Carlos Asorey, Ignacio Vilar",
+          "win": false,
+          "id": 298780,
+          "poster": "/97bhbHh1XHEaGg6MmyyNDEAo8gz.jpg"
+        },
+        {
+          "title": "Anochece en la India",
+          "credit": "Chema Rodríguez, David Planell, Pablo Burgués",
+          "win": false,
+          "id": 258756,
+          "poster": "/1XiUk0nnfMuI9jPk3EzZEz6FdhV.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
+          "credit": "Claro García, Cristóbal Ruiz, Javier Fesser",
+          "win": true,
+          "id": 227738,
+          "poster": "/dYesZ7UhXmF4gDkGZ5G7tQFAmYY.jpg"
+        },
+        {
+          "title": "Rastres de sàndal",
+          "credit": "Anna Soler-Pont",
+          "win": false,
+          "id": 286250,
+          "poster": "/wsbghvcHTAGmYppavho6XbMGgYf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Julio de la Rosa",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Loreak",
+          "credit": "Pascal Gaigne",
+          "win": false,
+          "id": 260313,
+          "poster": "/zb4YPV97G7VKL2AfMYAGo2xFbtc.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Gustavo Santaolalla",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Niño sin miedo - Compositores: India Martínez, Riki Rivera, David Santisteban",
+          "win": true,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "Haz de tu vida una obra de arte",
+          "credit": "Me ducho en tus besos - Compositores: Fernando Merinero, Luis Ivars, Raúl Marín",
+          "win": false,
+          "id": 274108,
+          "poster": "/83frwVuEaZfdzgwWzwx9rrY5FPt.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
+          "credit": "Morta y File - Compositor: Rafael Arnau",
+          "win": false,
+          "id": 227738,
+          "poster": "/dYesZ7UhXmF4gDkGZ5G7tQFAmYY.jpg"
+        },
+        {
+          "title": "Ocho apellidos vascos",
+          "credit": "No te marches jamás - Compositor: Fernando Velázquez",
+          "win": false,
+          "id": 236737,
+          "poster": "/9212udpJsvp01Cb5RkoKEpchtpX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "La isla mínima",
+          "credit": "Javier Gutiérrez",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Raúl Arévalo",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Magical Girl",
+          "credit": "Luis Bermejo",
+          "win": false,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Ricardo Darin",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Magical Girl",
+          "credit": "Bárbara Lennie",
+          "win": true,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Marsella",
+          "credit": "María León",
+          "win": false,
+          "id": 283459,
+          "poster": "/qYH3YVTlOIzt9Xcel9TxKiVu5hz.jpg"
+        },
+        {
+          "title": "Musarañas",
+          "credit": "Macarena Gómez",
+          "win": false,
+          "id": 284305,
+          "poster": "/yiUCX28NUoIjjR0qVI1lRgiKzlW.jpg"
+        },
+        {
+          "title": "Todos están muertos",
+          "credit": "Elena Anaya",
+          "win": false,
+          "id": 258749,
+          "poster": "/xTrIHH6AOsTPRFGDtTRKl61T6QZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Magical Girl",
+          "credit": "José Sacristán",
+          "win": false,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Ocho apellidos vascos",
+          "credit": "Karra Elejalde",
+          "win": true,
+          "id": 236737,
+          "poster": "/9212udpJsvp01Cb5RkoKEpchtpX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Bárbara Lennie",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Mercedes León",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Marsella",
+          "credit": "Goya Toledo",
+          "win": false,
+          "id": 283459,
+          "poster": "/qYH3YVTlOIzt9Xcel9TxKiVu5hz.jpg"
+        },
+        {
+          "title": "Ocho apellidos vascos",
+          "credit": "Carmen Machi",
+          "win": true,
+          "id": 236737,
+          "poster": "/9212udpJsvp01Cb5RkoKEpchtpX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "10.000 Km",
+          "credit": "David Verdaguer",
+          "win": false,
+          "id": 253251,
+          "poster": "/wxSZsYMnUR8BlS3qIp2a6zfKaOa.jpg"
+        },
+        {
+          "title": "El Niño",
+          "credit": "Jesús Castro",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "Magical Girl",
+          "credit": "Israel Elejalde",
+          "win": false,
+          "id": 282983,
+          "poster": "/tFAJcOOmFN6IjuKb1xEuiEpqY3n.jpg"
+        },
+        {
+          "title": "Ocho apellidos vascos",
+          "credit": "Dani Rovira",
+          "win": true,
+          "id": 236737,
+          "poster": "/9212udpJsvp01Cb5RkoKEpchtpX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "10.000 Km",
+          "credit": "Natalia Tena",
+          "win": false,
+          "id": 253251,
+          "poster": "/wxSZsYMnUR8BlS3qIp2a6zfKaOa.jpg"
+        },
+        {
+          "title": "Carmina y amén",
+          "credit": "Yolanda Ramos",
+          "win": false,
+          "id": 241968,
+          "poster": "/xwFDQX2clDz5ZHDLZq5aw9vzIoO.jpg"
+        },
+        {
+          "title": "Hermosa juventud",
+          "credit": "Ingrid García-Jonsson",
+          "win": false,
+          "id": 266065,
+          "poster": "/pTEcrCgRk8xTMzt3KaJP7KKMILI.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Nerea Barros",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Edmon Roch, Toni Novella",
+          "win": true,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Manuela Ocón",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
+          "credit": "Luis Fernández Lago, Julián Larrauri",
+          "win": false,
+          "id": 227738,
+          "poster": "/dYesZ7UhXmF4gDkGZ5G7tQFAmYY.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Esther García",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Autómata",
+          "credit": "Alejandro Martínez",
+          "win": false,
+          "id": 262543,
+          "poster": "/bU9XAANR7WWqRRbXk2Oj5OF6km3.jpg"
+        },
+        {
+          "title": "El Niño",
+          "credit": "Carles Gusi",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Álex Catalán",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Ocho apellidos vascos",
+          "credit": "Kalo Berridi",
+          "win": false,
+          "id": 236737,
+          "poster": "/9212udpJsvp01Cb5RkoKEpchtpX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Mapa Pastor",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "José M. G. Moyano",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Paco de Lucía: la búsqueda",
+          "credit": "Darío García, José M. G. Moyano",
+          "win": false,
+          "id": 297271,
+          "poster": "/9IQ6hKDYQQogaRPOO95FX6onwMo.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Damián Szifron, Pablo Barbieri",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Autómata",
+          "credit": "Patrick Salvador",
+          "win": false,
+          "id": 262543,
+          "poster": "/bU9XAANR7WWqRRbXk2Oj5OF6km3.jpg"
+        },
+        {
+          "title": "El Niño",
+          "credit": "Antón Laguna",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Pepe Domínguez",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
+          "credit": "Víctor Monigote",
+          "win": false,
+          "id": 227738,
+          "poster": "/dYesZ7UhXmF4gDkGZ5G7tQFAmYY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Autómata",
+          "credit": "Armaveni Stoyanova",
+          "win": false,
+          "id": 262543,
+          "poster": "/bU9XAANR7WWqRRbXk2Oj5OF6km3.jpg"
+        },
+        {
+          "title": "El Niño",
+          "credit": "Tatiana Hernández",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Fernando García",
+          "win": true,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Por un puñado de besos",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 258751,
+          "poster": "/ZB5VeGnqGkxHboEGJtb4OWlao5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Raquel Fidalgo, David Martí, Noé Montes",
+          "win": false,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Yolanda Piña, Yolanda Piña",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Musarañas",
+          "credit": "Pedro Rodríguez “Pedrati” , José Quetglas, Carmen Veinat",
+          "win": true,
+          "id": 284305,
+          "poster": "/yiUCX28NUoIjjR0qVI1lRgiKzlW.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Marisa Amenta, Néstor Burgos",
+          "win": false,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Autómata",
+          "credit": "Nicolás de Poulpiquet, Gabriel Gutiérrez",
+          "win": false,
+          "id": 262543,
+          "poster": "/bU9XAANR7WWqRRbXk2Oj5OF6km3.jpg"
+        },
+        {
+          "title": "El Niño",
+          "credit": "Sergio Bürmann, Marc Orts, Oriol Tarragó",
+          "win": true,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Daniel de Zayas, Nacho Royo-Villanova, Pelayo Gutiérrez",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
+          "credit": "Nicolás de Poulpiquet, James Muñoz",
+          "win": false,
+          "id": 227738,
+          "poster": "/dYesZ7UhXmF4gDkGZ5G7tQFAmYY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El Niño",
+          "credit": "Raúl Romanillos, Guillermo Orbe",
+          "win": true,
+          "id": 247182,
+          "poster": "/cOSAcaVdqQoyX7VDigjAy94mMaO.jpg"
+        },
+        {
+          "title": "La isla mínima",
+          "credit": "Pedro Moreno, Juan Ventura",
+          "win": false,
+          "id": 236735,
+          "poster": "/cYEZal4xHdc2pflZE8kNUciQgDW.jpg"
+        },
+        {
+          "title": "Open Windows",
+          "credit": "Raúl Romanillos, David Heras",
+          "win": false,
+          "id": 151368,
+          "poster": "/oaYFAZHslb72tfFaao9bTKoDsU2.jpg"
+        },
+        {
+          "title": "Torrente 5, Operación Eurovegas",
+          "credit": "Antonio Molina, Ferran Piquer",
+          "win": false,
+          "id": 254869,
+          "poster": "/dfd0rTS4g6J7EqJDxWZm8KJjGKT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Dixie y la rebelión zombi (Dixie eta matxinada zonbia)",
+          "credit": "Abraprod(Joxe Portela)",
+          "win": false,
+          "id": 292106,
+          "poster": "/1DrPtYMwTMfxJGNG5uwwiorADeh.jpg"
+        },
+        {
+          "title": "La tropa de trapo en la selva del arcoíris",
+          "credit": "Abano Producions(Chelo Loureiro), Raiz Produçoes Cinematograficas(Assunçao Hernandes Moraes de Andrade), Anera Films S.L.(Alex Colls Peyra), Continental Producciones S.L.(Pancho Casal Vidal), La Tropa de Trapo S.L.(Santi Beascoa Amat)",
+          "win": false,
+          "id": 263610,
+          "poster": "/QfjTLjwUAcxiZzi7087Cn3EogZ.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
+          "credit": "Zeta Cinema(Francisco Ramos, Luis Manso)",
+          "win": true,
+          "id": 227738,
+          "poster": "/dYesZ7UhXmF4gDkGZ5G7tQFAmYY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "2014. Nacido en Gaza",
+          "credit": "Underdog Films(Hernán Zin, Nieves Rebolledo Vila), La Claqueta PC (Olmo Figueredo González-Quevedo, Jon Sistiaga)",
+          "win": false,
+          "id": 300521,
+          "poster": "/v01Hybx1tjahRzQ3pwBcbm6Cfly.jpg"
+        },
+        {
+          "title": "Edificio España",
+          "credit": "Ví­ctor Moreno P.C.(Victor Moreno)",
+          "win": false,
+          "id": 257274,
+          "poster": "/nMqGdWi4x5gaE0eXCgGxGQIvvRg.jpg"
+        },
+        {
+          "title": "El último adiós de Bette Davis",
+          "credit": "Canal TCM(Javier Morales, Juan Zavala)",
+          "win": false,
+          "id": 291894,
+          "poster": "/x65XO77W2ep8PGytDBijtc4D7MD.jpg"
+        },
+        {
+          "title": "Paco de Lucía: la búsqueda",
+          "credit": "Ziggurat Films(Anxo Rodríguez Rodríguez, Lucía Sánchez Varela)",
+          "win": true,
+          "id": 297271,
+          "poster": "/9IQ6hKDYQQogaRPOO95FX6onwMo.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Conducta",
+          "credit": "Cuba",
+          "win": false,
+          "id": 259460,
+          "poster": "/rmIZ7OvY5Ey37AnfSdAXkQNKpMV.jpg"
+        },
+        {
+          "title": "Kaplan",
+          "credit": "Uruguay, España, Alemania",
+          "win": false,
+          "id": 284050,
+          "poster": "/dmS7p2zIWIqSLM61gyipGPcaTmp.jpg"
+        },
+        {
+          "title": "La distancia más larga",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 268187,
+          "poster": "/6D6m8vB5IqUCiauMoPsIdd0263p.jpg"
+        },
+        {
+          "title": "Relatos salvajes",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 265195,
+          "poster": "/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Dios mío, ¿pero qué te hemos hecho?",
+          "credit": "Philippe de Chauveron",
+          "win": false,
+          "id": 262391,
+          "poster": "/bH0Fc3rS7zzt3FB7j9RgZC2xTzc.jpg"
+        },
+        {
+          "title": "El abuelo que saltó por la ventana y se largó",
+          "credit": "Felix Herngren",
+          "win": false,
+          "id": 145247,
+          "poster": "/qLspQ1VFWeR4tFPnXCZwih2qjBv.jpg"
+        },
+        {
+          "title": "Ida",
+          "credit": "Pawel Pawlikowsky",
+          "win": true,
+          "id": 209274,
+          "poster": "/rxDuVSUyu8EbX95T87mUqq9nExg.jpg"
+        },
+        {
+          "title": "La sal de la Tierra",
+          "credit": "Wim Wenders, Juliano Ribeiro Salgado",
+          "win": false,
+          "id": 265297,
+          "poster": "/uW4UxJTHHqao9EWDZwapmCVK2Hv.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Café para llevar",
+          "credit": "Patricia Font",
+          "win": true,
+          "id": 326172,
+          "poster": "/ltykHQAISTXqZ8g40oylj9LHhM9.jpg"
+        },
+        {
+          "title": "Loco con ballesta",
+          "credit": "Kepa Sojo",
+          "win": false,
+          "id": 1231142,
+          "poster": null
+        },
+        {
+          "title": "Safari",
+          "credit": "Gerardo Herrero Pereda",
+          "win": false,
+          "id": 317131,
+          "poster": "/hXUsYkR7iQZcCYmgy8zagHhnOtK.jpg"
+        },
+        {
+          "title": "Todo un futuro juntos",
+          "credit": "Pablo Remón",
+          "win": false,
+          "id": 1038590,
+          "poster": "/t6jG67IXuSx3MRMYstLjXow0a4x.jpg"
+        },
+        {
+          "title": "Trato preferente",
+          "credit": "Carlos Polo",
+          "win": false,
+          "id": 1231141,
+          "poster": "/1Lwp8LaN58VMUFektUBrsdsbbvz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "El domador de peixos",
+          "credit": "Roger Gómez, Dani Resines",
+          "win": false,
+          "id": 346058,
+          "poster": "/9C21ZxupJgZbuxyIs5vQCtvMeVz.jpg"
+        },
+        {
+          "title": "El último abrazo",
+          "credit": "Sergi Pitarch Garrido",
+          "win": false,
+          "id": 1176860,
+          "poster": "/ugBKluPp98FdUPxq1oukT3PNNUh.jpg"
+        },
+        {
+          "title": "La máquina de los rusos",
+          "credit": "Octavio Guerra Quevedo",
+          "win": false,
+          "id": 454775,
+          "poster": "/7KNWzcl7Zlaz0Nr4gsnss5LF61V.jpg"
+        },
+        {
+          "title": "Walls (Si estas paredes hablasen)",
+          "credit": "Miguel López Beraza",
+          "win": true,
+          "id": 454757,
+          "poster": "/rDQnf72Vq6LWM5cVg1Y5NDFVdNQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "A Lifestory",
+          "credit": "Nacho Rodríguez",
+          "win": false,
+          "id": 346218,
+          "poster": "/gx2ivukC9loyF2KfbB6A3vYtBeI.jpg"
+        },
+        {
+          "title": "A lonely sun story",
+          "credit": "Juanma Suárez García, Enrique Fernández Guzmán",
+          "win": false,
+          "id": 334736,
+          "poster": "/rigX3VOsli89AA7qkL0tMVYeocZ.jpg"
+        },
+        {
+          "title": "El señor del abrigo interminable",
+          "credit": "Victoria Sahores Ripoll",
+          "win": false,
+          "id": 1231145,
+          "poster": null
+        },
+        {
+          "title": "Juan y la nube",
+          "credit": "Giovanni Maccelli",
+          "win": true,
+          "id": 728834,
+          "poster": "/819NRHraB8H8ZnrQHQAR0mVrniI.jpg"
+        },
+        {
+          "title": "Sangre de unicornio",
+          "credit": "Alberto Vázquez",
+          "win": false,
+          "id": 206126,
+          "poster": "/b4Fsr3WCMP2IpU9rCkReWWfv9Bi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Antonio Banderas",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "year": 2001,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El Bola",
+          "credit": "Tesela PC",
+          "win": true,
+          "id": 33504,
+          "poster": "/i51PMyfiomYL9dw9zcHc3Z7BpjZ.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Lolafilms",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Leo",
+          "credit": "El Imán Cine y Televisión",
+          "win": false,
+          "id": 163419,
+          "poster": "/5MrUDnCairfAPJM2UKrdN9bVYZZ.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Nickel Odeón Dos PC, Enrique Cerezo PC, PC 29",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Besos para todos",
+          "credit": "Jaime Chávarri",
+          "win": false,
+          "id": 115675,
+          "poster": "/q6BNZfzDtRuQl1mQjgVxmf7uYe3.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Álex de la Iglesia",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Leo",
+          "credit": "José Luis Borau",
+          "win": true,
+          "id": 163419,
+          "poster": "/5MrUDnCairfAPJM2UKrdN9bVYZZ.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "José Luis Garci",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "El Bola",
+          "credit": "Achero Mañas",
+          "win": true,
+          "id": 33504,
+          "poster": "/i51PMyfiomYL9dw9zcHc3Z7BpjZ.jpg"
+        },
+        {
+          "title": "El corazón del guerrero",
+          "credit": "Daniel Monzón",
+          "win": false,
+          "id": 39417,
+          "poster": "/dIAGmi6pG6qXj1iTUvV9TEIlOMc.jpg"
+        },
+        {
+          "title": "Krámpack",
+          "credit": "Cesc Gay",
+          "win": false,
+          "id": 12806,
+          "poster": "/AjbyMOa7Oxyam7ENHz1hARwFJHp.jpg"
+        },
+        {
+          "title": "Sé quién eres",
+          "credit": "Patricia Ferreira",
+          "win": false,
+          "id": 187911,
+          "poster": "/d0wlbBx8EFGNI5KojnJp78rRnu2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "El Bola",
+          "credit": "Verónica Fernández, Achero Mañas",
+          "win": true,
+          "id": 33504,
+          "poster": "/i51PMyfiomYL9dw9zcHc3Z7BpjZ.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Jorge Guerricaechevarría, Álex de la Iglesia",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Leo",
+          "credit": "José Luis Borau",
+          "win": false,
+          "id": 163419,
+          "poster": "/5MrUDnCairfAPJM2UKrdN9bVYZZ.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "José Luis Garci, Horacio Valcárcel",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El otro barrio",
+          "credit": "Salvador García Ruíz",
+          "win": false,
+          "id": 32278,
+          "poster": "/5sjwMUXYXT60sR6FYiFCsqj5BID.jpg"
+        },
+        {
+          "title": "El portero",
+          "credit": "Gonzalo Suárez, Manuel Hidalgo",
+          "win": false,
+          "id": 89297,
+          "poster": "/gadm0a5z6p5JySNUbSG0jrM2u1J.jpg"
+        },
+        {
+          "title": "Krámpack",
+          "credit": "Cesc Gay, Tomàs Aragay",
+          "win": false,
+          "id": 12806,
+          "poster": "/AjbyMOa7Oxyam7ENHz1hARwFJHp.jpg"
+        },
+        {
+          "title": "Lázaro de Tormes",
+          "credit": "Fernando Fernán-Gómez",
+          "win": true,
+          "id": 187915,
+          "poster": "/1oHyDLQFtWWEnrYNuewbNmV6feN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Asfalto",
+          "credit": "Nawja Jean, Nacho Mastretta",
+          "win": false,
+          "id": 167087,
+          "poster": "/eqGIqDz7Eh0pnkk0neQC6qiAvmI.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Plenilunio",
+          "credit": "Antonio Meliveo",
+          "win": false,
+          "id": 71795,
+          "poster": "/aicEbnD7EHFhM00411Al7oIOciO.jpg"
+        },
+        {
+          "title": "Sé quién eres",
+          "credit": "José Nieto",
+          "win": true,
+          "id": 187911,
+          "poster": "/d0wlbBx8EFGNI5KojnJp78rRnu2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "El arte de morir",
+          "credit": "Cristina Lliso, Suso Saiz, Tito Fargo",
+          "win": false,
+          "id": 100122,
+          "poster": "/vWKYOXkmUxJoOPL1APiq2ZN8NR.jpg"
+        },
+        {
+          "title": "Fugitivas",
+          "credit": "J.J. Chaleco, Manuel Malou, Natboccara",
+          "win": true,
+          "id": 162372,
+          "poster": "/qfwvI8SkaU6pxOrsFZanpMm6cQ5.jpg"
+        },
+        {
+          "title": "Gitano",
+          "credit": "Abigail Marcet, Arturo Pérez-Reverte",
+          "win": false,
+          "id": 177262,
+          "poster": "/tvIhDeAZ3SWBGQ9bl3Xj07mJHQG.jpg"
+        },
+        {
+          "title": "Km. 0",
+          "credit": "Ismael Serrano",
+          "win": false,
+          "id": 40947,
+          "poster": "/zkDFLXpydTAkAxUDcX7XFj4HI0Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Adiós con el corazón",
+          "credit": "Juan Luis Galiardo",
+          "win": true,
+          "id": 257495,
+          "poster": "/CGjv7OqRrTHAYKeZEvKB8oY5LS.jpg"
+        },
+        {
+          "title": "El portero",
+          "credit": "Carmelo Gómez",
+          "win": false,
+          "id": 89297,
+          "poster": "/gadm0a5z6p5JySNUbSG0jrM2u1J.jpg"
+        },
+        {
+          "title": "Plenilunio",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 71795,
+          "poster": "/aicEbnD7EHFhM00411Al7oIOciO.jpg"
+        },
+        {
+          "title": "Sé quién eres",
+          "credit": "Miguel Ángel Solá",
+          "win": false,
+          "id": 187911,
+          "poster": "/d0wlbBx8EFGNI5KojnJp78rRnu2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "La comunidad",
+          "credit": "Carmen Maura",
+          "win": true,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Leo",
+          "credit": "Iciar Bollain",
+          "win": false,
+          "id": 163419,
+          "poster": "/5MrUDnCairfAPJM2UKrdN9bVYZZ.jpg"
+        },
+        {
+          "title": "Plenilunio",
+          "credit": "Adriana Ozores",
+          "win": false,
+          "id": 71795,
+          "poster": "/aicEbnD7EHFhM00411Al7oIOciO.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Lydia Bosch",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "La comunidad",
+          "credit": "Emilio Gutiérrez Caba",
+          "win": true,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Obra maestra",
+          "credit": "Luis Cuenca",
+          "win": false,
+          "id": 115858,
+          "poster": "/pFXrRgLogp8Op6qj0XgaM3SCtrU.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Iñaki Miramón",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Juan Diego",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Besos para todos",
+          "credit": "Chusa Barbero",
+          "win": false,
+          "id": 115675,
+          "poster": "/q6BNZfzDtRuQl1mQjgVxmf7uYe3.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Terele Pávez",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Julia Gutiérrez Caba",
+          "win": true,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Ana Fernández",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "El Bola",
+          "credit": "Juan José Ballesta",
+          "win": true,
+          "id": 33504,
+          "poster": "/i51PMyfiomYL9dw9zcHc3Z7BpjZ.jpg"
+        },
+        {
+          "title": "Krámpack",
+          "credit": "Jordi Vilches",
+          "win": false,
+          "id": 12806,
+          "poster": "/AjbyMOa7Oxyam7ENHz1hARwFJHp.jpg"
+        },
+        {
+          "title": "Leo",
+          "credit": "Javier Batanero",
+          "win": false,
+          "id": 163419,
+          "poster": "/5MrUDnCairfAPJM2UKrdN9bVYZZ.jpg"
+        },
+        {
+          "title": "Obra maestra",
+          "credit": "Pablo Carbonell",
+          "win": false,
+          "id": 115858,
+          "poster": "/pFXrRgLogp8Op6qj0XgaM3SCtrU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Besos para todos",
+          "credit": "Pilar López de Ayala",
+          "win": false,
+          "id": 115675,
+          "poster": "/q6BNZfzDtRuQl1mQjgVxmf7uYe3.jpg"
+        },
+        {
+          "title": "El mar",
+          "credit": "Antonia Torrens",
+          "win": false,
+          "id": 41425,
+          "poster": "/2wsNLhToOjGfsBIdLJywmSHZI9P.jpg"
+        },
+        {
+          "title": "Fugitivas",
+          "credit": "Laia Marull",
+          "win": true,
+          "id": 162372,
+          "poster": "/qfwvI8SkaU6pxOrsFZanpMm6cQ5.jpg"
+        },
+        {
+          "title": "Terca vida",
+          "credit": "Luisa Martín",
+          "win": false,
+          "id": 187912,
+          "poster": "/8OolcmX4CbUBIWUcr94Fe1U5mgl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "El corazón del guerrero",
+          "credit": "Tino Pont",
+          "win": false,
+          "id": 39417,
+          "poster": "/dIAGmi6pG6qXj1iTUvV9TEIlOMc.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Juanma Pagazaurtundua",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Lázaro de Tormes",
+          "credit": "Carmen Martínez Muñoz",
+          "win": false,
+          "id": 187915,
+          "poster": "/1oHyDLQFtWWEnrYNuewbNmV6feN.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Luis María Delgado",
+          "win": true,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Calle 54",
+          "credit": "José Luis López-Linares",
+          "win": false,
+          "id": 115810,
+          "poster": "/34P4f0I1hI9MHfiDa32iOquslrR.jpg"
+        },
+        {
+          "title": "El mar",
+          "credit": "Jaume Peracaula",
+          "win": false,
+          "id": 41425,
+          "poster": "/2wsNLhToOjGfsBIdLJywmSHZI9P.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Kiko de la Rica",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Plenilunio",
+          "credit": "Gonzalo 'Kalo' F. Berridi",
+          "win": false,
+          "id": 71795,
+          "poster": "/aicEbnD7EHFhM00411Al7oIOciO.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Raúl Pérez Cubero",
+          "win": true,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Calle 54",
+          "credit": "Carmen Frías",
+          "win": false,
+          "id": 115810,
+          "poster": "/34P4f0I1hI9MHfiDa32iOquslrR.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Alejandro Lázaro",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Leo",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 163419,
+          "poster": "/5MrUDnCairfAPJM2UKrdN9bVYZZ.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Miguel González Sinde",
+          "win": true,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Besos para todos",
+          "credit": "Fernando Sáenz, Ulía Loureiro",
+          "win": false,
+          "id": 115675,
+          "poster": "/q6BNZfzDtRuQl1mQjgVxmf7uYe3.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "José Luis Arrizabalaga \"Arri\", Arturo García \"Biaffra\"",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Lázaro de Tormes",
+          "credit": "Luis Ramírez",
+          "win": false,
+          "id": 187915,
+          "poster": "/1oHyDLQFtWWEnrYNuewbNmV6feN.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Gil Parrondo",
+          "win": true,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Besos para todos",
+          "credit": "Pedro Moreno",
+          "win": false,
+          "id": 115675,
+          "poster": "/q6BNZfzDtRuQl1mQjgVxmf7uYe3.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Paco Delgado",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Lázaro de Tormes",
+          "credit": "Javier Artiñano",
+          "win": true,
+          "id": 187915,
+          "poster": "/1oHyDLQFtWWEnrYNuewbNmV6feN.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Gumersindo Andrés",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Besos para todos",
+          "credit": "Romana González, Josefa Morales",
+          "win": true,
+          "id": 115675,
+          "poster": "/q6BNZfzDtRuQl1mQjgVxmf7uYe3.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "José Quetglás, Mercedes Guillot",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Lázaro de Tormes",
+          "credit": "Juan Pedro Hernández, Esther Martín",
+          "win": false,
+          "id": 187915,
+          "poster": "/1oHyDLQFtWWEnrYNuewbNmV6feN.jpg"
+        },
+        {
+          "title": "You're the One (Una historia de entonces)",
+          "credit": "Paca Almenara, Antonio Panizza",
+          "win": false,
+          "id": 156635,
+          "poster": "/7y5TR3afT4eAfkzp0QCYWq5KSLV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Calle 54",
+          "credit": "Thom Cadley, Mark Wilder, Pierre Gamet, Martin Gamet, Dominique Hennequin, Marisa Hernández",
+          "win": true,
+          "id": 115810,
+          "poster": "/34P4f0I1hI9MHfiDa32iOquslrR.jpg"
+        },
+        {
+          "title": "El Bola",
+          "credit": "Daniel Goldstein, Ricardo Steinberg, Sergio Bürmann, Jaime Fernández",
+          "win": false,
+          "id": 33504,
+          "poster": "/i51PMyfiomYL9dw9zcHc3Z7BpjZ.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Antonio Rodríguez \"Mármol\", Jaime Fernández, James Muñoz, Enrique Domínguez, José Vinader",
+          "win": false,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Plenilunio",
+          "credit": "Gilles Ortion, Ray Gillon, James Muñoz",
+          "win": false,
+          "id": 71795,
+          "poster": "/aicEbnD7EHFhM00411Al7oIOciO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Año Mariano",
+          "credit": "Juan Ramón Molina, Alfonso Nieto",
+          "win": false,
+          "id": 83271,
+          "poster": "/8d2Z6l7bw9vF4VcncsUBNh37kyA.jpg"
+        },
+        {
+          "title": "El arte de morir",
+          "credit": "Reyes Abades, Félix Bergés",
+          "win": false,
+          "id": 100122,
+          "poster": "/vWKYOXkmUxJoOPL1APiq2ZN8NR.jpg"
+        },
+        {
+          "title": "La comunidad",
+          "credit": "Félix Bergés, Raúl Romanillos, Pau Costa, Julio Navarro",
+          "win": true,
+          "id": 11477,
+          "poster": "/exNxxEar6sfJLG0BCbo4sF7gs6b.jpg"
+        },
+        {
+          "title": "Obra maestra",
+          "credit": "Emilio Ruiz del Río, Alfonso Nieto, Raúl Romanillos, Pau Costa",
+          "win": false,
+          "id": 115858,
+          "poster": "/pFXrRgLogp8Op6qj0XgaM3SCtrU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "10+2 El gran secreto",
+          "credit": "Accio, Infinit Animacions",
+          "win": false,
+          "id": 256851,
+          "poster": "/38BVd8XRZVRa1rPSMBQyEV3wvU8.jpg"
+        },
+        {
+          "title": "El ladrón de sueños",
+          "credit": "Dibulitoon Studio",
+          "win": false,
+          "id": 165939,
+          "poster": "/2axDZhSH81DlB0RYXNTJbSLUIwr.jpg"
+        },
+        {
+          "title": "La isla del cangrejo",
+          "credit": "Irusoin",
+          "win": true,
+          "id": 183097,
+          "poster": "/5m4nMYTiFscUm0P3xFXXZuY5xYy.jpg"
+        },
+        {
+          "title": "Marco Antonio, rescate en Hong Kong",
+          "credit": "Merlín Animación, Inventaria, Estambul Blues, Asigraf, José Picazo, Arturo Chico y Voice Art",
+          "win": false,
+          "id": 101412,
+          "poster": "/uQ8tj5VDaVY6rle4Z1JYbNPu908.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Bailar en la oscuridad",
+          "credit": "Lars von Trier",
+          "win": true,
+          "id": 16,
+          "poster": "/DibSnXZBioqf8NngFlrAlmzVs.jpg"
+        },
+        {
+          "title": "Chicken Run: Evasión en la granja",
+          "credit": "Nick Park y Peter Lord",
+          "win": false,
+          "id": 7443,
+          "poster": "/4Enrlqg9FMirWTIHKHexfJd4hdv.jpg"
+        },
+        {
+          "title": "Encuentros privados",
+          "credit": "Liv Ullmann",
+          "win": false,
+          "id": 62352,
+          "poster": "/130AzSzpP4SKqBmJNzgTHjDemhD.jpg"
+        },
+        {
+          "title": "Oriente es Oriente",
+          "credit": "Damien O'Donnell",
+          "win": false,
+          "id": 10557,
+          "poster": "/tDchJ4mB23vGgwdQCmq9FCQ4W23.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje",
+      "entries": [
+        {
+          "title": "El beso de la tierra",
+          "credit": "Lucinda Torre",
+          "win": false,
+          "id": 1118259,
+          "poster": "/8W2DWnEv9sQT6HqZ8H5QQw3XReX.jpg"
+        },
+        {
+          "title": "El puzzle",
+          "credit": "Belén Macías",
+          "win": false,
+          "id": 1651305,
+          "poster": "/yHYJGryt8rgppTPYoNOWthRd3UI.jpg"
+        },
+        {
+          "title": "Los Almendros–Plaza Nueva",
+          "credit": "Álvaro Alonso",
+          "win": false,
+          "id": 606894,
+          "poster": "/kOv0D6OTs8BKTQxox9xInSDTbcX.jpg"
+        },
+        {
+          "title": "Pantalones",
+          "credit": "Ana Martínez",
+          "win": true,
+          "id": 1227881,
+          "poster": "/g6TyvSavA3EYvIzglL8DlmB49RA.jpg"
+        },
+        {
+          "title": "The Raven… Nevermore",
+          "credit": "Tinieblas González",
+          "win": false,
+          "id": 188119,
+          "poster": "/rqhFpvdrkZm3NELvyypEthV9WoO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Lista de espera",
+          "credit": "Cuba, España, Francia, México",
+          "win": false,
+          "id": 43776,
+          "poster": "/l08jarWq0ZTFhM7zI2dIquH06PE.jpg"
+        },
+        {
+          "title": "Pantaleón y las visitadoras",
+          "credit": "Perú, España",
+          "win": false,
+          "id": 19822,
+          "poster": "/iKJEyADYIqplr5AitbcvtPn1gHp.jpg"
+        },
+        {
+          "title": "Plata quemada",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 27092,
+          "poster": "/xYqOPnOrRNadXrQENVhwk5eaQZw.jpg"
+        },
+        {
+          "title": "Ratas, ratones, rateros",
+          "credit": "Ecuador",
+          "win": false,
+          "id": 265087,
+          "poster": "/327s87WVi7RFfecCDmim4W6kqnY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "José Luis Dibildos",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

@@ -204,7 +204,14 @@ const trailerThumb = backdropUrl(tmdb.backdrop_path, 'w780');
 const cast = (tmdb.credits?.cast ?? []).slice(0, 8);
 // En el palmarés de la web (src/data/awards.json): lo que se sabe seguro y sin
 // esperar a Wikidata.
-const enPalmares = palmares.flatMap((a) => a.winners.filter((w) => w.tmdbId === tmdbId).map((w) => ({ name: awardName(a, lang), year: w.year })));
+const enPalmares = palmares.flatMap(a => a.winners.filter(w => w.tmdbId === tmdbId).map(w => ({
+  name: awardName(a, lang),
+  year: w.year,
+  path: a.key === 'goya'
+    ? 'awards/goya/' + w.year + '#mejor-pelicula'
+    : a.key === 'oscar' ? 'awards/oscars/' + (w.year===1930 && w.tmdbId===143 ? '1930-2' : w.year) + '#best-picture'
+    : 'awards/cannes/' + w.year + '#palme-d-or',
+})));
 // Textos del reparto completo y los premios, para el script.
 const deptKeys: Record<string, string> = { Directing: 'dept.directing', Writing: 'dept.writing', Production: 'dept.production', Camera: 'dept.camera', Editing: 'dept.editing', Sound: 'dept.sound', Art: 'dept.art', 'Costume & Make-Up': 'dept.costume', 'Visual Effects': 'dept.vfx', Lighting: 'dept.lighting', Crew: 'dept.crew' };
 const jobKeys = ['Director', 'Screenplay', 'Writer', 'Novel', 'Story', 'Producer', 'ExecutiveProducer', 'DirectorOfPhotography', 'Editor', 'OriginalMusicComposer', 'Casting', 'ProductionDesign', 'CostumeDesign'];
@@ -602,7 +609,7 @@ const crumbsJsonLd = breadcrumbLd([
                 <ul class="mt-2 flex flex-col gap-1">
                   {enPalmares.map((pr) => (
                     <li class="text-body-md text-ink">
-                      <a href={`${localizePath(lang, 'archive')}#palmares`} class="text-ink underline decoration-ochre underline-offset-2 hover:text-ochre-dim">{pr.name}</a>
+                      <a href={localizePath(lang, pr.path)} class="text-ink underline decoration-ochre underline-offset-2 hover:text-ochre-dim">{pr.name}</a>
                       <span class="font-mono text-meta-data text-muted"> · {pr.year}</span>
                     </li>
                   ))}

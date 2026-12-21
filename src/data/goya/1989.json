@@ -1,0 +1,695 @@
+{
+  "year": 1989,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Diario de invierno",
+          "credit": "Castor Films",
+          "win": false,
+          "id": 189318,
+          "poster": "/8hKynulVQWmYbGOFtCbe1ZAs7ZB.jpg"
+        },
+        {
+          "title": "El túnel",
+          "credit": "Santiago Cinematográfica",
+          "win": false,
+          "id": 189320,
+          "poster": "/5P9aHCKF0DmzTlGHCcvx4omjPzA.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "B.M.G. Films",
+          "win": false,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "El Deseo Lauren Films",
+          "win": true,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Ditirambo Films Viking Films",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Ricardo Franco",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "Diario de invierno",
+          "credit": "Francisco Regueiro",
+          "win": false,
+          "id": 189318,
+          "poster": "/8hKynulVQWmYbGOFtCbe1ZAs7ZB.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "Antonio Mercero",
+          "win": false,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Gonzalo Suárez",
+          "win": true,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Bâton Rouge",
+          "credit": "Agustín Díaz Yanes y Rafael Moleón",
+          "win": false,
+          "id": 253632,
+          "poster": "/iBU6MbJFxMZclYOFE5DngvyCQHg.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "Horacio Valcárcel, Antonio Mercero y Román Gubern",
+          "win": false,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Pedro Almodóvar",
+          "win": true,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Pasodoble",
+          "credit": "Rafael Azcona y José Luis García Sánchez",
+          "win": false,
+          "id": 397259,
+          "poster": "/raQilbxWJUP4OYJzK0MJprpSZcL.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Gonzalo Suárez",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El aire de un crimen",
+          "credit": "Gabriel Castro, Jorge. R. Álamo y Antonio Isasi- Isasmendi",
+          "win": false,
+          "id": 150618,
+          "poster": "/20NYXaQEDG62nqKaGs8oAzReMt2.jpg"
+        },
+        {
+          "title": "El Lute II, mañana seré libre",
+          "credit": "Joaquín Jorda , Vicente Aranda y Eleuterio Sánchez",
+          "win": false,
+          "id": 115695,
+          "poster": "/eNLpsvvfrxQ924cpGFguN5ejTH6.jpg"
+        },
+        {
+          "title": "El placer de matar",
+          "credit": "Félix Rotaeta",
+          "win": false,
+          "id": 190070,
+          "poster": "/ymSEVFsghtriOt5vq6bKa5ZtHed.jpg"
+        },
+        {
+          "title": "El túnel",
+          "credit": "Carlos A. Cornejo, José A. Mahieu y Agustín Drove",
+          "win": false,
+          "id": 189320,
+          "poster": "/5P9aHCKF0DmzTlGHCcvx4omjPzA.jpg"
+        },
+        {
+          "title": "Jarrapellejos",
+          "credit": "Antonio Giménez-Rico y Manuel Gutiérrez Aragón",
+          "win": true,
+          "id": 263371,
+          "poster": "/sVHZO4uie3S70OUcIKmM6TFofl9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Lalo Shifrin",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Alejandro Massó",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Fernando Bonezzi",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Pasodoble",
+          "credit": "Carmelo Bernaola",
+          "win": true,
+          "id": 397259,
+          "poster": "/raQilbxWJUP4OYJzK0MJprpSZcL.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Alejandro Massó",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Diario de invierno",
+          "credit": "Fernando Rey",
+          "win": true,
+          "id": 189318,
+          "poster": "/8hKynulVQWmYbGOFtCbe1ZAs7ZB.jpg"
+        },
+        {
+          "title": "El Lute II, mañana seré libre",
+          "credit": "Imanol Arias",
+          "win": false,
+          "id": 115695,
+          "poster": "/eNLpsvvfrxQ924cpGFguN5ejTH6.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "Pepe Soriano",
+          "win": false,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Jarrapellejos",
+          "credit": "Antonio Ferrandis",
+          "win": false,
+          "id": 263371,
+          "poster": "/sVHZO4uie3S70OUcIKmM6TFofl9.jpg"
+        },
+        {
+          "title": "Sinatra",
+          "credit": "Alfredo Landa",
+          "win": false,
+          "id": 95795,
+          "poster": "/fHhznBVd0gPR3Qh9yy82PaqyT3O.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Bâton Rouge",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 253632,
+          "poster": "/iBU6MbJFxMZclYOFE5DngvyCQHg.jpg"
+        },
+        {
+          "title": "Caminos de tiza",
+          "credit": "María Fernanda D'Ocon",
+          "win": false,
+          "id": 254022,
+          "poster": "/okQHQNFW2v27n3LXHiiWZBW3iyk.jpg"
+        },
+        {
+          "title": "Luces y sombras",
+          "credit": "Ángela Molina",
+          "win": false,
+          "id": 203994,
+          "poster": "/g5H9l2MsFEKYsFoepIjnnKSEnFn.jpg"
+        },
+        {
+          "title": "Miss Caribe",
+          "credit": "Ana Belén",
+          "win": false,
+          "id": 189317,
+          "poster": "/3YguEgNWvA5yQXVPjaS6XYLr8I9.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Carmen Maura",
+          "win": true,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Bâton Rouge",
+          "credit": "Ángel de Andrés López",
+          "win": false,
+          "id": 253632,
+          "poster": "/iBU6MbJFxMZclYOFE5DngvyCQHg.jpg"
+        },
+        {
+          "title": "El Lute II, mañana seré libre",
+          "credit": "Jorge Sanz",
+          "win": false,
+          "id": 115695,
+          "poster": "/eNLpsvvfrxQ924cpGFguN5ejTH6.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "José Sazatornil \"Saza\"",
+          "win": true,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Guillermo Montesinos",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "José Luis Gómez",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Bâton Rouge",
+          "credit": "Laura Cepeda",
+          "win": false,
+          "id": 253632,
+          "poster": "/iBU6MbJFxMZclYOFE5DngvyCQHg.jpg"
+        },
+        {
+          "title": "Diario de invierno",
+          "credit": "Terele Pávez",
+          "win": false,
+          "id": 189318,
+          "poster": "/8hKynulVQWmYbGOFtCbe1ZAs7ZB.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "Chus Lampreave",
+          "win": false,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "María Barranco",
+          "win": true,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Julieta Serrano",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Emiliano Otegui",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Víctor Albarrán",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Esther García",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Pasodoble",
+          "credit": "Marisol Carnicero",
+          "win": false,
+          "id": 397259,
+          "poster": "/raQilbxWJUP4OYJzK0MJprpSZcL.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "José G. Jacoste",
+          "win": true,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Teo Escamilla",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Teo Escamilla",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Malaventura",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 378039,
+          "poster": "/pss20POmtcqJdd7NTcI0wu2kolj.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Carlos Suárez",
+          "win": true,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Bâton Rouge",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 253632,
+          "poster": "/iBU6MbJFxMZclYOFE5DngvyCQHg.jpg"
+        },
+        {
+          "title": "Berlín Blues",
+          "credit": "Teresa Font",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Pedro del Rey",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "José Salcedo",
+          "win": true,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Gerardo Vera",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Terry Pritchard",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Jarrapellejos",
+          "credit": "Rafael Palmero",
+          "win": false,
+          "id": 263371,
+          "poster": "/sVHZO4uie3S70OUcIKmM6TFofl9.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Félix Murcia",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Wolfgang Burmann",
+          "win": true,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Gerardo Vera",
+          "win": false,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Maritsa González Terry Pritchard",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Jarrapellejos",
+          "credit": "Javier Artiñano",
+          "win": false,
+          "id": 263371,
+          "poster": "/sVHZO4uie3S70OUcIKmM6TFofl9.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "José María de Cossío",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Yvonne Blake",
+          "win": true,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El Dorado",
+          "credit": "José Antonio Sánchez y Paquita Núñez",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "El Lute II, mañana seré libre",
+          "credit": "Agustín Caviedes y Juan Pedro Hernández",
+          "win": false,
+          "id": 115695,
+          "poster": "/eNLpsvvfrxQ924cpGFguN5ejTH6.jpg"
+        },
+        {
+          "title": "Espérame en el cielo",
+          "credit": "Alicia Regueiro y Ángel Luis de Diego",
+          "win": false,
+          "id": 160443,
+          "poster": "/3tbGjW3kKqHx70IHDW9BkOheTDC.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Gregorio Ros y Jesús Moncusi",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Josefa Morales y Romana González",
+          "win": true,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Berlín Blues",
+          "credit": "Carlos Faruolo y Enrique Molinero",
+          "win": true,
+          "id": 182543,
+          "poster": "/omqU24YPHnhc9vZuGPNiJUVJuk7.jpg"
+        },
+        {
+          "title": "El Dorado",
+          "credit": "Gilles Ortion",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Gilles Ortion",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Pasodoble",
+          "credit": "Daniel Goldstein y Ricardo Steinberg",
+          "win": false,
+          "id": 397259,
+          "poster": "/raQilbxWJUP4OYJzK0MJprpSZcL.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Daniel Goldstein y Ricardo Steinberg",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El Dorado",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 52998,
+          "poster": "/b1Msl7LnDlKfoI7K3NcJlHchGGI.jpg"
+        },
+        {
+          "title": "El Lute II, mañana seré libre",
+          "credit": "Alberto Nombela",
+          "win": false,
+          "id": 115695,
+          "poster": "/eNLpsvvfrxQ924cpGFguN5ejTH6.jpg"
+        },
+        {
+          "title": "Mujeres al borde de un ataque de nervios",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 4203,
+          "poster": "/3Mw74Vdc5xpoKQ3exlJuolyGYb6.jpg"
+        },
+        {
+          "title": "Remando al viento",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 80047,
+          "poster": "/xt6jXsCLlgQO88BYraK2NelCyAj.jpg"
+        },
+        {
+          "title": "Slugs, muerte viscosa",
+          "credit": "Basilio Cortijo, Carlo de Marchis y Gonzalo Gonzalo",
+          "win": true,
+          "id": 28452,
+          "poster": "/A7c4RGzcujRqMz3UFDxWe164xkP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Imperio Argentina",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

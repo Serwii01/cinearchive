@@ -1,0 +1,644 @@
+{
+  "year": 1995,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Nickel Odeon Dos",
+          "win": false,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Aiete Films, Ariane Films",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Lolafilms, Cartel",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "José Luis Garci",
+          "win": false,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Imanol Uribe",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Dame fuego",
+          "credit": "Héctor Carré",
+          "win": false,
+          "id": 581799,
+          "poster": "/6BvDFurtj6xHZcPo9pdLqxNwAKu.jpg"
+        },
+        {
+          "title": "Justino, un asesino de la tercera edad",
+          "credit": "Luis Guridi, Santiago Aguilar (La Cuadrilla)",
+          "win": true,
+          "id": 115605,
+          "poster": "/AeGpsFB8S9cLwWxWxigX6fLlIQ.jpg"
+        },
+        {
+          "title": "Todo es mentira",
+          "credit": "Álvaro Fernández Armero",
+          "win": false,
+          "id": 115485,
+          "poster": "/1MGENjueQNXjp6b0ateixcpV3W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "El detective y la muerte",
+          "credit": "Gonzalo Suárez",
+          "win": false,
+          "id": 101777,
+          "poster": "/fnnOUzsETFnvKxXh5kqvu4wlQBp.jpg"
+        },
+        {
+          "title": "Los peores años de nuestra vida",
+          "credit": "David Trueba",
+          "win": false,
+          "id": 115477,
+          "poster": "/qpcgcO2ONcaZwqOlefSReVzMfcv.jpg"
+        },
+        {
+          "title": "Todos los hombres sois iguales",
+          "credit": "Joaquín Oristrell, Yolanda García Serrano, Juan Luis Iborra, Manuel Gómez Pereira",
+          "win": true,
+          "id": 89251,
+          "poster": "/8v3aPOEXzrdUiayAjeJpXm7II45.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "José Luis Garci, Horacio Valcárcel",
+          "win": false,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Imanol Uribe",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Manuel Balboa",
+          "win": false,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "El detective y la muerte",
+          "credit": "Suso Sáiz",
+          "win": false,
+          "id": 101777,
+          "poster": "/fnnOUzsETFnvKxXh5kqvu4wlQBp.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "José Nieto",
+          "win": true,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Alfredo Landa",
+          "win": false,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Carmelo Gómez",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "Los peores años de nuestra vida",
+          "credit": "Gabino Diego",
+          "win": false,
+          "id": 115477,
+          "poster": "/qpcgcO2ONcaZwqOlefSReVzMfcv.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Días contados",
+          "credit": "Ruth Gabriel",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Ana Belén",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        },
+        {
+          "title": "Todos los hombres sois iguales",
+          "credit": "Cristina Marcos",
+          "win": true,
+          "id": 89251,
+          "poster": "/8v3aPOEXzrdUiayAjeJpXm7II45.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Alegre ma non troppo",
+          "credit": "Óscar Ladoire",
+          "win": false,
+          "id": 172926,
+          "poster": "/6lEjlZyHGJm4QH7aAHGPby4ZeXW.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Javier Bardem",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "Los peores años de nuestra vida",
+          "credit": "Agustín González",
+          "win": false,
+          "id": 115477,
+          "poster": "/qpcgcO2ONcaZwqOlefSReVzMfcv.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "María Luisa Ponte",
+          "win": true,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Candela Peña",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Silvia Munt",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Días contados",
+          "credit": "Pepón Nieto",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "Justino, un asesino de la tercera edad",
+          "credit": "Saturnino García",
+          "win": true,
+          "id": 115605,
+          "poster": "/AeGpsFB8S9cLwWxWxigX6fLlIQ.jpg"
+        },
+        {
+          "title": "Todo es mentira",
+          "credit": "Coque Malla",
+          "win": false,
+          "id": 115485,
+          "poster": "/1MGENjueQNXjp6b0ateixcpV3W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Días contados",
+          "credit": "Ruth Gabriel",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Candela Peña",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Elvira Mínguez",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Días contados",
+          "credit": "Andrés Santana",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "El detective y la muerte",
+          "credit": "José Luis García Arrojo",
+          "win": false,
+          "id": 101777,
+          "poster": "/fnnOUzsETFnvKxXh5kqvu4wlQBp.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "José Luis Escolar",
+          "win": true,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Manuel Rojas",
+          "win": true,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Javier Aguirresarobe",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Miguel González Sinde",
+          "win": false,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Teresa Font",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "El detective y la muerte",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 101777,
+          "poster": "/fnnOUzsETFnvKxXh5kqvu4wlQBp.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Gil Parrondo",
+          "win": true,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Félix Murcia",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Josep Rosell",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Yvonne Blake",
+          "win": true,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Helena Sanchís",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Nereida Bonmatí",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Canción de cuna",
+          "credit": "Paquita Núñez, José Antonio Sánchez",
+          "win": true,
+          "id": 189293,
+          "poster": "/5jvquGV3jg7YdC3EcF25FzTT4we.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Romana González, Josefa Morales",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Juan Pedro Hernández, Manolo Carretero",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Días contados",
+          "credit": "Gilles Ortion, John Hayward",
+          "win": false,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "La pasión turca",
+          "credit": "Ricard Casals, Gilles Ortion",
+          "win": false,
+          "id": 60985,
+          "poster": "/fLMjCgzkS4GejHopJNpYpbOwNSw.jpg"
+        },
+        {
+          "title": "Los peores años de nuestra vida",
+          "credit": "Carlos Garrido, Gilles Ortion, José Antonio Bermúdez, Polo Aledo",
+          "win": true,
+          "id": 115477,
+          "poster": "/qpcgcO2ONcaZwqOlefSReVzMfcv.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Desvío al paraíso",
+          "credit": "Michael Kirton",
+          "win": false,
+          "id": 189298,
+          "poster": "/g3IoCcsORdjyJ4S0QghnzYdEjDk.jpg"
+        },
+        {
+          "title": "Días contados",
+          "credit": "Reyes Abades",
+          "win": true,
+          "id": 114218,
+          "poster": "/qf1IQifbxAqZGKItFDgYBHIemRV.jpg"
+        },
+        {
+          "title": "El detective y la muerte",
+          "credit": "Miroslaw Marchwinski",
+          "win": false,
+          "id": 101777,
+          "poster": "/fnnOUzsETFnvKxXh5kqvu4wlQBp.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "El regreso del Viento del Norte",
+          "credit": "Episa Euskal Pictures International",
+          "win": true,
+          "id": 468192,
+          "poster": "/9qceTzKfh867pk4tAONXssHgeaW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Café irlandés",
+          "credit": "Stephen Frears",
+          "win": true,
+          "id": 12664,
+          "poster": "/lYz96mpVNiVwYzlIQyv1sHcyQbB.jpg"
+        },
+        {
+          "title": "Lloviendo piedras",
+          "credit": "Ken Loach",
+          "win": false,
+          "id": 62463,
+          "poster": "/6jRDgFJtft2SckoCu5GfLT4zQLL.jpg"
+        },
+        {
+          "title": "Lo que queda del día",
+          "credit": "James Ivory",
+          "win": false,
+          "id": 1245,
+          "poster": "/2CNyjpycDAXXmiQdcm5Zk4qcKxa.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Aquel ritmillo",
+          "credit": "Javier Fesser",
+          "win": true,
+          "id": 70732,
+          "poster": "/pbli04Ru59bNg0Uyf8j0qW1OzzG.jpg"
+        },
+        {
+          "title": "Sangre ciega",
+          "credit": "Miguel Albaladejo y Ángeles Albaladejo",
+          "win": false,
+          "id": 386369,
+          "poster": "/oa8MLq1cEixm7NYGOGA1y5hsZY3.jpg"
+        },
+        {
+          "title": "Se paga al acto",
+          "credit": "Teresa Marcos",
+          "win": false,
+          "id": 1119260,
+          "poster": "/3yYwtyIaFWyoiFOodHsBnOSgy5V.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Arturo Gámez (cuerpos en tránsito)",
+          "credit": "Miquel Navarro",
+          "win": false,
+          "id": 1227270,
+          "poster": "/uUzFDZ8v0sHpjtHp8ZngT7shFKc.jpg"
+        },
+        {
+          "title": "El sueño de Adán",
+          "credit": "Mercedes Gaspar",
+          "win": true,
+          "id": 1037902,
+          "poster": "/aUZ3Vl0wuZc8cFtHTsQHajMJhpq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Fresa y chocolate",
+          "credit": "Cuba, España",
+          "win": true,
+          "id": 12527,
+          "poster": "/2lIHeaWlnTgvfS5LWcvG2n8d4G0.jpg"
+        },
+        {
+          "title": "La estrategia del caracol",
+          "credit": "Colombia",
+          "win": false,
+          "id": 10000,
+          "poster": "/hBHj3hgirOFJHlxbw5pfGOlAmSX.jpg"
+        },
+        {
+          "title": "Sin compasión",
+          "credit": "Perú, México, Francia",
+          "win": false,
+          "id": 106877,
+          "poster": "/felCDe6E0puKMJEmDfyPVD7126x.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "José María Forqué",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

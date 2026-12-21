@@ -1,0 +1,939 @@
+{
+  "year": 2004,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Mi vida sin mí",
+          "credit": "El Deseo, Milestones Productions",
+          "win": false,
+          "id": 20,
+          "poster": "/uxm1RCFWTlROoLojSiP0HmFq8be.jpg"
+        },
+        {
+          "title": "Planta 4",
+          "credit": "Bocaboca Producciones",
+          "win": false,
+          "id": 40432,
+          "poster": "/uRqfHsoUsd81kgC30pyCEY5vkHL.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "LolaFilms, Fernando Trueba PC",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Producciones La Iguana, Alta Producción",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "En la ciudad",
+          "credit": "Cesc Gay",
+          "win": false,
+          "id": 71110,
+          "poster": "/xQa09cJNonAIQ1HfEfgi5zLXI34.jpg"
+        },
+        {
+          "title": "Mi vida sin mí",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 20,
+          "poster": "/uxm1RCFWTlROoLojSiP0HmFq8be.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "David Trueba",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Iciar Bollain",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Días de fútbol",
+          "credit": "David Serrano",
+          "win": false,
+          "id": 54148,
+          "poster": "/8qFkuNJWye1s1yyainngE04Oqvz.jpg"
+        },
+        {
+          "title": "La suerte dormida",
+          "credit": "Ángeles González-Sinde",
+          "win": true,
+          "id": 189337,
+          "poster": "/ndUg83jxlilZkixXYasGk5l3uXE.jpg"
+        },
+        {
+          "title": "Las horas del día",
+          "credit": "Jaime Rosales",
+          "win": false,
+          "id": 102514,
+          "poster": "/lQX5H4xAApoiGkDQVeXYM5oiT03.jpg"
+        },
+        {
+          "title": "Torremolinos 73",
+          "credit": "Pablo Berger",
+          "win": false,
+          "id": 26488,
+          "poster": "/6lyeXgjOHYG81LxIebSJ9byrEMi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "En la ciudad",
+          "credit": "Cesc Gay, Tomàs Aragay",
+          "win": false,
+          "id": 71110,
+          "poster": "/xQa09cJNonAIQ1HfEfgi5zLXI34.jpg"
+        },
+        {
+          "title": "Las horas del día",
+          "credit": "Jaime Rosales, Enric Rufas",
+          "win": false,
+          "id": 102514,
+          "poster": "/lQX5H4xAApoiGkDQVeXYM5oiT03.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Iciar Bollain, Alicia Luna",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        },
+        {
+          "title": "Torremolinos 73",
+          "credit": "Pablo Berger",
+          "win": false,
+          "id": 26488,
+          "poster": "/6lyeXgjOHYG81LxIebSJ9byrEMi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "La flaqueza del Bolchevique",
+          "credit": "Manuel Martín Cuenca, Lorenzo Silva",
+          "win": false,
+          "id": 15948,
+          "poster": "/tFmFyW3aCTRXCnQ0skIdmntlji7.jpg"
+        },
+        {
+          "title": "La luz prodigiosa",
+          "credit": "Fernando Marías",
+          "win": false,
+          "id": 189334,
+          "poster": "/uREJj5ed5u0P704CMwlFSZ5gGR5.jpg"
+        },
+        {
+          "title": "Mi vida sin mí",
+          "credit": "Isabel Coixet",
+          "win": true,
+          "id": 20,
+          "poster": "/uxm1RCFWTlROoLojSiP0HmFq8be.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "David Trueba",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Al sur de Granada",
+          "credit": "Juan Bardem",
+          "win": true,
+          "id": 80483,
+          "poster": "/1VPSnKILTTzAgIRX6Qq5RvNdpIT.jpg"
+        },
+        {
+          "title": "Eyengui, el dios del sueño",
+          "credit": "Santi Vega",
+          "win": false,
+          "id": 1229096,
+          "poster": null
+        },
+        {
+          "title": "Hotel Danubio",
+          "credit": "Pablo Cervantes",
+          "win": false,
+          "id": 161505,
+          "poster": "/titt0mRg3HUr1vyHq4cvmzHfCUa.jpg"
+        },
+        {
+          "title": "Valentín",
+          "credit": "Juan Carlos Cuello",
+          "win": false,
+          "id": 257937,
+          "poster": "/62fufnjmxhcEL9nR1aHW0g4ZGdu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Atraco a las 3... y media",
+          "credit": "Paco Ortega",
+          "win": false,
+          "id": 116545,
+          "poster": "/5wEFxKPnbRfdtruU7KBH0DAE2FH.jpg"
+        },
+        {
+          "title": "Carmen",
+          "credit": "José Nieto",
+          "win": false,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "Cosa de brujas",
+          "credit": "Mario de Benito, Richelieu Morris",
+          "win": false,
+          "id": 95980,
+          "poster": "/pW9lkkv0KEEfV8BRtwlPISAURlr.jpg"
+        },
+        {
+          "title": "Mi vida sin mí",
+          "credit": "Chop Suey",
+          "win": true,
+          "id": 20,
+          "poster": "/uxm1RCFWTlROoLojSiP0HmFq8be.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Días de fútbol",
+          "credit": "Ernesto Alterio",
+          "win": false,
+          "id": 54148,
+          "poster": "/8qFkuNJWye1s1yyainngE04Oqvz.jpg"
+        },
+        {
+          "title": "La luz prodigiosa",
+          "credit": "Alfredo Landa",
+          "win": false,
+          "id": 189334,
+          "poster": "/uREJj5ed5u0P704CMwlFSZ5gGR5.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Luis Tosar",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        },
+        {
+          "title": "Torremolinos 73",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 26488,
+          "poster": "/6lyeXgjOHYG81LxIebSJ9byrEMi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "La suerte dormida",
+          "credit": "Adriana Ozores",
+          "win": false,
+          "id": 189337,
+          "poster": "/ndUg83jxlilZkixXYasGk5l3uXE.jpg"
+        },
+        {
+          "title": "Mi vida sin mí",
+          "credit": "Sarah Polley",
+          "win": false,
+          "id": 20,
+          "poster": "/uxm1RCFWTlROoLojSiP0HmFq8be.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "Ariadna Gil",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Laia Marull",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "En la ciudad",
+          "credit": "Eduard Fernández",
+          "win": true,
+          "id": 71110,
+          "poster": "/xQa09cJNonAIQ1HfEfgi5zLXI34.jpg"
+        },
+        {
+          "title": "La luz prodigiosa",
+          "credit": "José Luis Gómez",
+          "win": false,
+          "id": 189334,
+          "poster": "/uREJj5ed5u0P704CMwlFSZ5gGR5.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "Joan Dalmau",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        },
+        {
+          "title": "Torremolinos 73",
+          "credit": "Juan Diego",
+          "win": false,
+          "id": 26488,
+          "poster": "/6lyeXgjOHYG81LxIebSJ9byrEMi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El lápiz del carpintero",
+          "credit": "María Pujalte",
+          "win": false,
+          "id": 79068,
+          "poster": "/h5FqHwmMlkZq7Ezs9zbEaXiRDTL.jpg"
+        },
+        {
+          "title": "En la ciudad",
+          "credit": "Mónica López",
+          "win": false,
+          "id": 71110,
+          "poster": "/xQa09cJNonAIQ1HfEfgi5zLXI34.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "María Botto",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Candela Peña",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Días de fútbol",
+          "credit": "Fernando Tejero",
+          "win": true,
+          "id": 54148,
+          "poster": "/8qFkuNJWye1s1yyainngE04Oqvz.jpg"
+        },
+        {
+          "title": "El regalo de Silvia",
+          "credit": "Víctor Clavijo",
+          "win": false,
+          "id": 185853,
+          "poster": "/An19lkz9C3KZIWZsGxxyH6yErDl.jpg"
+        },
+        {
+          "title": "La vida mancha",
+          "credit": "Juan Sanz",
+          "win": false,
+          "id": 115519,
+          "poster": "/sJlEnxoX6PdWplaslUKYXAuaNXe.jpg"
+        },
+        {
+          "title": "Noviembre",
+          "credit": "Óscar Jaenada",
+          "win": false,
+          "id": 9775,
+          "poster": "/6K52ZhGL1XfD4Ds33WZIYHFpNum.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Al sur de Granada",
+          "credit": "Verónica Sánchez",
+          "win": false,
+          "id": 80483,
+          "poster": "/1VPSnKILTTzAgIRX6Qq5RvNdpIT.jpg"
+        },
+        {
+          "title": "Días de fútbol",
+          "credit": "Nathalie Poza",
+          "win": false,
+          "id": 54148,
+          "poster": "/8qFkuNJWye1s1yyainngE04Oqvz.jpg"
+        },
+        {
+          "title": "La flaqueza del Bolchevique",
+          "credit": "María Valverde",
+          "win": true,
+          "id": 15948,
+          "poster": "/tFmFyW3aCTRXCnQ0skIdmntlji7.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Elisabet Gelabert",
+          "win": false,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Al sur de Granada",
+          "credit": "Pilar Robla",
+          "win": false,
+          "id": 80483,
+          "poster": "/1VPSnKILTTzAgIRX6Qq5RvNdpIT.jpg"
+        },
+        {
+          "title": "Carmen",
+          "credit": "Ana vila",
+          "win": false,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "El misterio Galíndez",
+          "credit": "Josean Gómez",
+          "win": false,
+          "id": 189332,
+          "poster": "/7R0QoqDcRpv5ow2mOzBwT1DJRB9.jpg"
+        },
+        {
+          "title": "La gran aventura de Mortadelo y Filemón",
+          "credit": "Luis Manso, Marina Ortiz",
+          "win": true,
+          "id": 8980,
+          "poster": "/Mm4UfzE0HJVuzc7MEhKRhm3Bss.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Al sur de Granada",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 80483,
+          "poster": "/1VPSnKILTTzAgIRX6Qq5RvNdpIT.jpg"
+        },
+        {
+          "title": "Carmen",
+          "credit": "Paco Femenía",
+          "win": false,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "El misterio Galíndez",
+          "credit": "Alfredo Mayo",
+          "win": false,
+          "id": 189332,
+          "poster": "/7R0QoqDcRpv5ow2mOzBwT1DJRB9.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "Javier Aguirresarobe",
+          "win": true,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Carmen",
+          "credit": "Teresa Font",
+          "win": false,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "Días de fútbol",
+          "credit": "Rori Sáinz de Rozas",
+          "win": false,
+          "id": 54148,
+          "poster": "/8qFkuNJWye1s1yyainngE04Oqvz.jpg"
+        },
+        {
+          "title": "La gran aventura de Mortadelo y Filemón",
+          "credit": "Iván Aledo",
+          "win": true,
+          "id": 8980,
+          "poster": "/Mm4UfzE0HJVuzc7MEhKRhm3Bss.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Ángel Hernández Zoido",
+          "win": false,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El lápiz del carpintero",
+          "credit": "Juan Pedro de Gaspar",
+          "win": false,
+          "id": 79068,
+          "poster": "/h5FqHwmMlkZq7Ezs9zbEaXiRDTL.jpg"
+        },
+        {
+          "title": "Carmen",
+          "credit": "Benjamín Fernández",
+          "win": false,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "La gran aventura de Mortadelo y Filemón",
+          "credit": "César Macarrón",
+          "win": true,
+          "id": 8980,
+          "poster": "/Mm4UfzE0HJVuzc7MEhKRhm3Bss.jpg"
+        },
+        {
+          "title": "La luz prodigiosa",
+          "credit": "Félix Murcia",
+          "win": false,
+          "id": 189334,
+          "poster": "/uREJj5ed5u0P704CMwlFSZ5gGR5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Carmen",
+          "credit": "Yvonne Blake",
+          "win": true,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "Hotel Danubio",
+          "credit": "Montse Sancho, Lourdes de Orduña",
+          "win": false,
+          "id": 161505,
+          "poster": "/titt0mRg3HUr1vyHq4cvmzHfCUa.jpg"
+        },
+        {
+          "title": "La gran aventura de Mortadelo y Filemón",
+          "credit": "Tatiana Hernández",
+          "win": false,
+          "id": 8980,
+          "poster": "/Mm4UfzE0HJVuzc7MEhKRhm3Bss.jpg"
+        },
+        {
+          "title": "Noviembre",
+          "credit": "Nereida Bonmati",
+          "win": false,
+          "id": 9775,
+          "poster": "/6K52ZhGL1XfD4Ds33WZIYHFpNum.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Carmen",
+          "credit": "Miguel Sesé, Natalia Sesé",
+          "win": false,
+          "id": 25911,
+          "poster": "/gIUzI8ZGTZkK3oB6TMXVpeHYeG1.jpg"
+        },
+        {
+          "title": "Hotel Danubio",
+          "credit": "Cristóbal Criado, Alicia López",
+          "win": false,
+          "id": 161505,
+          "poster": "/titt0mRg3HUr1vyHq4cvmzHfCUa.jpg"
+        },
+        {
+          "title": "La gran aventura de Mortadelo y Filemón",
+          "credit": "José Antonio Sánchez, Paquita Núñez",
+          "win": true,
+          "id": 8980,
+          "poster": "/Mm4UfzE0HJVuzc7MEhKRhm3Bss.jpg"
+        },
+        {
+          "title": "Noviembre",
+          "credit": "Karmele Soler, Francisco Rodríguez",
+          "win": false,
+          "id": 9775,
+          "poster": "/6K52ZhGL1XfD4Ds33WZIYHFpNum.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "La selva",
+          "credit": "Carlos Garrido, Silvio Darrin, Alicia Saavedra",
+          "win": false,
+          "id": 119374,
+          "poster": "/dh5vLBtEQbOJkM81X8z4Z9Hxnu9.jpg"
+        },
+        {
+          "title": "La vida mancha",
+          "credit": "Licio Marcos de Oliveira, Nacho Royo Villanova, Alfonso Pino, Alberto Pinto, José Manuel Morell",
+          "win": false,
+          "id": 115519,
+          "poster": "/sJlEnxoX6PdWplaslUKYXAuaNXe.jpg"
+        },
+        {
+          "title": "Más de mil cámaras velan por tu seguridad",
+          "credit": "Agustín Peinado, Carlos Garrido, Iván Mayoral, Rakel Fernánde",
+          "win": false,
+          "id": 185859,
+          "poster": "/qosgbzetFtyvdC0IqFq187wAPXh.jpg"
+        },
+        {
+          "title": "Te doy mis ojos",
+          "credit": "Eva Valiño, Pelayo Gutiérrez, Alfonso Pino, José Luis Crespo",
+          "win": true,
+          "id": 1418,
+          "poster": "/adFulnuC7AyhHK3qAOrvTiW0JpZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Al sur de Granada",
+          "credit": "Reyes Abades, Alfonso Nieto, Pablo Núñez",
+          "win": false,
+          "id": 80483,
+          "poster": "/1VPSnKILTTzAgIRX6Qq5RvNdpIT.jpg"
+        },
+        {
+          "title": "El refugio del mal",
+          "credit": "Reyes Abades, Jesús Pascual, José Rossi, José María Remacha",
+          "win": false,
+          "id": 119259,
+          "poster": "/AgXxuYmARTH0Xd8nCl9Vs0gVhl0.jpg"
+        },
+        {
+          "title": "La gran aventura de Mortadelo y Filemón",
+          "credit": "Felix Bergés, Raúl Romanillos, Pau Costa, Julio Navarro",
+          "win": true,
+          "id": 8980,
+          "poster": "/Mm4UfzE0HJVuzc7MEhKRhm3Bss.jpg"
+        },
+        {
+          "title": "Soldados de Salamina",
+          "credit": "Pedro Moreno, Alfonso Nieto, Emilio Ruiz del Río",
+          "win": false,
+          "id": 38086,
+          "poster": "/ycEljLoDhSHPFCHyLnlrP4dodBQ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "El Cid, la leyenda",
+          "credit": "Castelar Productions y Toon Factory",
+          "win": true,
+          "id": 44514,
+          "poster": "/njXWmrRDL39SuFNrTkSqSd3kvYB.jpg"
+        },
+        {
+          "title": "El embrujo del sur",
+          "credit": "Castelao Productions, Canal Sur Televisión, ETB, Lotura Films, Producciones Zig Zag",
+          "win": false,
+          "id": 257926,
+          "poster": "/jYcVIFwoFTXNUA52b2XmzrAvzoc.jpg"
+        },
+        {
+          "title": "Glup",
+          "credit": "Irusoin, Dibulitoon Studio, Planeta Junior",
+          "win": false,
+          "id": 116896,
+          "poster": "/4FrgmVLVwoxxDok34hlpsRSjKPV.jpg"
+        },
+        {
+          "title": "Los Reyes Magos",
+          "credit": "Animagic Studio, Carrere Group",
+          "win": false,
+          "id": 22503,
+          "poster": "/2wJsOE57uvtUUWinG9uQ8IOzT6X.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "La pelota vasca (La piel contra la piedra)",
+          "credit": "Alicia Produce",
+          "win": false,
+          "id": 2537,
+          "poster": "/8wN3uIKqtALYYLd7RRqK0KkRPL6.jpg"
+        },
+        {
+          "title": "Polígono sur. El arte de Las Tres Mil",
+          "credit": "Maestranza Films, Ideale Audience",
+          "win": false,
+          "id": 346640,
+          "poster": "/pUvfU4E3pGYgulCyruf0wQZRCQF.jpg"
+        },
+        {
+          "title": "Suite Habana",
+          "credit": "Wanda Visión, ICAIC",
+          "win": false,
+          "id": 85645,
+          "poster": "/lpr1kmuZTfThG9qLSNWMTrONnAs.jpg"
+        },
+        {
+          "title": "Un instante en la vida ajena",
+          "credit": "Cero en Conducta",
+          "win": true,
+          "id": 453112,
+          "poster": "/gbnd9gBXOozOS6d5hTB9wUOT6Vp.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Dogville",
+          "credit": "Lars von Trier",
+          "win": false,
+          "id": 553,
+          "poster": "/fvWcHU44Kn7L1Ve64ye2WQWA2tf.jpg"
+        },
+        {
+          "title": "Good Bye, Lenin!",
+          "credit": "Wolfgang Becker",
+          "win": true,
+          "id": 338,
+          "poster": "/32mQrRhkZofgMmGEHVNsTUHARWr.jpg"
+        },
+        {
+          "title": "La flor del mal",
+          "credit": "Claude Chabrol",
+          "win": false,
+          "id": 10930,
+          "poster": "/a7DX2NJeM5Wc6KQP1Hon4WHvUHG.jpg"
+        },
+        {
+          "title": "Soñadores",
+          "credit": "Bernardo Bertolucci",
+          "win": false,
+          "id": 1278,
+          "poster": "/rodHx4ps0AtxqQaEvhiOKxfWt4b.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Carisma",
+          "credit": "David Planell",
+          "win": false,
+          "id": 356194,
+          "poster": "/yQLkW70BnftghaWKyDQAjTG2rai.jpg"
+        },
+        {
+          "title": "En camas separadas",
+          "credit": "Javier Rebollo",
+          "win": false,
+          "id": 276147,
+          "poster": "/8tDqXQknfwef9TDOHzmSnNzdm98.jpg"
+        },
+        {
+          "title": "Exprés",
+          "credit": "Daniel Sánchez Arévalo",
+          "win": false,
+          "id": 329823,
+          "poster": "/7n0M6FcWZZV54AjfoinWydIVfHn.jpg"
+        },
+        {
+          "title": "Promoción, prohibida su venta",
+          "credit": "Luis Arribas",
+          "win": false,
+          "id": 1229102,
+          "poster": "/2tdp6WELpB6zqCsNcFkLisiB1cg.jpg"
+        },
+        {
+          "title": "Sueños",
+          "credit": "Daniel Guzmán",
+          "win": true,
+          "id": 339392,
+          "poster": "/okxMgqGVb6UyNZ0oQ0FfRN50pBr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Los niños del Nepal",
+          "credit": "Joan Soler y Javier Berrocal",
+          "win": true,
+          "id": 1229107,
+          "poster": "/hmglhsNEE0fPZ8MnjOsS2jxaRoj.jpg"
+        },
+        {
+          "title": "Yo soy de mi barrio",
+          "credit": "Juan Vicente Córdoba",
+          "win": false,
+          "id": 1229110,
+          "poster": "/xHrrRt7EWEZDJV2hhL0prgj9Op1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "A... mantis religiosa",
+          "credit": "Pablo Núñez y Antonio Ojeda",
+          "win": false,
+          "id": 1229113,
+          "poster": null
+        },
+        {
+          "title": "El desván",
+          "credit": "José Corral",
+          "win": false,
+          "id": 984603,
+          "poster": "/2DzLPKHE2dGcfQK7JgjblqzS84c.jpg"
+        },
+        {
+          "title": "La habitación inclinada",
+          "credit": "Pako Bagur, Freddy Córdoba e Iban José",
+          "win": false,
+          "id": 1229115,
+          "poster": null
+        },
+        {
+          "title": "Manipai",
+          "credit": "Jorge Dayas",
+          "win": false,
+          "id": 1229116,
+          "poster": null
+        },
+        {
+          "title": "Regaré con lágrimas tus pétalos",
+          "credit": "Juan Carlos Marí",
+          "win": true,
+          "id": 189336,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "El misterio del Trinidad",
+          "credit": "México, España",
+          "win": false,
+          "id": 189341,
+          "poster": "/27ZtvVPkJCsJ3d92NJVpjy0gUMp.jpg"
+        },
+        {
+          "title": "El viaje hacia el mar",
+          "credit": "Uruguay",
+          "win": false,
+          "id": 241390,
+          "poster": "/hxS0onV8KQnx73Y0ZG0B7U7EniV.jpg"
+        },
+        {
+          "title": "Historias mínimas",
+          "credit": "Argentina",
+          "win": true,
+          "id": 51378,
+          "poster": "/dD27iIMNImAnGlSs7OroS0lvV95.jpg"
+        },
+        {
+          "title": "Suite Habana",
+          "credit": "España, Cuba",
+          "win": false,
+          "id": 85645,
+          "poster": "/lpr1kmuZTfThG9qLSNWMTrONnAs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Héctor Alterio",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

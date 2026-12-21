@@ -1,0 +1,580 @@
+{
+  "year": 1993,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Fernando Trueba P.C., Lolafilms, S.A.",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Altube Filmeak, Origen P.C.",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "Jamón, jamón",
+          "credit": "Lolafilms, Ovideo, TV",
+          "win": false,
+          "id": 4507,
+          "poster": "/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Fernando Trueba",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Pedro Olea",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "Jamón, jamón",
+          "credit": "Bigas Luna",
+          "win": false,
+          "id": 4507,
+          "poster": "/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Acción mutante",
+          "credit": "Álex de la Iglesia",
+          "win": false,
+          "id": 25466,
+          "poster": "/t4srw6JlV0VWYi41bldHM3s0c3o.jpg"
+        },
+        {
+          "title": "Sublet (Realquiler)",
+          "credit": "Chus Gutiérrez",
+          "win": false,
+          "id": 341165,
+          "poster": "/jnKr9K899ALdF0jjXpMXwbo9dPI.jpg"
+        },
+        {
+          "title": "Vacas",
+          "credit": "Julio Medem",
+          "win": true,
+          "id": 2441,
+          "poster": "/j9c3HPCwuPGfFNHzjt0taANaC78.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Fernando Trueba José Luis García Sánchez, Rafael Azcona",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Jamón, jamón",
+          "credit": "Cuca Canals, Bigas Luna",
+          "win": false,
+          "id": 4507,
+          "poster": "/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg"
+        },
+        {
+          "title": "Vacas",
+          "credit": "Julio Medem, Michel Gaztambide",
+          "win": false,
+          "id": 2441,
+          "poster": "/j9c3HPCwuPGfFNHzjt0taANaC78.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El laberinto griego",
+          "credit": "Manuel Vázquez Montalbán, Rafael Alcázar",
+          "win": false,
+          "id": 461668,
+          "poster": "/7mxaJEkWpqZFDfShrs20S9YRz9O.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Antonio Larreta, Arturo Pérez Reverte, Francisco Prada, Pedro Olea",
+          "win": true,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "Yo me bajo en la próxima ¿y usted?",
+          "credit": "Adolfo Marsillach",
+          "win": false,
+          "id": 189285,
+          "poster": "/q9WgGliosj1JkxxMDx60DtUmd1V.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Antoine Duhamel",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "José Nieto",
+          "win": true,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "Vacas",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 2441,
+          "poster": "/j9c3HPCwuPGfFNHzjt0taANaC78.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Jorge Sanz",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Jamón, jamón",
+          "credit": "Javier Bardem",
+          "win": false,
+          "id": 4507,
+          "poster": "/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg"
+        },
+        {
+          "title": "La marrana",
+          "credit": "Alfredo Landa",
+          "win": true,
+          "id": 75503,
+          "poster": "/sXEi4JeKzvCgTX2rFtKU5FHFhXW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Ariadna Gil",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Assumpta Serna",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "Jamón, jamón",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 4507,
+          "poster": "/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Fernando Fernán-Gómez",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Belle époque",
+          "credit": "Gabino Diego",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Orquesta Club Virginia",
+          "credit": "Enrique San Francisco",
+          "win": false,
+          "id": 166047,
+          "poster": "/qJxuW3kwzyouijpx64qLqDSEcl1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Chus Lampreave",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Belle époque",
+          "credit": "Mary Carmen Ramírez",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Demasiado corazón",
+          "credit": "Pastora Vega",
+          "win": false,
+          "id": 189284,
+          "poster": "/lJN8nTZKuVzZ5RIFd21ixNR9AGB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Acción mutante",
+          "credit": "Esther García",
+          "win": true,
+          "id": 25466,
+          "poster": "/t4srw6JlV0VWYi41bldHM3s0c3o.jpg"
+        },
+        {
+          "title": "Belle époque",
+          "credit": "Cristina Huete",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Antonio Guillén Rey",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "José Luis Alcaine",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Alfredo F. Mayo",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "La marrana",
+          "credit": "Hans Burmann",
+          "win": false,
+          "id": 75503,
+          "poster": "/sXEi4JeKzvCgTX2rFtKU5FHFhXW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Acción mutante",
+          "credit": "Pablo Blanco",
+          "win": false,
+          "id": 25466,
+          "poster": "/t4srw6JlV0VWYi41bldHM3s0c3o.jpg"
+        },
+        {
+          "title": "Belle époque",
+          "credit": "Carmen Frías",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Acción mutante",
+          "credit": "José Luis Arrizabalaga",
+          "win": false,
+          "id": 25466,
+          "poster": "/t4srw6JlV0VWYi41bldHM3s0c3o.jpg"
+        },
+        {
+          "title": "Belle époque",
+          "credit": "Juan Botella",
+          "win": true,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Luis \"Koldo\" Vallés",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Lala Huete",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Javier Artiñano",
+          "win": true,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        },
+        {
+          "title": "La reina anónima",
+          "credit": "Yvonne Blake",
+          "win": false,
+          "id": 126098,
+          "poster": "/zr7YpHrDrEP1C77VMM8jbnw4UFb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Acción mutante",
+          "credit": "Paca Almenara",
+          "win": true,
+          "id": 25466,
+          "poster": "/t4srw6JlV0VWYi41bldHM3s0c3o.jpg"
+        },
+        {
+          "title": "Belle époque",
+          "credit": "Ana Ferreira, Ana Lorena",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "El maestro de esgrima",
+          "credit": "Josefa Morales, Romana González",
+          "win": false,
+          "id": 17430,
+          "poster": "/vJtoBz4UrDVF1LKHptRIwwGHUNb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Belle époque",
+          "credit": "Alfonso Pino Georges Prat",
+          "win": false,
+          "id": 2470,
+          "poster": "/Aeiy8R2cTm15WaosWpnFIOxetCJ.jpg"
+        },
+        {
+          "title": "Jamón, jamón",
+          "credit": "Miguel Rejas Ricard Casals",
+          "win": false,
+          "id": 4507,
+          "poster": "/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg"
+        },
+        {
+          "title": "Orquesta Club Virginia",
+          "credit": "Gilles Ortion, José Antonio Bermúdez, Julio Recuero, Enrique Molinero",
+          "win": true,
+          "id": 166047,
+          "poster": "/qJxuW3kwzyouijpx64qLqDSEcl1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Acción mutante",
+          "credit": "Bernard André le Boette, Emilio Ruiz del Río, Hipólito Cantero, Jean-Baptiste Bonetto, Olivier Gleyze, Yves Domenjoud",
+          "win": true,
+          "id": 25466,
+          "poster": "/t4srw6JlV0VWYi41bldHM3s0c3o.jpg"
+        },
+        {
+          "title": "Demasiado corazón",
+          "credit": "Lee Wilson",
+          "win": false,
+          "id": 189284,
+          "poster": "/lJN8nTZKuVzZ5RIFd21ixNR9AGB.jpg"
+        },
+        {
+          "title": "Vacas",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 2441,
+          "poster": "/j9c3HPCwuPGfFNHzjt0taANaC78.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Agenda oculta",
+          "credit": "Ken Loach",
+          "win": false,
+          "id": 47869,
+          "poster": "/1D5QyuZCn8qJBIaA3s1r4UhJuui.jpg"
+        },
+        {
+          "title": "Indochina",
+          "credit": "Régis Wargnier",
+          "win": true,
+          "id": 2731,
+          "poster": "/bSF9CzK2CBd3Ldv13uAdrmluLN2.jpg"
+        },
+        {
+          "title": "Riff-Raff",
+          "credit": "Ken Loach",
+          "win": false,
+          "id": 59058,
+          "poster": "/tcbDaVAWf3lWRPdgf3xGLc0yj5O.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "El columpio",
+          "credit": "Álvaro Fernández Armero",
+          "win": true,
+          "id": 71802,
+          "poster": "/eGZzmKIPR3nCPpJgJJsnMiAxo2n.jpg"
+        },
+        {
+          "title": "Huntza",
+          "credit": "Antonio Conesa",
+          "win": false,
+          "id": 801304,
+          "poster": "/mShTGhaRYeW48gYWNdQNgy653dY.jpg"
+        },
+        {
+          "title": "Oro en la pared",
+          "credit": "Jesús Delgado",
+          "win": false,
+          "id": 632981,
+          "poster": "/wv4HawWTpsj5X9ohyTiaWe5M3Le.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Manualidades",
+          "credit": "Santiago Lorenzo",
+          "win": false,
+          "id": 347415,
+          "poster": "/n0pyApWuoK6llTMNN1Wn4REKnhO.jpg"
+        },
+        {
+          "title": "Primer acorde",
+          "credit": "Ramiro Gómez",
+          "win": true,
+          "id": 1227215,
+          "poster": "/7R9xGd7RzKl49ufzKaIUwnhLQYB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Como agua para chocolate",
+          "credit": "México",
+          "win": false,
+          "id": 18183,
+          "poster": "/bBToqYouLBaoojtC6AyRNeFcQoV.jpg"
+        },
+        {
+          "title": "Disparen a matar",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 134178,
+          "poster": "/vXNvGQdVZVWpmzTWItVA697Hajb.jpg"
+        },
+        {
+          "title": "Un lugar en el mundo",
+          "credit": "Argentina",
+          "win": true,
+          "id": 32635,
+          "poster": "/6mZ5HWapYvTdA1ABNaSLZFqnoW7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Manuel Mur Oti",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

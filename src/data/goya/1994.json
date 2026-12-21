@@ -1,0 +1,601 @@
+{
+  "year": 1994,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Intruso",
+          "credit": "Pedro Costa Producciones",
+          "win": false,
+          "id": 89443,
+          "poster": "/jN76ROhkdXG7oBJlb0AzHZ83ZyD.jpg"
+        },
+        {
+          "title": "Sombras en una batalla",
+          "credit": "Cayo Largo Films",
+          "win": false,
+          "id": 189290,
+          "poster": "/rNwXoegjFuQYOdXwID6m3AMPGwg.jpg"
+        },
+        {
+          "title": "Todos a la cárcel",
+          "credit": "Sogetel, Central De Producciones Audiovisuales, Antea Films",
+          "win": true,
+          "id": 99902,
+          "poster": "/bB9cIOMKVxCROACoofnysPpy9cG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Intruso",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 89443,
+          "poster": "/jN76ROhkdXG7oBJlb0AzHZ83ZyD.jpg"
+        },
+        {
+          "title": "La madre muerta",
+          "credit": "Juanma Bajo Ulloa",
+          "win": false,
+          "id": 115470,
+          "poster": "/yTJOnRONDc0Csb7uoCaN5JQakrD.jpg"
+        },
+        {
+          "title": "Todos a la cárcel",
+          "credit": "Luis García Berlanga",
+          "win": true,
+          "id": 99902,
+          "poster": "/bB9cIOMKVxCROACoofnysPpy9cG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Ciénaga",
+          "credit": "José Ángel Bohollo",
+          "win": false,
+          "id": 581792,
+          "poster": "/coU2nFsbpZL5Wat3mXAADOgViIy.jpg"
+        },
+        {
+          "title": "Los años oscuros",
+          "credit": "Arantxa Lazkano",
+          "win": false,
+          "id": 581789,
+          "poster": "/35wwZoO6uAlUezTHbH0egwHkDl0.jpg"
+        },
+        {
+          "title": "Mi hermano del alma",
+          "credit": "Mariano Barroso",
+          "win": true,
+          "id": 115661,
+          "poster": "/4PA2TiSL8RUG7Vp21rs1a90Uwc2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Madregilda",
+          "credit": "Ángel Fernández Santos y Francisco Regueiro",
+          "win": false,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        },
+        {
+          "title": "Sombras en una batalla",
+          "credit": "Mario Camus",
+          "win": true,
+          "id": 189290,
+          "poster": "/rNwXoegjFuQYOdXwID6m3AMPGwg.jpg"
+        },
+        {
+          "title": "Todos a la cárcel",
+          "credit": "Jorge Berlanga y Luis García Berlanga",
+          "win": false,
+          "id": 99902,
+          "poster": "/bB9cIOMKVxCROACoofnysPpy9cG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El amante bilingüe",
+          "credit": "Vicente Aranda",
+          "win": false,
+          "id": 81482,
+          "poster": "/y4MPdVHGq5M4buriaCWVtZRqNGM.jpg"
+        },
+        {
+          "title": "La fiebre del oro",
+          "credit": "Guillem Jordi Graells , Gonzalo Herralde",
+          "win": false,
+          "id": 364881,
+          "poster": "/nBxkONe2Qh1KFEmlxS97rYODHvu.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "José Luis García Sánchez, Rafael Azcona",
+          "win": true,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Intruso",
+          "credit": "José Nieto",
+          "win": false,
+          "id": 89443,
+          "poster": "/jN76ROhkdXG7oBJlb0AzHZ83ZyD.jpg"
+        },
+        {
+          "title": "La ardilla roja",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 2444,
+          "poster": "/nkxhgltHGA5Gcuaf79TLM5csSrL.jpg"
+        },
+        {
+          "title": "¿Por qué lo llaman amor cuando quieren decir sexo?",
+          "credit": "Manolo Tena",
+          "win": false,
+          "id": 71796,
+          "poster": "/ywPlQjcxdpvrrgSegEUJjAeH3fV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Huevos de oro",
+          "credit": "Javier Bardem",
+          "win": false,
+          "id": 47707,
+          "poster": "/2wxZTo2GZCiEmo6NIFxtqichly4.jpg"
+        },
+        {
+          "title": "Intruso",
+          "credit": "Imanol Arias",
+          "win": false,
+          "id": 89443,
+          "poster": "/jN76ROhkdXG7oBJlb0AzHZ83ZyD.jpg"
+        },
+        {
+          "title": "Madregilda",
+          "credit": "Juan Echanove",
+          "win": true,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "Verónica Forqué",
+          "win": true,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "La ardilla roja",
+          "credit": "Emma Suárez",
+          "win": false,
+          "id": 2444,
+          "poster": "/nkxhgltHGA5Gcuaf79TLM5csSrL.jpg"
+        },
+        {
+          "title": "Sombras en una batalla",
+          "credit": "Carmen Maura",
+          "win": false,
+          "id": 189290,
+          "poster": "/rNwXoegjFuQYOdXwID6m3AMPGwg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Mi hermano del alma",
+          "credit": "Juan Echanove",
+          "win": false,
+          "id": 115661,
+          "poster": "/4PA2TiSL8RUG7Vp21rs1a90Uwc2.jpg"
+        },
+        {
+          "title": "Sombras en una batalla",
+          "credit": "Fernando Valverde",
+          "win": true,
+          "id": 189290,
+          "poster": "/rNwXoegjFuQYOdXwID6m3AMPGwg.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "Javier Gurruchaga",
+          "win": false,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "Rossy de Palma",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "La ardilla roja",
+          "credit": "María Barranco",
+          "win": false,
+          "id": 2444,
+          "poster": "/nkxhgltHGA5Gcuaf79TLM5csSrL.jpg"
+        },
+        {
+          "title": "¿Por qué lo llaman amor cuando quieren decir sexo?",
+          "credit": "Rosa María Sardá",
+          "win": true,
+          "id": 71796,
+          "poster": "/ywPlQjcxdpvrrgSegEUJjAeH3fV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "Esther García",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "José Luis García Arrojo",
+          "win": true,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        },
+        {
+          "title": "Todos a la cárcel",
+          "credit": "Ricardo García Arrojo",
+          "win": false,
+          "id": 99902,
+          "poster": "/bB9cIOMKVxCROACoofnysPpy9cG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El pájaro de la felicidad",
+          "credit": "José Luis Alcaine",
+          "win": true,
+          "id": 167777,
+          "poster": "/fXF1PcNwjFRKdEZnzW9KdzMw2gs.jpg"
+        },
+        {
+          "title": "La madre muerta",
+          "credit": "Javier Aguirresarobe",
+          "win": false,
+          "id": 115470,
+          "poster": "/yTJOnRONDc0Csb7uoCaN5JQakrD.jpg"
+        },
+        {
+          "title": "Madregilda",
+          "credit": "José Luis López-Linares",
+          "win": false,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Intruso",
+          "credit": "Teresa Font",
+          "win": false,
+          "id": 89443,
+          "poster": "/jN76ROhkdXG7oBJlb0AzHZ83ZyD.jpg"
+        },
+        {
+          "title": "La madre muerta",
+          "credit": "Pablo Blanco",
+          "win": false,
+          "id": 115470,
+          "poster": "/yTJOnRONDc0Csb7uoCaN5JQakrD.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "Pablo del Amo",
+          "win": true,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "Alain Bainée, Javier Fernández",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "Madregilda",
+          "credit": "Luis \"Koldo\" Vallés",
+          "win": false,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "Félix Murcia",
+          "win": true,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "José María de Cossío",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "Madregilda",
+          "credit": "Gumersindo Andrés",
+          "win": false,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "Andrea D´Odorico",
+          "win": true,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "Gregorio Ros, Jesús Moncusi",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "Madregilda",
+          "credit": "María del Mar Paradela, Odile Fourquin",
+          "win": false,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        },
+        {
+          "title": "Tirano Banderas",
+          "credit": "Magdalena Álvarez, Solange Aumaitre",
+          "win": true,
+          "id": 189291,
+          "poster": "/aqkbZqmW7Vwkp9OnidyM1u3CKsF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El pájaro de la felicidad",
+          "credit": "Carlos Faruolo",
+          "win": false,
+          "id": 167777,
+          "poster": "/fXF1PcNwjFRKdEZnzW9KdzMw2gs.jpg"
+        },
+        {
+          "title": "Kika",
+          "credit": "Graham V. Hartstone, Jean-Paul Mugel",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "Todos a la cárcel",
+          "credit": "Alberto Herena, Daniel Goldstein, Enrique Quintana, Gilles Ortion, Manuel Cora",
+          "win": true,
+          "id": 99902,
+          "poster": "/bB9cIOMKVxCROACoofnysPpy9cG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Kika",
+          "credit": "Jean-Baptiste Bonetto, Olivier Gleyre, Yves Domenjoud",
+          "win": false,
+          "id": 8223,
+          "poster": "/nAm01v9fkwkesTh8Gev9AuAEg0K.jpg"
+        },
+        {
+          "title": "La madre muerta",
+          "credit": "Hipólito Cantero",
+          "win": true,
+          "id": 115470,
+          "poster": "/yTJOnRONDc0Csb7uoCaN5JQakrD.jpg"
+        },
+        {
+          "title": "Madregilda",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 193028,
+          "poster": "/YIEKMpjZuIY8jKlbbEOqBkWjeU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Juego de lágrimas",
+          "credit": "Neil Jordan",
+          "win": false,
+          "id": 11386,
+          "poster": "/lYxwV0lL28j7JjOPtKcxJ1Byiud.jpg"
+        },
+        {
+          "title": "Los amigos de Peter",
+          "credit": "Kenneth Branagh",
+          "win": false,
+          "id": 11790,
+          "poster": "/g1bSYA735yGImnAHcbiMBD9jx1F.jpg"
+        },
+        {
+          "title": "Tres colores: Azul",
+          "credit": "Krzysztof Kieslowski",
+          "win": true,
+          "id": 108,
+          "poster": "/acF0MZyMhe1svIxp17xxIstPIqi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Cita con Alberto",
+          "credit": "Josu Bilbao",
+          "win": false,
+          "id": 1227228,
+          "poster": "/n3BBiSVMRsMEH6tcM0MgXwrsIF1.jpg"
+        },
+        {
+          "title": "Ivorsi",
+          "credit": "Josep María Canyameras",
+          "win": false,
+          "id": 1227231,
+          "poster": "/zotxN6dkv3KYKwr8TgqadVBcTUN.jpg"
+        },
+        {
+          "title": "Maldita suerte",
+          "credit": "José María Borrell",
+          "win": false,
+          "id": 1227235,
+          "poster": "/wINNOq3ByUT0gcTwHi2Oub0fsc2.jpg"
+        },
+        {
+          "title": "Perturbado",
+          "credit": "Santiago Segura",
+          "win": true,
+          "id": 738515,
+          "poster": "/ja175X1v3bkEKjlOmmP2JyY6tES.jpg"
+        },
+        {
+          "title": "Quien mal anda mal acaba",
+          "credit": "Carles Sans",
+          "win": false,
+          "id": 1227239,
+          "poster": "/omx1zFhcvhaE6g5bvXdTSN7sdvF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "El largo viaje de Rústico",
+          "credit": "Rolando Díaz",
+          "win": false,
+          "id": 1227245,
+          "poster": "/dGBd9940bVRnsTiCNawNgy53yDF.jpg"
+        },
+        {
+          "title": "Verano en la universidad",
+          "credit": "Nacho Faerna",
+          "win": true,
+          "id": 1227247,
+          "poster": "/vDrxWFalXPotF8oETtq2hKMwosD.jpg"
+        },
+        {
+          "title": "Walter Peralta",
+          "credit": "Jordi Mollá",
+          "win": false,
+          "id": 1227250,
+          "poster": "/5MuoriO0rke597WoUi5qTeTI5Ik.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Gatica, el mono",
+          "credit": "Argentina",
+          "win": true,
+          "id": 37061,
+          "poster": "/lcgIbWjfmQYWPNyJxy9WdSmE2Zp.jpg"
+        },
+        {
+          "title": "Golpes a mi puerta",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 329444,
+          "poster": "/aBiJ85O65rxL1nAwbODp2u2NCEY.jpg"
+        },
+        {
+          "title": "Johnny 100 pesos",
+          "credit": "Chile, México",
+          "win": false,
+          "id": 49688,
+          "poster": "/nLvLJ0HmRvhQtJ2MD7Edjew2Pcf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Tony Leblanc",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

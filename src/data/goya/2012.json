@@ -1,0 +1,932 @@
+{
+  "year": 2012,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Eter Pictures, A.I.E., Nix Films, A.I.E., Arcadia Motion Pictures(Andrés Santana/ Ibon Cormenzana ), Manto Films, A.I.E.",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "El Deseo D.A. S.L.U.(Agustín Almodóvar y Esther García)",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Maestranza Films, S.L.(Antonio Pérez Pérez), Mirada Sur, S.L.",
+          "win": false,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Telecinco Cinema, S.A.U.(Alvaro Augustin), Lazona(Gonzalo Salazar-Simpson), Manto Films, A.I.E.",
+          "win": true,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Mateo Gil",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Benito Zambrano",
+          "win": false,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Enrique Urbizu",
+          "win": true,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "De tu ventana a la mía",
+          "credit": "Paula Ortiz",
+          "win": false,
+          "id": 85452,
+          "poster": "/80Z1XgeQoseTk6C4FaXM3o92lK0.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Kike Maíllo",
+          "win": true,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "Maktub",
+          "credit": "Paco Arango",
+          "win": false,
+          "id": 80277,
+          "poster": "/jGCqZkmHl8I3VmgmoKvu2JTbQPG.jpg"
+        },
+        {
+          "title": "Verbo",
+          "credit": "Eduardo Chapero-Jackson",
+          "win": false,
+          "id": 79754,
+          "poster": "/eMFPmIspEtu9i4n5xz8J2QtJdHO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Miguel Barros",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Aintza Serra, Cristina Clemente, Martí Roca, Sergi Belbel",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "Midnight in Paris",
+          "credit": "Woody Allen",
+          "win": false,
+          "id": 59436,
+          "poster": "/paDvLnSZyrDoUVRrUZPjB19zJQZ.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Enrique Urbizu, Michel Gaztambide",
+          "win": true,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Arrugas",
+          "credit": "Ignacio Ferreras, Paco Roca, Rosanna Cecchini, Ángel de la Cruz",
+          "win": true,
+          "id": 85444,
+          "poster": "/dA64qc5gE9EQXhE99Zk4lTaoXci.jpg"
+        },
+        {
+          "title": "Katmandú. Un espejo en el cielo",
+          "credit": "Iciar Bollain",
+          "win": false,
+          "id": 85457,
+          "poster": "/pi3MbVp95H0bdSWq3weqRFWqnIJ.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Benito Zambrano, Ignacio del Moral",
+          "win": false,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Lucio Godoy",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Evgueni Galperine, Sacha Galperine",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Mario de Benito",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "De tu ventana a la mía",
+          "credit": "Debajo del limón - Compositores: Paula Ortiz, Avshalom Caspi, Pachi García \"Alis\"",
+          "win": false,
+          "id": 85452,
+          "poster": "/80Z1XgeQoseTk6C4FaXM3o92lK0.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Nana de la hierbabuena - Compositor: Carmen Agredano",
+          "win": true,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "Maktub",
+          "credit": "Nuestra playa eres tú - Compositores: Jorge Pérez Quintero, Borja Jiménez Mérida, Patricio Martín Díaz",
+          "win": false,
+          "id": 80277,
+          "poster": "/jGCqZkmHl8I3VmgmoKvu2JTbQPG.jpg"
+        },
+        {
+          "title": "Verbo",
+          "credit": "Verbo - Compositores: Pascal Gaigne, Ignacio Fornés \"Nach\"",
+          "win": false,
+          "id": 79754,
+          "poster": "/eMFPmIspEtu9i4n5xz8J2QtJdHO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Eva",
+          "credit": "Daniel Brühl",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Antonio Banderas",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "Mientras duermes",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 77495,
+          "poster": "/aDi56oSNirZStVwgl8R12nkQrIk.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Jose Coronado",
+          "win": true,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Katmandú. Un espejo en el cielo",
+          "credit": "Verónica Echegui",
+          "win": false,
+          "id": 85457,
+          "poster": "/pi3MbVp95H0bdSWq3weqRFWqnIJ.jpg"
+        },
+        {
+          "title": "La chispa de la vida",
+          "credit": "Salma Hayek",
+          "win": false,
+          "id": 84797,
+          "poster": "/fc2uI5IKFmDIahnAkjne6bAxp2I.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Elena Anaya",
+          "win": true,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Inma Cuesta",
+          "win": false,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "23-F La película",
+          "credit": "Juan Diego",
+          "win": false,
+          "id": 101411,
+          "poster": "/lpw6c7nRpO40NgPiNn3J9YjSn8l.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Lluís Homar",
+          "win": true,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Juanjo Artero",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        },
+        {
+          "title": "Primos",
+          "credit": "Raúl Arévalo",
+          "win": false,
+          "id": 56647,
+          "poster": "/mPZj6Uym4xCxADxkuWSKKEV5azf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "De tu ventana a la mía",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 85452,
+          "poster": "/80Z1XgeQoseTk6C4FaXM3o92lK0.jpg"
+        },
+        {
+          "title": "Intruders",
+          "credit": "Pilar López de Ayala",
+          "win": false,
+          "id": 63207,
+          "poster": "/erGjRCwzKOGHxJ32fR5ObGYtBBK.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Ana Wagener",
+          "win": true,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "Maktub",
+          "credit": "Goya Toledo",
+          "win": false,
+          "id": 80277,
+          "poster": "/jGCqZkmHl8I3VmgmoKvu2JTbQPG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "La chispa de la vida",
+          "credit": "José Mota",
+          "win": false,
+          "id": 84797,
+          "poster": "/fc2uI5IKFmDIahnAkjne6bAxp2I.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Jan Cornet",
+          "win": true,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "Marc Clotet",
+          "win": false,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "Primos",
+          "credit": "Adrián Lastra",
+          "win": false,
+          "id": 56647,
+          "poster": "/mPZj6Uym4xCxADxkuWSKKEV5azf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "La piel que habito",
+          "credit": "Blanca Suárez",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "María León",
+          "win": true,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "No tengas miedo",
+          "credit": "Michelle Jenner",
+          "win": false,
+          "id": 73738,
+          "poster": "/vdfMOxxbNtKkOr7DcTfJCOUyaNk.jpg"
+        },
+        {
+          "title": "Verbo",
+          "credit": "Alba García",
+          "win": false,
+          "id": 79754,
+          "poster": "/eMFPmIspEtu9i4n5xz8J2QtJdHO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Andrés Santana",
+          "win": true,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Toni Carrizosa",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Toni Novella",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Paloma Molina",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Juan Antonio Ruiz Anchía",
+          "win": true,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Arnau Valls Colomer",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Unax Mendía",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "David Gallart",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Elena Ruiz",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Pablo Blanco",
+          "win": true,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Juan Pedro de Gaspar",
+          "win": true,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Laia Colet",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Antxon Gómez",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Antón Laguna",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Clara Bilbao",
+          "win": true,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Paco Delgado",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "La voz dormida",
+          "credit": "María José Iglesias García",
+          "win": false,
+          "id": 79745,
+          "poster": "/8lZkChW71KsJlhypnsbKwaYP05d.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Patricia Monné",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Ana López-Puigcerver, Belén López-Puigcerver",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Concha Rodríguez, Jesús Martos",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Karmele Soler, David Martí, Manolo Carretero",
+          "win": true,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Montse Boqueras, Nacho Díaz, Sergio Pérez",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Blackthorn. Sin destino",
+          "credit": "Daniel Fontrodona, Marc Orts, Fabiola Ordoyo",
+          "win": false,
+          "id": 68818,
+          "poster": "/A94eAAGONYoHsb1AzjHkhkhu106.jpg"
+        },
+        {
+          "title": "Eva",
+          "credit": "Jordi Rossinyol, Oriol Tarragó, Marc Orts",
+          "win": false,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Iván Marín, Marc Orts, Pelayo Gutiérrez",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Licio Marcos de Oliveira, Ignacio Royo-Villanova, Ignacio Royo-Villanova",
+          "win": true,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Eva",
+          "credit": "Arturo Balseiro, Lluís Castells",
+          "win": true,
+          "id": 77561,
+          "poster": "/fYGf09qvwGmebnQJ4C58wp2Zwtv.jpg"
+        },
+        {
+          "title": "Intruders",
+          "credit": "Raúl Romanillos, David Heras Luengo",
+          "win": false,
+          "id": 63207,
+          "poster": "/erGjRCwzKOGHxJ32fR5ObGYtBBK.jpg"
+        },
+        {
+          "title": "La piel que habito",
+          "credit": "Reyes Abades, Eduardo Díaz",
+          "win": false,
+          "id": 63311,
+          "poster": "/sW6pB4C674TDMhFcBXDbz7L0ppO.jpg"
+        },
+        {
+          "title": "No habrá paz para los malvados",
+          "credit": "Raúl Romanillos, Chema Remacha",
+          "win": false,
+          "id": 76013,
+          "poster": "/zdq1EUJ8q47XCJJo9z7a3bK2QRu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Arrugas",
+          "credit": "Perro Verde Films(Manuel Cristobal), Elephant in the Black Box(Enrique Aguirrezabala), Cromosoma, S.A.(Oriol Ivern)",
+          "win": true,
+          "id": 85444,
+          "poster": "/dA64qc5gE9EQXhE99Zk4lTaoXci.jpg"
+        },
+        {
+          "title": "Carthago Nova",
+          "credit": "Fundación Integra(Pedro Flores García), Fundación Integra de Murcia",
+          "win": false,
+          "id": 231194,
+          "poster": "/x4cFE51e03DADHNhQJzsGshgNzl.jpg"
+        },
+        {
+          "title": "Papá, soy una zombi",
+          "credit": "Abra Prod S.L.(Joxe Portela), Digital Dreams S.L.(Beñat Beitia)",
+          "win": false,
+          "id": 89247,
+          "poster": "/rqA1DzWrheUQRvKAmkm4ftXehvA.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "30 años de oscuridad",
+          "credit": "La Claqueta PC (Olmo Figueredo González-Quevedo), Pizzel 3D(Enrique Fernández Guzmán), Irusoin(Fernando Larrondo)",
+          "win": false,
+          "id": 119609,
+          "poster": "/5QOcPr5PuZLOjLpvv01cQIJAYRc.jpg"
+        },
+        {
+          "title": "El cuaderno de barro",
+          "credit": "Tusitala Producciones Cinematográficas(Luisa Matienzo), Bord Cadre Films, Televisión Española, S.A.",
+          "win": false,
+          "id": 132053,
+          "poster": "/n8KzwLMmBDGjodItf2W4cxG7JTK.jpg"
+        },
+        {
+          "title": "Escuchando al Juez Garzón",
+          "credit": "Miss Wasabi Films(Isabel Coixet)",
+          "win": true,
+          "id": 79302,
+          "poster": "/Acl97fzGcak8B5Od2qa7vtUHGc1.jpg"
+        },
+        {
+          "title": "Morente",
+          "credit": "Ircania Producciones del Sur, S.L.(Emilio Ruíz Barrachina)",
+          "win": false,
+          "id": 167436,
+          "poster": "/y2IFZCNtzfrNRvvfAMVjVfJxQd1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Boleto al paraíso",
+          "credit": "Cuba",
+          "win": false,
+          "id": 92407,
+          "poster": "/rvrSZ4nerSoQCUZ4Z6Al5iJjEwY.jpg"
+        },
+        {
+          "title": "Miss Bala",
+          "credit": "México",
+          "win": false,
+          "id": 77635,
+          "poster": "/b3sSssMYkOoCghxOFxYPm58kdfJ.jpg"
+        },
+        {
+          "title": "Un cuento chino",
+          "credit": "Argentina - España",
+          "win": true,
+          "id": 67884,
+          "poster": "/aol93ghyDZqgc1s9WnlQlUmwHp3.jpg"
+        },
+        {
+          "title": "Violeta se fue a los cielos",
+          "credit": "Chile",
+          "win": false,
+          "id": 80717,
+          "poster": "/s6R2q7tIqEF7W4p5YIK3t7CQrOa.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Jane Eyre",
+          "credit": "Cary Fukunaga",
+          "win": false,
+          "id": 38684,
+          "poster": "/lARvVNx7r19UAYSFLuSgh06mfMx.jpg"
+        },
+        {
+          "title": "Melancolía",
+          "credit": "Lars von Trier",
+          "win": false,
+          "id": 62215,
+          "poster": "/bJJmeU3s1xnvUNRM2SGIEzjZReY.jpg"
+        },
+        {
+          "title": "The Artist",
+          "credit": "Michel Hazanavicius",
+          "win": true,
+          "id": 74643,
+          "poster": "/1Es8PPKkReOjf32SAFxlXoOJSwK.jpg"
+        },
+        {
+          "title": "Un dios salvaje",
+          "credit": "Roman Polanski",
+          "win": false,
+          "id": 72113,
+          "poster": "/mHbO1Q6aphUz3QProHMd143J8eC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "El barco pirata",
+          "credit": "Fernando Trullols",
+          "win": true,
+          "id": 614183,
+          "poster": "/dPZf45EXZPkVFJ2RdlKtGe3rH5u.jpg"
+        },
+        {
+          "title": "El premio",
+          "credit": "Elías León Siminiani",
+          "win": false,
+          "id": 369446,
+          "poster": "/zVK2WDPHUXRbbuOywmyStDsGW5X.jpg"
+        },
+        {
+          "title": "Matar a un niño",
+          "credit": "José Esteban Alenda, César Esteban Alenda",
+          "win": false,
+          "id": 346327,
+          "poster": "/iw3HVx0cgN6vk4SZVsoNDQkxHoX.jpg"
+        },
+        {
+          "title": "Meine Liebe",
+          "credit": "Ricardo Steinberg, Laura Pousa",
+          "win": false,
+          "id": 1230706,
+          "poster": "/kwuke1MbCYpnq65AHUHVybo2Vhc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Alma",
+          "credit": "José Javier Pérez Prieto",
+          "win": false,
+          "id": 1230703,
+          "poster": "/tPaIVDue1nDAz7A7RFF4PdzusGw.jpg"
+        },
+        {
+          "title": "Nuevos tiempos",
+          "credit": "Jorge Dorado",
+          "win": false,
+          "id": 1230698,
+          "poster": "/nR5MQwj1pdU8uxsLFy9E28LCZdu.jpg"
+        },
+        {
+          "title": "Regreso a Viridiana",
+          "credit": "Pedro González Bermúdez",
+          "win": true,
+          "id": 216979,
+          "poster": "/dQYt5gW3zY8eo3rTYMf0rqgMoam.jpg"
+        },
+        {
+          "title": "Virgen negra",
+          "credit": "Raúl de la Fuente",
+          "win": false,
+          "id": 1230695,
+          "poster": "/g3TY0wYUohyfpKfd6AV66FNhH9m.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Birdboy",
+          "credit": "Pedro Rivero, Alberto Vázquez Rico",
+          "win": true,
+          "id": 444980,
+          "poster": "/uoH84xjB21fOBebOLhf0d3ZW2Pc.jpg"
+        },
+        {
+          "title": "Ella",
+          "credit": "Juan Montes de Oca",
+          "win": false,
+          "id": 1230689,
+          "poster": null
+        },
+        {
+          "title": "Rosa",
+          "credit": "Jesús Orellana",
+          "win": false,
+          "id": 78807,
+          "poster": "/5MZvtvh1DySLBN8YnsCFGY3lxEw.jpg"
+        },
+        {
+          "title": "Zeinek Gehiago Iraun",
+          "credit": "Gregorio Muro",
+          "win": false,
+          "id": 320711,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Josefina Molina",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

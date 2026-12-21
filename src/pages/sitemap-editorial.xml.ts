@@ -1,3 +1,4 @@
+import { prizePaths } from '../lib/goya';
 import type { APIRoute } from 'astro';
 import { locales, localizePath, type Lang } from '../i18n/ui';
 import { publishedArticles } from '../lib/articles';
@@ -20,7 +21,7 @@ export const prerender = false;
 // (lib/articles.ts). Todo esto existe traducido en los cinco idiomas.
 
 /** Secciones SSR públicas (sin prefijo de idioma; '' es la portada). */
-export const SECCIONES = ['', 'articles', 'estrenos', 'archive', 'library', 'films', 'awards', 'timeline', 'cines', 'foro', 'year'];
+export const SECCIONES = ['', 'articles', 'estrenos', 'archive', 'magazines', 'library', 'films', 'awards', 'timeline', 'cines', 'foro', 'year'];
 
 const LANGS = Object.keys(locales) as Lang[];
 
@@ -33,6 +34,7 @@ export const GET: APIRoute = ({ site }) => {
   };
 
   const urls: SitemapUrl[] = [
+    ...prizePaths.flatMap(p => entradas(`awards/${p}`)),
     ...SECCIONES.flatMap((s) => entradas(s)),
     ...publishedArticles().flatMap((a) => entradas(`articles/${a.slug}`, new Date(`${a.date}T09:00:00Z`))),
     ...dossiers.flatMap((d) => entradas(`dossiers/${d.slug}`)),

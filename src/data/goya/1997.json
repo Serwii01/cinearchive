@@ -1,0 +1,665 @@
+{
+  "year": 1997,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Bwana",
+          "credit": "Origen P.C., Aurum S.A., Cartel S.A.",
+          "win": false,
+          "id": 102754,
+          "poster": "/kAQ5eX1DD2pn5IfyBuHmLyvjZe9.jpg"
+        },
+        {
+          "title": "El perro del hortelano",
+          "credit": "Enrique Cerezo Producciones Cinematográficas, Cartel, Lolafilms",
+          "win": false,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Las Producciones del Escorpión",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Bwana",
+          "credit": "Imanol Uribe",
+          "win": false,
+          "id": 102754,
+          "poster": "/kAQ5eX1DD2pn5IfyBuHmLyvjZe9.jpg"
+        },
+        {
+          "title": "El perro del hortelano",
+          "credit": "Pilar Miró",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Tierra",
+          "credit": "Julio Medem",
+          "win": false,
+          "id": 2460,
+          "poster": "/r12u3yyhjlt335dVTXoh6DJvVTU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "La buena vida",
+          "credit": "David Trueba",
+          "win": false,
+          "id": 47366,
+          "poster": "/mmPlMg1RcxXDYrIc4psZUsJYfus.jpg"
+        },
+        {
+          "title": "Más que amor, frenesí",
+          "credit": "Alfonso Albacete, Miguel Bardem, David Menkes",
+          "win": false,
+          "id": 79474,
+          "poster": "/gCwweCzKk8Ex4W5lUlUUm63SnkI.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Alejandro Amenábar",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Cosas que nunca te dije",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 110909,
+          "poster": "/i9dNRzA9F1gNGXcrnKyeyVQtqNb.jpg"
+        },
+        {
+          "title": "La buena vida",
+          "credit": "David Trueba",
+          "win": false,
+          "id": 47366,
+          "poster": "/mmPlMg1RcxXDYrIc4psZUsJYfus.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Alejandro Amenábar",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Pilar Miró, Rafael Pérez Sierra",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Más allá del jardín",
+          "credit": "Mario Camus",
+          "win": false,
+          "id": 159766,
+          "poster": "/ydq4053FlJ31yILR09GQ29JNT6v.jpg"
+        },
+        {
+          "title": "Tranvía a la Malvarrosa",
+          "credit": "José Luis García Sánchez, Rafael Azcona",
+          "win": false,
+          "id": 111496,
+          "poster": "/n78UrMvVCwuuzog3HlkYPKLrdUx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "José Nieto",
+          "win": false,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "El último viaje de Robert Rylands",
+          "credit": "Ángel Illarramendi",
+          "win": false,
+          "id": 102490,
+          "poster": "/fQT6RblCy3lOX7cAsFTGL9H2h0Z.jpg"
+        },
+        {
+          "title": "Tierra",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 2460,
+          "poster": "/r12u3yyhjlt335dVTXoh6DJvVTU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Como un relámpago",
+          "credit": "Santiago Ramos",
+          "win": true,
+          "id": 186714,
+          "poster": "/dZLZVyA067f1I03jjU6TdBJv232.jpg"
+        },
+        {
+          "title": "El perro del hortelano",
+          "credit": "Carmelo Gómez",
+          "win": false,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Two Much",
+          "credit": "Antonio Banderas",
+          "win": false,
+          "id": 46029,
+          "poster": "/gnRWEnpkNxVVgKDpUTfks6ctoEB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Emma Suárez",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Más allá del jardín",
+          "credit": "Concha Velasco",
+          "win": false,
+          "id": 159766,
+          "poster": "/ydq4053FlJ31yILR09GQ29JNT6v.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Ana Torrent",
+          "win": false,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "La buena vida",
+          "credit": "Luis Cuenca",
+          "win": true,
+          "id": 47366,
+          "poster": "/mmPlMg1RcxXDYrIc4psZUsJYfus.jpg"
+        },
+        {
+          "title": "La Celestina",
+          "credit": "Jordi Mollà",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        },
+        {
+          "title": "La Celestina",
+          "credit": "Nancho Novo",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "La Celestina",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        },
+        {
+          "title": "Libertarias",
+          "credit": "Loles león",
+          "win": false,
+          "id": 58097,
+          "poster": "/k9HiiZRNS6N0PnUM7Wyeo5cspEn.jpg"
+        },
+        {
+          "title": "Más allá del jardín",
+          "credit": "Mary Carrillo",
+          "win": true,
+          "id": 159766,
+          "poster": "/ydq4053FlJ31yILR09GQ29JNT6v.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Bwana",
+          "credit": "Emilio Buale",
+          "win": false,
+          "id": 102754,
+          "poster": "/kAQ5eX1DD2pn5IfyBuHmLyvjZe9.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Fele Martínez",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        },
+        {
+          "title": "Tranvía a la Malvarrosa",
+          "credit": "Liberto Rabal",
+          "win": false,
+          "id": 111496,
+          "poster": "/n78UrMvVCwuuzog3HlkYPKLrdUx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "La buena vida",
+          "credit": "Lucía Jiménez",
+          "win": false,
+          "id": 47366,
+          "poster": "/mmPlMg1RcxXDYrIc4psZUsJYfus.jpg"
+        },
+        {
+          "title": "Más allá del jardín",
+          "credit": "Ingrid Rubio",
+          "win": true,
+          "id": 159766,
+          "poster": "/ydq4053FlJ31yILR09GQ29JNT6v.jpg"
+        },
+        {
+          "title": "Tierra",
+          "credit": "Silke",
+          "win": false,
+          "id": 2460,
+          "poster": "/r12u3yyhjlt335dVTXoh6DJvVTU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Libertarias",
+          "credit": "Luis Gutiérrez",
+          "win": false,
+          "id": 58097,
+          "poster": "/k9HiiZRNS6N0PnUM7Wyeo5cspEn.jpg"
+        },
+        {
+          "title": "Más allá del jardín",
+          "credit": "Carmen Martínez",
+          "win": false,
+          "id": 159766,
+          "poster": "/ydq4053FlJ31yILR09GQ29JNT6v.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Emiliano Otegui",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Javier Aguirresarobe",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "La Celestina",
+          "credit": "José Luis López-Linares",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        },
+        {
+          "title": "Tranvía a la Malvarrosa",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 111496,
+          "poster": "/n78UrMvVCwuuzog3HlkYPKLrdUx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Asaltar los cielos",
+          "credit": "Fidel Collados, Pablo Blanco",
+          "win": false,
+          "id": 260050,
+          "poster": "/aXYXD4qlSIVi4L5Q9EPZPO0QXqS.jpg"
+        },
+        {
+          "title": "El perro del hortelano",
+          "credit": "Pablo del Amo",
+          "win": false,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "María Elena Sáinz de Rozas",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Félix Murcia",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "La Celestina",
+          "credit": "Ana Alvargonzález",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        },
+        {
+          "title": "Tranvía a la Malvarrosa",
+          "credit": "Pierre-Louis Thévenet",
+          "win": false,
+          "id": 111496,
+          "poster": "/n78UrMvVCwuuzog3HlkYPKLrdUx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Pedro Moreno",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "La Celestina",
+          "credit": "Gerardo Vera, Sonia Grande",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        },
+        {
+          "title": "Libertarias",
+          "credit": "Javier Artiñano",
+          "win": false,
+          "id": 58097,
+          "poster": "/k9HiiZRNS6N0PnUM7Wyeo5cspEn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Esther Martín, Juan Pedro Hernández, Mercedes Paradela",
+          "win": true,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "La Celestina",
+          "credit": "Alicia López Medina, Paca Almenara",
+          "win": false,
+          "id": 136726,
+          "poster": "/qUDbwyhC19V8OgZgzOF45DHyt1f.jpg"
+        },
+        {
+          "title": "Libertarias",
+          "credit": "Ana Lozano, Esther Martín, Juan Pedro Hernández, Manuel García",
+          "win": false,
+          "id": 58097,
+          "poster": "/k9HiiZRNS6N0PnUM7Wyeo5cspEn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El perro del hortelano",
+          "credit": "Antonio Bloc,h Carlos Faruolo, Ray Gillon",
+          "win": false,
+          "id": 41005,
+          "poster": "/7xWF2h7GA0Fkch2jwmeGHX9sYRi.jpg"
+        },
+        {
+          "title": "Libertarias",
+          "credit": "Carlos Faruolo, Ray Gillon, Ricard Casals",
+          "win": false,
+          "id": 58097,
+          "poster": "/k9HiiZRNS6N0PnUM7Wyeo5cspEn.jpg"
+        },
+        {
+          "title": "Tesis",
+          "credit": "Alfonso Pino, Daniel Goldstein, Ricardo Steinberg",
+          "win": true,
+          "id": 9299,
+          "poster": "/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "La lengua asesina",
+          "credit": "Jonathan Stuart, Marcus Wookey, Patrick Vigne",
+          "win": false,
+          "id": 36271,
+          "poster": "/2vU7WXkjbnR2fvDENoYLmrTO0fR.jpg"
+        },
+        {
+          "title": "Libertarias",
+          "credit": "Reyes Abades",
+          "win": false,
+          "id": 58097,
+          "poster": "/k9HiiZRNS6N0PnUM7Wyeo5cspEn.jpg"
+        },
+        {
+          "title": "Tierra",
+          "credit": "Ignacio Sanz Pastor, Reyes Abades",
+          "win": true,
+          "id": 2460,
+          "poster": "/r12u3yyhjlt335dVTXoh6DJvVTU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "La mirada de Ulises",
+          "credit": "Theo Angelopoulos",
+          "win": false,
+          "id": 22549,
+          "poster": "/rzZZsqE0fbN6t2JRXsiRzWh5oJx.jpg"
+        },
+        {
+          "title": "Rompiendo las olas",
+          "credit": "Lars von Trier",
+          "win": false,
+          "id": 145,
+          "poster": "/hb7ksXgZrWuO4u4AIaJKz5aIh2e.jpg"
+        },
+        {
+          "title": "Secretos y mentiras",
+          "credit": "Mike Leigh",
+          "win": true,
+          "id": 11159,
+          "poster": "/zETSgsWXpOIsJjpCl8UoxcJqPlX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "David",
+          "credit": "Carles Sans",
+          "win": false,
+          "id": 1227325,
+          "poster": "/pWcqZ0qnd1GNXPC2BnGuPdZbDCY.jpg"
+        },
+        {
+          "title": "El tren de las ocho",
+          "credit": "Esteban Requejo",
+          "win": false,
+          "id": 1227329,
+          "poster": "/xv8Z2ZM4ROwsnUeyOrh5p3ndWgV.jpg"
+        },
+        {
+          "title": "Esposados",
+          "credit": "Juan Carlos Fresnadillo",
+          "win": false,
+          "id": 186701,
+          "poster": "/cd3POjxUrh8KI52OumjJquE4Vym.jpg"
+        },
+        {
+          "title": "La gotera",
+          "credit": "Jorge Sánchez Cabezudo y Eduardo Giménez Rojo \"Grojo\"",
+          "win": false,
+          "id": 496950,
+          "poster": "/wZMMChJBzDKAkB10PdVPlLcaHYy.jpg"
+        },
+        {
+          "title": "La viga",
+          "credit": "Roberto Lázaro",
+          "win": true,
+          "id": 1227335,
+          "poster": "/avpPWgZnTeALpKBy3ObjsP4fLvO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Virgen de la alegría",
+          "credit": "José Manuel Campos",
+          "win": true,
+          "id": 1227339,
+          "poster": "/qrQcHhqJejMc1Dt2n9Um3cjgFv5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Esclavos de mi poder",
+          "credit": "Mercedes Gaspar",
+          "win": false,
+          "id": 1227340,
+          "poster": "/q7GKS4F64uDMkFYMHqNMqI50G9z.jpg"
+        },
+        {
+          "title": "Mater gloriosa",
+          "credit": "Armando Pereda",
+          "win": false,
+          "id": 1227341,
+          "poster": "/z5COztI0KAHpDm4pvwOg5lg4KgX.jpg"
+        },
+        {
+          "title": "Pregunta por mí",
+          "credit": "Begoña Vicario",
+          "win": true,
+          "id": 1227343,
+          "poster": "/QXowvlzY1O1nX9FduJn3yzQp6n.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Pon tu pensamiento en mí",
+          "credit": "Cuba, México",
+          "win": false,
+          "id": 341551,
+          "poster": "/3UR4FIHZjmfWPigyZGVC9K5Jlsg.jpg"
+        },
+        {
+          "title": "Sin remitente",
+          "credit": "México",
+          "win": false,
+          "id": 203950,
+          "poster": "/na7RPhAPEeq0Z0VoBhqkgJRlIhr.jpg"
+        },
+        {
+          "title": "Sol de otoño",
+          "credit": "Argentina",
+          "win": true,
+          "id": 143989,
+          "poster": "/cQ6gS1CAk1QAvjgApDrmjkSfhRi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Miguel Picazo",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

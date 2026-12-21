@@ -1,0 +1,535 @@
+{
+  "year": 1991,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "El Deseo, S.A.",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Iberoamericana Films Ellepi Films",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Elías Querejeta Producciones cinematográficas",
+          "win": false,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Carlos Saura",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Montxo Armendáriz",
+          "win": false,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Boom, Boom",
+          "credit": "Rosa Vergés",
+          "win": true,
+          "id": 365476,
+          "poster": "/eSGbuuftkc2wCrwrq4eb8NnQpHf.jpg"
+        },
+        {
+          "title": "Contra el viento",
+          "credit": "Paco Periñán",
+          "win": false,
+          "id": 417943,
+          "poster": "/CBwNvydAij5fORCmvMGbBcqaI4.jpg"
+        },
+        {
+          "title": "Ovejas negras",
+          "credit": "José María Carreño",
+          "win": false,
+          "id": 452385,
+          "poster": "/yC2Xt9vqWzOkOoqNL8smFcpQXCW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "A solas contigo",
+          "credit": "Agustín Díaz Yanes, Eduardo Calvo, Manolo Matji",
+          "win": false,
+          "id": 189282,
+          "poster": "/nW2XWULVuNMuQjACXhC8dLnBN3q.jpg"
+        },
+        {
+          "title": "¡Átame!",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Montxo Armendáriz",
+          "win": true,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Carlos Saura, Rafael Azcona",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "La sombra del ciprés es alargada",
+          "credit": "Luis Alcoriza",
+          "win": false,
+          "id": 112943,
+          "poster": "/rJhoSzKQYmKiKSZUX462o2Iqv9j.jpg"
+        },
+        {
+          "title": "Las edades de Lulú",
+          "credit": "Bigas Luna, Almudena Grandes",
+          "win": false,
+          "id": 53932,
+          "poster": "/zwQrgqrMSqidARZrquEjQ10T8bX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Ennio Morricone",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Alejandro Massó",
+          "win": false,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Lo más natural",
+          "credit": "José Nieto",
+          "win": true,
+          "id": 189283,
+          "poster": "/9ZXMhi2Rh6PkcOJvE20vFDeS3ca.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "A solas contigo",
+          "credit": "Imanol Arias",
+          "win": false,
+          "id": 189282,
+          "poster": "/nW2XWULVuNMuQjACXhC8dLnBN3q.jpg"
+        },
+        {
+          "title": "¡Átame!",
+          "credit": "Antonio Banderas",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Andrés Pajares",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Carmen Maura",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Lo más natural",
+          "credit": "Charo López",
+          "win": false,
+          "id": 189283,
+          "poster": "/9ZXMhi2Rh6PkcOJvE20vFDeS3ca.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "A solas contigo",
+          "credit": "Juan Echanove",
+          "win": false,
+          "id": 189282,
+          "poster": "/nW2XWULVuNMuQjACXhC8dLnBN3q.jpg"
+        },
+        {
+          "title": "¡Átame!",
+          "credit": "Francisco Rabal",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Gabino Diego",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Loles León",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "Contra el viento",
+          "credit": "Rosario Flores",
+          "win": false,
+          "id": 417943,
+          "poster": "/CBwNvydAij5fORCmvMGbBcqaI4.jpg"
+        },
+        {
+          "title": "Las edades de Lulú",
+          "credit": "María Barranco",
+          "win": true,
+          "id": 53932,
+          "poster": "/zwQrgqrMSqidARZrquEjQ10T8bX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Esther García",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Víctor Albarrán",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Primitivo Álvaro",
+          "win": false,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Alfredo F. Mayo",
+          "win": true,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Pablo del Amo",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Rori Sáinz de Rozas",
+          "win": false,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Ferrán Sánchez",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Rafael Palmero",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Lo más natural",
+          "credit": "Rafael Palmero",
+          "win": false,
+          "id": 189283,
+          "poster": "/9ZXMhi2Rh6PkcOJvE20vFDeS3ca.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "José María de Cossío",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Mercedes Sánchez Rau, Rafael Palmero",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Yo soy esa",
+          "credit": "José María García Montes, Lina Montero, María Luisa Zabala",
+          "win": false,
+          "id": 365296,
+          "poster": "/mMeQCMuOAvTUlPKT1P0oPSiUGGZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Jesús Moncusi, Juan Pedro Hernández",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "José Antonio Sánchez, Paquita Núñez",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Yo soy esa",
+          "credit": "Juan Pedro Hernández, Leonardo Strafacio",
+          "win": false,
+          "id": 365296,
+          "poster": "/mMeQCMuOAvTUlPKT1P0oPSiUGGZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "¡Átame!",
+          "credit": "Daniel Goldstein, Ricardo Steinberg",
+          "win": false,
+          "id": 2469,
+          "poster": "/2xCjXPl90IRx0emvBAoj3ikfB6q.jpg"
+        },
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Alfonso Pino, Gilles Ortion",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Eduardo Fernández, Pierre Lorraine",
+          "win": false,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "¡Ay, Carmela!",
+          "credit": "Reyes Abades",
+          "win": true,
+          "id": 41806,
+          "poster": "/bxJ1QpzC0XVgG6Z3iWdCn9oI5vt.jpg"
+        },
+        {
+          "title": "Don Juan, mi querido fantasma",
+          "credit": "Carlos Santos, Juan Ramón Molina",
+          "win": false,
+          "id": 95994,
+          "poster": "/6w0dJXZ3UTcKX2iWSUN9C9J3stF.jpg"
+        },
+        {
+          "title": "Las cartas de Alou",
+          "credit": "Juan Ramón Molina, Reyes Abades",
+          "win": false,
+          "id": 95613,
+          "poster": "/uYmmhYQnwfmJfaQvXM2h1oKMdtq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje",
+      "entries": [
+        {
+          "title": "Blanco o negro",
+          "credit": "Andrés Sáenz de Heredia",
+          "win": true,
+          "id": 1174010,
+          "poster": "/95CfJCEvEffqNqsAIRKi1i9X20r.jpg"
+        },
+        {
+          "title": "El viaje del agua",
+          "credit": "Nacho Pérez, Jesús Ruiz y Gracia Querejeta",
+          "win": true,
+          "id": 793581,
+          "poster": "/nYNVCalk8xQmlcQeBWyOYolpeRH.jpg"
+        },
+        {
+          "title": "Indefenso",
+          "credit": "Jesús R. Delgado",
+          "win": false,
+          "id": 1226879,
+          "poster": "/x2bLHpxwBgLM5ymjSMjWySy2SuU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Caídos del cielo",
+          "credit": "Perú, España",
+          "win": true,
+          "id": 273247,
+          "poster": "/jCU8AJ8SFAULrLjRSwolO9ZI1t1.jpg"
+        },
+        {
+          "title": "Caluga o menta",
+          "credit": "Chile",
+          "win": false,
+          "id": 238262,
+          "poster": "/n7YtI2UgiWFIJU7ftw11Csapd26.jpg"
+        },
+        {
+          "title": "María Antonia",
+          "credit": "Cuba",
+          "win": false,
+          "id": 420444,
+          "poster": "/2XEJwjLauSFKFiJ5Z8sMekih44u.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Enrique Alarcón",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

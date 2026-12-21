@@ -27,13 +27,11 @@ describe('sharedTtl', () => {
     expect(sharedTtl('/')).toBe(600);
   });
 
-  it('no lista rutas que en realidad son redirecciones', () => {
-    // /awards, /glossary, /timeline y /library redirigen a secciones de /archive:
-    // no son páginas y no deben aparecer en la lista (comprobado contra el
-    // servidor construido). Cachearlas no rompería nada, pero engaña al que lea.
-    for (const p of ['/awards', '/glossary', '/timeline', '/library']) {
-      expect(sharedTtl(p)).toBeNull();
+  it('cachea las secciones independientes del archivo y el palmarés', () => {
+    for (const p of ['/awards', '/awards/goya/2026', '/magazines', '/timeline', '/library']) {
+      expect(sharedTtl(p)).toBe(3600);
     }
+    expect(sharedTtl('/glossary')).toBeNull();
     expect(sharedTtl('/archive')).toBe(600);
   });
 

@@ -26,7 +26,7 @@ describe('enlaces a fichas con su URL definitiva', () => {
   });
 
   it('las listas que enlazaban con otro título usan la URL definitiva', () => {
-    for (const p of ['film/[slug]', 'person/[id]', 'estrenos', 'discover', 'films/index', 'archive/index', 'index']) {
+    for (const p of ['film/[slug]', 'person/[id]', 'estrenos', 'discover', 'films/index', 'timeline', 'awards/[...path]', 'index']) {
       const src = readFileSync(`src/pages/[...lang]/${p}.astro`, 'utf8');
       expect(src, p).toContain('savedTitles(');
     }

@@ -1,307 +1,78 @@
 ---
-export const prerender = false; // la cronología resuelve títulos vía getFilmsBrief
+export const prerender = false;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
-import IssueCard from '../../../components/IssueCard.astro';
-import JournalCard from '../../../components/JournalCard.astro';
-import { periodicals, journals } from '../../../lib/periodicals';
+import { normalizeLang, useTranslations, localizePath } from '../../../i18n/ui';
+import { pdFilms, pdTitle, pdThumbUrl } from '../../../lib/pdfilms';
+import { periodicals, coverUrl } from '../../../lib/periodicals';
 import { books, bookCoverUrl } from '../../../lib/library';
-import { sortedGlossary, timeline, movementName, movementDesc } from '../../../lib/reference';
-import { awards, awardName, awardNote } from '../../../lib/awards';
-import { getFilmsBrief } from '../../../lib/films';
-import { normalizeLang, useTranslations, localizePath, type Lang } from '../../../i18n/ui';
-import { filmSlug } from '../../../lib/slug';
+import { glossary, timeline } from '../../../lib/reference';
+import { getMovements } from '../../../lib/movements';
 import { entrada } from '../../../lib/novedades';
 
 const lang = normalizeLang(Astro.params.lang);
 const t = useTranslations(lang);
-
-// De la más antigua a la más nueva: el fondo del archivo es la prensa de
-// dominio público de los años diez a los cincuenta. Al revés, la primera
-// pantalla eran doce Jump Cut seguidos y parecía otra hemeroteca.
-const issues = periodicals.slice().sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
-const decades = [...new Set(issues.map((i) => Math.floor(i.year / 10) * 10))].sort((a, b) => b - a);
-const libItems = books.slice().sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
-const issueCountries = [...new Set(issues.map((i) => i.country))].sort((a, b) => a.localeCompare(b, 'es'));
-const libDecades = [...new Set(libItems.map((b) => Math.floor(b.year / 10) * 10))].sort((a, b) => a - b);
-const libLangs = [...new Set(libItems.map((b) => b.lang))].sort();
-const langName: Record<string, string> = { es: 'Español', en: 'English', fr: 'Français' };
-const selectCls = 'border border-ink bg-white px-2 py-1 font-mono text-meta-data text-ink focus:bg-film-white focus:outline-none';
-const decada = (y: number) => String(Math.floor(y / 10) * 10);
-const terms = sortedGlossary(lang);
-
-const allIds = [...new Set(timeline.flatMap((m) => m.keyFilms))];
-const briefs = await getFilmsBrief(allIds, lang);
-// El palmarés trae el título en inglés: con él, el enlace redirigía a la ficha en castellano.
-const titulosEnlaces = await savedTitles([...allIds, ...awards.flatMap((a) => a.winners.map((w) => w.tmdbId ?? 0))]);
-
-const sections: { id?: string; href?: string; label: string }[] = [
-  { id: 'hemeroteca', label: t('archive.title') },
-  { id: 'biblioteca', label: t('nav.library') },
-  { href: localizePath(lang, 'glossary'), label: t('nav.glossary') },
-  { href: localizePath(lang, 'aprender'), label: t('learn.nav') },
-  { id: 'cronologia', label: t('nav.timeline') },
-  { id: 'palmares', label: t('nav.awards') },
+const url = (path: string) => localizePath(lang, path);
+const groups = [
+  { title: t('archive.funds'), items: [
+    { path: 'cinema', title: t('nav.cinema'), count: pdFilms.length, image: pdThumbUrl('sherlock-jr-buster-keaton-1924') },
+    { path: 'magazines', title: t('archive.title'), count: periodicals.length, image: coverUrl('photoplay3133movi') },
+    { path: 'library', title: t('nav.library'), count: books.length, image: bookCoverUrl('artofmovingpictu00lind') },
+  ] },
+  { title: t('archive.reference'), items: [
+    { path: 'atlas', title: t('nav.atlas'), count: getMovements(lang).length, image: '' },
+    { path: 'timeline', title: t('nav.timeline'), count: timeline.length, image: '' },
+    { path: 'glossary', title: t('nav.glossary'), count: glossary.length, image: '' },
+  ] },
 ];
+const recent = [
+  ...pdFilms.map(x => ({ date: entrada(x), title: pdTitle(x, lang), path: 'cinema/' + x.id, image: pdThumbUrl(x.id), label: t('nav.cinema') })),
+  ...periodicals.map(x => ({ date: entrada(x), title: [x.title, x.issue].filter(Boolean).join(' · '), path: 'archive/' + x.id, image: coverUrl(x.id), label: t('archive.title') })),
+  ...books.map(x => ({ date: entrada(x), title: x.title, path: 'library/' + x.id, image: bookCoverUrl(x.id), label: t('nav.library') })),
+].filter(x => x.date).sort((a,b) => b.date.localeCompare(a.date)).slice(0,6);
 ---
-
 <BaseLayout title={t('nav.archive')} description={t('archive.umbrella')}>
   <section class="frame py-8 md:py-12">
-    <header class="border-b border-ink pb-6">
-      <span class="label">{t('nav.archive')}</span>
-      <h1 class="mt-3 text-display-mobile md:text-display-lg">{t('nav.archive')}</h1>
-      <p class="mt-4 max-w-2xl text-body-lg text-charcoal">{t('archive.umbrella')}</p>
-      <nav class="mt-6 flex flex-wrap gap-2" aria-label={t('nav.archive')}>
-        {sections.map((s) => (
-          <a href={s.href ?? `#${s.id}`} class="label border border-ink px-3 py-1 no-underline transition-colors hover:bg-ink hover:text-white">{s.label}</a>
-        ))}
-      </nav>
-    </header>
-
-    {/* ── HEMEROTECA ── */}
-    <details open id="hemeroteca" class="arch border-t-2 border-ink">
-      <summary class="arch-sum"><span class="arch-arrow">▸</span><h2 class="text-headline-lg text-ink">{t('archive.title')} <span class="label">· {issues.length}</span></h2></summary>
-      <div class="pb-10">
-        {/* Filtros: los de Cine abierto (texto, desplegables, orden, cuántas se ven
-            y quitar filtros), con el estado en la URL (h-q, h-pais…). Ver lib/ui/filtros.ts. */}
-        <form id="h-filtros" class="flex flex-wrap items-end gap-3" role="search">
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.search')}</span>
-            <input name="q" type="search" autocomplete="off" placeholder={t('archive.searchIssues')} class={`${selectCls} w-64 max-w-full py-1.5`} /></label>
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.filterType')}</span>
-            <select name="type" class={selectCls}>
-              <option value="">{t('archive.all')}</option><option value="magazine">{t('archive.type.magazine')}</option><option value="newspaper">{t('archive.type.newspaper')}</option>
-            </select></label>
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.filterDecade')}</span>
-            <select name="decada" class={selectCls}>
-              <option value="">{t('archive.all')}</option>{decades.map((d) => <option value={d}>{d}s</option>)}
-            </select></label>
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.filterLang')}</span>
-            <select name="lang" class={selectCls}>
-              <option value="">{t('archive.all')}</option><option value="es">Español</option><option value="en">English</option><option value="fr">Français</option>
-            </select></label>
-          <label class="flex flex-col gap-1"><span class="label">{t('cinema.filterCountry')}</span>
-            <select name="pais" class={selectCls}>
-              <option value="">{t('archive.all')}</option>{issueCountries.map((c) => <option value={c}>{c}</option>)}
-            </select></label>
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.sort')}</span>
-            <select name="orden" class={selectCls}>
-              <option value="old">{t('archive.sort.old')}</option><option value="new">{t('archive.sort.new')}</option><option value="added">{t('archive.sort.added')}</option><option value="title">{t('archive.sort.title')}</option>
-            </select></label>
-          <button id="h-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
-          <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="h-n">{issues.length}</span> / {issues.length}</p>
-        </form>
-        <div id="issue-grid" class="mt-6 ruled ruled-slots border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:4]">
-          {issues.map((item, i) => (
-            <div
-              data-idx={i}
-              data-search={`${item.title} ${item.issue ?? ''} ${item.publisher ?? ''} ${item.year}`}
-              data-type={item.type}
-              data-decada={decada(item.year)}
-              data-lang={item.lang}
-              data-pais={item.country}
-              data-year={item.year}
-              data-title={item.title}
-              data-alta={entrada(item)}
-              data-pos={periodicals.indexOf(item)}
-            ><IssueCard item={item} lang={lang} /></div>
+    <h1 class="text-display-mobile md:text-display-lg">{t('nav.archive')}</h1>
+    <p class="mt-3 max-w-2xl text-body-lg text-charcoal">{t('archive.umbrella')}</p>
+    {groups.map(group => (
+      <section class="mt-8">
+        <h2 class="label mb-3 text-ink">{group.title}</h2>
+        <div class="ruled ruled-slots border border-ink md:[--cols:3] [--cols:1]">
+          {group.items.map(item => (
+            <a href={url(item.path)} class="group flex flex-col bg-surface no-underline hover:bg-film-white">
+              {item.image && <div class="h-36 overflow-hidden border-b border-ink lg:h-52">
+                <img src={item.image} alt="" class="h-full w-full object-cover object-[50%_25%] grayscale-[35%] group-hover:grayscale-0" />
+              </div>}
+              <div class="flex flex-wrap items-baseline gap-2 p-4">
+                <h3 class="text-headline-lg text-ink">{item.title}</h3>
+                <span class="label">{item.count}</span>
+                <span class="ml-auto text-ochre-dim" aria-hidden="true">→</span>
+              </div>
+            </a>
           ))}
         </div>
-        <p id="issue-empty" class="mt-8 hidden font-mono text-body-md text-muted">{t('archive.empty')}</p>
-        <p class="mt-6 font-mono text-meta-data text-muted">{t('archive.credit')}</p>
-
-        <div class="mt-12 border-t border-ink pt-8">
-          <h3 class="text-headline-md text-ink">{t('archive.current')} <span class="label">· {journals.length}</span></h3>
-          <p class="mt-2 max-w-2xl text-body-md text-charcoal">{t('archive.currentIntro')}</p>
-          <div class="mt-6 ruled ruled-flow border border-ink sm:[--cols:2] lg:[--cols:3]">
-            {journals.map((j) => <JournalCard item={j} lang={lang} />)}
-          </div>
-          <p class="mt-4 font-mono text-meta-data text-muted">{t('archive.currentCredit')}</p>
-        </div>
+      </section>
+    ))}
+    {recent.length > 0 && <section class="mt-10">
+      <h2 class="label mb-3 text-ink">{t('archive.latest')}</h2>
+      <div class="ruled ruled-flow border border-ink [--cols:2] md:[--cols:3] lg:[--cols:6]">
+        {recent.map(item => <a href={url(item.path)} class="bg-surface p-3 no-underline hover:bg-film-white">
+          <img class="mb-3 aspect-[3/4] w-full object-cover object-top" loading="lazy" src={'/cinema/mini'+item.image} alt="" />
+          <span class="label">{item.label}</span>
+          <h3 class="mt-1 text-headline-md text-ink">{item.title}</h3>
+        </a>)}
       </div>
-    </details>
-
-    {/* ── BIBLIOTECA ── */}
-    <details open id="biblioteca" class="arch border-t-2 border-ink">
-      <summary class="arch-sum"><span class="arch-arrow">▸</span><h2 class="text-headline-lg text-ink">{t('nav.library')} <span class="label">· {libItems.length}</span></h2></summary>
-      <div class="pb-10">
-        <p class="max-w-2xl text-body-md text-charcoal">{t('library.intro')}</p>
-        <form id="b-filtros" class="mt-4 flex flex-wrap items-end gap-3" role="search">
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.search')}</span>
-            <input name="q" type="search" autocomplete="off" placeholder={t('archive.searchLib')} class={`${selectCls} w-64 max-w-full py-1.5`} /></label>
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.filterDecade')}</span>
-            <select name="decada" class={selectCls}>
-              <option value="">{t('archive.all')}</option>{libDecades.map((d) => <option value={d}>{d}s</option>)}
-            </select></label>
-          {libLangs.length > 1 && (
-            <label class="flex flex-col gap-1"><span class="label">{t('archive.filterLang')}</span>
-              <select name="lang" class={selectCls}>
-                <option value="">{t('archive.all')}</option>{libLangs.map((l) => <option value={l}>{langName[l] ?? l}</option>)}
-              </select></label>
-          )}
-          <label class="flex flex-col gap-1"><span class="label">{t('archive.sort')}</span>
-            <select name="orden" class={selectCls}>
-              <option value="old">{t('archive.sort.old')}</option><option value="new">{t('archive.sort.new')}</option><option value="added">{t('archive.sort.added')}</option><option value="title">{t('archive.sort.title')}</option><option value="author">{t('archive.sort.author')}</option>
-            </select></label>
-          <button id="b-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
-          <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="b-n">{libItems.length}</span> / {libItems.length}</p>
-        </form>
-        <div id="lib-grid" class="mt-6 ruled ruled-slots border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:4]">
-          {libItems.map((b, i) => (
-            <article
-              class="ajusta-titulo group flex h-full flex-col bg-surface"
-              data-idx={i}
-              data-search={`${b.title} ${b.author} ${b.year}`}
-              data-decada={decada(b.year)}
-              data-lang={b.lang}
-              data-year={b.year}
-              data-title={b.title}
-              data-author={b.author}
-              data-alta={entrada(b)}
-              data-pos={books.indexOf(b)}
-            >
-              <a href={localizePath(lang, `library/${b.id}`)} class="flex h-full flex-col no-underline">
-                <div class="flex items-center justify-between border-b border-ink px-3 py-2"><span class="label">{t('cinema.publicDomain')}</span><span class="font-mono text-meta-data text-muted">{b.year}</span></div>
-                <div class="aspect-[3/4] overflow-hidden border-b border-ink bg-charcoal">
-                  {/* alt vacío: el título ya va en el texto de al lado; con alt, el lector de pantalla lo repetiría. */}
-                  <img src={bookCoverUrl(b.id)} srcset={`/cinema/mini${bookCoverUrl(b.id)} 400w, ${bookCoverUrl(b.id)} 600w`} sizes="auto, (min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover object-top" /></div>
-                <div class="flex flex-1 flex-col p-3"><h3 class="font-display text-headline-md leading-tight text-ink transition-colors group-hover:text-muted">{b.title}</h3><p class="mt-1 font-mono text-meta-data text-muted">{b.author}</p></div>
-              </a>
-            </article>
-          ))}
-        </div>
-        <p id="lib-empty" class="mt-8 hidden font-mono text-body-md text-muted">{t('films.noResults')}</p>
-      </div>
-    </details>
-
-    {/* ── GLOSARIO: tiene página propia ──
-        Son 66 términos, el tercer conjunto más grande de la casa. Plegado aquí
-        dentro no se enlazaba ni se indexaba; ahora vive en /glossary y aquí
-        queda la puerta. */}
-    <section id="glosario" class="arch border-t-2 border-ink py-8">
-      <a href={localizePath(lang, 'glossary')} class="group flex flex-wrap items-baseline justify-between gap-3 no-underline">
-        <h2 class="text-headline-lg text-ink transition-colors group-hover:text-muted">
-          {t('nav.glossary')} <span class="label">· {terms.length} {t('glossary.count')}</span>
-        </h2>
-        <span class="label text-ink">{t('home.seeAll')} →</span>
-      </a>
-      <p class="mt-2 max-w-2xl text-body-md text-charcoal">{t('glossary.intro')}</p>
-    </section>
-
-    {/* ── CRONOLOGÍA ── */}
-    <details open id="cronologia" class="arch border-t-2 border-ink">
-      <summary class="arch-sum"><span class="arch-arrow">▸</span><h2 class="text-headline-lg text-ink">{t('nav.timeline')}</h2></summary>
-      <div class="pb-10">
-        <p class="max-w-2xl text-body-md text-charcoal">{t('timeline.intro')}</p>
-        <ol class="mt-8 border-l-2 border-ink">
-          {timeline.map((m) => (
-            <li class="relative pb-10 pl-6 last:pb-0">
-              <span class="absolute -left-[7px] top-1.5 h-3 w-3 border-2 border-ink bg-ochre"></span>
-              <span class="label text-muted">{m.period}</span>
-              <h3 class="mt-1 font-display text-headline-md text-ink">{movementName(m, lang)}</h3>
-              <p class="mt-2 max-w-2xl text-body-md text-charcoal">{movementDesc(m, lang)}</p>
-              {m.keyFilms.length > 0 && (
-                <div class="mt-3 flex flex-wrap gap-2">
-                  {m.keyFilms.map((id) => {
-                    const f = briefs.get(id);
-                    return f ? (
-                      <a href={localizePath(lang, filmPathFor(id, lang, titulosEnlaces, f.title))} class="label border border-ink px-3 py-1 no-underline transition-colors hover:bg-ink hover:text-white">{f.title}{f.year && ` (${f.year})`}</a>
-                    ) : null;
-                  })}
-                </div>
-              )}
-            </li>
-          ))}
-        </ol>
-      </div>
-    </details>
-
-    {/* ── PALMARÉS ── */}
-    <details open id="palmares" class="arch border-t-2 border-ink">
-      <summary class="arch-sum"><span class="arch-arrow">▸</span><h2 class="text-headline-lg text-ink">{t('nav.awards')}</h2></summary>
-      <div class="pb-10">
-        <p class="max-w-2xl text-body-md text-charcoal">{t('awards.intro')}</p>
-        <input id="aw-filter" type="search" autocomplete="off" placeholder={t('archive.searchAwards')} aria-label={t('archive.searchAwards')} class="mt-4 w-full max-w-xs border border-ink bg-white px-3 py-2 font-mono text-meta-data text-ink placeholder:text-muted focus:bg-film-white focus:outline-none" />
-        {awards.map((a) => (
-          <section class="mt-8">
-            <h3 class="border-b border-ink pb-2 text-headline-md text-ink">{awardName(a, lang)}</h3>
-            <p class="mt-2 font-mono text-meta-data text-muted">{awardNote(a, lang)}</p>
-            <div class="mt-4 overflow-x-auto border border-ink">
-              <table class="w-full border-collapse text-left">
-                <thead><tr class="border-b border-ink bg-ink text-background">
-                  <th class="label px-3 py-2 font-medium text-background">{t('awards.year')}</th>
-                  <th class="label px-3 py-2 font-medium text-background">{t('awards.film')}</th>
-                  <th class="label hidden px-3 py-2 font-medium text-background sm:table-cell">{t('awards.director')}</th>
-                </tr></thead>
-                <tbody>
-                  {a.winners.map((w) => (
-                    <tr class="award-row border-b border-outline-variant last:border-b-0 hover:bg-film-white" data-search={`${w.title} ${w.year} ${w.director ?? ''}`.toLowerCase()}>
-                      <td class="px-3 py-2 font-mono text-meta-data text-muted">{w.year}</td>
-                      <td class="px-3 py-2">
-                        {w.tmdbId ? (
-                          <a href={localizePath(lang, filmPathFor(w.tmdbId, lang, titulosEnlaces, w.titles?.[lang] ?? w.title))} class="font-display text-headline-md leading-tight text-ink no-underline underline-offset-2 hover:underline">{w.title}</a>
-                        ) : (<span class="font-display text-headline-md leading-tight text-ink">{w.title}</span>)}
-                        {w.director && <span class="mt-0.5 block font-mono text-meta-data text-muted sm:hidden">{w.director}</span>}
-                      </td>
-                      <td class="hidden px-3 py-2 font-mono text-meta-data text-charcoal sm:table-cell">{w.director}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        ))}
-        <p id="aw-empty" class="mt-8 hidden font-mono text-body-md text-muted">{t('films.noResults')}</p>
-      </div>
-    </details>
+    </section>}
   </section>
 </BaseLayout>
-
-<style>
-  details.arch > summary { list-style: none; cursor: pointer; }
-  details.arch > summary::-webkit-details-marker { display: none; }
-  .arch-sum { display: flex; align-items: center; gap: 0.75rem; padding: 1.25rem 0; }
-  .arch-arrow { font-family: 'Space Mono', monospace; line-height: 1; color: var(--c-muted); transition: transform 0.15s ease; }
-  details.arch[open] > summary .arch-arrow { transform: rotate(90deg); }
-</style>
-
 <script>
-  import { montarFiltros } from '../../../lib/ui/filtros';
-
-  // Hemeroteca y biblioteca: texto, desplegables y orden, con el estado en la URL.
-  const id = (x: string) => document.getElementById(x);
-  montarFiltros({ form: id('h-filtros') as HTMLFormElement | null, lista: id('issue-grid'), prefijo: 'h-', contador: id('h-n'), vacio: id('issue-empty'), limpiar: id('h-limpiar') });
-  montarFiltros({ form: id('b-filtros') as HTMLFormElement | null, lista: id('lib-grid'), prefijo: 'b-', contador: id('b-n'), vacio: id('lib-empty'), limpiar: id('b-limpiar') });
-
-  // Filtro de texto (palmarés)
-  const textFilter = (inputId: string, sel: string, attr: string, emptyId: string) => {
-    const input = document.getElementById(inputId) as HTMLInputElement | null;
-    const cells = Array.from(document.querySelectorAll<HTMLElement>(sel));
-    const empty = document.getElementById(emptyId);
-    input?.addEventListener('input', () => {
-      const q = input.value.trim().toLowerCase();
-      let n = 0;
-      for (const c of cells) {
-        const ok = !q || (c.dataset[attr] ?? '').includes(q);
-        c.hidden = !ok; if (ok) n++;
-      }
-      empty?.classList.toggle('hidden', n !== 0);
-    });
-  };
-  textFilter('aw-filter', '.award-row', 'search', 'aw-empty');
-
-  // En el móvil, las cuatro secciones abiertas eran decenas de pantallas: se
-  // queda abierta la que se pide en la URL (#biblioteca…) o la primera, y las
-  // demás quedan como un índice que se despliega. Sin JavaScript, todo abierto.
-  const secciones = Array.from(document.querySelectorAll<HTMLDetailsElement>('details.arch'));
-  const abrirLaPedida = () => {
-    const pedida = secciones.find((d) => `#${d.id}` === location.hash) ?? secciones[0];
-    for (const d of secciones) d.open = d === pedida;
-  };
-  if (window.matchMedia('(max-width: 767px)').matches) {
-    abrirLaPedida();
-    window.addEventListener('hashchange', () => {
-      const d = secciones.find((x) => `#${x.id}` === location.hash);
-      if (d) d.open = true;
-    });
+  // Los marcadores antiguos incluyen el filtro y el fragmento, que el servidor no recibe.
+  function legacySection() {
+    const params = new URLSearchParams(location.search);
+    const target = new Map([['#hemeroteca','magazines'],['#biblioteca','library'],['#cronologia','timeline'],['#glosario','glossary'],['#palmares','awards']]).get(location.hash)
+      ?? [...params.keys()].map(k => k.startsWith('h-') ? 'magazines' : k.startsWith('b-') ? 'library' : '').find(Boolean);
+    if (target) location.replace(location.pathname.replace(/archive\/?$/, target) + location.search);
   }
+  legacySection();
+  window.addEventListener('hashchange', legacySection);
 </script>

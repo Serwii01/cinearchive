@@ -1,0 +1,859 @@
+{
+  "year": 2000,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "SOGECINE, Elías Querejeta Producciones, Albares Productions",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Las Producciones del Escorpión, Sogetel",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Maestranza Films",
+          "win": false,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "El Deseo, S.A. Rend Productions France2 Cinema",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "Gracia Querejeta",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "José Luis Cuerda",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Benito Zambrano",
+          "win": false,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Pedro Almodóvar",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "La mujer mas fea del mundo",
+          "credit": "Miguel Bardem",
+          "win": false,
+          "id": 116616,
+          "poster": "/5rXnZqotio4xSnUgzp9ZD26hSYt.jpg"
+        },
+        {
+          "title": "Lluvia en los zapatos",
+          "credit": "María Ripoll",
+          "win": false,
+          "id": 55912,
+          "poster": "/1D6GbezdHEBdBT6sB2sC6WCi6d2.jpg"
+        },
+        {
+          "title": "Nadie conoce a nadie",
+          "credit": "Mateo Gil",
+          "win": false,
+          "id": 38091,
+          "poster": "/nEKnYQnKrOHaY5VG8uF7C9O0YjL.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Benito Zambrano",
+          "win": true,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "Gracia Querejeta, Elías Querejeta, Manuel Gutiérrez Aragón",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "Flores de otro mundo",
+          "credit": "Iciar Bollain, Julio Llamazares",
+          "win": false,
+          "id": 54976,
+          "poster": "/gnC6e1aef2JDMZxhuCjjudoXUxr.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Benito Zambrano",
+          "win": true,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Amic/Amat (Amigo/Amado)",
+          "credit": "Josep Maria Benet i Jornet",
+          "win": false,
+          "id": 80471,
+          "poster": "/eqjqZjAjIrEF0W3PtfATuZpyplX.jpg"
+        },
+        {
+          "title": "El coronel no tiene quien le escriba",
+          "credit": "Paz Alicia Garciadiego",
+          "win": false,
+          "id": 120129,
+          "poster": "/aCnAvZhDjEu5JTwMhXxYyZTXF1Q.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Rafael Azcona",
+          "win": true,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Manolito Gafotas",
+          "credit": "Miguel Albaladejo, Elvira Lindo",
+          "win": false,
+          "id": 72900,
+          "poster": "/13vPWBJa085mAeVK8uyMAkBk30c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "Angel Illarramendi",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Alejandro Amenábar",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Antonio Meliveo",
+          "win": false,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Amic/Amat (Amigo/Amado)",
+          "credit": "Josep Maria Pou",
+          "win": false,
+          "id": 80471,
+          "poster": "/eqjqZjAjIrEF0W3PtfATuZpyplX.jpg"
+        },
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Francisco Rabal",
+          "win": true,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Fernando Fernán-Gómez",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Segunda piel",
+          "credit": "Jordi Mollà",
+          "win": false,
+          "id": 171229,
+          "poster": "/b6o2ncWUSQxw1wACpxH3YLfbXuJ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "Mercedes Sampietro",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "Lágrimas negras",
+          "credit": "Ariadna Gil",
+          "win": false,
+          "id": 111689,
+          "poster": "/1Vh7PfSsxirEF9hWc3BroO7dh8W.jpg"
+        },
+        {
+          "title": "Lisboa",
+          "credit": "Carmen Maura",
+          "win": false,
+          "id": 166975,
+          "poster": "/ob3wNftv2w1NOd5csslmLYH3n9j.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Cecilia Roth",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Amic/Amat (Amigo/Amado)",
+          "credit": "Mario Gas",
+          "win": false,
+          "id": 80471,
+          "poster": "/eqjqZjAjIrEF0W3PtfATuZpyplX.jpg"
+        },
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Jose Coronado",
+          "win": false,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "Muertos de risa",
+          "credit": "Álex Angulo",
+          "win": false,
+          "id": 57544,
+          "poster": "/9pTnAwFOUt5NSOcKkeuNW46cwws.jpg"
+        },
+        {
+          "title": "París-Tombuctú",
+          "credit": "Juan Diego",
+          "win": true,
+          "id": 71793,
+          "poster": "/uQB9Xp9XySrm9Gj3NGK4ul4r5uR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "Adriana Ozores",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "Cuando vuelvas a mi lado",
+          "credit": "Julieta Serrano",
+          "win": false,
+          "id": 160462,
+          "poster": "/m9lX3xwb5br8JrkgBhu7O7G6Qec.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "María Galiana",
+          "win": true,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Candela Peña",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Flores de otro mundo",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 54976,
+          "poster": "/gnC6e1aef2JDMZxhuCjjudoXUxr.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Manuel Lozano",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Los lobos de Washington",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 102513,
+          "poster": "/doQ251AoO4h9Xf8Yc1G7SAV3WC8.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Carlos Álvarez-Nóvoa",
+          "win": true,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Celos",
+          "credit": "María Botto",
+          "win": false,
+          "id": 115715,
+          "poster": "/rNAmBXFjXin4wW8C0jNrb899Rr8.jpg"
+        },
+        {
+          "title": "La fuente amarilla",
+          "credit": "Silvia Abascal",
+          "win": false,
+          "id": 170405,
+          "poster": "/qGeFIUCFeCOs9Q40uTKzlZqNF00.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Ana Fernández",
+          "win": true,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Antonia San Juan",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Carmen Martínez",
+          "win": false,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Emiliano Otegui",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Eduardo Santana",
+          "win": false,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Esther García",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Vittorio Storaro",
+          "win": true,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Javier Salmones",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Affonso Beato",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        },
+        {
+          "title": "Volavérunt",
+          "credit": "Paco Femenía",
+          "win": false,
+          "id": 80739,
+          "poster": "/tbtvGAvD38tx7k2X4DXIqC8fwSg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Julia Juaniz",
+          "win": false,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Fernando Pardo",
+          "win": false,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "José Salcedo",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Pierre-Louis Thévenet",
+          "win": true,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Josep Rosell",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Antxon Gómez",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        },
+        {
+          "title": "Volavérunt",
+          "credit": "Luis \"Koldo\" Vallés",
+          "win": false,
+          "id": 80739,
+          "poster": "/tbtvGAvD38tx7k2X4DXIqC8fwSg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Pedro Moreno",
+          "win": true,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "José María de Cosío y Sabine Daigeler",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        },
+        {
+          "title": "Volavérunt",
+          "credit": "Franca Squarciapino",
+          "win": false,
+          "id": 80739,
+          "poster": "/tbtvGAvD38tx7k2X4DXIqC8fwSg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "José Quetglás , Susana Sánchez, Blanca Sánchez",
+          "win": true,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Ana López Puigcerver, Teresa Rabal",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Juan Pedro Hernández y Jean-Jacques Puchu",
+          "win": false,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        },
+        {
+          "title": "Volavérunt",
+          "credit": "Lourdes Briones, Paillette, Manolo Carretero, Annie Marandin",
+          "win": false,
+          "id": 80739,
+          "poster": "/tbtvGAvD38tx7k2X4DXIqC8fwSg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Carlos Faruolo, Alfonso Pino, Alfonso Raposo, Jaime Fernández",
+          "win": false,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La lengua de las mariposas",
+          "credit": "Daniel Goldstein, Patrick Ghislain, Ricardo Steinberg",
+          "win": false,
+          "id": 31023,
+          "poster": "/j90C4vSNHoPe0r2g2rSzBbDWyi0.jpg"
+        },
+        {
+          "title": "Solas",
+          "credit": "Jorge Marín, Carlos Faruolo, Patrick Ghislain",
+          "win": false,
+          "id": 80713,
+          "poster": "/1ovtyHHDjyCXtf46w2Yv3yPeUDY.jpg"
+        },
+        {
+          "title": "Todo sobre mi madre",
+          "credit": "Miguel Rejas, Diego Garrido, José Antonio Bermúdez",
+          "win": true,
+          "id": 99,
+          "poster": "/yM1469hQDHrV9wNBn6sxhfAS4J6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Goya en Burdeos",
+          "credit": "Fabrizio Storaro, Reyes Abades",
+          "win": false,
+          "id": 170767,
+          "poster": "/7vFROMc76wA2vzx5BXL1PwsCPDZ.jpg"
+        },
+        {
+          "title": "La ciudad de los prodigios",
+          "credit": "Reyes Abades, Hipólito Cantero, José María Aragonés",
+          "win": false,
+          "id": 101922,
+          "poster": "/lR9vrNmIdSpE3zK9ZQHxbsuygyh.jpg"
+        },
+        {
+          "title": "La mujer mas fea del mundo",
+          "credit": "Alejandro Álvarez, David Martí, José Álvarez, Reyes Abades",
+          "win": false,
+          "id": 116616,
+          "poster": "/5rXnZqotio4xSnUgzp9ZD26hSYt.jpg"
+        },
+        {
+          "title": "Nadie conoce a nadie",
+          "credit": "Emilio Ruiz del Río, José Núñez, Manuel Horrillo, Raúl Romanillos",
+          "win": true,
+          "id": 38091,
+          "poster": "/nEKnYQnKrOHaY5VG8uF7C9O0YjL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Goomer",
+          "credit": "SOGEDASA",
+          "win": true,
+          "id": 98991,
+          "poster": "/9u8xCDvwCLETBFkd23Zo0hl2yPR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Gato negro, gato blanco",
+          "credit": "Emir Kusturica",
+          "win": false,
+          "id": 1075,
+          "poster": "/d6HT4SE2IdIJdzcIx2q1jRDVYFm.jpg"
+        },
+        {
+          "title": "Hoy empieza todo",
+          "credit": "Bertrand Tavernier",
+          "win": false,
+          "id": 32273,
+          "poster": "/3ZnDAOrajxirzuxb8ly7lpl7Glo.jpg"
+        },
+        {
+          "title": "La cena de los idiotas",
+          "credit": "Francis Veber",
+          "win": false,
+          "id": 9421,
+          "poster": "/rPjrpJr6ep1YW8dKDWW9dNhG5Fw.jpg"
+        },
+        {
+          "title": "La vida es bella",
+          "credit": "Roberto Benigni",
+          "win": true,
+          "id": 637,
+          "poster": "/aZ7MFlKPfB02Lr9NwZQ4vsYRgcy.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Back Room",
+          "credit": "Guillem Moirales1",
+          "win": false,
+          "id": 49127,
+          "poster": "/lUGHBLYcfMSJkjBdUZc1lr40BrJ.jpg"
+        },
+        {
+          "title": "El paraíso perdido",
+          "credit": "Jaime Marqués",
+          "win": false,
+          "id": 1171005,
+          "poster": "/a6BNngCvVPWwoSNNmYW5YyGGfV7.jpg"
+        },
+        {
+          "title": "Lencería de ocasión",
+          "credit": "Teresa Marcos",
+          "win": false,
+          "id": 1074472,
+          "poster": "/tI2shPkHQrufxtdgBDkA5oL9jJI.jpg"
+        },
+        {
+          "title": "Obsesión",
+          "credit": "Carlos Esteban",
+          "win": false,
+          "id": 1227732,
+          "poster": "/8gdzwR6hW4SrM3MRdm3UzOWA4FA.jpg"
+        },
+        {
+          "title": "Siete cafés por semana",
+          "credit": "Juana Macías",
+          "win": true,
+          "id": 1227736,
+          "poster": "/sQt3TLXDyqmvnYJcUiEmyEjh2rD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "El olvido de la memoria",
+          "credit": "Iñaki Elizalde",
+          "win": false,
+          "id": 188121,
+          "poster": "/rQruTVwfWWW5kA5IOMW9KTZapBB.jpg"
+        },
+        {
+          "title": "Lalia",
+          "credit": "Silvia Munt",
+          "win": true,
+          "id": 1227751,
+          "poster": "/cHDCYlwoyuuJZhmcVrQeEovqADS.jpg"
+        },
+        {
+          "title": "Positivo",
+          "credit": "Pilar García Elegido",
+          "win": false,
+          "id": 1227753,
+          "poster": "/ejWvLpfQJKdyBJDxdVOOi6bxsZ0.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Animal",
+          "credit": "Miguel Díez Lasangre",
+          "win": false,
+          "id": 1227756,
+          "poster": "/ksb8xlxPIwBbVUJDcXnAxp4a4pL.jpg"
+        },
+        {
+          "title": "Los girasoles",
+          "credit": "José Lagares y Manuel Lagares",
+          "win": true,
+          "id": 1227757,
+          "poster": "/qmIeHs0Uh5yVnapYdSXcTjyvoj1.jpg"
+        },
+        {
+          "title": "Podría ser peor",
+          "credit": "Damián Perea Lezcano",
+          "win": false,
+          "id": 1227761,
+          "poster": "/vfBhArWZs6FZKHwOR9PhBXSlE0A.jpg"
+        },
+        {
+          "title": "Smoke City",
+          "credit": "Edu Martín y Mario Tarradas",
+          "win": false,
+          "id": 1227765,
+          "poster": "/zHxl0CU06cV5u7aMDFRyqYa54pf.jpg"
+        },
+        {
+          "title": "William Wilson",
+          "credit": "Jorge Dayas",
+          "win": false,
+          "id": 437658,
+          "poster": "/xxAnjCuhNQDsaf6OffoWJOrM5w.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Del olvido al no me acuerdo",
+          "credit": "México",
+          "win": false,
+          "id": 214952,
+          "poster": "/12ZV8IZPWSrh3zAzfMAQX2UYOKf.jpg"
+        },
+        {
+          "title": "Golpe de estadio",
+          "credit": "Colombia",
+          "win": false,
+          "id": 40529,
+          "poster": "/7lk5LvFAYdfGJz7cVN59fMemxW3.jpg"
+        },
+        {
+          "title": "La vida es silbar",
+          "credit": "Cuba",
+          "win": true,
+          "id": 112942,
+          "poster": "/cGC5t77XdRwDTpNzbnVkKEkG6AK.jpg"
+        },
+        {
+          "title": "Mundo grúa",
+          "credit": "Argentina",
+          "win": false,
+          "id": 101338,
+          "poster": "/uWJccSIj9CHt6ecteD79iN95VqN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Antonio Isasi-Isasmendi",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

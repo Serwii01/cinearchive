@@ -1,0 +1,953 @@
+{
+  "year": 2016,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "A cambio de nada",
+          "credit": "La Competencia (César Rodríguez Blanco, Iñigo Pérez Tabernero, Javier Pérez Silva, Joaquín Zamora), El Niño Producciones, S.L. (Daniel Guzmán), A Cambio de Nada, A.I.E., La Mirada Oblicua Producciones, S.L. (Álvaro Begines), Telefónica Studios, S.L.U. (Axel Kuschevatzky, Gabriel Arias-Salgado, Ignacio Fernández-Vega), Zircozine, S.L., Ulula Films, S.L. (Miriam Ruiz Mateos)",
+          "win": false,
+          "id": 326198,
+          "poster": "/8sEur4Xmk6IpLbTaGH12uOB1Bj4.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Get In The Picture Productions(Rosana Tomas, Álex Lafuente), Cine Chromatix",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Nadie Quiere la Noche, A.I.E. (Andrés Santana), Noodles Production, One More Movie, Neo Art Producciones (Antonia Nava), Mediaproducción, S.L.U. (Jaume Roures, Javier Méndez), Ariane Garoe (Andrés Santana)",
+          "win": false,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Truman",
+          "credit": "Trumanfilm, A.I.E. (Marta Esteban), Bdcine, S.R.L. (Diego Dubcovsky), Imposible Films (Marta Esteban)",
+          "win": true,
+          "id": 341744,
+          "poster": "/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Reposado (Fernando León de Aranoa, Patricia de Muns), Mediaproducción, S.L.U.(Jaume Roures, Javier Méndez)",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "La novia",
+          "credit": "Paula Ortiz",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Truman",
+          "credit": "Cesc Gay",
+          "win": true,
+          "id": 341744,
+          "poster": "/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Fernando León de Aranoa",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "A cambio de nada",
+          "credit": "Daniel Guzmán",
+          "win": true,
+          "id": 326198,
+          "poster": "/8sEur4Xmk6IpLbTaGH12uOB1Bj4.jpg"
+        },
+        {
+          "title": "El desconocido",
+          "credit": "Dani de la Torre",
+          "win": false,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "Requisitos para ser una persona normal",
+          "credit": "Leticia Dolera",
+          "win": false,
+          "id": 331354,
+          "poster": "/vujRsKU37cPAyRlILCZNgOXuKxk.jpg"
+        },
+        {
+          "title": "Techo y comida",
+          "credit": "Juan Miguel del Castillo",
+          "win": false,
+          "id": 331641,
+          "poster": "/xWmye1Kq4IqOfD1uftzmfwK2WtD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "A cambio de nada",
+          "credit": "Daniel Guzmán",
+          "win": false,
+          "id": 326198,
+          "poster": "/8sEur4Xmk6IpLbTaGH12uOB1Bj4.jpg"
+        },
+        {
+          "title": "El desconocido",
+          "credit": "Alberto Marini",
+          "win": false,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "Negociador",
+          "credit": "Borja Cobeaga",
+          "win": false,
+          "id": 292631,
+          "poster": "/7dVuGcjIKlH37tGPjWBplyumLkN.jpg"
+        },
+        {
+          "title": "Truman",
+          "credit": "Cesc Gay, Tomàs Aragay",
+          "win": true,
+          "id": 341744,
+          "poster": "/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "B",
+          "credit": "David Ilundain",
+          "win": false,
+          "id": 346352,
+          "poster": "/n5YZLovkZzRAkIZP3hdTmozpddi.jpg"
+        },
+        {
+          "title": "El Rey de La Habana",
+          "credit": "Agustí Villaronga",
+          "win": false,
+          "id": 350846,
+          "poster": "/o98ATOqRX1LBgL7a9trTosD0ttF.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Javier García Arredondo, Paula Ortiz",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El teatro del más allá. Chavín de Huántar",
+          "credit": "Santi Vega",
+          "win": false,
+          "id": 356931,
+          "poster": "/jlePSEiMjZClUGnOjPqmmufIhhV.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Shigeru Umebayashi",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "ma ma",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 280840,
+          "poster": "/ut8AkTc8shknVEkwZwaH4lSpStQ.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Lucas Vidal",
+          "win": true,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "El país del miedo",
+          "credit": "So Far and Yet So Close - Compositor: Antonio Meliveo",
+          "win": false,
+          "id": 331461,
+          "poster": "/oZNB4MBNUBLyLEkZypNexWlq7Xe.jpg"
+        },
+        {
+          "title": "Matar el tiempo",
+          "credit": "Como me mata el tiempo - Compositor: Luis Ivars",
+          "win": false,
+          "id": 331638,
+          "poster": "/lmc790oBZrfo8oLzV9zdKyQUEO9.jpg"
+        },
+        {
+          "title": "Palmeras en la nieve",
+          "credit": "Palmeras en la nieve - Compositores: Lucas Vidal, Pablo Alboran",
+          "win": true,
+          "id": 274109,
+          "poster": "/mqtS2WCxdMKqTgGYDfPpk3qbjvH.jpg"
+        },
+        {
+          "title": "Techo y comida",
+          "credit": "Techo y comida - Compositores: Daniel Quiñones Perulero, Miguel Carabante Manzano",
+          "win": false,
+          "id": 331641,
+          "poster": "/xWmye1Kq4IqOfD1uftzmfwK2WtD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "B",
+          "credit": "Pedro Casablanc",
+          "win": false,
+          "id": 346352,
+          "poster": "/n5YZLovkZzRAkIZP3hdTmozpddi.jpg"
+        },
+        {
+          "title": "El desconocido",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Asier Etxeandia",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Truman",
+          "credit": "Ricardo Darin",
+          "win": true,
+          "id": 341744,
+          "poster": "/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "La novia",
+          "credit": "Inma Cuesta",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "ma ma",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 280840,
+          "poster": "/ut8AkTc8shknVEkwZwaH4lSpStQ.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Juliette Binoche",
+          "win": false,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Techo y comida",
+          "credit": "Natalia de Molina",
+          "win": true,
+          "id": 331641,
+          "poster": "/xWmye1Kq4IqOfD1uftzmfwK2WtD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "A cambio de nada",
+          "credit": "Felipe García Vélez",
+          "win": false,
+          "id": 326198,
+          "poster": "/8sEur4Xmk6IpLbTaGH12uOB1Bj4.jpg"
+        },
+        {
+          "title": "B",
+          "credit": "Manolo Solo",
+          "win": false,
+          "id": 346352,
+          "poster": "/n5YZLovkZzRAkIZP3hdTmozpddi.jpg"
+        },
+        {
+          "title": "Truman",
+          "credit": "Javier Cámara",
+          "win": true,
+          "id": 341744,
+          "poster": "/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Tim Robbins",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El desconocido",
+          "credit": "Elvira Mínguez",
+          "win": false,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "Felices 140",
+          "credit": "Nora Navas",
+          "win": false,
+          "id": 327383,
+          "poster": "/zH1qx4R9npBTbCUyl2m4jd7di4K.jpg"
+        },
+        {
+          "title": "Felices 140",
+          "credit": "Marian Álvarez",
+          "win": false,
+          "id": 327383,
+          "poster": "/zH1qx4R9npBTbCUyl2m4jd7di4K.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Luisa Gavasa",
+          "win": true,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "A cambio de nada",
+          "credit": "Miguel Herrán",
+          "win": true,
+          "id": 326198,
+          "poster": "/8sEur4Xmk6IpLbTaGH12uOB1Bj4.jpg"
+        },
+        {
+          "title": "Isla bonita",
+          "credit": "Fernando Colomo",
+          "win": false,
+          "id": 355594,
+          "poster": "/2crOBSJVF8RvSdEcFG3dbaAyzft.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Álex García",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Requisitos para ser una persona normal",
+          "credit": "Manuel Burque",
+          "win": false,
+          "id": 331354,
+          "poster": "/vujRsKU37cPAyRlILCZNgOXuKxk.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "A cambio de nada",
+          "credit": "Antonia Guzmán",
+          "win": false,
+          "id": 326198,
+          "poster": "/8sEur4Xmk6IpLbTaGH12uOB1Bj4.jpg"
+        },
+        {
+          "title": "Amama",
+          "credit": "Iraia Elias",
+          "win": false,
+          "id": 351095,
+          "poster": "/cfrcTAmgSvGlzO0JWQNCF7SGikJ.jpg"
+        },
+        {
+          "title": "El Rey de La Habana",
+          "credit": "Yordanka Ariosa",
+          "win": false,
+          "id": 350846,
+          "poster": "/o98ATOqRX1LBgL7a9trTosD0ttF.jpg"
+        },
+        {
+          "title": "Un otoño sin Berlín",
+          "credit": "Irene Escolar",
+          "win": true,
+          "id": 324298,
+          "poster": "/iaa7e6EhBrhdGj6BkqsHkpGOkdb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "El desconocido",
+          "credit": "Carla Pérez de Albéniz",
+          "win": false,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Andrés Santana, Marta Miró",
+          "win": true,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Palmeras en la nieve",
+          "credit": "Toni Novella",
+          "win": false,
+          "id": 274109,
+          "poster": "/mqtS2WCxdMKqTgGYDfPpk3qbjvH.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Luis Fernández Lago",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El Rey de La Habana",
+          "credit": "Josep Mª Civit",
+          "win": false,
+          "id": 350846,
+          "poster": "/o98ATOqRX1LBgL7a9trTosD0ttF.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Miguel Ángel Amoedo",
+          "win": true,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Jean Claude Larrieu",
+          "win": false,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El desconocido",
+          "credit": "Jorge Coira",
+          "win": true,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "Requisitos para ser una persona normal",
+          "credit": "David Gallart",
+          "win": false,
+          "id": 331354,
+          "poster": "/vujRsKU37cPAyRlILCZNgOXuKxk.jpg"
+        },
+        {
+          "title": "Truman",
+          "credit": "Pablo Barbieri",
+          "win": false,
+          "id": 341744,
+          "poster": "/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "La novia",
+          "credit": "Jesús Bosqued Maté, Pilar Quintana",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Mi gran noche",
+          "credit": "Arturo García \"Biaffra\", José Luis Arrizabalaga \"Arri\"",
+          "win": false,
+          "id": 335053,
+          "poster": "/kBxVRAN1IrODPDhUoBIhY2eWA03.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Alain Bainée",
+          "win": false,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Palmeras en la nieve",
+          "credit": "Antón Laguna",
+          "win": true,
+          "id": 274109,
+          "poster": "/mqtS2WCxdMKqTgGYDfPpk3qbjvH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Mi gran noche",
+          "credit": "Paola Torres",
+          "win": false,
+          "id": 335053,
+          "poster": "/kBxVRAN1IrODPDhUoBIhY2eWA03.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Clara Bilbao",
+          "win": true,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Palmeras en la nieve",
+          "credit": "Loles García Galeán",
+          "win": false,
+          "id": 274109,
+          "poster": "/mqtS2WCxdMKqTgGYDfPpk3qbjvH.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Fernando García",
+          "win": false,
+          "id": 321751,
+          "poster": "/Pyy7GZbKTcK8xNvkCIK2aI3uXt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "La novia",
+          "credit": "Esther Guillem, Pilar Guillem",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "ma ma",
+          "credit": "Ana Lozano, Massimo Gattabrusi, Fito Dellibarda",
+          "win": false,
+          "id": 280840,
+          "poster": "/ut8AkTc8shknVEkwZwaH4lSpStQ.jpg"
+        },
+        {
+          "title": "Nadie quiere la noche",
+          "credit": "Sylvie Imbert, Paco Rodríguez H., Pablo Perona",
+          "win": true,
+          "id": 320004,
+          "poster": "/8qGjpvfbRMKgoRqLWZrKOjPQXRD.jpg"
+        },
+        {
+          "title": "Palmeras en la nieve",
+          "credit": "Karmele Soler, Alicia López, Manolo García, Pedro de Diego",
+          "win": false,
+          "id": 274109,
+          "poster": "/mqtS2WCxdMKqTgGYDfPpk3qbjvH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Anacleto: agente secreto",
+          "credit": "Sergio Bürmann, Marc Orts, Oriol Tarragó",
+          "win": false,
+          "id": 284514,
+          "poster": "/93fz1SKHwqUdPjB73fKr9oG85QX.jpg"
+        },
+        {
+          "title": "El desconocido",
+          "credit": "David Machado, Jaime Fernández, Nacho Arenas",
+          "win": true,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "La novia",
+          "credit": "Nacho Arenas, Clemens Grulich, César Molina",
+          "win": false,
+          "id": 350849,
+          "poster": "/jqGzL1jfJP688ynjq7luM8H44wk.jpg"
+        },
+        {
+          "title": "Mi gran noche",
+          "credit": "Sergio Bürmann, Nicolás de Poulpiquet, David Rodríguez",
+          "win": false,
+          "id": 335053,
+          "poster": "/kBxVRAN1IrODPDhUoBIhY2eWA03.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Anacleto: agente secreto",
+          "credit": "Lluís Rivera, Lluís Castells",
+          "win": true,
+          "id": 284514,
+          "poster": "/93fz1SKHwqUdPjB73fKr9oG85QX.jpg"
+        },
+        {
+          "title": "El desconocido",
+          "credit": "Pau Costa, Isidro Jiménez",
+          "win": false,
+          "id": 351145,
+          "poster": "/nRaBBPb2YyVJW5qNSC7DmrICE7B.jpg"
+        },
+        {
+          "title": "Mi gran noche",
+          "credit": "Juan R. Molina, Curro Muñoz",
+          "win": false,
+          "id": 335053,
+          "poster": "/kBxVRAN1IrODPDhUoBIhY2eWA03.jpg"
+        },
+        {
+          "title": "Tiempo sin aire",
+          "credit": "Reyes Abades, Curro Muñoz",
+          "win": false,
+          "id": 326193,
+          "poster": "/iPkSTYNJypGvGVi6uHxuv4IXb1O.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Atrapa la bandera",
+          "credit": "Telecinco Cinema, S.A.U. (Álvaro Augustin, Ghislain Barrois, Javier Ugarte, Jorge Tuca), Los Rockets La Película A.I.E. (Nicolás Matji González, Edmon Roch), Telefónica Studios, S.L.U. (Axel Kuschevatzky, Gabriel Arias-Salgado, Ignacio Fernández-Vega), 4 Cats Pictures (Jordi Gasull, Edmon Roch), Ikiru Films, S.L. (Edmon Roch Colom), Lightbox Animation Studios (Nicolás Matji González)",
+          "win": true,
+          "id": 300602,
+          "poster": "/nAF3vJb2iaVo3MnLzJpJCHui3uC.jpg"
+        },
+        {
+          "title": "Meñique",
+          "credit": "ICAIC(Esther Hirzel Galarza, Armando Alba), Ficción Producciones(Julio Casal Fernández-Couto, Mamen Quintas)",
+          "win": false,
+          "id": 309002,
+          "poster": "/tp4Tasj8CO0xoiJ8jB1NquJ2Thc.jpg"
+        },
+        {
+          "title": "Noche ¿de Paz? - Holy Night!",
+          "credit": "Dygra Films(Manolo Gómez, Lucas Mackey, Belén París)",
+          "win": false,
+          "id": 242617,
+          "poster": "/rS2hcl9BRqdO5FI5SIh3FSAXtIu.jpg"
+        },
+        {
+          "title": "Yoko eta lagunak (Yoko y sus amigos)",
+          "credit": "Wizart Film(Alexander Mirgorodskiy, Vladimir Nikolaev, Yuri Moskvin), Yokoren Kluba(Juan José Elordi, Ricardo Ramón)",
+          "win": false,
+          "id": 362059,
+          "poster": "/9R9gkZz6JgiKtPByEuCyUrwat78.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Chicas nuevas 24 horas",
+          "credit": "Mafalda Entertainment, S.L. (Mabel Lozano, Guadalupe Balaguer), Aleph Media (Fernando Skolowich, Victoria Aizenstat), 7ArteVital (Annabelle Aramburu, Javier Mudarra), Hangar Films (Katalina Boham, Mauricio Aristizabal), Puatarara Films (Osvaldo Ortiz Faiman, Sebastián Peña Escobar, Tania Simbron)",
+          "win": false,
+          "id": 357156,
+          "poster": "/rsUttezv9P3s7LiIQr1cgC3zm8K.jpg"
+        },
+        {
+          "title": "I am your Father",
+          "credit": "Nova Televisió (Paula Serra), Singular Audiovisual (Miquel Verd), Strange Friends (Toni Bestard, Marcos Cabotá), IB3 Televisió (Nacho Tejedor)",
+          "win": false,
+          "id": 362610,
+          "poster": "/skaTUxPbcFQz9gvYmdWBBTjQ1wx.jpg"
+        },
+        {
+          "title": "Sueños de sal",
+          "credit": "Condimenta Films(Jesús Navarro Alberola)",
+          "win": true,
+          "id": 365546,
+          "poster": "/c2NCByfXXpab2fwDQf1g5Z7GpaY.jpg"
+        },
+        {
+          "title": "The Propaganda Game",
+          "credit": "También la lluvia, A.I.E. (Álvaro Longoria), Morena Films (Álvaro Longoria)",
+          "win": false,
+          "id": 359746,
+          "poster": "/rDuEM9FHmRCmdrpQlkBacxLmxqF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "El clan",
+          "credit": "Argentina",
+          "win": true,
+          "id": 352161,
+          "poster": "/mhFKzAvuBb87fwygkcLvhiJ0bbS.jpg"
+        },
+        {
+          "title": "La Once",
+          "credit": "Chile",
+          "win": false,
+          "id": 204506,
+          "poster": "/tQctQoKeSTNtj5iHKbM6bvychr6.jpg"
+        },
+        {
+          "title": "Magallanes",
+          "credit": "Perú",
+          "win": false,
+          "id": 306838,
+          "poster": "/bVzC42W7RLWJIOXxRJPgYDTovKF.jpg"
+        },
+        {
+          "title": "Vestido de novia",
+          "credit": "Cuba",
+          "win": false,
+          "id": 343990,
+          "poster": "/mlSsVNCWFgVciZQFAiqmdiIRmms.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Camino a la escuela",
+          "credit": "Pascal Plisson",
+          "win": false,
+          "id": 222297,
+          "poster": "/fM9O8aDFXv7gPv4Apss3lTRaQA7.jpg"
+        },
+        {
+          "title": "Leviatán",
+          "credit": "Andrei Zvyagintsev",
+          "win": false,
+          "id": 265180,
+          "poster": "/yDFHS1iXHd0bpoHJB70Z4mQkEMJ.jpg"
+        },
+        {
+          "title": "Macbeth",
+          "credit": "Justin Kurzel",
+          "win": false,
+          "id": 225728,
+          "poster": "/wGsPKIE7QSlV4J0ABKc1qHpOLPO.jpg"
+        },
+        {
+          "title": "Mustang",
+          "credit": "Deniz Gamze Ergüven",
+          "win": true,
+          "id": 336804,
+          "poster": "/2Ob8iYodCofAqXuddCDDnr4ZET1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Cordelias",
+          "credit": "Gracia Querejeta",
+          "win": false,
+          "id": 381631,
+          "poster": "/j8IZ6XbxbzrQVd7hBeWvDHeZfjC.jpg"
+        },
+        {
+          "title": "El corredor",
+          "credit": "José Luis Montesinos",
+          "win": true,
+          "id": 338540,
+          "poster": "/rUfdcrN7UOtNdiYKhsdjTNhJbx3.jpg"
+        },
+        {
+          "title": "El Trueno Rojo",
+          "credit": "Álvaro Ron",
+          "win": false,
+          "id": 371762,
+          "poster": "/qM09yKpgCm2XHLTW6DFDR3fzq8a.jpg"
+        },
+        {
+          "title": "Inside the Box",
+          "credit": "David Martín-Porras",
+          "win": false,
+          "id": 229928,
+          "poster": "/ev7HPiQ2i5AnnxgjtkaXbByktvr.jpg"
+        },
+        {
+          "title": "Os meninos do rio",
+          "credit": "Javier Macipe",
+          "win": false,
+          "id": 381164,
+          "poster": "/5hcoSgmWZTS9ID171y7S2SbNwOd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Hijos de la Tierra",
+          "credit": "Axel O´Mill Tubau, Patxi Uriz Domezáin",
+          "win": true,
+          "id": 1231428,
+          "poster": "/gQGPLFsXeQ9hrSi5LYPUtAvA2vd.jpg"
+        },
+        {
+          "title": "Regreso a la Alcarria",
+          "credit": "Tomás Cimadevilla Acebo",
+          "win": false,
+          "id": 1231432,
+          "poster": "/j0gObcMDCNw4dgmW3qphBdxpNFs.jpg"
+        },
+        {
+          "title": "Ventanas",
+          "credit": "Pilar García Elegido",
+          "win": false,
+          "id": 979568,
+          "poster": "/RUIeJCfwFv2GO8TecctxMXHrC9.jpg"
+        },
+        {
+          "title": "Viento de atunes",
+          "credit": "Alfonso O´Donnell",
+          "win": false,
+          "id": 1231434,
+          "poster": "/a5RynVSSrfXKE3Ue4oQEkQ47VDP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Alike",
+          "credit": "Daniel Martínez Lara y Rafael Cano Méndez",
+          "win": true,
+          "id": 426547,
+          "poster": "/eWybsTSw5EtLuhnoJrQewiWJFzB.jpg"
+        },
+        {
+          "title": "Honorio. Dos minutos de sol",
+          "credit": "Paco Gilbert y Paqui Ramírez",
+          "win": false,
+          "id": 1231441,
+          "poster": null
+        },
+        {
+          "title": "La noche del océano",
+          "credit": "María Lorenzo Hernández",
+          "win": false,
+          "id": 400152,
+          "poster": "/l1E8gZ51GDoz2H880LAm4eIuOhL.jpg"
+        },
+        {
+          "title": "Víctimas de Guernica",
+          "credit": "Ferrán Caum",
+          "win": false,
+          "id": 1231438,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Mariano Ozores",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

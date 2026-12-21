@@ -1,0 +1,946 @@
+{
+  "year": 2014,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "15 años y un día",
+          "credit": "Tornasol Films, S.A.(Gerardo Herrero), Castafiore Films, S.L.",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "La Loma Blanca P.C. S.L.(Alejandro Hernández, Manuel Martín Cuenca), Mod Producciones, S.L.(Fernando Bovaira, Simón de Santiago), CTB Film Company, Libra Films, Luminor",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Ahora o Nunca 2015, A.I.E(Mercedes Gamero), Atípica Films, S.L.(José Antonio Feléz), Mod Producciones, S.L.(Fernando Bovaira)",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "La herida",
+          "credit": "Kowalski Films, S.L.(Koldo Zuazua), Pantalla Partida, S.L.(Mario Madueño Cobo, Samuel Martínez), Elamedia, S.L.(Roberto Butragueño Sánchez), Encanta Films, S.L(Manuel Calvo), Ferdydurke Films S.L.(Fernando Franco)",
+          "win": false,
+          "id": 209418,
+          "poster": "/sUdzCQDFm1saAxdGIYHjihsNQNw.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "Fernando Trueba P.C., S.A.(Cristina Huete )",
+          "win": true,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "15 años y un día",
+          "credit": "Gracia Querejeta",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "Manuel Martín Cuenca",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Daniel Sánchez Arévalo",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "David Trueba",
+          "win": true,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "La herida",
+          "credit": "Fernando Franco",
+          "win": true,
+          "id": 209418,
+          "poster": "/sUdzCQDFm1saAxdGIYHjihsNQNw.jpg"
+        },
+        {
+          "title": "La plaga",
+          "credit": "Neus Ballús",
+          "win": false,
+          "id": 169343,
+          "poster": "/x8YgoJf09xpIaw7EOXDbCVYwkjz.jpg"
+        },
+        {
+          "title": "Mindscape",
+          "credit": "Jorge Dorado",
+          "win": false,
+          "id": 227700,
+          "poster": "/biP6LG8axQvneWOzHE3e0kZQU7w.jpg"
+        },
+        {
+          "title": "Stockholm",
+          "credit": "Rodrigo Sorogoyen",
+          "win": false,
+          "id": 185738,
+          "poster": "/t4Of1tveMTF9mcobLt1IrOgVUnN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Breixo Corral, Pablo Alén",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Daniel Sánchez Arévalo",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "La herida",
+          "credit": "Enric Rufas, Fernando Franco",
+          "win": false,
+          "id": 209418,
+          "poster": "/sUdzCQDFm1saAxdGIYHjihsNQNw.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "David Trueba",
+          "win": true,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Alacrán enamorado",
+          "credit": "Carlos Bardem, Santiago A. Zannou",
+          "win": false,
+          "id": 166089,
+          "poster": "/nA9YI2PEsiiJ4paaOg0LCkPEKnA.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "Alejandro Hernández, Manuel Martín Cuenca",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "Todas las mujeres",
+          "credit": "Alejandro Hernández, Mariano Barroso",
+          "win": true,
+          "id": 226542,
+          "poster": "/8ZayFLw1CLVGoHbnr2dNIQYDtvS.jpg"
+        },
+        {
+          "title": "Zipi y Zape y el club de la canica",
+          "credit": "Francisco Roncal, Jorge A. Lara",
+          "win": false,
+          "id": 159774,
+          "poster": "/wyAFRbO8WpxG8he8wW3sWUnFyxf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "A Night in Old Mexico (Una Noche en el Viejo México)",
+          "credit": "Emilio Aragón",
+          "win": false,
+          "id": 248688,
+          "poster": "/i7ahVba3wZj6Q2J4ZoHPtKg1ZkE.jpg"
+        },
+        {
+          "title": "La mula",
+          "credit": "Óscar Navarro",
+          "win": false,
+          "id": 172265,
+          "poster": "/t5FcQQrx6zX5jxF09soevC6TwSC.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Joan Valent",
+          "win": false,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "Pat Metheny",
+          "win": true,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "15 años y un día",
+          "credit": "Rap 15 años y un día- Compositores: Arón Piper, Pablo Salinas, Cecilia Fernández Blanco",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "A Night in Old Mexico (Una Noche en el Viejo México)",
+          "credit": "Aquí Sigo - Compositores: Emilio Aragón, Julieta Venegas",
+          "win": false,
+          "id": 248688,
+          "poster": "/i7ahVba3wZj6Q2J4ZoHPtKg1ZkE.jpg"
+        },
+        {
+          "title": "Alegrías de Cádiz",
+          "credit": "De cerca del mar - Compositor: Fernando Arduán",
+          "win": false,
+          "id": 248686,
+          "poster": "/61eRHqWznDBiNQep0mNIbQGSu6A.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Do You Really Want To Be In Love? - Compositor: Josh Rouse",
+          "win": true,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "15 años y un día",
+          "credit": "Tito Valverde",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "Todas las mujeres",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 226542,
+          "poster": "/8ZayFLw1CLVGoHbnr2dNIQYDtvS.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "Javier Cámara",
+          "win": true,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Inma Cuesta",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "La herida",
+          "credit": "Marian Álvarez",
+          "win": true,
+          "id": 209418,
+          "poster": "/sUdzCQDFm1saAxdGIYHjihsNQNw.jpg"
+        },
+        {
+          "title": "Stockholm",
+          "credit": "Aura Garrido",
+          "win": false,
+          "id": 185738,
+          "poster": "/t4Of1tveMTF9mcobLt1IrOgVUnN.jpg"
+        },
+        {
+          "title": "Tots volem el millor per a ella (Todos queremos lo mejor para ella)",
+          "credit": "Nora Navas",
+          "win": false,
+          "id": 225037,
+          "poster": "/xj3S7fAXHyy25YH0q6iNWUSxKP2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Alacrán enamorado",
+          "credit": "Carlos Bardem",
+          "win": false,
+          "id": 166089,
+          "poster": "/nA9YI2PEsiiJ4paaOg0LCkPEKnA.jpg"
+        },
+        {
+          "title": "Ismael",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 220620,
+          "poster": "/rSBDObfZLedaoxpJy8LYuCroD6F.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Roberto Álamo",
+          "win": true,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "10.000 noches en ninguna parte",
+          "credit": "Susi Sánchez",
+          "win": false,
+          "id": 234201,
+          "poster": "/c0E2K3p3VxpGi7PgP13oELewYZF.jpg"
+        },
+        {
+          "title": "15 años y un día",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Terele Pávez",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "Todas las mujeres",
+          "credit": "Nathalie Poza",
+          "win": false,
+          "id": 226542,
+          "poster": "/8ZayFLw1CLVGoHbnr2dNIQYDtvS.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Berto Romero",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "Alacrán enamorado",
+          "credit": "Hovik Keuchkerian",
+          "win": false,
+          "id": 166089,
+          "poster": "/nA9YI2PEsiiJ4paaOg0LCkPEKnA.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Patrick Criado",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "Stockholm",
+          "credit": "Javier Pereira",
+          "win": true,
+          "id": 185738,
+          "poster": "/t4Of1tveMTF9mcobLt1IrOgVUnN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "15 años y un día",
+          "credit": "Belén López",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "Olimpia Melinte",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "Todas las mujeres",
+          "credit": "María Morales",
+          "win": false,
+          "id": 226542,
+          "poster": "/8ZayFLw1CLVGoHbnr2dNIQYDtvS.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "Natalia de Molina",
+          "win": true,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Marta Sánchez de Miguel",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Carlos Bernases",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "Los últimos días",
+          "credit": "Josep Amorós",
+          "win": false,
+          "id": 168138,
+          "poster": "/r7E6Sdjv2F5SahOr2JxcHr69KNl.jpg"
+        },
+        {
+          "title": "Zipi y Zape y el club de la canica",
+          "credit": "Koldo Zuazua",
+          "win": false,
+          "id": 159774,
+          "poster": "/wyAFRbO8WpxG8he8wW3sWUnFyxf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "15 años y un día",
+          "credit": "Juan Carlos Gómez",
+          "win": false,
+          "id": 180418,
+          "poster": "/cidTFapHXtGXxVUUxtPI18V6Q0m.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "Pau Esteve Birba",
+          "win": true,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Kiko de la Rica",
+          "win": false,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "New York Shadows",
+          "credit": "Cristina Trenas, Juan Pinzás, Tote Trenas",
+          "win": false,
+          "id": 197858,
+          "poster": "/bvY3IT9kdupYXGAqr2DoE1UEWyj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Alberto de Toro",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "La herida",
+          "credit": "David Pinillos",
+          "win": false,
+          "id": 209418,
+          "poster": "/sUdzCQDFm1saAxdGIYHjihsNQNw.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Pablo Blanco",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Alacrán enamorado",
+          "credit": "Llorenç Miquel",
+          "win": false,
+          "id": 166089,
+          "poster": "/nA9YI2PEsiiJ4paaOg0LCkPEKnA.jpg"
+        },
+        {
+          "title": "Caníbal",
+          "credit": "Isabel Viñuales",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Arturo García \"Biaffra\", José Luis Arrizabalaga \"Arri\"",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "Zipi y Zape y el club de la canica",
+          "credit": "Juan Pedro de Gaspar",
+          "win": false,
+          "id": 159774,
+          "poster": "/wyAFRbO8WpxG8he8wW3sWUnFyxf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Francisco Delgado López",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "Los amantes pasajeros",
+          "credit": "Tatiana Hernández",
+          "win": false,
+          "id": 144789,
+          "poster": "/9EzUcIprNb7JR4pNBSQXmljIMjr.jpg"
+        },
+        {
+          "title": "Vivir es fácil con los ojos cerrados",
+          "credit": "Lala Huete",
+          "win": false,
+          "id": 209415,
+          "poster": "/xnKaQnNGFjM8hRZpdARABWYwR7a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "3 bodas de más",
+          "credit": "Eli Adánez, Sergio Pérez",
+          "win": false,
+          "id": 201765,
+          "poster": "/5S79gl0Z6YGeDsRkSiEXNyyOOlt.jpg"
+        },
+        {
+          "title": "Grand Piano",
+          "credit": "Ana López-Puigcerver, Belén López-Puigcerver",
+          "win": false,
+          "id": 220286,
+          "poster": "/nQn7fSrtGGFgvP4SF0YOQTNU4C8.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Lola López, Itziar Arrieta",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "María Dolores Gómez Castro, Javier Hernández Valentín, Pedro Rodríguez \"Pedrati\", Francisco J. Rodríguez Frías",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Caníbal",
+          "credit": "Eva Valiño, Nacho Royo-Villanova, Pelayo Gutiérrez",
+          "win": false,
+          "id": 209251,
+          "poster": "/8XVOI3EUHbASU88T7XfOuQeelGL.jpg"
+        },
+        {
+          "title": "La gran familia española",
+          "credit": "Carlos Faruolo, Jaime Fernández, Carlos Faruolo",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "La herida",
+          "credit": "Aitor Berenguer Abasolo, Jaime Fernández, Nacho Arenas",
+          "win": false,
+          "id": 209418,
+          "poster": "/sUdzCQDFm1saAxdGIYHjihsNQNw.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Charly Schmukler, Nicolás de Poulpiquet, Charly Schmukler",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "La gran familia española",
+          "credit": "Juan Ramón Molina, Juan Ventura Pecellín",
+          "win": false,
+          "id": 215848,
+          "poster": "/35bNh92Bkhaq9IHBfo3kbIm6Pti.jpg"
+        },
+        {
+          "title": "Las brujas de Zugarramurdi",
+          "credit": "Juan Ramón Molina, Ferran Piquer",
+          "win": true,
+          "id": 179538,
+          "poster": "/ujY3b20uM3FYOiRj7T0KdMACQf9.jpg"
+        },
+        {
+          "title": "Los últimos días",
+          "credit": "Lluís Rivera Jove, Juanma Nogales",
+          "win": false,
+          "id": 168138,
+          "poster": "/r7E6Sdjv2F5SahOr2JxcHr69KNl.jpg"
+        },
+        {
+          "title": "Zipi y Zape y el club de la canica",
+          "credit": "Endre Korda, Félix Bergés",
+          "win": false,
+          "id": 159774,
+          "poster": "/wyAFRbO8WpxG8he8wW3sWUnFyxf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "El extraordinario viaje de Lucius Dumb ( Lucius Dumben berebiziko bidaia)",
+          "credit": "Extra Producciones Audiovisuales, S.A.(Íñigo Silva)",
+          "win": false,
+          "id": 227708,
+          "poster": "/nkvBRagYjHhhbko74SAU9ltB5ng.jpg"
+        },
+        {
+          "title": "Futbolín",
+          "credit": "Jempsa, S.A.(Jorge Estrada), Plural Jempsa(Manuel Polanco), Antena 3 Films, S.L.U(Mikel Lejarza)",
+          "win": true,
+          "id": 153158,
+          "poster": "/jtsXJVBFIaSDTjvKZaHKiPwojUK.jpg"
+        },
+        {
+          "title": "Hiroku. Defensores de Gaia",
+          "credit": "Oasis Europkikara, S.L.(Agustín Padrón Castañeda, Manuel González Mauricio), Silverspace",
+          "win": false,
+          "id": 220959,
+          "poster": "/4aMlulpW0PYbQ9qL3GNLNE14oDS.jpg"
+        },
+        {
+          "title": "Justin y la espada del valor",
+          "credit": "Kandor Graphics, S.L.(Antonio Banderas, Kerry Fulton, Marcelino Almansa Ortiz), Aliwood Mediterráneo Producciones",
+          "win": false,
+          "id": 146381,
+          "poster": "/qnGa7PANlEXQvwbQNUBEcZuRDB0.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Con la pata quebrada",
+          "credit": "El Deseo D.A. S.L.U.(Agustín Almodóvar), Enrique Cerezo P.C.(Enrique Cerezo)",
+          "win": false,
+          "id": 218681,
+          "poster": "/9PrvC9NCHAuQU4peFQPNqp4B0cF.jpg"
+        },
+        {
+          "title": "Guadalquivir",
+          "credit": "Bitis S.L., Wanda Visión, S.A.(José María Morales)",
+          "win": false,
+          "id": 227705,
+          "poster": "/698rBILEa8Vme1p6XCuRMxF8Hyq.jpg"
+        },
+        {
+          "title": "Las maestras de la República",
+          "credit": "Transit Producciones Audiovisuales S.L.(Pilar Pérez Solano)",
+          "win": true,
+          "id": 222088,
+          "poster": "/czaSSc8HOtUWJDiep5cj5w4qQVK.jpg"
+        },
+        {
+          "title": "Món Petit (Mundo Pequeño)",
+          "credit": "Umbilical Produccions(Adrià Cuatrecases, Víctor Correal), Corte y Confección de Películas(Oriol Maymó), T.V.C., S.A., RTVE",
+          "win": false,
+          "id": 152994,
+          "poster": "/sWgalOX5KWlVCrOZtOXZexDarr9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Azul y no tan rosa",
+          "credit": "Venezuela",
+          "win": true,
+          "id": 168379,
+          "poster": "/l7FmKyBauwrUCSCMoM7vsbbv6GQ.jpg"
+        },
+        {
+          "title": "El médico alemán. Wakolda",
+          "credit": "España, Argentina",
+          "win": false,
+          "id": 188761,
+          "poster": "/x5FaEJgVrl2xf9FOuQ99svRCGC9.jpg"
+        },
+        {
+          "title": "Gloria",
+          "credit": "Chile, España",
+          "win": false,
+          "id": 160068,
+          "poster": "/mCEhoJkqLPKueGPqNLTYEG1pWHY.jpg"
+        },
+        {
+          "title": "La jaula de oro",
+          "credit": "México España",
+          "win": false,
+          "id": 186976,
+          "poster": "/bCOP37OP39jDKmxj9no7oLjf88i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Amor",
+          "credit": "Michael Haneke",
+          "win": true,
+          "id": 86837,
+          "poster": "/bEFQ6P54HAC0LrcPJEGp5qM2Jey.jpg"
+        },
+        {
+          "title": "La caza",
+          "credit": "Thomas Vinterberg, Thomas Vinterberg",
+          "win": false,
+          "id": 103663,
+          "poster": "/kOIf3U36sLKaVjO5sUsifCsfQ4i.jpg"
+        },
+        {
+          "title": "La gran belleza",
+          "credit": "Paolo Sorrentino",
+          "win": false,
+          "id": 179144,
+          "poster": "/2Ao6h3iC24dA7QvzIsIqlBI9cRt.jpg"
+        },
+        {
+          "title": "La vida de Adèle",
+          "credit": "Abdellatif Kechiche",
+          "win": false,
+          "id": 152584,
+          "poster": "/en27JWtPoF2nsWPqFoI8lj3y66d.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Abstenerse agencias",
+          "credit": "Gaizka Urresti",
+          "win": true,
+          "id": 381163,
+          "poster": "/gq5ZUNcYCXRIx3Vp4jjkCK0ry6i.jpg"
+        },
+        {
+          "title": "De noche y de pronto",
+          "credit": "Arantxa Echevarría Carcedo",
+          "win": false,
+          "id": 348360,
+          "poster": "/eLwagrf7XzonqmPueTtdaB2yIw1.jpg"
+        },
+        {
+          "title": "El paraguas de colores",
+          "credit": "Eduardo Cardoso",
+          "win": false,
+          "id": 1231102,
+          "poster": "/tOJherTBA4vvBVjoeqKf087LsbP.jpg"
+        },
+        {
+          "title": "Pipas",
+          "credit": "Manuela Moreno",
+          "win": false,
+          "id": 342113,
+          "poster": "/qTccv4kL41c8P4sYjjVug2C4HsO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "El hombre que estaba allí",
+          "credit": "Luis Felipe Torrente Sánchez-Guisande, Daniel Suberviola Garrigosa",
+          "win": false,
+          "id": 822237,
+          "poster": "/j5k9IFexBTGpRMtQk3BKXpwQPRs.jpg"
+        },
+        {
+          "title": "La alfombra roja",
+          "credit": "Iosu López Cía, Manuel Fernández Rodríguez",
+          "win": false,
+          "id": 1231105,
+          "poster": "/9RrN7cp9ElC659D6o9khUAzukhv.jpg"
+        },
+        {
+          "title": "La gran desilusión",
+          "credit": "Pedro González Kuhn",
+          "win": false,
+          "id": 1231109,
+          "poster": "/aPWZCQwRTsz4xFCrfokDYM9sZVF.jpg"
+        },
+        {
+          "title": "Minerita",
+          "credit": "Raúl de la Fuente",
+          "win": true,
+          "id": 326891,
+          "poster": "/j6b5LdTQaONUfWVpONhLtoCPom6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Blue & Malone, detectives imaginarios",
+          "credit": "Abraham López Guerrero",
+          "win": false,
+          "id": 281849,
+          "poster": "/xwvRT4gMwQtSHxh7NaC3bty2mhI.jpg"
+        },
+        {
+          "title": "Cuerdas",
+          "credit": "Pedro Solís García",
+          "win": true,
+          "id": 303451,
+          "poster": "/4E8xmnY7ipl04hcKgRvCYBMtXQ0.jpg"
+        },
+        {
+          "title": "O xigante",
+          "credit": "Julio Vanzeler, Luis da Matta",
+          "win": false,
+          "id": 438253,
+          "poster": "/wqco29uhgfIuJM3IAY6qTco0aIR.jpg"
+        },
+        {
+          "title": "Vía Tango",
+          "credit": "Adriana Navarro Álvarez",
+          "win": false,
+          "id": 437662,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Jaime de Armiñán",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

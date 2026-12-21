@@ -1,0 +1,932 @@
+{
+  "year": 2003,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El otro lado de la cama",
+          "credit": "Telespan 2000, Impala",
+          "win": false,
+          "id": 2722,
+          "poster": "/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg"
+        },
+        {
+          "title": "En la ciudad sin límites",
+          "credit": "Zebra Producciones Icónica, Patagonik Film Group",
+          "win": false,
+          "id": 20316,
+          "poster": "/1Ey6fqIUptUkKxlv4ccvVTuYDUv.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "El Deseo",
+          "win": false,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Elías Querejeta PC, Mediapro",
+          "win": true,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El otro lado de la cama",
+          "credit": "Emilio Martínez-Lázaro",
+          "win": false,
+          "id": 2722,
+          "poster": "/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg"
+        },
+        {
+          "title": "En la ciudad sin límites",
+          "credit": "Antonio Hernández",
+          "win": false,
+          "id": 20316,
+          "poster": "/1Ey6fqIUptUkKxlv4ccvVTuYDUv.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "A mi madre le gustan las mujeres",
+          "credit": "Inés París, Daniela Fejerman",
+          "win": false,
+          "id": 97754,
+          "poster": "/afSbeXchTDtZ1TapTNLGcxT4lkm.jpg"
+        },
+        {
+          "title": "La vida de nadie",
+          "credit": "Eduard Cortés",
+          "win": false,
+          "id": 63596,
+          "poster": "/jwHl8o0jEzFwxyPHaurl1Cv4ONd.jpg"
+        },
+        {
+          "title": "Piedras",
+          "credit": "Ramón Salazar",
+          "win": false,
+          "id": 28204,
+          "poster": "/hwp4NfSnguyrRYudveJIvhTjaqB.jpg"
+        },
+        {
+          "title": "Smoking Room",
+          "credit": "Julio Wallovits, Roger Gual",
+          "win": true,
+          "id": 115524,
+          "poster": "/lqduTbF3maagTJOjY3eEselptYT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "En la ciudad sin límites",
+          "credit": "Antonio Hernández, Enrique Brasó",
+          "win": true,
+          "id": 20316,
+          "poster": "/1Ey6fqIUptUkKxlv4ccvVTuYDUv.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Fernando León de Aranoa, Ignacio del Moral",
+          "win": false,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        },
+        {
+          "title": "Smoking Room",
+          "credit": "Julio Wallovits, Roger Gual",
+          "win": false,
+          "id": 115524,
+          "poster": "/lqduTbF3maagTJOjY3eEselptYT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El caballero Don Quijote",
+          "credit": "Manuel Gutiérrez Aragón",
+          "win": false,
+          "id": 115725,
+          "poster": "/gO913BidX1tOyo5JkDsx5x9Sgpo.jpg"
+        },
+        {
+          "title": "El embrujo de Shanghai",
+          "credit": "Fernando Trueba",
+          "win": false,
+          "id": 97318,
+          "poster": "/uRjG6zCkjvbIsL1Yh9I7x0RYoux.jpg"
+        },
+        {
+          "title": "Lugares comunes",
+          "credit": "Adolfo Aristarain, Kathy Saavedra",
+          "win": true,
+          "id": 32546,
+          "poster": "/twVLWw7okT2s6Wnn82Hsazl5EUa.jpg"
+        },
+        {
+          "title": "Volverás",
+          "credit": "Antonio Chavarrías",
+          "win": false,
+          "id": 169319,
+          "poster": "/uA5LXOLB4IkeIs7dA1eCZvOvOUG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "800 Balas",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 37748,
+          "poster": "/yGMw9hg7amje8N2eoFKjJWu9FnB.jpg"
+        },
+        {
+          "title": "A mi madre le gustan las mujeres",
+          "credit": "Juan Bardem",
+          "win": false,
+          "id": 97754,
+          "poster": "/afSbeXchTDtZ1TapTNLGcxT4lkm.jpg"
+        },
+        {
+          "title": "En la ciudad sin límites",
+          "credit": "Víctor Reyes",
+          "win": false,
+          "id": 20316,
+          "poster": "/1Ey6fqIUptUkKxlv4ccvVTuYDUv.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Arderás conmigo",
+          "credit": "Eva Gancedo, Rasha",
+          "win": false,
+          "id": 188098,
+          "poster": "/w7pmQmCJNNdnxiHuDHuenwI0gQ8.jpg"
+        },
+        {
+          "title": "Dragon Hill, La colina del dragón",
+          "credit": "Emilio Alquézar, Manuel Cubero Fort",
+          "win": false,
+          "id": 26807,
+          "poster": "/iuoeYehQ242PJqDCwP0IJa4NpGB.jpg"
+        },
+        {
+          "title": "Guerreros",
+          "credit": "Carlos Jean, Nawja Nimri",
+          "win": false,
+          "id": 89482,
+          "poster": "/kQW4BMqtC399j5OCZ3f9rVxiDUW.jpg"
+        },
+        {
+          "title": "Salomé",
+          "credit": "Roque Baños",
+          "win": true,
+          "id": 102428,
+          "poster": "/mXmBazdk6gcN0dsr8kHkHCVTm7H.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "800 Balas",
+          "credit": "Sancho Gracia",
+          "win": false,
+          "id": 37748,
+          "poster": "/yGMw9hg7amje8N2eoFKjJWu9FnB.jpg"
+        },
+        {
+          "title": "El caballero Don Quijote",
+          "credit": "Juan Luis Galiardo",
+          "win": false,
+          "id": 115725,
+          "poster": "/gO913BidX1tOyo5JkDsx5x9Sgpo.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Javier Bardem",
+          "win": true,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "A mi madre le gustan las mujeres",
+          "credit": "Leonor Watling",
+          "win": false,
+          "id": 97754,
+          "poster": "/afSbeXchTDtZ1TapTNLGcxT4lkm.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Ana Fernández",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        },
+        {
+          "title": "La vida de nadie",
+          "credit": "Adriana Ozores",
+          "win": false,
+          "id": 63596,
+          "poster": "/jwHl8o0jEzFwxyPHaurl1Cv4ONd.jpg"
+        },
+        {
+          "title": "Lugares comunes",
+          "credit": "Mercedes Sampietro",
+          "win": true,
+          "id": 32546,
+          "poster": "/twVLWw7okT2s6Wnn82Hsazl5EUa.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El otro lado de la cama",
+          "credit": "Alberto San Juan",
+          "win": false,
+          "id": 2722,
+          "poster": "/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Carlos Hipólito",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        },
+        {
+          "title": "La caja 507",
+          "credit": "Jose Coronado",
+          "win": false,
+          "id": 33110,
+          "poster": "/yolTbY4f0E5d4A0fVBL1fbGm6UU.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Luis Tosar",
+          "win": true,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El otro lado de la cama",
+          "credit": "María Esteve",
+          "win": false,
+          "id": 2722,
+          "poster": "/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg"
+        },
+        {
+          "title": "En la ciudad sin límites",
+          "credit": "Geraldine Chaplin",
+          "win": true,
+          "id": 20316,
+          "poster": "/1Ey6fqIUptUkKxlv4ccvVTuYDUv.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Tina Sáinz",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        },
+        {
+          "title": "Rencor",
+          "credit": "Mar Regueras",
+          "win": false,
+          "id": 115550,
+          "poster": "/rjsVnKhjd8Md4clo7fT8tEHMfua.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "El alquimista impaciente",
+          "credit": "Roberto Enríquez",
+          "win": false,
+          "id": 127465,
+          "poster": "/auNQGfl4go70nXQ0YT0fqRkwMUU.jpg"
+        },
+        {
+          "title": "El caballero Don Quijote",
+          "credit": "Carlos Iglesias",
+          "win": false,
+          "id": 115725,
+          "poster": "/gO913BidX1tOyo5JkDsx5x9Sgpo.jpg"
+        },
+        {
+          "title": "El otro lado de la cama",
+          "credit": "Guillermo Toledo",
+          "win": false,
+          "id": 2722,
+          "poster": "/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "José Ángel Egido",
+          "win": true,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "El viaje de Carol",
+          "credit": "Clara Lago",
+          "win": false,
+          "id": 56746,
+          "poster": "/jSFezLcls2vmfuWEoOgk9zeLoP4.jpg"
+        },
+        {
+          "title": "La vida de nadie",
+          "credit": "Marta Etura",
+          "win": false,
+          "id": 63596,
+          "poster": "/jwHl8o0jEzFwxyPHaurl1Cv4ONd.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Nieve de Medina",
+          "win": false,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        },
+        {
+          "title": "Rencor",
+          "credit": "Lolita Flores",
+          "win": true,
+          "id": 115550,
+          "poster": "/rjsVnKhjd8Md4clo7fT8tEHMfua.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "El embrujo de Shanghai",
+          "credit": "Luis Gutiérrez",
+          "win": false,
+          "id": 97318,
+          "poster": "/uRjG6zCkjvbIsL1Yh9I7x0RYoux.jpg"
+        },
+        {
+          "title": "El viaje de Carol",
+          "credit": "Andrés Santana",
+          "win": false,
+          "id": 56746,
+          "poster": "/jSFezLcls2vmfuWEoOgk9zeLoP4.jpg"
+        },
+        {
+          "title": "Guerreros",
+          "credit": "Javier Arsuaga",
+          "win": false,
+          "id": 89482,
+          "poster": "/kQW4BMqtC399j5OCZ3f9rVxiDUW.jpg"
+        },
+        {
+          "title": "La caja 507",
+          "credit": "Fernando Victoria de Lecea",
+          "win": true,
+          "id": 33110,
+          "poster": "/yolTbY4f0E5d4A0fVBL1fbGm6UU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El caballero Don Quijote",
+          "credit": "José Luis Alcaine",
+          "win": true,
+          "id": 115725,
+          "poster": "/gO913BidX1tOyo5JkDsx5x9Sgpo.jpg"
+        },
+        {
+          "title": "El embrujo de Shanghai",
+          "credit": "José Luis López Linares",
+          "win": false,
+          "id": 97318,
+          "poster": "/uRjG6zCkjvbIsL1Yh9I7x0RYoux.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Raúl Pérez Cubero",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        },
+        {
+          "title": "Nos miran",
+          "credit": "Néstor Calvo",
+          "win": false,
+          "id": 84955,
+          "poster": "/dUX7ACsKaOZZMxDajoLIsUZwXaL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "800 Balas",
+          "credit": "Alejandro Lázaro",
+          "win": false,
+          "id": 37748,
+          "poster": "/yGMw9hg7amje8N2eoFKjJWu9FnB.jpg"
+        },
+        {
+          "title": "Aro Tolbukhin: En la mente del asesino",
+          "credit": "Ernest Blasi",
+          "win": false,
+          "id": 222560,
+          "poster": "/yyja13VQHDUHpclZdkZsxuAbxpI.jpg"
+        },
+        {
+          "title": "La caja 507",
+          "credit": "Ángel Hernández Zoido",
+          "win": true,
+          "id": 33110,
+          "poster": "/yolTbY4f0E5d4A0fVBL1fbGm6UU.jpg"
+        },
+        {
+          "title": "Los lunes al sol",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 54580,
+          "poster": "/zQ5i3LDn25k2HhLOm3fjaXcjkux.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El alquimista impaciente",
+          "credit": "Rafael Palmero",
+          "win": false,
+          "id": 127465,
+          "poster": "/auNQGfl4go70nXQ0YT0fqRkwMUU.jpg"
+        },
+        {
+          "title": "El caballero Don Quijote",
+          "credit": "Félix Murcia",
+          "win": false,
+          "id": 115725,
+          "poster": "/gO913BidX1tOyo5JkDsx5x9Sgpo.jpg"
+        },
+        {
+          "title": "El embrujo de Shanghai",
+          "credit": "Salvador Parra",
+          "win": true,
+          "id": 97318,
+          "poster": "/uRjG6zCkjvbIsL1Yh9I7x0RYoux.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Gil Parrondo",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Callas Forever",
+          "credit": "Anna Anni, Alberto Spiazzi, Alessandro Lai",
+          "win": false,
+          "id": 47959,
+          "poster": "/kXOMMFZhauEvAY0kVT3WWsCrcR9.jpg"
+        },
+        {
+          "title": "El embrujo de Shanghai",
+          "credit": "Lala Huete",
+          "win": true,
+          "id": 97318,
+          "poster": "/uRjG6zCkjvbIsL1Yh9I7x0RYoux.jpg"
+        },
+        {
+          "title": "El viaje de Carol",
+          "credit": "Lena Mossum",
+          "win": false,
+          "id": 56746,
+          "poster": "/jSFezLcls2vmfuWEoOgk9zeLoP4.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Gumersindo Andrés",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El embrujo de Shanghai",
+          "credit": "Gregorio Ros, Pepito Juez",
+          "win": true,
+          "id": 97318,
+          "poster": "/uRjG6zCkjvbIsL1Yh9I7x0RYoux.jpg"
+        },
+        {
+          "title": "Historia de un beso",
+          "credit": "Paca Almenara, Alicia López, Antonio Panizza",
+          "win": false,
+          "id": 179424,
+          "poster": "/o1jeGb394KE1DWk42jsup010Jel.jpg"
+        },
+        {
+          "title": "Lisístrata",
+          "credit": "Gemma Planchadell, Mónica Núñez",
+          "win": false,
+          "id": 53039,
+          "poster": "/1h1UCiNx1RnDJKsJKKZDgAwpfhJ.jpg"
+        },
+        {
+          "title": "Trece campanadas",
+          "credit": "Susana Sánchez, Manolo Carretero",
+          "win": false,
+          "id": 114047,
+          "poster": "/pWAE375sVrHOFXAfvIsFHrohnYP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Darkness",
+          "credit": "Salva Mayolas, Dani Fontrodona, Marc Orts",
+          "win": false,
+          "id": 11056,
+          "poster": "/eJvN8xqr1znl1fPNgmFMvzVLS4k.jpg"
+        },
+        {
+          "title": "El otro lado de la cama",
+          "credit": "Gilles Ortion, Alfonso Pino, Pelayo Gutiérrez, José Vinader",
+          "win": true,
+          "id": 2722,
+          "poster": "/jdH0phjY6TlOlg1IwSIebmz0PjG.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "Miguel Rejas, José A. Bermúdez, Manuel Laguna, Rosa Ortiz, Diego Garrido",
+          "win": false,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        },
+        {
+          "title": "La caja 507",
+          "credit": "Licio Marcos de Oliveira, Luis de Veciana, Alfonso Pino",
+          "win": false,
+          "id": 33110,
+          "poster": "/yolTbY4f0E5d4A0fVBL1fbGm6UU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "800 Balas",
+          "credit": "Juan Ramón Molina, Félix Bergés, Rafael Solórzano",
+          "win": true,
+          "id": 37748,
+          "poster": "/yGMw9hg7amje8N2eoFKjJWu9FnB.jpg"
+        },
+        {
+          "title": "El robo más grande jamás contado",
+          "credit": "Raúl Romanillos, Félix Bergés, Carlos Martínez",
+          "win": false,
+          "id": 113017,
+          "poster": "/bwwlri62l8buepQwTzhuUXO19ay.jpg"
+        },
+        {
+          "title": "Guerreros",
+          "credit": "Aurelio Sánchez-Herrera, Emilio Ruiz del Río, Reyes Abades",
+          "win": false,
+          "id": 89482,
+          "poster": "/kQW4BMqtC399j5OCZ3f9rVxiDUW.jpg"
+        },
+        {
+          "title": "Hable con ella",
+          "credit": "David Martí, Montse Ribé, Jorge Calvo",
+          "win": false,
+          "id": 64,
+          "poster": "/7E0ZukUMnSVHvGwHVBF1iOP86RE.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Anjé, la leyenda del Pirineo",
+          "credit": "Baleuko",
+          "win": false,
+          "id": 478816,
+          "poster": "/dxnXEjPevKLdc6CXlchAdSytHvS.jpg"
+        },
+        {
+          "title": "Dragon Hill, La colina del dragón",
+          "credit": "Milímetros",
+          "win": true,
+          "id": 26807,
+          "poster": "/iuoeYehQ242PJqDCwP0IJa4NpGB.jpg"
+        },
+        {
+          "title": "El rey de la granja",
+          "credit": "Bainet Zinema",
+          "win": false,
+          "id": 320735,
+          "poster": "/qXVHDmG3nXguKvdPiQEEHpx2kr0.jpg"
+        },
+        {
+          "title": "Puerta del tiempo",
+          "credit": "Magic Films",
+          "win": false,
+          "id": 482000,
+          "poster": "/9oaqdQbqXq6N5IqzbJimOgyjWJo.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Balseros",
+          "credit": "Bausan Films, Televisió de Catalunya",
+          "win": false,
+          "id": 27915,
+          "poster": "/fD04uWUE20uuY8Z8bPIdUzx1hvp.jpg"
+        },
+        {
+          "title": "De Salamanca a ninguna parte",
+          "credit": "Artimaña Producciones",
+          "win": false,
+          "id": 166083,
+          "poster": null
+        },
+        {
+          "title": "El efecto Iguazú",
+          "credit": "Cre – Acción Films",
+          "win": true,
+          "id": 525511,
+          "poster": "/r2rjXiLenZsDmi2uLNRxI1VQGi1.jpg"
+        },
+        {
+          "title": "Nómadas del viento",
+          "credit": "Wanda Visión, Galatée Films",
+          "win": false,
+          "id": 11516,
+          "poster": "/lvW3YBuUeM9GJpphY0XrNq9P2WB.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Deliciosa Martha",
+          "credit": "Sandra Nettelbeck",
+          "win": false,
+          "id": 3640,
+          "poster": "/sqYWcsrzFWarGurZQpJJcD8qkDz.jpg"
+        },
+        {
+          "title": "El pianista de Roman Polanski",
+          "credit": "Roman Polanski",
+          "win": true,
+          "id": 423,
+          "poster": "/mxfLOWnHnSlbdraKfzRn5mqoqk7.jpg"
+        },
+        {
+          "title": "Gosford Park",
+          "credit": "Robert Altman",
+          "win": false,
+          "id": 5279,
+          "poster": "/3Qvvdk1qtBzdpEWyg2JAFeUkaQR.jpg"
+        },
+        {
+          "title": "Italiano para principiantes",
+          "credit": "Lone Scherfig",
+          "win": false,
+          "id": 112,
+          "poster": "/jzdHexZ4lYVN3kWvEf6gy6cgpXZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "El espantapájaros",
+          "credit": "Gonzalo Zona",
+          "win": false,
+          "id": 255880,
+          "poster": "/gIf0IVNASQbbpC5Zsf5YQXeYqxa.jpg"
+        },
+        {
+          "title": "Historia de un búho",
+          "credit": "José Luis Acosta",
+          "win": false,
+          "id": 615929,
+          "poster": "/ak4Zs8KWFqpedMO50l81Dv6M0wD.jpg"
+        },
+        {
+          "title": "Hoy por ti, mañana por mí",
+          "credit": "Fran Torres",
+          "win": false,
+          "id": 121055,
+          "poster": "/y2hFPRSKzVmQ1VbkXB0hALAFzv4.jpg"
+        },
+        {
+          "title": "Nada que perder",
+          "credit": "Rafa Russo",
+          "win": true,
+          "id": 1227409,
+          "poster": "/nrhycn3VF9Zh8IyssATIDvGNxrx.jpg"
+        },
+        {
+          "title": "Uno más, uno menos",
+          "credit": "Álvaro Pastor y Antonio Naharro",
+          "win": false,
+          "id": 1228996,
+          "poster": "/lpkfq0HoD7QPWRGITF9rJWJojw9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Howard Hawks, San Sebastián 1972",
+          "credit": "Samuel Martínez Martín",
+          "win": false,
+          "id": 1229000,
+          "poster": "/diHzoSrC1eTTobfsg4Joz7Ftt8a.jpg"
+        },
+        {
+          "title": "Mar Madrid",
+          "credit": "Rafael R. Tranche",
+          "win": false,
+          "id": 1229002,
+          "poster": "/rRGS38CtmrcgY5XV2roKNmQRJpK.jpg"
+        },
+        {
+          "title": "Túnel número 20",
+          "credit": "Ramón de Fontecha",
+          "win": true,
+          "id": 227427,
+          "poster": "/a94BzKv0SiM8NIiquye12rH3dqP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "El negre és el color dels déus",
+          "credit": "Marc Riba y Anna Solanas",
+          "win": false,
+          "id": 480696,
+          "poster": "/kBVp8TFOgsZA4prloQUOq83gUC0.jpg"
+        },
+        {
+          "title": "Sr. Trapo",
+          "credit": "Raúl Díez Rodríguez",
+          "win": true,
+          "id": 1229005,
+          "poster": null
+        },
+        {
+          "title": "T.V.",
+          "credit": "Pablo Núñez Fernández y Antonio Ojeda",
+          "win": false,
+          "id": 1229003,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "El crimen del Padre Amaro",
+          "credit": "México, España",
+          "win": false,
+          "id": 542,
+          "poster": "/4uNrNM368GS85qKHKDjDOZHZXVO.jpg"
+        },
+        {
+          "title": "El último tren",
+          "credit": "Uruguay, Argentina, España",
+          "win": true,
+          "id": 63265,
+          "poster": "/zNAEM3QT5FxieCqVJahlwTupBTJ.jpg"
+        },
+        {
+          "title": "Nada +",
+          "credit": "Cuba, España, Francia",
+          "win": false,
+          "id": 59213,
+          "poster": "/vtrSNeMUaj07MVbamDvewVcv2Ho.jpg"
+        },
+        {
+          "title": "Un día de suerte",
+          "credit": "Argentina, España",
+          "win": false,
+          "id": 68769,
+          "poster": "/jJrWWZHZ91AflsJSe2GnHDPWrIZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Manuel Alexandre",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

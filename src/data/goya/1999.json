@@ -1,0 +1,812 @@
+{
+  "year": 1999,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Sociedad General de Cine, Las Producciones del Escorpion, Les Films Alain Sarde, Lucky Red",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "Barrio",
+          "credit": "Sociedad General de Cine, Elías Querejeta PC, Mact Productions, MGN Filmes",
+          "win": false,
+          "id": 32118,
+          "poster": "/8ok6tJJ3snPIPIaRCzdH1aKM2Bu.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Nickel Odeon Dos",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Cartel, Fernando Trueba PC., Lolafilms",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Alejandro Amenábar y Mateo Gil",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "Barrio",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 32118,
+          "poster": "/8ok6tJJ3snPIPIaRCzdH1aKM2Bu.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "José Luis Garci",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Fernando Trueba",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "El milagro de P. Tinto",
+          "credit": "Javier Fesser",
+          "win": false,
+          "id": 30145,
+          "poster": "/rcADIJ08E0m95gI1BZGN7ZjJqxg.jpg"
+        },
+        {
+          "title": "La primera noche de mi vida",
+          "credit": "Miguel Albadalejo",
+          "win": false,
+          "id": 47225,
+          "poster": "/6gmyt9YEy8qXpTD9jDjx4x64uqw.jpg"
+        },
+        {
+          "title": "Mensaka. Páginas de una historia",
+          "credit": "Salvador García Ruiz",
+          "win": false,
+          "id": 115472,
+          "poster": "/pNAv4zQFsYYcK8NY4lT0OfMAtWD.jpg"
+        },
+        {
+          "title": "Torrente, el brazo tonto de la ley",
+          "credit": "Santiago Segura",
+          "win": true,
+          "id": 1283,
+          "poster": "/wsVBpaeOpd4wfDYMQid1prYgFUD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Alejandro Amenábar y Mateo Gil",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "Barrio",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 32118,
+          "poster": "/8ok6tJJ3snPIPIaRCzdH1aKM2Bu.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Rafael Azcona, David Trueba, Miguel Ángel Egea, Carlos López",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Los amantes del círculo polar",
+          "credit": "Julio Medem",
+          "win": false,
+          "id": 1414,
+          "poster": "/c2MSWUxtRxGyJhAzAkaDADYJT5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El abuelo",
+          "credit": "Horacio Valcárcel, José Luis Garci",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "Los años bárbaros",
+          "credit": "Carlos López, José Ángel Esteban, Nicolás Sánchez Albornoz, Fernando Colomo",
+          "win": false,
+          "id": 117906,
+          "poster": "/9qRq6MTKpEx0oXBKkFaC3UJPJ8Z.jpg"
+        },
+        {
+          "title": "Mararía",
+          "credit": "Antonio Betancor, Carlos Álvarez",
+          "win": false,
+          "id": 186902,
+          "poster": "/8fZs40mkKwFdSOhpmvn1vTTOyte.jpg"
+        },
+        {
+          "title": "Mensaka. Páginas de una historia",
+          "credit": "Luis Marías",
+          "win": true,
+          "id": 115472,
+          "poster": "/pNAv4zQFsYYcK8NY4lT0OfMAtWD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Antoine Duhamel",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Los amantes del círculo polar",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 1414,
+          "poster": "/c2MSWUxtRxGyJhAzAkaDADYJT5h.jpg"
+        },
+        {
+          "title": "Los años bárbaros",
+          "credit": "Juan Bardem",
+          "win": false,
+          "id": 117906,
+          "poster": "/9qRq6MTKpEx0oXBKkFaC3UJPJ8Z.jpg"
+        },
+        {
+          "title": "Mararía",
+          "credit": "Pedro Guerra",
+          "win": false,
+          "id": 186902,
+          "poster": "/8fZs40mkKwFdSOhpmvn1vTTOyte.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Eduardo Noriega",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Fernando Fernán-Gómez",
+          "win": true,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La hora de los valientes",
+          "credit": "Gabino Diego",
+          "win": false,
+          "id": 124955,
+          "poster": "/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Antonio Resines",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "El abuelo",
+          "credit": "Cayetana Guillén Cuervo",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La hora de los valientes",
+          "credit": "Leonor Watling",
+          "win": false,
+          "id": 124955,
+          "poster": "/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Penélope Cruz",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Los amantes del círculo polar",
+          "credit": "Najwa Nimri",
+          "win": false,
+          "id": 1414,
+          "poster": "/c2MSWUxtRxGyJhAzAkaDADYJT5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Barrio",
+          "credit": "Francisco Algora",
+          "win": false,
+          "id": 32118,
+          "poster": "/8ok6tJJ3snPIPIaRCzdH1aKM2Bu.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Agustín González",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Jorge Sanz",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Torrente, el brazo tonto de la ley",
+          "credit": "Tony Leblanc",
+          "win": true,
+          "id": 1283,
+          "poster": "/wsVBpaeOpd4wfDYMQid1prYgFUD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Barrio",
+          "credit": "Alicia Sánchez",
+          "win": false,
+          "id": 32118,
+          "poster": "/8ok6tJJ3snPIPIaRCzdH1aKM2Bu.jpg"
+        },
+        {
+          "title": "La hora de los valientes",
+          "credit": "Adriana Ozores",
+          "win": true,
+          "id": 124955,
+          "poster": "/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Loles León",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Rosa María Sardá",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Miroslav Taborsky",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Los años bárbaros",
+          "credit": "Ernesto Alterio",
+          "win": false,
+          "id": 117906,
+          "poster": "/9qRq6MTKpEx0oXBKkFaC3UJPJ8Z.jpg"
+        },
+        {
+          "title": "Mensaka. Páginas de una historia",
+          "credit": "Tristán Ulloa",
+          "win": false,
+          "id": 115472,
+          "poster": "/pNAv4zQFsYYcK8NY4lT0OfMAtWD.jpg"
+        },
+        {
+          "title": "Torrente, el brazo tonto de la ley",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 1283,
+          "poster": "/wsVBpaeOpd4wfDYMQid1prYgFUD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Barrio",
+          "credit": "Marieta Orozco",
+          "win": true,
+          "id": 32118,
+          "poster": "/8ok6tJJ3snPIPIaRCzdH1aKM2Bu.jpg"
+        },
+        {
+          "title": "Cosas que dejé en La Habana",
+          "credit": "Violeta Rodríguez",
+          "win": false,
+          "id": 70308,
+          "poster": "/uyxvcL0vMLkh3LTQbvXY8XOt25Y.jpg"
+        },
+        {
+          "title": "Mararía",
+          "credit": "Goya Toledo",
+          "win": false,
+          "id": 186902,
+          "poster": "/8fZs40mkKwFdSOhpmvn1vTTOyte.jpg"
+        },
+        {
+          "title": "Nada en la nevera",
+          "credit": "María Esteve",
+          "win": false,
+          "id": 115489,
+          "poster": "/jegFrdK5IrHwcZrTUeZb9h2lMdL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Emiliano Otegui",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Luis María Delgado, Valentín Panero",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La hora de los valientes",
+          "credit": "Mikel Nieto",
+          "win": false,
+          "id": 124955,
+          "poster": "/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Angélica Huete",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El abuelo",
+          "credit": "Raúl Pérez Cubero",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Javier Aguirresarobe",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Mararía",
+          "credit": "Juan Antonio Ruiz Anchía",
+          "win": true,
+          "id": 186902,
+          "poster": "/8fZs40mkKwFdSOhpmvn1vTTOyte.jpg"
+        },
+        {
+          "title": "Tango",
+          "credit": "Vittorio Storaro",
+          "win": false,
+          "id": 65749,
+          "poster": "/cMCiEzgHx7TKdgxEZwzl1mxqotw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "María Elena Sáinz de Rozas",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Miguel González Sinde",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Carmen Frías",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Los amantes del círculo polar",
+          "credit": "Iván Aledo",
+          "win": true,
+          "id": 1414,
+          "poster": "/c2MSWUxtRxGyJhAzAkaDADYJT5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Wolfgang Burmann",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Gil Parrondo",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Gerardo Vera",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Mararía",
+          "credit": "Félix Murcia",
+          "win": false,
+          "id": 186902,
+          "poster": "/8fZs40mkKwFdSOhpmvn1vTTOyte.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "A los que aman",
+          "credit": "Mercé Paloma",
+          "win": false,
+          "id": 103704,
+          "poster": "/klPdZNwFLoeXsnZKv2MQlrInitn.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Gumersindo Andrés",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La hora de los valientes",
+          "credit": "Javier Artiñano",
+          "win": false,
+          "id": 124955,
+          "poster": "/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Lala Huete, Sonia Grande",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Colin Arthur, Paca Almenara, Sylvie Imbert",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Alicia López Medina, Cristóbal Criado",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Antonio Panizza, Gregorio Ros",
+          "win": true,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Los años bárbaros",
+          "credit": "José Quetglás, Mercedes Guillot",
+          "win": false,
+          "id": 117906,
+          "poster": "/9qRq6MTKpEx0oXBKkFaC3UJPJ8Z.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Daniel Goldstein, Patrick Ghislain, Ricardo Steinberg",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El abuelo",
+          "credit": "Antonio García, Diego Garrido, José Antonio Bermúdez",
+          "win": false,
+          "id": 69851,
+          "poster": "/4XAUooPoWwe1Obcnu40sf900fdj.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Dominique Hennequin, Pierre Gamet, Santiago Thévenet",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        },
+        {
+          "title": "Tango",
+          "credit": "Alfonso Pino, Carlos Faruolo, Jorge Stavropulos",
+          "win": true,
+          "id": 65749,
+          "poster": "/cMCiEzgHx7TKdgxEZwzl1mxqotw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Abre los ojos",
+          "credit": "Reyes Abades, Alberto Esteban, Aurelio Sánchez",
+          "win": false,
+          "id": 1902,
+          "poster": "/wzfbGuRYlE0bB0WdzrCnxFSWwWo.jpg"
+        },
+        {
+          "title": "El milagro de P. Tinto",
+          "credit": "Félix Bernés, Raúl Romanillos",
+          "win": true,
+          "id": 30145,
+          "poster": "/rcADIJ08E0m95gI1BZGN7ZjJqxg.jpg"
+        },
+        {
+          "title": "La hora de los valientes",
+          "credit": "Juan Ramón Molina, Alfonso Nieto",
+          "win": false,
+          "id": 124955,
+          "poster": "/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg"
+        },
+        {
+          "title": "La niña de tus ojos",
+          "credit": "Emilio Ruiz del Río, Alfonso Nieto",
+          "win": false,
+          "id": 67297,
+          "poster": "/yepNRBKtFPyQ5zuNXpUOEkpryLX.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Ahmed, el príncipe de La Alhambra",
+          "credit": "Lotura Films",
+          "win": false,
+          "id": 326783,
+          "poster": "/laGt6kKKWQOsiRdMa7Vt3397wiA.jpg"
+        },
+        {
+          "title": "¡Qué vecinos tan animales!",
+          "credit": "Extra Producciones Audiovisuales",
+          "win": true,
+          "id": 342860,
+          "poster": "/vQWgm3GGclk5nYZj88cM5avSJ0L.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Abril",
+          "credit": "Nanni Moretti",
+          "win": false,
+          "id": 32117,
+          "poster": "/6qgRPou086PgyYSTJIYOo7uMpNJ.jpg"
+        },
+        {
+          "title": "Marius y Jeannette",
+          "credit": "Robert Guédiguian",
+          "win": false,
+          "id": 64968,
+          "poster": "/kmklIQ8Hd4GXMt9OSqtxXE0gOv9.jpg"
+        },
+        {
+          "title": "The Boxer",
+          "credit": "Jim Sheridan",
+          "win": true,
+          "id": 16992,
+          "poster": "/wsbNQWMQV4HwwqXtvQUoBfiBzK8.jpg"
+        },
+        {
+          "title": "Vor, el ladrón",
+          "credit": "Pavel Chukhray",
+          "win": false,
+          "id": 46187,
+          "poster": "/6gKs8lrNKRlnuGhOFSFm2EiZWSK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Génesis",
+          "credit": "Nacho Cerdá",
+          "win": false,
+          "id": 36228,
+          "poster": "/JhVqcGHR53qooOvC6asHckrBFD.jpg"
+        },
+        {
+          "title": "Patesnak, un cuento de Navidad",
+          "credit": "Iñaki Elizalde",
+          "win": false,
+          "id": 1227407,
+          "poster": "/hmQlWpaqoKS3SghasbTewPFs1Eh.jpg"
+        },
+        {
+          "title": "Rufino",
+          "credit": "Octavi Masiá",
+          "win": false,
+          "id": 1227401,
+          "poster": "/rJvEj7208ZyRDUDrccJBmbs94NF.jpg"
+        },
+        {
+          "title": "Un día perfecto",
+          "credit": "Jacobo Rispa",
+          "win": true,
+          "id": 468140,
+          "poster": "/lKlwPk0b4AID4thJc8tsD4cGEPG.jpg"
+        },
+        {
+          "title": "Viaje a la luna",
+          "credit": "Frederic Amat",
+          "win": false,
+          "id": 614271,
+          "poster": "/yLsNWOtg74TllnB1Z9l2g5PGK6n.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Confluencias",
+          "credit": "Pilar García Elegido",
+          "win": true,
+          "id": 1227397,
+          "poster": "/qyZw6NSvtiIPvEu6T5qGvDQjC1J.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Amaneció de golpe",
+          "credit": "Venezuela, España",
+          "win": false,
+          "id": 91932,
+          "poster": "/aG5SyYyuOn2qii0pBAecMZrYWwt.jpg"
+        },
+        {
+          "title": "De noche vienes, Esmeralda",
+          "credit": "México",
+          "win": false,
+          "id": 274584,
+          "poster": "/eYIRxmnzZwEQjQiFVt7ibddbxSb.jpg"
+        },
+        {
+          "title": "El faro del sur",
+          "credit": "Argentina, España",
+          "win": true,
+          "id": 104081,
+          "poster": "/mfE4HWHbGQHhldU3ibZ1akmLH15.jpg"
+        },
+        {
+          "title": "Kleines Tropicana",
+          "credit": "Cuba, España, Alemania",
+          "win": false,
+          "id": 476544,
+          "poster": "/i4vDuiYvdXbtlCOujmiwxkEqWhD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Rafael Alonso",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+  "year": 2026,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "La cena",
+          "credit": "Cristóbal García, Lina Badenes, Roberto Butragueño",
+          "win": false,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Manu Calvo, Marisa Fernández Armenteros, Nahikari Ipiña, Sandra Hermida Muñiz",
+          "win": true,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Ander Barinaga-Rementeria Arano, Ander Sagardoy Múgica, Fernando Larrondo, Xabier Berzosa",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Agustín Almodóvar, Esther García, Oriol Maymó, Xavi Font",
+          "win": false,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Adolfo Blanco, Miriam Porté, Nuria Muñoz Ortín",
+          "win": false,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Los Domingos",
+          "credit": "Alauda Ruiz de Azúa",
+          "win": true,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Aitor Arregi, Jose Mari Goenaga",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Romería",
+          "credit": "Carla Simón",
+          "win": false,
+          "id": 1182861,
+          "poster": "/9mkLV32jOUXhC8uQaw7zV9ymm8Y.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Oliver Laxe",
+          "win": false,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        },
+        {
+          "title": "Tardes de soledad",
+          "credit": "Albert Serra",
+          "win": false,
+          "id": 975324,
+          "poster": "/uFM0LGWR6jtXuueDlAY2i9ZvlVW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Balearic",
+          "credit": "Ion de Sosa",
+          "win": false,
+          "id": 1510323,
+          "poster": "/2IkCa88DMNz0rq2rcYVl9TUkfz7.jpg"
+        },
+        {
+          "title": "Estrany riu",
+          "credit": "Jaume Claret Muxart",
+          "win": false,
+          "id": 1025389,
+          "poster": "/glXQX8T2hv5u9pWgtmsn91DDZZ5.jpg"
+        },
+        {
+          "title": "La furia",
+          "credit": "Gemma Blasco",
+          "win": false,
+          "id": 1224668,
+          "poster": "/qnqvxOgcEYaePEFkIqRPovpsBl.jpg"
+        },
+        {
+          "title": "Muy lejos",
+          "credit": "Gerard Oms",
+          "win": false,
+          "id": 1409925,
+          "poster": "/wHH3TFJV5eJJThHwk3r18SzVdB9.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Eva Libertad",
+          "win": true,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Los Domingos",
+          "credit": "Alauda Ruiz de Azúa",
+          "win": true,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Jose Mari Goenaga",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Oliver Laxe, Santiago Fillol",
+          "win": false,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        },
+        {
+          "title": "Un fantasma en la batalla",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 1275151,
+          "poster": "/zMdJdI74PdObENl4RfU3o5lC0VM.jpg"
+        },
+        {
+          "title": "Una quinta portuguesa",
+          "credit": "Avelina Prat",
+          "win": false,
+          "id": 1440171,
+          "poster": "/yq3HwogoVCxYkWyEd0aCi62ewjY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Ciudad sin sueño",
+          "credit": "Guillermo Galoe, Víctor Alonso-Berbel",
+          "win": false,
+          "id": 1313032,
+          "poster": "/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg"
+        },
+        {
+          "title": "La buena letra",
+          "credit": "Celia Rico Clavellino",
+          "win": false,
+          "id": 1407635,
+          "poster": "/3bVMsq7jOsBAY2mlAkzkeQkf4M8.jpg"
+        },
+        {
+          "title": "La cena",
+          "credit": "Joaquín Oristrell, Manuel Gómez Pereira, Yolanda García Serrano",
+          "win": true,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Romería",
+          "credit": "Carla Simón",
+          "win": false,
+          "id": 1182861,
+          "poster": "/9mkLV32jOUXhC8uQaw7zV9ymm8Y.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Eva Libertad",
+          "win": false,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El talento",
+          "credit": "Carla F. Benedicto",
+          "win": false,
+          "id": 1351046,
+          "poster": "/UHbbLwjeUASlQR4J7SM6BF7cOZ.jpg"
+        },
+        {
+          "title": "Leo & Lou",
+          "credit": "Iván Palomares de la Encina",
+          "win": false,
+          "id": 1329189,
+          "poster": "/xCvaBdv8f9fDMNoBhm0hbQ2nZan.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "Julio de la Rosa",
+          "win": false,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Aránzazu Calleja",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Kangding Ray",
+          "win": true,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "¡Caigan las rosas blancas!",
+          "credit": "La Arepera - Compositores: Albertina Carri, Paloma Peñarrubia Ruiz",
+          "win": false,
+          "id": 848334,
+          "poster": "/jwrjFmoLyR8F5jpJt2vUlBb5LpG.jpg"
+        },
+        {
+          "title": "Flores para Antonio",
+          "credit": "Flores para Antonio - Compositores: Alba Flores,Sílvia Pérez Cruz",
+          "win": true,
+          "id": 1357349,
+          "poster": "/aTSwtWH1mD0kjodSh7S7yNwcTUy.jpg"
+        },
+        {
+          "title": "Hasta que me quede sin voz",
+          "credit": "Hasta que me quede sin voz - Compositores: Leiva",
+          "win": false,
+          "id": 1513031,
+          "poster": "/bLCNnEfsOzonIv70gu5LkvdAVY.jpg"
+        },
+        {
+          "title": "La cena",
+          "credit": "Y mientras tanto, canto - Compositores: Víctor Manuel",
+          "win": false,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Parecido a un asesinato",
+          "credit": "Caminar el tiempo - Compositores: Blanca Paloma Ramos,Jose Pablo Polo,Luis Ivars",
+          "win": false,
+          "id": 1292315,
+          "poster": "/9hGp5Zwe5fRwvTYbtAwjClVJNnd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "La cena",
+          "credit": "Alberto San Juan",
+          "win": false,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Miguel Garcés",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Jose Ramon Soroiz",
+          "win": true,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Muy lejos",
+          "credit": "Mario Casas",
+          "win": false,
+          "id": 1409925,
+          "poster": "/wHH3TFJV5eJJThHwk3r18SzVdB9.jpg"
+        },
+        {
+          "title": "Una quinta portuguesa",
+          "credit": "Manolo Solo",
+          "win": false,
+          "id": 1440171,
+          "poster": "/yq3HwogoVCxYkWyEd0aCi62ewjY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "La furia",
+          "credit": "Ángela Cervantes",
+          "win": false,
+          "id": 1224668,
+          "poster": "/qnqvxOgcEYaePEFkIqRPovpsBl.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Patricia Lopez Arnaiz",
+          "win": true,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Los Tortuga",
+          "credit": "Antonia Zegers",
+          "win": false,
+          "id": 800090,
+          "poster": "/phJgLFEPACo3cyEqC3c5BoBEjrE.jpg"
+        },
+        {
+          "title": "Mi amiga Eva",
+          "credit": "Nora Navas",
+          "win": false,
+          "id": 1297953,
+          "poster": "/dolwe6cReEg3zRnIAIPr7C17vqx.jpg"
+        },
+        {
+          "title": "Un fantasma en la batalla",
+          "credit": "Susana Abaitua",
+          "win": false,
+          "id": 1275151,
+          "poster": "/zMdJdI74PdObENl4RfU3o5lC0VM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El cautivo",
+          "credit": "Miguel Rellán",
+          "win": false,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Juan Minujín",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Kandido Uranga",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Rondallas",
+          "credit": "Tamar Novas",
+          "win": false,
+          "id": 1437873,
+          "poster": "/b7ANRV59Lvyw5pBeOBpsq3kS39n.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Álvaro Cervantes",
+          "win": true,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "La cena",
+          "credit": "Elvira Mínguez",
+          "win": false,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Nagore Aranburu",
+          "win": true,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Romería",
+          "credit": "Miryam Gallego",
+          "win": false,
+          "id": 1182861,
+          "poster": "/9mkLV32jOUXhC8uQaw7zV9ymm8Y.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Elena Irureta",
+          "win": false,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        },
+        {
+          "title": "Una quinta portuguesa",
+          "credit": "María de Medeiros",
+          "win": false,
+          "id": 1440171,
+          "poster": "/yq3HwogoVCxYkWyEd0aCi62ewjY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Ciudad sin sueño",
+          "credit": "Antonio \"Toni\" Fernández Gabarre",
+          "win": true,
+          "id": 1313032,
+          "poster": "/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg"
+        },
+        {
+          "title": "El cautivo",
+          "credit": "Julio Peña",
+          "win": false,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "Enemigos",
+          "credit": "Hugo Welzel",
+          "win": false,
+          "id": 1285406,
+          "poster": "/931RWObebU1Y4EUS2fpwmZQRGPs.jpg"
+        },
+        {
+          "title": "Estrany riu",
+          "credit": "Jan Monter Palau",
+          "win": false,
+          "id": 1025389,
+          "poster": "/glXQX8T2hv5u9pWgtmsn91DDZZ5.jpg"
+        },
+        {
+          "title": "Romería",
+          "credit": "Mitch",
+          "win": false,
+          "id": 1182861,
+          "poster": "/9mkLV32jOUXhC8uQaw7zV9ymm8Y.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "La cena",
+          "credit": "Nora Hernández",
+          "win": false,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Blanca Soroa",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Los Tortuga",
+          "credit": "Elvira Lara",
+          "win": false,
+          "id": 800090,
+          "poster": "/phJgLFEPACo3cyEqC3c5BoBEjrE.jpg"
+        },
+        {
+          "title": "Romería",
+          "credit": "Llúcia Garcia",
+          "win": false,
+          "id": 1182861,
+          "poster": "/9mkLV32jOUXhC8uQaw7zV9ymm8Y.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Miriam Garlo",
+          "win": true,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Ciudad sin sueño",
+          "credit": "Antonello Novellino",
+          "win": false,
+          "id": 1313032,
+          "poster": "/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg"
+        },
+        {
+          "title": "El cautivo",
+          "credit": "Sergio Díaz Bermejo",
+          "win": false,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Itziar García Zubiri",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "Begoña Muñoz Corcuera",
+          "win": false,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Oriol Maymó",
+          "win": true,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Ciudad sin sueño",
+          "credit": "Rui Poças",
+          "win": false,
+          "id": 1313032,
+          "poster": "/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Bet Rourich",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "Pau Esteve Birba",
+          "win": false,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Javier Agirre Erauso",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Mauro Herce",
+          "win": true,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Ciudad sin sueño",
+          "credit": "Victoria Lammers",
+          "win": false,
+          "id": 1313032,
+          "poster": "/l2JNUcLimAYEhbHKLuRQ44LJJO1.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Andrés Gil",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "José M. G. Moyano",
+          "win": false,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Cristóbal Fernández",
+          "win": true,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        },
+        {
+          "title": "Un fantasma en la batalla",
+          "credit": "Bernat Vilaplana",
+          "win": false,
+          "id": 1275151,
+          "poster": "/zMdJdI74PdObENl4RfU3o5lC0VM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-arte",
+      "entries": [
+        {
+          "title": "El cautivo",
+          "credit": "Juan Pedro de Gaspar",
+          "win": false,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "La cena",
+          "credit": "Koldo Vallés",
+          "win": false,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "Pepe Domínguez del Olmo",
+          "win": false,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Mikel Serrano",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Laia Ateca Font",
+          "win": true,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El cautivo",
+          "credit": "Nicoletta Taranta",
+          "win": false,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "Gaua",
+          "credit": "Nerea Torrijos",
+          "win": false,
+          "id": 1367125,
+          "poster": "/uKSS2AnpX5jiQM4xUrNEjFjd2pn.jpg"
+        },
+        {
+          "title": "La cena",
+          "credit": "Helena Sanchis",
+          "win": true,
+          "id": 1433680,
+          "poster": "/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Ana Martínez Fesser",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Romería",
+          "credit": "Anna Aguilà",
+          "win": false,
+          "id": 1182861,
+          "poster": "/9mkLV32jOUXhC8uQaw7zV9ymm8Y.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El cautivo",
+          "credit": "Ana López-Puigcerver, Belén López-Puigcerver, Nacho Díaz",
+          "win": true,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "Gaua",
+          "credit": "Patricia López, Paco Rodríguez H., Nacho Díaz",
+          "win": false,
+          "id": 1367125,
+          "poster": "/uKSS2AnpX5jiQM4xUrNEjFjd2pn.jpg"
+        },
+        {
+          "title": "La tregua",
+          "credit": "Sarai Rodríguez, David Moreno, Óscar del Monte",
+          "win": false,
+          "id": 1434973,
+          "poster": "/g1O3wEA0ZaigQG0RHx7zXeuWbSc.jpg"
+        },
+        {
+          "title": "Maspalomas",
+          "credit": "Karmele Soler, Sergio Pérez Berbel",
+          "win": false,
+          "id": 1400214,
+          "poster": "/2g5UBmSaxqwavsDrUGlf4OX2Aj3.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Zaira Eva Adén",
+          "win": false,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El cautivo",
+          "credit": "Aitor Berenguer, Gabriel Gutiérrez, Candela Palencia",
+          "win": false,
+          "id": 1238188,
+          "poster": "/2vfxMQ3WEA8goCH7LXlAzED9aed.jpg"
+        },
+        {
+          "title": "Los Domingos",
+          "credit": "Andrea Sáenz Pereiro, Mayte Cabrera",
+          "win": false,
+          "id": 1443576,
+          "poster": "/kwpDm6qtON8pLCSY0C8MltMofEE.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "Daniel de Zayas, Gabriel Gutiérrez, Candela Palencia",
+          "win": false,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Amanda Villavieja, Laia Casanovas, Yasmina Praderas",
+          "win": true,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        },
+        {
+          "title": "Sorda",
+          "credit": "Urko Garai, Enrique G. Bermejo, Alejandro Castillo",
+          "win": false,
+          "id": 1303613,
+          "poster": "/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Enemigos",
+          "credit": "César Moreno, Ana Rubio, Juanma Nogales",
+          "win": false,
+          "id": 1285406,
+          "poster": "/931RWObebU1Y4EUS2fpwmZQRGPs.jpg"
+        },
+        {
+          "title": "Gaua",
+          "credit": "Jon Serrano, Mariano García Marty, David Heras, Iñaki Gil \"Ketxu\"",
+          "win": false,
+          "id": 1367125,
+          "poster": "/uKSS2AnpX5jiQM4xUrNEjFjd2pn.jpg"
+        },
+        {
+          "title": "Los Tigres",
+          "credit": "Paula Gallifa Rubia, Ana Rubio",
+          "win": true,
+          "id": 1464374,
+          "poster": "/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg"
+        },
+        {
+          "title": "Sirât",
+          "credit": "Pep Claret, Benjamín Ageorges",
+          "win": false,
+          "id": 1151272,
+          "poster": "/edEDZwU3kZerqdylZsyCn7feH23.jpg"
+        },
+        {
+          "title": "Un fantasma en la batalla",
+          "credit": "Jon Serrano, Mariano García Marty, Laura Pedro",
+          "win": false,
+          "id": 1275151,
+          "poster": "/zMdJdI74PdObENl4RfU3o5lC0VM.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Bella",
+          "credit": "Bernabé Rico, Carlos Rosado Sibón, Manuel H. Martín, Olmo Figueredo González-Quevedo",
+          "win": false,
+          "id": 1584294,
+          "poster": "/lkFQYfNfFadATnqPjsS4lDR0obC.jpg"
+        },
+        {
+          "title": "Decorado",
+          "credit": "Alberto Vázquez, Chelo Loureiro, Iván Miñambres, Jose María Fernández de Vega",
+          "win": true,
+          "id": 1061771,
+          "poster": "/8GNQ9xEhUnMZspXoTqmpmaVUYV5.jpg"
+        },
+        {
+          "title": "El tesoro de Barracuda",
+          "credit": "Adrián García, Álex Cervantes, Raphaële Ingberg, Valérie Delpierre",
+          "win": false,
+          "id": 1293641,
+          "poster": "/xBvtbvb2phquP758z5dNoErI9NK.jpg"
+        },
+        {
+          "title": "Norbert",
+          "credit": "Álvaro Urtizberea, José Corral Llorente, Nacho La Casa, Pedro Hernández Santos",
+          "win": false,
+          "id": 1323853,
+          "poster": "/oaIpaxEeHLydtlag1SdiXDmQLkk.jpg"
+        },
+        {
+          "title": "Olivia y el terremoto invisible",
+          "credit": "Eduard Puertas Anfruns, Irene Iborra Rizo, Mikel Mas Bilbao, Ramón Alòs Sánchez",
+          "win": false,
+          "id": 676679,
+          "poster": "/m4EG6CPnV6OhtFz9vEgruDzERcD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "2025. Todos Somos Gaza",
+          "credit": "Hernán Zin, Yousef Hammash",
+          "win": false,
+          "id": 1591053,
+          "poster": "/qVd2RjrpLLwTju9zjDxmsB5WZgV.jpg"
+        },
+        {
+          "title": "Eloy de la Iglesia. Adicto al cine",
+          "credit": "Gaizka Urresti, Julio Díez, Oihana Olea",
+          "win": false,
+          "id": 1538236,
+          "poster": "/r3Fdy3NZHuPUMoXSt3R5eehMIdE.jpg"
+        },
+        {
+          "title": "Flores para Antonio",
+          "credit": "Alba Flores, Bruna Hernando, Elena Molina, Isaki Lacuesta",
+          "win": false,
+          "id": 1357349,
+          "poster": "/aTSwtWH1mD0kjodSh7S7yNwcTUy.jpg"
+        },
+        {
+          "title": "Tardes de soledad",
+          "credit": "Albert Serra, Luis Ferrón, Montse Triola, Pedro Palacios",
+          "win": true,
+          "id": 975324,
+          "poster": "/uFM0LGWR6jtXuueDlAY2i9ZvlVW.jpg"
+        },
+        {
+          "title": "The Sleeper. El Caravaggio perdido",
+          "credit": "Álvaro Longoria, Francisco Pou, Gerardo Olivares, Ricardo Fernández-Deu",
+          "win": false,
+          "id": 1441594,
+          "poster": "/tj8KYSsBxf4TVmjtEu1JFbY5ZA4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Belén",
+          "credit": "Argentina",
+          "win": true,
+          "id": 1301844,
+          "poster": "/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg"
+        },
+        {
+          "title": "La misteriosa mirada del flamenco",
+          "credit": "Chile",
+          "win": false,
+          "id": 896096,
+          "poster": "/ra40EbZWA85Pk0ZijF9Dr78Z36o.jpg"
+        },
+        {
+          "title": "La piel del agua",
+          "credit": "Costa Rica",
+          "win": false,
+          "id": 1317046,
+          "poster": "/vXRqCx7UlOLhRPxehbqTFq60jiD.jpg"
+        },
+        {
+          "title": "Manas",
+          "credit": "Brasil",
+          "win": false,
+          "id": 1256408,
+          "poster": "/mTpS09KdHkNRzSlU5SDayOqQZuY.jpg"
+        },
+        {
+          "title": "Un poeta",
+          "credit": "Colombia",
+          "win": false,
+          "id": 1465563,
+          "poster": "/jd2p3fdosgWgsZh558TQ1lbGbjl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Cónclave",
+          "credit": "Reino Unido",
+          "win": false,
+          "id": 974576,
+          "poster": "/jkOgeASTlWwyKLBNblHVwWmAKhD.jpg"
+        },
+        {
+          "title": "La chica de la aguja (The Girl with the Needle)",
+          "credit": "Dinamarca",
+          "win": false,
+          "id": 1232827,
+          "poster": "/7AXkSJ9zVSTL7vzTeBryx22kYDa.jpg"
+        },
+        {
+          "title": "On Falling",
+          "credit": "Portugal",
+          "win": false,
+          "id": 1225624,
+          "poster": "/i8PhtOAxl2NnH08vGCDkNAw9bA5.jpg"
+        },
+        {
+          "title": "Un simple accidente",
+          "credit": "Francia",
+          "win": false,
+          "id": 1456349,
+          "poster": "/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg"
+        },
+        {
+          "title": "Valor sentimental",
+          "credit": "Noruega",
+          "win": true,
+          "id": 1124566,
+          "poster": "/s4a3hpTmws0mNLEn0BNBRiX5q3g.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Ángulo muerto",
+          "credit": "Producción: José Luis Rancaño, Pablo López Torres · Dirección: Cristian Beteta",
+          "win": true,
+          "id": 1386777,
+          "poster": "/8Z9uQM2twRn8zcZRgFph2yEoF2I.jpg"
+        },
+        {
+          "title": "De sucre",
+          "credit": "Producción: Ariadna Dot, Rafa Molés, Tono Folguera · Dirección: Clàudia Cedó",
+          "win": false,
+          "id": 1282181,
+          "poster": "/syLSMP26ht2IqNsIKb6I7rqzhpO.jpg"
+        },
+        {
+          "title": "El cuento de una noche de verano",
+          "credit": "Producción: Emilia Fort, María Herrera, Stefan Schmitz · Dirección: María Herrera",
+          "win": false,
+          "id": 1385540,
+          "poster": "/hsz7jKAEDAlfhcwCfjPh9TU8ii3.jpg"
+        },
+        {
+          "title": "Sexo a los 70",
+          "credit": "Producción: Beatriz Bodegas, Paloma Tejero, Raúl Ruano · Dirección: Vanesa Romero",
+          "win": false,
+          "id": 1470158,
+          "poster": "/nX9ysi2rMiGKW0KdCpo9EMCyZuW.jpg"
+        },
+        {
+          "title": "Una cabeza en la pared",
+          "credit": "Producción: Alberto Torres, Diego Saniz, Jorge Acosta, Manuel Manrique · Dirección: Manuel Manrique",
+          "win": false,
+          "id": 1354398,
+          "poster": "/2w7lZyuBp5XB2QjSD2f32rVecgF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Disonancia",
+          "credit": "Producción: Eva Patricia Fernández Manzano, Rafael Linares · Dirección: Raquel Larrosa",
+          "win": false,
+          "id": 1541936,
+          "poster": "/zzuPqwTTqCbJFSZ7tNKc6jKMWxv.jpg"
+        },
+        {
+          "title": "El Santo",
+          "credit": "Producción: Adán Aliaga, Carlo D'Ursi, Miguel Molina Carmona · Dirección: Carlo D'Ursi",
+          "win": true,
+          "id": 1482484,
+          "poster": "/jDf7ztDEWKxjXYfO5QugzTK5B3C.jpg"
+        },
+        {
+          "title": "La conversación que nunca tuvimos",
+          "credit": "Producción: Cristina Urgel, Eva Moreno · Dirección: Cristina Urgel",
+          "win": false,
+          "id": 1483621,
+          "poster": "/lbfCPtjgDiToWrA0QIYh1k5bhue.jpg"
+        },
+        {
+          "title": "The painter's room",
+          "credit": "Producción: Bernat Manzano, Miguel Ángel Blanca, Montse Pujol Solà · Dirección: María Colomer Canyelles",
+          "win": false,
+          "id": 1251039,
+          "poster": "/zhpz4gvYtHnt08KoJIKghtlQlud.jpg"
+        },
+        {
+          "title": "Zona Wao",
+          "credit": "Producción: Izaskun Arandia, Nagore Eceiza Mugica · Dirección: Nagore Eceiza Mugica",
+          "win": false,
+          "id": 1398437,
+          "poster": "/f6UGSzd4W8EHI1dgOVBCeRP8pLc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Buffet Paraíso",
+          "credit": "Producción: Álex Cervantes, Roger Torras · Dirección: Héctor Zafra, Santi Amézqueta",
+          "win": false,
+          "id": 1368454,
+          "poster": "/4xcX35L76LhEtc79yapn9fOgBAv.jpg"
+        },
+        {
+          "title": "Carmela",
+          "credit": "Producción: David Castro González, Ilan Urroz, Leticia Montalvá · Dirección: Vicente Mallols",
+          "win": false,
+          "id": 1483887,
+          "poster": "/tTachmzn03Ziin2K23wE5k8I1FX.jpg"
+        },
+        {
+          "title": "El corto de Rubén",
+          "credit": "Producción: Jose María Fernández de Vega · Dirección: Jose María Fernández de Vega",
+          "win": false,
+          "id": 1470129,
+          "poster": "/vmQoI5TkSkEEBo1xn6e34TcvvKo.jpg"
+        },
+        {
+          "title": "El estado del Alma",
+          "credit": "Producción: Diogo Carvalho, Jose María Fernández de Vega, Nuno Beato · Dirección: Sara Naves",
+          "win": false,
+          "id": 1378092,
+          "poster": "/zWUT7whl17eOqpYgbWdT2M7EIHP.jpg"
+        },
+        {
+          "title": "Gilbert",
+          "credit": "Producción: Mónica Gallego · Dirección: Alex Salu, Arturo Lacal, Jordi Jiménez",
+          "win": true,
+          "id": 1364216,
+          "poster": "/mJDHAgLM4xy65M5eKZv9JEvzYy1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Gonzalo Suárez",
+          "win": true
+        }
+      ]
+    },
+    {
+      "key": "internacional",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Susan Sarandon",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

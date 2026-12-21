@@ -1,0 +1,398 @@
+{
+  "year": 1987,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "27 horas",
+          "credit": "Elías Querejeta P.C",
+          "win": false,
+          "id": 112803,
+          "poster": "/oSWXSOfDWFBboL90pHir3nmCQV6.jpg"
+        },
+        {
+          "title": "El viaje a ninguna parte",
+          "credit": "Ganesh S.A.",
+          "win": true,
+          "id": 156453,
+          "poster": "/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg"
+        },
+        {
+          "title": "La mitad del cielo",
+          "credit": "Luis Megino Producciones Cinematográficas",
+          "win": false,
+          "id": 186149,
+          "poster": "/zXmvbQMNnwDU3qA7uAJEJfO3Mig.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El viaje a ninguna parte",
+          "credit": "Fernando Fernán-Gómez",
+          "win": true,
+          "id": 156453,
+          "poster": "/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg"
+        },
+        {
+          "title": "Lulú de noche",
+          "credit": "Emilio Martínez- Lázaro",
+          "win": false,
+          "id": 115484,
+          "poster": "/6eLUYDqeDAOFdnHJWK2F0ZScAj6.jpg"
+        },
+        {
+          "title": "Werther",
+          "credit": "Pilar Miró",
+          "win": false,
+          "id": 204125,
+          "poster": "/nrF1pOUPgUJ1lQMTCPY5xYdqnow.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion",
+      "entries": [
+        {
+          "title": "El viaje a ninguna parte",
+          "credit": "Fernando Fernán-Gómez",
+          "win": true,
+          "id": 156453,
+          "poster": "/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg"
+        },
+        {
+          "title": "Mambrú se fue a la guerra",
+          "credit": "Pedro Beltrán",
+          "win": false,
+          "id": 144319,
+          "poster": "/cfowlVQA8AcPsn99K1Oe3hWj129.jpg"
+        },
+        {
+          "title": "Tata mía",
+          "credit": "José Luis Borau",
+          "win": false,
+          "id": 163422,
+          "poster": "/5xVcMmEow6UZE4Z0T1RTdlbDGWt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Dragon Rapide",
+          "credit": "Xavier Montsalvatge",
+          "win": false,
+          "id": 120162,
+          "poster": "/aiEqsOcBE5oDUmy5oKXUFvEt5yT.jpg"
+        },
+        {
+          "title": "El disputado voto del señor Cayo",
+          "credit": "Emilio Arrieta",
+          "win": false,
+          "id": 99766,
+          "poster": "/4gN5xkj8PSUJNiTf7mxksSzhr1N.jpg"
+        },
+        {
+          "title": "La mitad del cielo",
+          "credit": "Milladoiro",
+          "win": true,
+          "id": 186149,
+          "poster": "/zXmvbQMNnwDU3qA7uAJEJfO3Mig.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Dragon Rapide",
+          "credit": "Juan Diego",
+          "win": false,
+          "id": 120162,
+          "poster": "/aiEqsOcBE5oDUmy5oKXUFvEt5yT.jpg"
+        },
+        {
+          "title": "El año de las luces",
+          "credit": "Jorge Sanz",
+          "win": false,
+          "id": 104089,
+          "poster": "/yAqkstX4WzgkJTJ3UlrwIXUKRNo.jpg"
+        },
+        {
+          "title": "Mambrú se fue a la guerra",
+          "credit": "Fernando Fernán- Gómez",
+          "win": true,
+          "id": 144319,
+          "poster": "/cfowlVQA8AcPsn99K1Oe3hWj129.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Hay que deshacer la casa",
+          "credit": "Amparo Rivelles",
+          "win": true,
+          "id": 189306,
+          "poster": "/ksoNe2rZOeIHlTqLC5gmRIeevGp.jpg"
+        },
+        {
+          "title": "La mitad del cielo",
+          "credit": "Ángela Molina",
+          "win": false,
+          "id": 186149,
+          "poster": "/zXmvbQMNnwDU3qA7uAJEJfO3Mig.jpg"
+        },
+        {
+          "title": "Tiempo de silencio",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 115687,
+          "poster": "/66gWTnOyoVk5X4KszuCC8ScAcYe.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Mambrú se fue a la guerra",
+          "credit": "Agustín González",
+          "win": false,
+          "id": 144319,
+          "poster": "/cfowlVQA8AcPsn99K1Oe3hWj129.jpg"
+        },
+        {
+          "title": "Matador",
+          "credit": "Antonio Banderas",
+          "win": false,
+          "id": 8047,
+          "poster": "/jBBLDaF7j3EeTPkOwDPqdfSCWWk.jpg"
+        },
+        {
+          "title": "Tata mía",
+          "credit": "Miguel Rellán",
+          "win": true,
+          "id": 163422,
+          "poster": "/5xVcMmEow6UZE4Z0T1RTdlbDGWt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El año de las luces",
+          "credit": "Chus Lampreave",
+          "win": false,
+          "id": 104089,
+          "poster": "/yAqkstX4WzgkJTJ3UlrwIXUKRNo.jpg"
+        },
+        {
+          "title": "El año de las luces",
+          "credit": "Verónica Forqué",
+          "win": true,
+          "id": 104089,
+          "poster": "/yAqkstX4WzgkJTJ3UlrwIXUKRNo.jpg"
+        },
+        {
+          "title": "El hermano bastardo de Dios",
+          "credit": "María Luisa Ponte",
+          "win": false,
+          "id": 204116,
+          "poster": "/awvFYr7WoajIjZUq2SR2RYm68MH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El amor brujo",
+          "credit": "Teo Escamilla",
+          "win": true,
+          "id": 42020,
+          "poster": "/4lwWfALqmxLB9sE4sXGa7W7zyCW.jpg"
+        },
+        {
+          "title": "La mitad del cielo",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 186149,
+          "poster": "/zXmvbQMNnwDU3qA7uAJEJfO3Mig.jpg"
+        },
+        {
+          "title": "Werther",
+          "credit": "Hans Burmann",
+          "win": false,
+          "id": 204125,
+          "poster": "/nrF1pOUPgUJ1lQMTCPY5xYdqnow.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Banter",
+          "credit": "Eduardo Biurrun",
+          "win": true,
+          "id": 366787,
+          "poster": "/iCGusfY637oOepBCiD80WSyt09w.jpg"
+        },
+        {
+          "title": "El viaje a ninguna parte",
+          "credit": "Pablo del Amo",
+          "win": false,
+          "id": 156453,
+          "poster": "/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg"
+        },
+        {
+          "title": "Werther",
+          "credit": "José Luis Matesanz",
+          "win": false,
+          "id": 204125,
+          "poster": "/nrF1pOUPgUJ1lQMTCPY5xYdqnow.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Bandera negra",
+          "credit": "Ramiro Gómez",
+          "win": false,
+          "id": 301284,
+          "poster": "/a2c6n2f59r9PiVGFSVAxl7l3bUJ.jpg"
+        },
+        {
+          "title": "Dragon Rapide",
+          "credit": "Félix Murcia",
+          "win": true,
+          "id": 120162,
+          "poster": "/aiEqsOcBE5oDUmy5oKXUFvEt5yT.jpg"
+        },
+        {
+          "title": "Romanza final (Gayarre)",
+          "credit": "Wolfgang Burmann",
+          "win": false,
+          "id": 107786,
+          "poster": "/fB3sYnNh1krVi5dFT2YADUaTDYS.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Dragon Rapide",
+          "credit": "Elisa Ruiz, Javier Artiñano",
+          "win": false,
+          "id": 120162,
+          "poster": "/aiEqsOcBE5oDUmy5oKXUFvEt5yT.jpg"
+        },
+        {
+          "title": "El amor brujo",
+          "credit": "Gerardo Vera",
+          "win": true,
+          "id": 42020,
+          "poster": "/4lwWfALqmxLB9sE4sXGa7W7zyCW.jpg"
+        },
+        {
+          "title": "La mitad del cielo",
+          "credit": "Gerardo Vera",
+          "win": false,
+          "id": 186149,
+          "poster": "/zXmvbQMNnwDU3qA7uAJEJfO3Mig.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Dragon Rapide",
+          "credit": "Fernando Florido",
+          "win": true,
+          "id": 120162,
+          "poster": "/aiEqsOcBE5oDUmy5oKXUFvEt5yT.jpg"
+        },
+        {
+          "title": "El viaje a ninguna parte",
+          "credit": "José Antonio Sánchez",
+          "win": false,
+          "id": 156453,
+          "poster": "/bzYqYZHiZYDuPk4akpLhbWBxZHl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El hermano bastardo de Dios",
+          "credit": "Alfonso Pino, Carlos Faruolo",
+          "win": false,
+          "id": 204116,
+          "poster": "/awvFYr7WoajIjZUq2SR2RYm68MH.jpg"
+        },
+        {
+          "title": "Luna de agosto",
+          "credit": "Alfonso Pino, José María Bloch",
+          "win": false,
+          "id": 448725,
+          "poster": "/uh15Q4hXKHvxr6SdJM2OuptJd6.jpg"
+        },
+        {
+          "title": "Werther",
+          "credit": "Bernardo Menz, Enrique Molinero",
+          "win": true,
+          "id": 204125,
+          "poster": "/nrF1pOUPgUJ1lQMTCPY5xYdqnow.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "La película del rey",
+          "credit": "Argentina",
+          "win": true,
+          "id": 115316,
+          "poster": "/i6Po2W3awctrZ8FQViT3IEj2K3N.jpg"
+        },
+        {
+          "title": "Pequeña revancha",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 366786,
+          "poster": "/ouuDNuvPeXLwgvaJNB70qTgulga.jpg"
+        },
+        {
+          "title": "Tiempo de morir",
+          "credit": "Colombia, Cuba",
+          "win": false,
+          "id": 49825,
+          "poster": "/92eJzGEA3H54TSCAjivqmOKXUTI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "José Aguayo",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+{
+  "year": 2013,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Nix Films, A.I.E.(Ángel Durández), Sisifo Films, A.I.E., Noodles Production(Jérôme Vidal), The Kraken Films, A.I.E., Arcadia Motion Pictures(Ibon Cormenzana)",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Fernando Trueba P.C., S.A.(Cristina Huete)",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Atípica Films, S.L.(José Antonio Félez Aznar), La Zanfoña Producciones, S.L., Sacromonte Films, S.L.",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Telecinco Cinema, S.A.U.(Álvaro Agustin, Ghislain Barrois), Apaches Entertainment(Enrique López Lavigne, Belén Atienza)",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Pablo Berger",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Fernando Trueba",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Alberto Rodríguez",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "J.A. Bayona",
+          "win": true,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Carmina o revienta",
+          "credit": "Paco León",
+          "win": false,
+          "id": 107916,
+          "poster": "/gS3e57zDuMrm8c1NJyP9oCoiVim.jpg"
+        },
+        {
+          "title": "El cuerpo",
+          "credit": "Oriol Paulo",
+          "win": false,
+          "id": 111083,
+          "poster": "/kN0Qh860I0MxmojG6lNRFkhB7C3.jpg"
+        },
+        {
+          "title": "Evelyn",
+          "credit": "Isabel de Ocampo",
+          "win": false,
+          "id": 112755,
+          "poster": "/2nf8Nmio3skGS5HTLGGfMDqZkb1.jpg"
+        },
+        {
+          "title": "Las aventuras de Tadeo Jones",
+          "credit": "Enrique Gato",
+          "win": true,
+          "id": 121734,
+          "poster": "/hnJUhmknSFTmgA2pZHwId8ahBvq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Pablo Berger",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Fernando Trueba, Jean-Claude Carrière",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Alberto Rodríguez, Rafael Cobos",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "María Belón, Sergio G. Sánchez",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Fin",
+          "credit": "Jorge Guerricaechevarría, Sergio G. Sánchez",
+          "win": false,
+          "id": 111443,
+          "poster": "/us2CjMroAk6dpouo6QrMYXEHQQq.jpg"
+        },
+        {
+          "title": "Invasor",
+          "credit": "Javier Gullón, Jorge Arenillas",
+          "win": false,
+          "id": 141021,
+          "poster": "/mAlr7M6oYyICxEo9TMK2HHjbOyv.jpg"
+        },
+        {
+          "title": "Las aventuras de Tadeo Jones",
+          "credit": "Gorka Magallón, Ignacio del Moral, Javier Barreira, Jordi Gasull, Neil Landau",
+          "win": true,
+          "id": 121734,
+          "poster": "/hnJUhmknSFTmgA2pZHwId8ahBvq.jpg"
+        },
+        {
+          "title": "Tengo ganas de ti",
+          "credit": "Ramón Salazar Hoogers",
+          "win": false,
+          "id": 109689,
+          "poster": "/s16By5DjE1QJDPDfmTnbGozak0H.jpg"
+        },
+        {
+          "title": "Todo es silencio",
+          "credit": "Manuel Rivas",
+          "win": false,
+          "id": 115766,
+          "poster": "/ojCDNCAczBAiVO637UI9t6lmpc5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Alfonso de Vilallonga",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Julio de la Rosa",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Las aventuras de Tadeo Jones",
+          "credit": "Zacarías M. de la Riva, Álex Martínez",
+          "win": false,
+          "id": 121734,
+          "poster": "/hnJUhmknSFTmgA2pZHwId8ahBvq.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Fernando Velázquez",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "No te puedo encontrar - Compositores: Pablo Berger, Juan Gómez \"Chicuelo\"",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Els nens salvatges (Los niños salvajes)",
+          "credit": "Líneas paralelas - Compositores: Víctor M. Peinado, Pablo Cervantes Gutiérrez, Pablo José Fernández Brenes",
+          "win": false,
+          "id": 110198,
+          "poster": "/yUE9OJ5MRpQF4B7hZqyf1byjCE4.jpg"
+        },
+        {
+          "title": "La banda Picasso (La bande à Picasso)",
+          "credit": "L´as tu vue? - Compositores: Alfonso Albacete, Juan Bardem Aguado",
+          "win": false,
+          "id": 141037,
+          "poster": "/raCOLlU4F8KDEGa6pvADvxuL9If.jpg"
+        },
+        {
+          "title": "Las aventuras de Tadeo Jones",
+          "credit": "Te voy a esperar - Compositor: Juan Magán",
+          "win": false,
+          "id": 121734,
+          "poster": "/hnJUhmknSFTmgA2pZHwId8ahBvq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Daniel Giménez Cacho",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Jean Rochefort",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "El muerto y ser feliz",
+          "credit": "José Sacristán",
+          "win": true,
+          "id": 133082,
+          "poster": "/lsTgyIMwhBqaqZkMST7WV6dNpEa.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Maribel Verdú",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Aida Folch",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Naomi Watts",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        },
+        {
+          "title": "Volver a nacer (Venuto al mondo)",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 121642,
+          "poster": "/6zwcbXNwICyJz0DTgvCmPSbNwxf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "José Mª Pou",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Julián Villagrán",
+          "win": true,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Invasor",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 141021,
+          "poster": "/mAlr7M6oYyICxEo9TMK2HHjbOyv.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Ewan McGregor",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Ángela Molina",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Carmina o revienta",
+          "credit": "María León",
+          "win": false,
+          "id": 107916,
+          "poster": "/gS3e57zDuMrm8c1NJyP9oCoiVim.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Chus Lampreave",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Una pistola en cada mano",
+          "credit": "Candela Peña",
+          "win": true,
+          "id": 139808,
+          "poster": "/xJrjVHzuk7SzxD6KTHqdIpJDXbF.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Emilio Gavira",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Els nens salvatges (Los niños salvajes)",
+          "credit": "Àlex Monner",
+          "win": false,
+          "id": 110198,
+          "poster": "/yUE9OJ5MRpQF4B7hZqyf1byjCE4.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Joaquín Núñez",
+          "win": true,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Tom Holland",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Macarena García",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Carmina o revienta",
+          "credit": "Carmina Barrios",
+          "win": false,
+          "id": 107916,
+          "poster": "/gS3e57zDuMrm8c1NJyP9oCoiVim.jpg"
+        },
+        {
+          "title": "Els nens salvatges (Los niños salvajes)",
+          "credit": "Cati Solivellas",
+          "win": false,
+          "id": 110198,
+          "poster": "/yUE9OJ5MRpQF4B7hZqyf1byjCE4.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Estefanía de los Santos",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Josep Amorós",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Angélica Huete",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Manuela Ocón",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Sandra Hermida Muñiz",
+          "win": true,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Kiko de la Rica",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Daniel Vilar",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Óscar Faura",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Fernando Franco",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Marta Velasco",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "José M. G. Moyano",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Invasor",
+          "credit": "Antonio Frutos, David Pinillos",
+          "win": false,
+          "id": 141021,
+          "poster": "/mAlr7M6oYyICxEo9TMK2HHjbOyv.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Bernat Vilaplana, Elena Ruiz",
+          "win": true,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Alain Bainée",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Pilar Revuelta",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Pepe Domínguez del Olmo",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Eugenio Caballero",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Paco Delgado",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Lala Huete",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Fernando García",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "La banda Picasso (La bande à Picasso)",
+          "credit": "Vicente Ruiz",
+          "win": false,
+          "id": 141037,
+          "poster": "/raCOLlU4F8KDEGa6pvADvxuL9If.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Sylvie Imbert, Fermín Galán",
+          "win": true,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "El artista y la modelo",
+          "credit": "Sylvie Imbert, Noé Montes",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Yolanda Piña",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Alessandro Bertolazzi, David Martí, Montse Ribé, Alessandro Bertolazzi",
+          "win": false,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El artista y la modelo",
+          "credit": "Pierre Gamet, Nacho Royo-Villanova, Eduardo García Castro",
+          "win": false,
+          "id": 115821,
+          "poster": "/eZvWqTFtN9iqG1Z6ejW0fszCYxD.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Daniel de Zayas Ramírez, Nacho Royo-Villanova, Pelayo Gutiérrez",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Invasor",
+          "credit": "Sergio Bürmann, Nicolás de Poulpiquet, James Muñoz",
+          "win": false,
+          "id": 141021,
+          "poster": "/mAlr7M6oYyICxEo9TMK2HHjbOyv.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Peter Glossop, Marc Orts, Oriol Tarragó",
+          "win": true,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Blancanieves",
+          "credit": "Reyes Abades, Ferran Piquer",
+          "win": false,
+          "id": 127864,
+          "poster": "/64vBklpYgksumhSwrJdTvHeySfS.jpg"
+        },
+        {
+          "title": "Grupo 7",
+          "credit": "Pedro Moreno, Juan Ventura",
+          "win": false,
+          "id": 98582,
+          "poster": "/fTEU17WYxJjXIMs8IVwU4GqeRAP.jpg"
+        },
+        {
+          "title": "Invasor",
+          "credit": "Reyes Abades, Isidro Jiménez",
+          "win": false,
+          "id": 141021,
+          "poster": "/mAlr7M6oYyICxEo9TMK2HHjbOyv.jpg"
+        },
+        {
+          "title": "Lo imposible",
+          "credit": "Pau Costa, Félix Bergés",
+          "win": true,
+          "id": 80278,
+          "poster": "/8ceEZj5uFKIRGhAD5RPRrUutB7j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "El corazón del roble",
+          "credit": "Dibulitoon Studio(Ricardo Ramón), Milímetros, S.A.(Lucía Gómez)",
+          "win": false,
+          "id": 157642,
+          "poster": "/g9BltC9DugBKxZxTvEKOZRovBfH.jpg"
+        },
+        {
+          "title": "Las aventuras de Tadeo Jones",
+          "credit": "Telecinco Cinema, S.A.U.(Ghislain Barrois), Telefónica Producciones, S.L.U., Ikiru Films, S.L.(Edmon Roch), Lightbox Entertainment(Nicolás Matji), El Toro Pictures(Jordi Gasull)",
+          "win": true,
+          "id": 121734,
+          "poster": "/hnJUhmknSFTmgA2pZHwId8ahBvq.jpg"
+        },
+        {
+          "title": "O Apóstolo",
+          "credit": "Artefacto Producciones Audiovisuales(Isabel Rey)",
+          "win": false,
+          "id": 139900,
+          "poster": "/eVtcBrvxBUe5nyQADeBeKI8Km0Q.jpg"
+        },
+        {
+          "title": "The wish fish",
+          "credit": "Image Venture, Baleuko, S.L.(Karmelo Vivanco), Talape, S.L.(Eduardo Barinaga)",
+          "win": false,
+          "id": 104387,
+          "poster": "/gj1VlyzuBWr6Ho1h1GyF1NjIDvL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Contra el tiempo",
+          "credit": "Utopía Films(Carlos Taillefer)",
+          "win": false,
+          "id": 142921,
+          "poster": "/69qBahAe2jXvJd8PbpUIXLfrFYT.jpg"
+        },
+        {
+          "title": "Hijos de las nubes, la última colonia",
+          "credit": "El Monje La Película, A.I.E.(Javier Bardem, Lilly Hartley), Morena Films(Alvaro Longoria)",
+          "win": true,
+          "id": 111078,
+          "poster": "/sNyfrstAvaKvtLuzqrOmB3flHzB.jpg"
+        },
+        {
+          "title": "Los mundos sutiles",
+          "credit": "Global Timaia, S.L. (Ana Amigo)",
+          "win": false,
+          "id": 622053,
+          "poster": "/ao1KeW0H0R5tuZs5EEatktJ9l8r.jpg"
+        },
+        {
+          "title": "Mapa",
+          "credit": "Avalon Productora Cinematográfica, S.L.(Stefan Schmitz, María Zamora), Pantalla Partida, S.L.",
+          "win": false,
+          "id": 160777,
+          "poster": "/mW1YL3BoyxLC3VkR6k4Nh9cUgWZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "7 cajas",
+          "credit": "Paraguay, España",
+          "win": false,
+          "id": 127847,
+          "poster": "/miOzroAxU8cXd35p1nqAYKGOjRJ.jpg"
+        },
+        {
+          "title": "Después de Lucía",
+          "credit": "México",
+          "win": false,
+          "id": 126315,
+          "poster": "/3ZPmkdVuoV0Di0UtLL3w5d2AtpC.jpg"
+        },
+        {
+          "title": "Infancia clandestina",
+          "credit": "Argentina, España",
+          "win": false,
+          "id": 127880,
+          "poster": "/4CuPUYdqG8YgzSwGWHiSCpXBx4F.jpg"
+        },
+        {
+          "title": "Juan de los muertos",
+          "credit": "Cuba, España",
+          "win": true,
+          "id": 74726,
+          "poster": "/kGWI6Y1JF9P7jUMuqwjiXjRbZid.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "De óxido y hueso",
+          "credit": "Jacques Audiard",
+          "win": false,
+          "id": 97365,
+          "poster": "/oLNJXJiuowxQ8C2TzbTB5bWXz0d.jpg"
+        },
+        {
+          "title": "En la casa",
+          "credit": "François Ozon",
+          "win": false,
+          "id": 121875,
+          "poster": "/qJVwaH4t7Rlhw9g02sS2VpUYyp5.jpg"
+        },
+        {
+          "title": "Intocable",
+          "credit": "Eric Toledano, Olivier Nakache",
+          "win": true,
+          "id": 77338,
+          "poster": "/edPWyHqknFuxFY3sdmC3LtJITWC.jpg"
+        },
+        {
+          "title": "Shame",
+          "credit": "Steve McQueen",
+          "win": false,
+          "id": 76025,
+          "poster": "/6dvkN1NpSFRStUzGexHp4dR0I1q.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Aquel no era yo",
+          "credit": "Esteban Crespo García",
+          "win": true,
+          "id": 199737,
+          "poster": "/5mlLIoBXKL5L9750Gp4h3K6VlzM.jpg"
+        },
+        {
+          "title": "La boda",
+          "credit": "Marina Seresesky",
+          "win": false,
+          "id": 243189,
+          "poster": "/8l6JGfrLXi8fFBjZ1UjgU846tN6.jpg"
+        },
+        {
+          "title": "Ojos que no ven",
+          "credit": "Natalia Mateo",
+          "win": false,
+          "id": 396945,
+          "poster": "/4JAIqF0mA7yk4L9eY7icDTWz9LZ.jpg"
+        },
+        {
+          "title": "Voice Over",
+          "credit": "Martin Rosete",
+          "win": false,
+          "id": 149535,
+          "poster": "/A9sH9qUs9HwndG1ZHVdwl9imNWR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Una historia para los Modlins (A Story for the Modlins)",
+          "credit": "Sergio Oksman",
+          "win": true,
+          "id": 109652,
+          "poster": "/cl7o2hf61jCmUuaCbYUUuC0YSes.jpg"
+        },
+        {
+          "title": "El violinista de Auschwitz",
+          "credit": "Carlos Hernando",
+          "win": false,
+          "id": 1231081,
+          "poster": "/dW8OiW31IiDAnogY1zgfBCJm1op.jpg"
+        },
+        {
+          "title": "Las viudas de Ifni",
+          "credit": "Pedro Palacios, Pacheco Iborra",
+          "win": false,
+          "id": 1231084,
+          "poster": "/eOdgHjde4B0eBw9nLTbPMHMP57B.jpg"
+        },
+        {
+          "title": "Un cineasta en La Codorniz",
+          "credit": "Javier Rioyo",
+          "win": false,
+          "id": 1231086,
+          "poster": "/t30vemsJrGgCdnvh5voZCNgWaNs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Alfred y Anna",
+          "credit": "Juan Manuel Suárez García",
+          "win": false,
+          "id": 226332,
+          "poster": "/5cs2e3RdIKb2Glske1d9Qsssyhw.jpg"
+        },
+        {
+          "title": "El vendedor de humo",
+          "credit": "Jaime Maestro",
+          "win": true,
+          "id": 169856,
+          "poster": "/AoslOLzzap15uLp84lkLPIPKHeL.jpg"
+        },
+        {
+          "title": "La mano de Nefertiti",
+          "credit": "Guillermo García Carsí",
+          "win": false,
+          "id": 205439,
+          "poster": "/gtJgguIJse7fKFAnHCUIcI9t9fa.jpg"
+        },
+        {
+          "title": "¿Por qué desaparecieron los dinosaurios?",
+          "credit": "María del Mar Delgado García, Esaú Dharma Vílchez Corredor",
+          "win": false,
+          "id": 118037,
+          "poster": "/3NMLiQYe8JchakytmaDpg3gACOW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Concha Velasco",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

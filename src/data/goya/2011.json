@@ -1,0 +1,932 @@
+{
+  "year": 2011,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Castafiore Films, S.L.(Gerardo Herrero), Tornasol Films, S.A.(Gerardo Herrero), La Fabrique 2(Franck Ribiere y Verane Frediani)",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Versus Entertainment, S.L(Adrian Guerra, Alejandro Miranda)",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Massa D´Or Producciones Cinematográficas, S.L.(Isona Passola), Televisió de Catalunya, S.A.(Elisa Plaza)",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Morena Films(Juan Gordon), Alebrije Cine y Vídeo (Monica Lozano), Mandarín Cinema(Eric Altmayer)",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Álex de la Iglesia",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Rodrigo Cortés",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Agustí Villaronga",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Iciar Bollain",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Bon appétit",
+          "credit": "David Pinillos",
+          "win": true,
+          "id": 65766,
+          "poster": "/v8XWPeKVc8qahouObRShmSQt1jE.jpg"
+        },
+        {
+          "title": "Pájaros de papel",
+          "credit": "Emilio Aragón",
+          "win": false,
+          "id": 50004,
+          "poster": "/dp885Fkkaf0ZcI1BnNLjNgRNsGc.jpg"
+        },
+        {
+          "title": "Planes para mañana",
+          "credit": "Juana Macías",
+          "win": false,
+          "id": 73921,
+          "poster": "/vWdHbBU6udSa1nmCsrvpJKKh02T.jpg"
+        },
+        {
+          "title": "Todas las canciones hablan de mí",
+          "credit": "Jonás Trueba",
+          "win": false,
+          "id": 89734,
+          "poster": "/p6weDwSRnEXPQ77FfCa5mDodnpe.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Álex de la Iglesia",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Alejandro González Iñarritu, Armando Bó, Nicolás Giacobone",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Chris Sparling",
+          "win": true,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Paul Laverty",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Elisa K",
+          "credit": "Jordi Cadena",
+          "win": false,
+          "id": 110207,
+          "poster": "/arleXkJoXOua9sFiMLSEY3Eonmj.jpg"
+        },
+        {
+          "title": "Habitación en Roma",
+          "credit": "Julio Medem",
+          "win": false,
+          "id": 48650,
+          "poster": "/4kF4qRXFd7MqX2bAJX3e3zQSxhV.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Agustí Villaronga",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "Tres metros sobre el cielo",
+          "credit": "Ramón Salazar Hoogers",
+          "win": false,
+          "id": 61979,
+          "poster": "/eRwcRuajlVfH0yK0awwvTT0qj7K.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Gustavo Santaolalla",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Víctor Reyes",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Buried - Enterrado",
+          "credit": "In the Lap of the Mountain- Compositores: Rodrigo Cortés, Víctor Reyes",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "Habitación en Roma",
+          "credit": "Loving Strangers- Compositor: Lourdes Hernández González",
+          "win": false,
+          "id": 48650,
+          "poster": "/4kF4qRXFd7MqX2bAJX3e3zQSxhV.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "Que el soneto nos tome por sorpresa - Compositor: Jorge Drexler",
+          "win": true,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "Pájaros de papel",
+          "credit": "No se puede vivir con un franco- Compositor: Emilio Aragón",
+          "win": false,
+          "id": 50004,
+          "poster": "/dp885Fkkaf0ZcI1BnNLjNgRNsGc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Javier Bardem",
+          "win": true,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Ryan Reynolds",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Habitación en Roma",
+          "credit": "Elena Anaya",
+          "win": false,
+          "id": 48650,
+          "poster": "/4kF4qRXFd7MqX2bAJX3e3zQSxhV.jpg"
+        },
+        {
+          "title": "La mosquitera",
+          "credit": "Emma Suárez",
+          "win": false,
+          "id": 83345,
+          "poster": "/vzuvcGwGoEmEidkPZR8u33i9FwK.jpg"
+        },
+        {
+          "title": "Los ojos de Julia",
+          "credit": "Belén Rueda",
+          "win": false,
+          "id": 52274,
+          "poster": "/lMZ7Fqp6kmT1N6VfitzSqB7DTdb.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Nora Navas",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Biutiful",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "El gran Vázquez",
+          "credit": "Álex Angulo",
+          "win": false,
+          "id": 57413,
+          "poster": "/uPwhOpefWPQKwMYk2u8Ov2Y8Bst.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Sergi López",
+          "win": false,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Karra Elejalde",
+          "win": true,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Terele Pávez",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Ana Wagener",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "Pilar López de Ayala",
+          "win": false,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Laia Marull",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Entrelobos",
+          "credit": "Manuel Camacho",
+          "win": false,
+          "id": 59835,
+          "poster": "/f3STLHh84mZy4t3RWzCPr10Icqh.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Francesc Colomer",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Juan Carlos Aduviri",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        },
+        {
+          "title": "Todas las canciones hablan de mí",
+          "credit": "Oriol Vila",
+          "win": false,
+          "id": 89734,
+          "poster": "/p6weDwSRnEXPQ77FfCa5mDodnpe.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Carolina Bang",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Habitación en Roma",
+          "credit": "Natasha Yarovenko",
+          "win": false,
+          "id": 48650,
+          "poster": "/4kF4qRXFd7MqX2bAJX3e3zQSxhV.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Marina Comas",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "Planes para mañana",
+          "credit": "Aura Garrido",
+          "win": false,
+          "id": 73921,
+          "poster": "/vWdHbBU6udSa1nmCsrvpJKKh02T.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Yousaf Bokhari",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "Edmon Roch, Toni Novella",
+          "win": false,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Aleix Castellón",
+          "win": false,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Cristina Zumárraga",
+          "win": true,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Kiko de la Rica",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Rodrigo Prieto",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Eduard Grau",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Antonio Riestra",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Alejandro Lázaro",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Stephen Mirrione",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Rodrigo Cortés",
+          "win": true,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Ángel Hernández Zoido",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Edou Hydallgo",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Biutiful",
+          "credit": "Brigitte Broch",
+          "win": false,
+          "id": 45958,
+          "poster": "/a0TjYEOsGe1XWEfPvRrqo5bRyNr.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "César Macarrón",
+          "win": false,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Ana Alvargonzález",
+          "win": true,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Paco Delgado",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "Tatiana Hernández",
+          "win": true,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Mercè Paloma",
+          "win": false,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "José Quetglas|Pedro Rodríguez \"Pedrati\", Nieves Sánchez Torres",
+          "win": true,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "Karmele Soler|Martín Macías Trujillo, Paco Rodríguez H.",
+          "win": false,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Alma Casal, Satur Merino",
+          "win": false,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Karmele Soler, Paco Rodríguez H.",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Charly Schmukler, Diego Garrido, Charly Schmukler",
+          "win": false,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Urko Garai, Marc Orts, James Muñoz",
+          "win": true,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "Pa negre",
+          "credit": "Dani Fontrodona, Fernando Novillo, Ricard Casals",
+          "win": false,
+          "id": 57521,
+          "poster": "/bky4ArtXRnWLpGfDYLvY6S45yDj.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Emilio Cortés, Nacho Royo-Villanova, Pelayo Gutiérrez",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Balada triste de trompeta",
+          "credit": "Reyes Abades, Ferran Piquer",
+          "win": true,
+          "id": 56812,
+          "poster": "/jmf0jSTGxms1Y8VnILoPBeCXnTb.jpg"
+        },
+        {
+          "title": "Buried - Enterrado",
+          "credit": "Gabriel Paré, Alex Villagrasa",
+          "win": false,
+          "id": 26388,
+          "poster": "/cWZMT6FbWqiZ6uZRqcYr3uJVoMG.jpg"
+        },
+        {
+          "title": "Lope",
+          "credit": "Raúl Romanillos, Marcelo Siqueira",
+          "win": false,
+          "id": 48573,
+          "poster": "/jAiw2e4RhBmCYAmIFxNwL2ZRSZd.jpg"
+        },
+        {
+          "title": "También la lluvia",
+          "credit": "Gustavo Harry Farias, Juanma Nogales",
+          "win": false,
+          "id": 53596,
+          "poster": "/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Chico y Rita",
+          "credit": "Fernando Trueba P.C., S.A.(Cristina Huete), Estudio Mariscal, S.A.(Santiago Errando), Magic Light Pictures (Chico and Rita) IOM Ltd.(Michael Rose)",
+          "win": true,
+          "id": 63498,
+          "poster": "/kLuSIwgxXaLjxzKcbHxVZdVlf1F.jpg"
+        },
+        {
+          "title": "El tesoro del rey Midas",
+          "credit": "Extra Producciones Audiovisuales, S.A.(Iñigo Silva)",
+          "win": false,
+          "id": 814465,
+          "poster": "/3wi8nyDsIfug6zd6ax91lgHd7EY.jpg"
+        },
+        {
+          "title": "La tropa de trapo en el país donde siempre brilla el sol",
+          "credit": "Anera Films(Alejx Colls), Continental Producciones(Pancho Casal ), Abano Producions(Chelo Loureiro), La tropa de trapo S.L(Santiago Beascoa)",
+          "win": false,
+          "id": 131389,
+          "poster": "/akotirisaLgMQFoBrjYeCLhrwzS.jpg"
+        },
+        {
+          "title": "Las aventuras de Don Quijote",
+          "credit": "Milímetros, S.A.(Ángel Izquierdo / Antonio Zurera), M5 Audiovisual, S.L.(Carmen Pérez)",
+          "win": false,
+          "id": 71495,
+          "poster": "/8cvrtyHUvbpL7SuTwrZWqTBTM05.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Bicicleta, cuchara, manzana",
+          "credit": "Cromosoma, S.A.(Oriol Ivern, Tono Folguera), Televisió de Catalunya, S.A.(Joan Salvat, Muntsa Tarrés), Televisión Española, S.A.(Andrés Luque), Xarxa de Televisions Locals de Catalunya(Pere Gibert)",
+          "win": true,
+          "id": 57536,
+          "poster": "/kcAaM5xpXl1RAOCDrGMnVONrKlm.jpg"
+        },
+        {
+          "title": "Ciudadano Negrín",
+          "credit": "Aiete-Ariane Films, S.A(Andrés Santana)",
+          "win": false,
+          "id": 235706,
+          "poster": "/sVthVTmZHwcDcJXvGciShfpaw4j.jpg"
+        },
+        {
+          "title": "How Much does Your Building Weigh, Mr. Foster?",
+          "credit": "Art Commissioners production (UKA)(Elena Ochoa), Aiete-Ariane Films, S.A(Andrés Santana / Imanol Uribe)",
+          "win": false,
+          "id": 75182,
+          "poster": "/n8Us6mBsL9PqrH9MOUreftR6Lnm.jpg"
+        },
+        {
+          "title": "María y yo",
+          "credit": "Televisión Española, S.A.(Andrés Luque), Bausan Films(Loris Omedes), Pelis Chulas(Félix Fernández de Castro), Televisió de Catalunya, S.A.(Jordi Ambrós)",
+          "win": false,
+          "id": 120318,
+          "poster": "/pA6emregtHSKmk8UENNYAqoa68X.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Contracorriente",
+          "credit": "Extranjera",
+          "win": false,
+          "id": 52799,
+          "poster": "/2dUovBblGUeNExvFaa6HxQR6y9k.jpg"
+        },
+        {
+          "title": "El hombre de al lado",
+          "credit": "Argentina",
+          "win": false,
+          "id": 47383,
+          "poster": "/wMx6TUb9pltfRkj3YboYLxUL2Hp.jpg"
+        },
+        {
+          "title": "La vida de los peces",
+          "credit": "Chile",
+          "win": true,
+          "id": 48999,
+          "poster": "/fEQgrh6veqfwJpFSVvaQIhi03qz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "El discurso del rey",
+          "credit": "Tom Hooper",
+          "win": true,
+          "id": 45269,
+          "poster": "/ayrDCichVVOovfAikiS5NTmq8Wb.jpg"
+        },
+        {
+          "title": "El escritor",
+          "credit": "Roman Polanski",
+          "win": false,
+          "id": 11439,
+          "poster": "/vSfc6sznIOFHlkVh7BlNoSuypxl.jpg"
+        },
+        {
+          "title": "La cinta blanca",
+          "credit": "Michael Haneke",
+          "win": false,
+          "id": 37903,
+          "poster": "/A67089E4rWUdX7iNWePO9FvwpoM.jpg"
+        },
+        {
+          "title": "Un profeta",
+          "credit": "Jacques Audiard",
+          "win": false,
+          "id": 21575,
+          "poster": "/masLEe2o34cGODUxJ19g1iD0oXf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Adiós papá, adiós mamá",
+          "credit": "Luis Soravilla",
+          "win": false,
+          "id": 1230626,
+          "poster": "/yEnOEaVbBSeJ7lVWiSbXRoJXEIe.jpg"
+        },
+        {
+          "title": "El orden de las cosas",
+          "credit": "José Esteban Alenda, César Esteban Alenda",
+          "win": false,
+          "id": 371613,
+          "poster": "/xPVmXNPQ4jHeNpO0eITn1PApTJP.jpg"
+        },
+        {
+          "title": "Una caja de botones",
+          "credit": "María Reyes Arias",
+          "win": true,
+          "id": 496971,
+          "poster": "/e3qMGua3p29UdJx5bAigpG0IV1L.jpg"
+        },
+        {
+          "title": "Zumo de limón",
+          "credit": "Miguel Romero, Jorge Muriel",
+          "win": false,
+          "id": 627994,
+          "poster": "/rZzYCl3oJwOhRkqAfBhLawwDnGN.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "El cine libertario: cuando las películas hacen historia",
+          "credit": "Verónica Vigil, José María Almela",
+          "win": false,
+          "id": 339583,
+          "poster": "/rMC1cM0CmXa2n1fWvFQQLDqNun0.jpg"
+        },
+        {
+          "title": "El pabellón alemán",
+          "credit": "Juan Millares",
+          "win": false,
+          "id": 1229720,
+          "poster": "/nMbAX1m6AdVc1vfc7MnnOKyvqbm.jpg"
+        },
+        {
+          "title": "Memorias de un cine de provincias",
+          "credit": "Ramón Margareto",
+          "win": true,
+          "id": 1230629,
+          "poster": "/gS6BQ1alNerm5sWNH4fEzTwZFa7.jpg"
+        },
+        {
+          "title": "Un dios que ya no ampara",
+          "credit": "Gaizka Urresti",
+          "win": false,
+          "id": 1230635,
+          "poster": "/tB5c878EiXaPsyhanhM0LG9NXeY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Exlibris",
+          "credit": "María Trénor",
+          "win": false,
+          "id": 1230642,
+          "poster": "/zuCS7tT87akmcoiREMPxAJ1Q8Xz.jpg"
+        },
+        {
+          "title": "La bruxa",
+          "credit": "Pedro Solís",
+          "win": true,
+          "id": 411332,
+          "poster": "/2KBX0IW5l3TJqPm63xL9EtnR8m.jpg"
+        },
+        {
+          "title": "La torre del tiempo (The Tower of Time )",
+          "credit": "José Luis Quirós",
+          "win": false,
+          "id": 1230647,
+          "poster": null
+        },
+        {
+          "title": "Vicenta",
+          "credit": "Sam",
+          "win": false,
+          "id": 438240,
+          "poster": "/vgtYluhAdyrW1ZRj3NIdHZ2bHoI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Mario Camus",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

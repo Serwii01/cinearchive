@@ -1,0 +1,946 @@
+{
+  "year": 2017,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Atresmedia Cine, El espia de las mil caras, A.I.E, DTS Distribuidora de televisión digital, S.L.U., Atípica Films, S.L., Sacromonte Films, S.L., Zeta Audiovisual",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Julieta",
+          "credit": "El Deseo D.A. S.L.U.",
+          "win": false,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "Que Dios nos perdone",
+          "credit": "Mistery Producciones, A.I.E., Atresmedia Cine, Hernández y Fernández Producciones Cinematográficas, S.L., Tornasol Films, S.A.",
+          "win": false,
+          "id": 394684,
+          "poster": "/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Agosto, La Película, A.I.E., La Canica Films, S.L.U.",
+          "win": true,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "A Monster Calls, A.I.E., Telecinco Cinema, S.A.U., Apaches Entertainment, Películas La Trini, S.L.",
+          "win": false,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Alberto Rodríguez",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Julieta",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "Que Dios nos perdone",
+          "credit": "Rodrigo Sorogoyen",
+          "win": false,
+          "id": 394684,
+          "poster": "/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "J.A. Bayona",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Salvador Calvo",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "El rey tuerto",
+          "credit": "Marc Crehuet",
+          "win": false,
+          "id": 390547,
+          "poster": "/knftkP31jBUgnbHVeDNf371KdiT.jpg"
+        },
+        {
+          "title": "María (y los demás)",
+          "credit": "Nely Reguera",
+          "win": false,
+          "id": 415396,
+          "poster": "/nchyZZosuTD50Du9O42wUAdQyBb.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Raúl Arévalo",
+          "win": true,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Cien años de perdón",
+          "credit": "Jorge Guerricaechevarría",
+          "win": false,
+          "id": 351809,
+          "poster": "/v2j3jrNrnzvMiEkCsgaXFbyj2hV.jpg"
+        },
+        {
+          "title": "El olivo",
+          "credit": "Paul Laverty",
+          "win": false,
+          "id": 366505,
+          "poster": "/gZ9JAgpYOUwgABqs05Xzbj1VrRc.jpg"
+        },
+        {
+          "title": "Que Dios nos perdone",
+          "credit": "Isabel Peña, Rodrigo Sorogoyen",
+          "win": false,
+          "id": 394684,
+          "poster": "/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "David Pulido, Raúl Arévalo",
+          "win": true,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Alberto Rodríguez, Rafael Cobos",
+          "win": true,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Julieta",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "KIKI, el amor se hace",
+          "credit": "Fernando Pérez, Paco León",
+          "win": false,
+          "id": 370978,
+          "poster": "/jaikC3pKOswhU9LRmTAYh5Y6WB2.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Patrick Ness",
+          "win": false,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Julio de la Rosa",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "El olivo",
+          "credit": "Pascal Gaigne",
+          "win": false,
+          "id": 366505,
+          "poster": "/gZ9JAgpYOUwgABqs05Xzbj1VrRc.jpg"
+        },
+        {
+          "title": "Julieta",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Fernando Velázquez",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Bollywood Made in Spain",
+          "credit": "Descubriendo India - Compositores: Luis Ivars",
+          "win": false,
+          "id": 438589,
+          "poster": null
+        },
+        {
+          "title": "Cerca de tu casa",
+          "credit": "Ai, ai, ai - Compositores: Sílvia Pérez Cruz",
+          "win": true,
+          "id": 346354,
+          "poster": "/hx4kSQMoXZN4pNk7f3arSSUP30v.jpg"
+        },
+        {
+          "title": "Frágil equilibrio",
+          "credit": "Muerte - Compositores: Zeltia Montes",
+          "win": false,
+          "id": 428690,
+          "poster": "/3ASHS0qXUCvY1pG6hKVqWUukxq6.jpg"
+        },
+        {
+          "title": "KIKI, el amor se hace",
+          "credit": "KIKI - Mr.K! feat Nita - Compositores: Alejandro Acosta,Cristina Manjón,David Borràs Paronella,Marc Peña Rius,Paco León",
+          "win": false,
+          "id": 370978,
+          "poster": "/jaikC3pKOswhU9LRmTAYh5Y6WB2.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Que Dios nos perdone",
+          "credit": "Roberto Álamo",
+          "win": true,
+          "id": 394684,
+          "poster": "/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Luis Callejo",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Julieta",
+          "credit": "Emma Suárez",
+          "win": true,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "La puerta abierta",
+          "credit": "Carmen Machi",
+          "win": false,
+          "id": 387536,
+          "poster": "/1OSTTg62jKd1PLuJx9PkhSo7Qpq.jpg"
+        },
+        {
+          "title": "La reina de España",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 401252,
+          "poster": "/7DUJ47JVzf5orB4S8d98xkZfogE.jpg"
+        },
+        {
+          "title": "María (y los demás)",
+          "credit": "Bárbara Lennie",
+          "win": false,
+          "id": 415396,
+          "poster": "/nchyZZosuTD50Du9O42wUAdQyBb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "100 metros",
+          "credit": "Karra Elejalde",
+          "win": false,
+          "id": 402693,
+          "poster": "/3tSFaWi4CGnwBMYD429ocKVeoIM.jpg"
+        },
+        {
+          "title": "El olivo",
+          "credit": "Javier Gutiérrez",
+          "win": false,
+          "id": 366505,
+          "poster": "/gZ9JAgpYOUwgABqs05Xzbj1VrRc.jpg"
+        },
+        {
+          "title": "Que Dios nos perdone",
+          "credit": "Javier Pereira",
+          "win": false,
+          "id": 394684,
+          "poster": "/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Manolo Solo",
+          "win": true,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "KIKI, el amor se hace",
+          "credit": "Candela Peña",
+          "win": false,
+          "id": 370978,
+          "poster": "/jaikC3pKOswhU9LRmTAYh5Y6WB2.jpg"
+        },
+        {
+          "title": "La próxima piel",
+          "credit": "Emma Suárez",
+          "win": true,
+          "id": 348555,
+          "poster": "/8TXUv3vqAGCGkERZxDMAPpbf77S.jpg"
+        },
+        {
+          "title": "La puerta abierta",
+          "credit": "Terele Pávez",
+          "win": false,
+          "id": 387536,
+          "poster": "/1OSTTg62jKd1PLuJx9PkhSo7Qpq.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Sigourney Weaver",
+          "win": false,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Ricardo Gómez",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "Cien años de perdón",
+          "credit": "Rodrigo de la Serna",
+          "win": false,
+          "id": 351809,
+          "poster": "/v2j3jrNrnzvMiEkCsgaXFbyj2hV.jpg"
+        },
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Carlos Santos",
+          "win": true,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Raúl Jiménez",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Cerca de tu casa",
+          "credit": "Sílvia Pérez Cruz",
+          "win": false,
+          "id": 346354,
+          "poster": "/hx4kSQMoXZN4pNk7f3arSSUP30v.jpg"
+        },
+        {
+          "title": "El olivo",
+          "credit": "Anna Castillo",
+          "win": true,
+          "id": 366505,
+          "poster": "/gZ9JAgpYOUwgABqs05Xzbj1VrRc.jpg"
+        },
+        {
+          "title": "KIKI, el amor se hace",
+          "credit": "Belén Cuesta",
+          "win": false,
+          "id": 370978,
+          "poster": "/jaikC3pKOswhU9LRmTAYh5Y6WB2.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Ruth Díaz",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Carlos Bernases",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Manuela Ocón",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "La reina de España",
+          "credit": "Pilar Robla",
+          "win": false,
+          "id": 401252,
+          "poster": "/7DUJ47JVzf5orB4S8d98xkZfogE.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Sandra Hermida Muñiz",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "La reina de España",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 401252,
+          "poster": "/7DUJ47JVzf5orB4S8d98xkZfogE.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Arnau Valls Colomer",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Óscar Faura",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "José M. G. Moyano",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Que Dios nos perdone",
+          "credit": "Alberto del Campo, Fernando Franco",
+          "win": false,
+          "id": 394684,
+          "poster": "/u1oRVKazdDa99fAJJkGjT0mZXUb.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Ángel Hernández Zoido",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Bernat Vilaplana, Jaume Martí",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Carlos Bodelón",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Pepe Domínguez del Olmo",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "La reina de España",
+          "credit": "Juan Pedro de Gaspar",
+          "win": false,
+          "id": 401252,
+          "poster": "/7DUJ47JVzf5orB4S8d98xkZfogE.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Eugenio Caballero",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Paola Torres",
+          "win": true,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "La reina de España",
+          "credit": "Lala Huete",
+          "win": false,
+          "id": 401252,
+          "poster": "/7DUJ47JVzf5orB4S8d98xkZfogE.jpg"
+        },
+        {
+          "title": "No culpes al karma de lo que te pasa por gilipollas",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 403499,
+          "poster": "/epSd5exW4tf0npj9C4UJwrBfyVF.jpg"
+        },
+        {
+          "title": "Tarde para la ira",
+          "credit": "Alberto Valcárcel, Cristina Rodríguez",
+          "win": false,
+          "id": 411638,
+          "poster": "/v1xdw8ygpAv4dkHI8tuIlTHnz5h.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Milu Cabrer, Alicia López, Pedro Rodríguez \"Pedrati\"",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Yolanda Piña",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Julieta",
+          "credit": "Ana López-Puigcerver, Sergio Pérez Berbel, David Martí",
+          "win": false,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Marese Langan, David Martí",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Eduardo Esquide, Juan Ferro, Nicolas de Poulpiquet",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "El hombre de las mil caras",
+          "credit": "Daniel de Zayas, César Molina, José Antonio Manovel",
+          "win": false,
+          "id": 361777,
+          "poster": "/2GlCA2NaqBaVx3Q8oGpQkDKZ8Ed.jpg"
+        },
+        {
+          "title": "Ozzy",
+          "credit": "Nacho Royo-Villanova, Sergio Testón",
+          "win": false,
+          "id": 411221,
+          "poster": "/74GSfa2Bj3pCxRCtWpe1xYJ9vXh.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Peter Glossop, Oriol Tarragó, Marc Orts",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "1898. Los últimos de Filipinas",
+          "credit": "Pau Costa, Carlos Lozano",
+          "win": false,
+          "id": 403357,
+          "poster": "/f0j68TWyH44vPGP9RoHiZegv4LO.jpg"
+        },
+        {
+          "title": "Gernika. The Movie",
+          "credit": "Raúl Romanillos, David Heras",
+          "win": false,
+          "id": 363841,
+          "poster": "/9xStXKz3q0GyUqNXQiK0nuM0QPA.jpg"
+        },
+        {
+          "title": "Julieta",
+          "credit": "Reyes Abades, Eduardo Díaz",
+          "win": false,
+          "id": 332872,
+          "poster": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg"
+        },
+        {
+          "title": "Un monstruo viene a verme",
+          "credit": "Pau Costa, Félix Bergés",
+          "win": true,
+          "id": 258230,
+          "poster": "/bBPDstXaaQAGueDMVTS29vhHLfs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Ozzy",
+          "credit": "Capitán Araña, S.L., Arcadia Motion Pictures, Pachacamac, A.I.E., BD Animation",
+          "win": false,
+          "id": 411221,
+          "poster": "/74GSfa2Bj3pCxRCtWpe1xYJ9vXh.jpg"
+        },
+        {
+          "title": "Psiconautas, los niños olvidados",
+          "credit": "Zircozine, S.L., Basque Films, S.L., Abrakam Estudio, La Competencia Producciones",
+          "win": true,
+          "id": 361705,
+          "poster": "/9UqIT5KX2zjCJldYaO3ok3FHL7j.jpg"
+        },
+        {
+          "title": "Teresa eta Galtzagorri (Teresa y Tim)",
+          "credit": "Dibulitoon Studio",
+          "win": false,
+          "id": 438591,
+          "poster": "/mJRnk4mWrCcsyKBTdjSY6f1deYs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "2016. Nacido en Siria",
+          "credit": "Contramedia Films, La Claqueta P.C.",
+          "win": false,
+          "id": 438592,
+          "poster": "/1FXe0qlgBBT0c0BbuaicHbOY80k.jpg"
+        },
+        {
+          "title": "El Bosco. El jardín de los sueños",
+          "credit": "López-Li Films, S.L.",
+          "win": false,
+          "id": 402042,
+          "poster": "/qK6WGL6y256MfYdAO039CEuIg5T.jpg"
+        },
+        {
+          "title": "Frágil equilibrio",
+          "credit": "Sintagma Films, S.L.",
+          "win": true,
+          "id": 428690,
+          "poster": "/3ASHS0qXUCvY1pG6hKVqWUukxq6.jpg"
+        },
+        {
+          "title": "Omega",
+          "credit": "Sacromonte Films, S.L., Universal Music, Telecinco Cinema, S.A.U.",
+          "win": false,
+          "id": 426007,
+          "poster": "/wNZHLgpe22HRVRDEgCMAJBwNBoc.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Anna",
+          "credit": "Colombia",
+          "win": false,
+          "id": 420560,
+          "poster": "/dLUAyAJ0RQRYtq0zWlxbJiMncKV.jpg"
+        },
+        {
+          "title": "Desde allá",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 352162,
+          "poster": "/hNr0qkSctGNxWx5belt3ZrMNcyA.jpg"
+        },
+        {
+          "title": "El ciudadano ilustre",
+          "credit": "Argentina",
+          "win": true,
+          "id": 408537,
+          "poster": "/kriSL6ScUmpHoAYIuvgw9tvpNfc.jpg"
+        },
+        {
+          "title": "Las elegidas",
+          "credit": "México",
+          "win": false,
+          "id": 336201,
+          "poster": "/a0Zpnhi8ltBEETEdrCroBKynNDh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "El editor de libros",
+          "credit": "Michael Grandage",
+          "win": false,
+          "id": 267192,
+          "poster": "/ej0weB7cDeTDjxcW9V9edNpnHpl.jpg"
+        },
+        {
+          "title": "El hijo de Saúl",
+          "credit": "László Nemes",
+          "win": false,
+          "id": 336050,
+          "poster": "/r5gdjBzn13a8xV9R53QossWecGM.jpg"
+        },
+        {
+          "title": "Elle",
+          "credit": "Paul Verhoeven",
+          "win": true,
+          "id": 337674,
+          "poster": "/gdzV9fvgonYV4He2ic0Fd5p7YyJ.jpg"
+        },
+        {
+          "title": "Yo, Daniel Blake",
+          "credit": "Ken Loach",
+          "win": false,
+          "id": 374473,
+          "poster": "/akgb2pVUwOsWa26KyO2UjFoZgWE.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Bla, Bla, Bla",
+          "credit": "Dirección: Alexis Morante · Producción: Alexis Morante",
+          "win": false,
+          "id": 412968,
+          "poster": "/2RxP9DUFi9mvIEaxGp7M8WxcYlH.jpg"
+        },
+        {
+          "title": "En la azotea",
+          "credit": "Dirección: Damià Serra · Producción: Lita Roig, Sergi Casamitjana",
+          "win": false,
+          "id": 389685,
+          "poster": "/2oTN2WSKQNak5IFNhnxl4N8CbCf.jpg"
+        },
+        {
+          "title": "Graffiti",
+          "credit": "Dirección: Lluís Quílez Sala · Producción: Ester Velasco, Lluís Quílez Sala, Cristian Guijarro",
+          "win": false,
+          "id": 389718,
+          "poster": "/mfWr8yKvt9topI3QyKvD5jb2v9E.jpg"
+        },
+        {
+          "title": "La invitación",
+          "credit": "Dirección: Susana Casares · Producción: María Zamora Morcillo, Stefan Schmitz",
+          "win": false,
+          "id": 403262,
+          "poster": "/m1ALr4YjLk2F10YlNycShQ5feLc.jpg"
+        },
+        {
+          "title": "Timecode",
+          "credit": "Dirección: Juanjo Giménez Peña · Producción: Arturo Méndiz, Daniel Villanueva, Juanjo Giménez Peña",
+          "win": true,
+          "id": 398395,
+          "poster": "/nhIo3dWwyP6hiHjMioUCTp0Zo5n.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Cabezas Habladoras",
+          "credit": "Dirección: Juan Vicente Córdoba · Producción: Juan Vicente Córdoba",
+          "win": true,
+          "id": 854856,
+          "poster": "/cCb12Tpg3RC62GZfvBoIFqXYHbn.jpg"
+        },
+        {
+          "title": "Esperanza",
+          "credit": "Dirección: Álvaro Longoria · Producción: Álvaro Longoria",
+          "win": false,
+          "id": 1231886,
+          "poster": "/f4eaod5mV3AykRVQZZ46IJut7E2.jpg"
+        },
+        {
+          "title": "Palabras de Caramelo",
+          "credit": "Dirección: Juan Antonio Moreno Amador · Producción: Juan Antonio Moreno Amador, Silvia Venegas Venegas",
+          "win": false,
+          "id": 1231889,
+          "poster": "/2UlUWo2HkoS8KVqD94Y3BnBdMAI.jpg"
+        },
+        {
+          "title": "The Resurrection Club",
+          "credit": "Dirección: Álvaro Corcuera, Guillermo Abril · Producción: Olmo Figueredo González-Quevedo, Bernabé Rico",
+          "win": false,
+          "id": 1231891,
+          "poster": "/hKdxFyFUsOHrzHwBiY32tzdPmiZ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Darrel",
+          "credit": "Dirección: Alan Carabantes Person, Marc Briones Piulachs · Producción: Daniel Martínez Lara",
+          "win": false,
+          "id": 428846,
+          "poster": "/qmO4ysIt5vwwIpk1LHNzflKRdtG.jpg"
+        },
+        {
+          "title": "Decorado",
+          "credit": "Dirección: Alberto Vázquez · Producción: Arturo Olea, Chelo Loureiro, Iván Miñambres, Nicolas Schmerkin",
+          "win": true,
+          "id": 398810,
+          "poster": "/usEYA6nusYJiopsvAFv0XGDKRW3.jpg"
+        },
+        {
+          "title": "Made in Spain",
+          "credit": "Dirección: Coke Riobóo · Producción: Coke Riobóo, Lourdes Villagómez Oviedo",
+          "win": false,
+          "id": 418904,
+          "poster": "/hZw8EmwRNZwn4yQEltVNSx2Pstt.jpg"
+        },
+        {
+          "title": "Uka",
+          "credit": "Dirección: Valle Comba Canales · Producción: David Castro González, Valle Comba Canales",
+          "win": false,
+          "id": 711731,
+          "poster": "/9NcvBx4kPCzUgXechDJ4AB1HN0a.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Ana Belén",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

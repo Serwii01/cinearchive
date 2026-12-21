@@ -22,7 +22,7 @@ const leccion = LECCIONES.find(id => id === origen);
 const desdeCurso = origen === 'campus' || !!leccion;
 const volver = desdeCurso
   ? localizePath(lang, 'aprender') + (leccion ? '?leccion=' + leccion : '') + '#lectura-' + item.id
-  : localizePath(lang, 'archive') + '#biblioteca';
+  : localizePath(lang, 'library');
 const rotulo = leccion ? t(`learn.${leccion}`) : desdeCurso ? t('learn.library') : t('library.backToLibrary');
 
 const blurb = localizedField(item, 'blurb', lang);

@@ -154,7 +154,8 @@ async function fromWikipediaGoya() {
   }
   // Resolver tmdbId por búsqueda título+año.
   for (const win of winners) {
-    win.tmdbId = await tmdbSearch(win.title, win.filmYear);
+    // El primer resultado homónimo era el largometraje de Maximiliano González.
+    win.tmdbId = win.year === 2008 && win.title === 'La soledad' ? 39489 : await tmdbSearch(win.title, win.filmYear);
     await sleep(60);
   }
   return winners;
@@ -168,7 +169,12 @@ function pack(key, winners) {
 }
 
 async function main() {
-  const oscar = pack('oscar', await fromWikidata('Q102427', 'en'));
+  const oscarRows = await fromWikidata('Q102427', 'en');
+  // La consulta de Wikidata puede omitir la 67.ª edición.
+  if (!oscarRows.some(w => w.year === 1995)) {
+    oscarRows.push({ year: 1995, title: 'Forrest Gump', director: 'Robert Zemeckis', tmdbId: 13 });
+  }
+  const oscar = pack('oscar', oscarRows);
   const cannes = pack('cannes', await fromWikidata('Q179808', 'en'));
   const goya = pack('goya', await fromWikipediaGoya());
   await writeFile(

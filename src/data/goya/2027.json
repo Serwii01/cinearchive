@@ -1,0 +1,1125 @@
+{
+  "year": 2027,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Bernat Elías, Berto Romero, Edmon Roch, Javier Méndez",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "El director",
+          "credit": "Alberto Aranda Velasco, Ana Eiras, David Jiménez García, Eduardo Campoy, Manuel Montejo, Manuel Tera, Mercedes Gamero, Pablo Nogueroles, Toni Carrizosa",
+          "win": false,
+          "id": 1550356,
+          "poster": "/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Eduardo Villanueva, Nacho Lavilla",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Javier Ambrossi, Javier Calvo",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Tres adioses",
+          "credit": "Alex Lafuente, Carlo Gavaudan, Francesca Longardi, Giovanni Stabilini, Luigi Napoleone, Marco Miana, Marisa Fernández Armenteros, Massimo Di Rocco, Riccardo Tozzi, Sandra Hermida Muñiz",
+          "win": false,
+          "id": 1433339,
+          "poster": "/ooJChz3CumTevKFMd6fTETcmIm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Javier Ruiz Caldera",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "Amarga Navidad",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Rodrigo Sorogoyen",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Javier Ambrossi, Javier Calvo",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Tres adioses",
+          "credit": "Isabel Coixet",
+          "win": false,
+          "id": 1433339,
+          "poster": "/ooJChz3CumTevKFMd6fTETcmIm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Corredora",
+          "credit": "Laura García Alonso",
+          "win": false,
+          "id": 1477049,
+          "poster": "/qghFPoXIqvgJiFaro5aaMqBol9X.jpg"
+        },
+        {
+          "title": "Esta soledad",
+          "credit": "Javier Giner",
+          "win": false,
+          "id": 1547311,
+          "poster": "/gDsAXwxRwH9nQCv1z5GvqVwPnTI.jpg"
+        },
+        {
+          "title": "Iván & Hadoum",
+          "credit": "Ian de la Rosa",
+          "win": false,
+          "id": 1514847,
+          "poster": "/9E0fCDOQxlo28jb0UZCxlilwfhk.jpg"
+        },
+        {
+          "title": "Viva",
+          "credit": "Aina Clotet",
+          "win": false,
+          "id": 1474225,
+          "poster": "/wz7HsO4RQ5hCkW0Aavv6PoqR0Wo.jpg"
+        },
+        {
+          "title": "Yo no moriré de amor",
+          "credit": "Marta Matute",
+          "win": false,
+          "id": 1446301,
+          "poster": "/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Berto Romero",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "Altas capacidades",
+          "credit": "Borja Cobeaga, Víctor García León",
+          "win": false,
+          "id": 1435734,
+          "poster": "/7baa3NkkTPWlJEkIwPwcNvSNa92.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Isabel Peña, Rodrigo Sorogoyen",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La luz",
+          "credit": "Fernando Franco",
+          "win": false,
+          "id": 1609604,
+          "poster": "/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg"
+        },
+        {
+          "title": "Yo no moriré de amor",
+          "credit": "Marta Matute",
+          "win": false,
+          "id": 1446301,
+          "poster": "/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Aida y vuelta",
+          "credit": "Fer Pérez, Paco León",
+          "win": false,
+          "id": 1370123,
+          "poster": "/k3Bk1v28P0ZVQKFL90WtttpQhEP.jpg"
+        },
+        {
+          "title": "Amarga Navidad",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "El director",
+          "credit": "Alejandro Hernández, Michel Gaztambide",
+          "win": false,
+          "id": 1550356,
+          "poster": "/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Alberto Conejero, Javier Ambrossi, Javier Calvo",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Tres adioses",
+          "credit": "Enrico Audenino, Isabel Coixet",
+          "win": false,
+          "id": 1433339,
+          "poster": "/ooJChz3CumTevKFMd6fTETcmIm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Amarga Navidad",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "Balandrau, viento salvaje",
+          "credit": "Arnau Bataller",
+          "win": false,
+          "id": 1442211,
+          "poster": "/hIrew3FzpIiUrSrYjRbqFfFLYzY.jpg"
+        },
+        {
+          "title": "El pezón de Elena",
+          "credit": "Francisco Cuadrado",
+          "win": false,
+          "id": 1715640,
+          "poster": "/kM9uyjq3qHs2OnyYsoqafCXwBIN.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Raül Refree",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Tadeo Jones y la lámpara maravillosa",
+          "credit": "Zacarías M. de la Riva",
+          "win": false,
+          "id": 1187326,
+          "poster": "/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Arriba Tutto",
+          "credit": "Canto de los que quedan - Compositores: Alicia Morote",
+          "win": false,
+          "id": 1518395,
+          "poster": "/a8MvsDCP3sv0WXNW3I0ainSuLcd.jpg"
+        },
+        {
+          "title": "El pezón de Elena",
+          "credit": "El lugar de tus recuerdos - Compositores: Adriana Moragues, Francisco Cuadrado",
+          "win": false,
+          "id": 1715640,
+          "poster": "/kM9uyjq3qHs2OnyYsoqafCXwBIN.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "La nieve - Compositores: Guitarricadelafuente, Lucas Durán, Raül Refree",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "La vida es Verdi",
+          "credit": "El primer beso - Compositores: Sílvia Pérez Cruz",
+          "win": false,
+          "id": 1634018,
+          "poster": "/s8ysDDcSCU4idgj4UpxG8Mde8Wk.jpg"
+        },
+        {
+          "title": "Todo lo que nunca fuimos",
+          "credit": "Let It Happen - Compositores: Ana Franco, Sergio de la Puente",
+          "win": false,
+          "id": 1497463,
+          "poster": "/zqxIT48mWFsC4NSjGEHAcp1pjEo.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Balandrau, viento salvaje",
+          "credit": "Álvaro Cervantes",
+          "win": false,
+          "id": 1442211,
+          "poster": "/hIrew3FzpIiUrSrYjRbqFfFLYzY.jpg"
+        },
+        {
+          "title": "El director",
+          "credit": "David Verdaguer",
+          "win": false,
+          "id": 1550356,
+          "poster": "/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg"
+        },
+        {
+          "title": "El mal padre",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 1736705,
+          "poster": "/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Javier Bardem",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La luz",
+          "credit": "Alberto San Juan",
+          "win": false,
+          "id": 1609604,
+          "poster": "/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Amarga Navidad",
+          "credit": "Bárbara Lennie",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "Calle Málaga",
+          "credit": "Carmen Maura",
+          "win": false,
+          "id": 1399462,
+          "poster": "/fWagBXNDk44UaupYtwQOAvDwGiT.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Victoria Luengo",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "Esta soledad",
+          "credit": "Marina Salas",
+          "win": false,
+          "id": 1547311,
+          "poster": "/gDsAXwxRwH9nQCv1z5GvqVwPnTI.jpg"
+        },
+        {
+          "title": "Viva",
+          "credit": "Aina Clotet",
+          "win": false,
+          "id": 1474225,
+          "poster": "/wz7HsO4RQ5hCkW0Aavv6PoqR0Wo.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "Altas capacidades",
+          "credit": "Juan Diego Botto",
+          "win": false,
+          "id": 1435734,
+          "poster": "/7baa3NkkTPWlJEkIwPwcNvSNa92.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Raúl Arévalo",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Carlos González",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Miguel Bernardeau",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Amarga Navidad",
+          "credit": "Aitana Sánchez-Gijón",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Lola Dueñas",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Ruega por nosotras",
+          "credit": "Adelfa Calvo",
+          "win": false,
+          "id": 1522071,
+          "poster": "/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg"
+        },
+        {
+          "title": "Yo no moriré de amor",
+          "credit": "Sonia Almarcha",
+          "win": false,
+          "id": 1446301,
+          "poster": "/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Iván & Hadoum",
+          "credit": "Silver Chicón",
+          "win": false,
+          "id": 1514847,
+          "poster": "/9E0fCDOQxlo28jb0UZCxlilwfhk.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Guitarricadelafuente",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Milo Quifes",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Viva",
+          "credit": "Marc Soler",
+          "win": false,
+          "id": 1474225,
+          "poster": "/wz7HsO4RQ5hCkW0Aavv6PoqR0Wo.jpg"
+        },
+        {
+          "title": "Yo no moriré de amor",
+          "credit": "Guillermo Benet",
+          "win": false,
+          "id": 1446301,
+          "poster": "/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Corredora",
+          "credit": "Alba Sáez",
+          "win": false,
+          "id": 1477049,
+          "poster": "/qghFPoXIqvgJiFaro5aaMqBol9X.jpg"
+        },
+        {
+          "title": "El mal padre",
+          "credit": "Meritxell Calvo",
+          "win": false,
+          "id": 1736705,
+          "poster": "/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Yenesi",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Ruega por nosotras",
+          "credit": "Manuela Calle",
+          "win": false,
+          "id": 1522071,
+          "poster": "/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg"
+        },
+        {
+          "title": "Yo no moriré de amor",
+          "credit": "Júlia Mascort",
+          "win": false,
+          "id": 1446301,
+          "poster": "/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Amarga Navidad",
+          "credit": "César Pardiñas",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "Cronos",
+          "credit": "Laia Gómez",
+          "win": false,
+          "id": 1549315,
+          "poster": "/wZ6UtSmbZdOln1Fctb8HWbhpIQV.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Belén Sánchez Peinado",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Mariano Piñeiro",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Sacamantecas",
+          "credit": "Guadalupe Balaguer Trelles",
+          "win": false,
+          "id": 1371661,
+          "poster": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Amarga Navidad",
+          "credit": "Pau Esteve Birba",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "Caminando con el diablo",
+          "credit": "Javier Salmones",
+          "win": false,
+          "id": 1465685,
+          "poster": "/mLYGRXd3t7YGPVgxd7UIfAu2vW0.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Álex de Pablo",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Gris Jordana",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Sacamantecas",
+          "credit": "Kenneth Oribe",
+          "win": false,
+          "id": 1371661,
+          "poster": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Alberto de Toro",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "Aida y vuelta",
+          "credit": "Ana Álvarez-Ossorio",
+          "win": false,
+          "id": 1370123,
+          "poster": "/k3Bk1v28P0ZVQKFL90WtttpQhEP.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Alberto del Campo",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Alberto Gutiérrez",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "La luz",
+          "credit": "Miguel Doblado",
+          "win": false,
+          "id": 1609604,
+          "poster": "/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-arte",
+      "entries": [
+        {
+          "title": "Amarga Navidad",
+          "credit": "Antxón Gómez",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "Arriba Tutto",
+          "credit": "Antón Laguna",
+          "win": false,
+          "id": 1518395,
+          "poster": "/a8MvsDCP3sv0WXNW3I0ainSuLcd.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "José Tirado",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Roger Bellés",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Sacamantecas",
+          "credit": "Lita Echeverría",
+          "win": false,
+          "id": 1371661,
+          "poster": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Arriba Tutto",
+          "credit": "Tatiana Hernández",
+          "win": false,
+          "id": 1518395,
+          "poster": "/a8MvsDCP3sv0WXNW3I0ainSuLcd.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Saioa Lara",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Ana López Cobos",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Pioneras. Solo querían jugar",
+          "credit": "Cristina Rodríguez",
+          "win": false,
+          "id": 1444595,
+          "poster": "/coXlNNeiySibclnnqzHOuQIqGm.jpg"
+        },
+        {
+          "title": "Sacamantecas",
+          "credit": "Elixabet Nuñez",
+          "win": false,
+          "id": 1371661,
+          "poster": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Arriba Tutto",
+          "credit": "Eli Adánez, Paco Rodríguez Frías",
+          "win": false,
+          "id": 1518395,
+          "poster": "/a8MvsDCP3sv0WXNW3I0ainSuLcd.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Irene Pedrosa, Jesús Gil, Antonio Naranjo",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Mariló Osuna, Pablo Morillas, Pedro de Diego",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Ruega por nosotras",
+          "credit": "Sarai Rodríguez, Noé Montes, Óscar del Monte",
+          "win": false,
+          "id": 1522071,
+          "poster": "/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg"
+        },
+        {
+          "title": "Sacamantecas",
+          "credit": "Yolanda Piña, Félix Terrero",
+          "win": false,
+          "id": 1371661,
+          "poster": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Isaac Bonfill, Oriol Tarragó, Yasmina Praderas",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "Amarga Navidad",
+          "credit": "Sergio Bürmann, Laia Picón, Valeria Arcieri",
+          "win": false,
+          "id": 1088548,
+          "poster": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg"
+        },
+        {
+          "title": "Cada día nace un listo",
+          "credit": "Mar González, Francesco Lucarelli, Nacho Royo-Villanova",
+          "win": false,
+          "id": 1446912,
+          "poster": "/h9MlIuR0HGdmY0T16C9Sy0LJ7l9.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Aitor Berenguer, Fabiola Ordoyo, Yasmina Praderas",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Rodrigo Madrigal, Alejandro López, Anna Harrington, Mayte Cabrera Cazorla",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "5 minutos más",
+          "credit": "Pep Claret, Laura Pedro",
+          "win": false,
+          "id": 1422441,
+          "poster": "/upckcK7TF3YUNPToaijHquxGYC5.jpg"
+        },
+        {
+          "title": "Balandrau, viento salvaje",
+          "credit": "Pau Costa, Javier Jal, Bernat Aragonés, Sergio Ochoa",
+          "win": false,
+          "id": 1442211,
+          "poster": "/hIrew3FzpIiUrSrYjRbqFfFLYzY.jpg"
+        },
+        {
+          "title": "El ser querido",
+          "credit": "Ana Rubio",
+          "win": false,
+          "id": 1074074,
+          "poster": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
+        },
+        {
+          "title": "La bola negra",
+          "credit": "Pau Costa, Laura Pedro",
+          "win": false,
+          "id": 1422041,
+          "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
+        },
+        {
+          "title": "Sacamantecas",
+          "credit": "Jon Serrano, Mariano García Marty, Juan Ventura, Amparo Martínez Barco",
+          "win": false,
+          "id": 1371661,
+          "poster": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Evolution",
+          "credit": "Adriana Malfatti Chen, Eneko Gutiérrez, Julio Soto Gúrpide, Zayra Muñoz Domínguez",
+          "win": false,
+          "id": 1571101,
+          "poster": "/vzkouNc5lH0RMRe0ZCEtFHDV2ms.jpg"
+        },
+        {
+          "title": "Jasmine & Jambo",
+          "credit": "Marta Alonso Lisbona, Mikel Mas Bilbao, Sílvia Cortés Xarrié",
+          "win": false,
+          "id": 1304939,
+          "poster": "/kQ0MoYfE3UhTwSXSnrwVmERtMm4.jpg"
+        },
+        {
+          "title": "La violinista",
+          "credit": "Cristiano Bortone, Ervin Han, Paloma Mora, Raúl García",
+          "win": false,
+          "id": 748681,
+          "poster": "/eS83uVLN6OAH5ZLrUPyoWDVXI2b.jpg"
+        },
+        {
+          "title": "Tadeo Jones y la lámpara maravillosa",
+          "credit": "Álvaro Augustin, Edmon Roch, Enrique Gato, Ghislain Barrois, Javier Ugarte, Marc Sabé, Nicolás Matji",
+          "win": false,
+          "id": 1187326,
+          "poster": "/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg"
+        },
+        {
+          "title": "Winnipeg, el barco de la esperanza",
+          "credit": "Beñat Beitia, Elio Quiroga, Marianne Mayer-Beckh, Nicolás Couvin, Ricardo Ramón, Toni Marín Vila",
+          "win": false,
+          "id": 815043,
+          "poster": "/kbyVwqt7QRW40YQJdMdBRka89Z4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Anguita. El hombre de los tres siglos",
+          "credit": "Alejandro Toro, Antonio Aparcero, Fidel Pérez, Hugo Cabezas",
+          "win": false,
+          "id": 1802792,
+          "poster": "/frLnw4oiwluG7Dd6SCipwbqOEuI.jpg"
+        },
+        {
+          "title": "Carlos Saura. Ese niño de la fotografía",
+          "credit": "Anna Saura, Jaime Gona",
+          "win": false,
+          "id": 1650219,
+          "poster": "/dxHjc7TxgUH10VAIPrzRURY3jIR.jpg"
+        },
+        {
+          "title": "Historias del buen valle",
+          "credit": "Gaëlle Jones, Javier Lafuente, Jonás Trueba, José Luis Guerín",
+          "win": false,
+          "id": 1457842,
+          "poster": "/vB8WLfHFsKBoQsoEZKHNqZVIqcx.jpg"
+        },
+        {
+          "title": "Jaleos",
+          "credit": "Guille Cascante, Isaki Lacuesta, Tono Folguera",
+          "win": false,
+          "id": 1736729,
+          "poster": "/6eJaRsrcmguzLDAGP1nWXzLDYTY.jpg"
+        },
+        {
+          "title": "La pietà",
+          "credit": "Arunas Matelis, Ólafur Rögnvaldsson, Pepe Andreu, Rafa Molés",
+          "win": false,
+          "id": 1648662,
+          "poster": "/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Bajo el mismo sol",
+          "credit": "República Dominicana",
+          "win": false,
+          "id": 1025393,
+          "poster": "/h6y0NFIkDPUWjk1qn0wdmn2tnHo.jpg"
+        },
+        {
+          "title": "Hangar rojo",
+          "credit": "Chile",
+          "win": false,
+          "id": 1563588,
+          "poster": "/e2smZi0wCDFgCbx2gSwbCetPZhF.jpg"
+        },
+        {
+          "title": "La virgen de la Tosquera",
+          "credit": "Argentina",
+          "win": false,
+          "id": 862739,
+          "poster": "/nLw8adzoWXzF13aHgPVgnfn2rKD.jpg"
+        },
+        {
+          "title": "Moscas",
+          "credit": "México",
+          "win": false,
+          "id": 1437703,
+          "poster": "/hs9huYKLyKdcI8LJw9DZ8eiW850.jpg"
+        },
+        {
+          "title": "Narciso",
+          "credit": "Paraguay",
+          "win": false,
+          "id": 1056494,
+          "poster": "/vaEHXPsVChowbuPfaUKfJ344dAr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Coward",
+          "credit": "Bélgica",
+          "win": false,
+          "id": 1437981,
+          "poster": "/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg"
+        },
+        {
+          "title": "Fatherland",
+          "credit": "Polonia",
+          "win": false,
+          "id": 1437696,
+          "poster": "/mb1lrVrsCumVG9MApkTJLu58CZC.jpg"
+        },
+        {
+          "title": "Fjord",
+          "credit": "Rumanía",
+          "win": false,
+          "id": 1401459,
+          "poster": "/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg"
+        },
+        {
+          "title": "Hamnet",
+          "credit": "Reino Unido",
+          "win": false,
+          "id": 858024,
+          "poster": "/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg"
+        },
+        {
+          "title": "Rose",
+          "credit": "Austria",
+          "win": false,
+          "id": 1176962,
+          "poster": "/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Cara de cona",
+          "credit": "Producción: Charli Rodrigo, Guillermo de Oliveira · Dirección: Guillermo de Oliveira",
+          "win": false,
+          "id": 1611213,
+          "poster": "/jnIjIF4CZlWUDemqhvbDngHtyMI.jpg"
+        },
+        {
+          "title": "In Memoriam",
+          "credit": "Producción: César Esteban Alenda, José Esteban Alenda · Dirección: César F. Calvillo, Teresa Bellón",
+          "win": false,
+          "id": 1665282,
+          "poster": "/oCJqHe2qqqsIYDwIlhXWLu63k6f.jpg"
+        },
+        {
+          "title": "Ser un hombre",
+          "credit": "Producción: Ander Sagardoy Múgica, Eneko Sagardoy, Jofre Farré · Dirección: Lucas Parra",
+          "win": false,
+          "id": 1528509,
+          "poster": "/xQSn7lS47i65lH9bWhnIhgMShh4.jpg"
+        },
+        {
+          "title": "Talk Me",
+          "credit": "Producción: Ana Camacho, Joecar Hanna, Lina Badenes · Dirección: Joecar Hanna",
+          "win": false,
+          "id": 1470477,
+          "poster": "/A8phgDCLxHC3ShdJnbqMLU4PoJi.jpg"
+        },
+        {
+          "title": "Una vocal",
+          "credit": "Producción: María del Puy Alvarado · Dirección: Polo Menárguez",
+          "win": false,
+          "id": 1565368,
+          "poster": "/o8CaY51iJDlADUx1mL6gwg1ykJw.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Abril, hoy no es invierno",
+          "credit": "Producción: Anuska Simón, Mabel Lozano · Dirección: Mabel Lozano",
+          "win": false,
+          "id": 1517514,
+          "poster": "/jUjazLgQV8y4Y0sOms88jNBeBLv.jpg"
+        },
+        {
+          "title": "Crónica del cansancio",
+          "credit": "Producción: Natalia Marín · Dirección: Natalia Marín",
+          "win": false,
+          "id": 1711424,
+          "poster": "/4gXU9b2wIpDwcUYPDqUqEP6W21F.jpg"
+        },
+        {
+          "title": "Deprisa, deprisa",
+          "credit": "Producción: Nuria Cidoncha · Dirección: Claudia García de Mateos",
+          "win": false,
+          "id": 1703928,
+          "poster": "/cUxRXttxYP3rdLhYERtwy2LWJ4C.jpg"
+        },
+        {
+          "title": "Geratzen den hori (Lo que queda)",
+          "credit": "Producción: Ander Barinaga-Rementeria Arano, Ander Sagardoy Múgica, Carmen Lacasa Aguinaga, Eneko Sagardoy, Jofre Farré · Dirección: Aitor Gametxo Zabala",
+          "win": false,
+          "id": 1573995,
+          "poster": "/3Pr32t30TTPl3N0qRUvjRE1qS1R.jpg"
+        },
+        {
+          "title": "No als poalets",
+          "credit": "Producción: Araceli Isaac Delso, Iván Rufat Martínez, Joana M. Ortueta, Jordi Llorca, Óscar Bernàcer, Pilar Llorca · Dirección: Laura García Andreu",
+          "win": false,
+          "id": 1631620,
+          "poster": "/jdgYiqMfzRAEG2dnOiFIIHVht3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "El cuerpo de Cristo",
+          "credit": "Producción: Chelo Loureiro, Iván Miñambres · Dirección: Bea Lema",
+          "win": false,
+          "id": 1570967,
+          "poster": "/4cPx42GlQlNusu07CnmMGjarrFU.jpg"
+        },
+        {
+          "title": "El Fantasma de la Quinta",
+          "credit": "Producción: James A. Castillo, Raúl Rocha · Dirección: James A. Castillo",
+          "win": false,
+          "id": 1484061,
+          "poster": "/mvqbpw31mXcDJHU5ZpC5GXj8Qt6.jpg"
+        },
+        {
+          "title": "Pinchu es así",
+          "credit": "Producción: Carmen Córdoba González · Dirección: Carmen Córdoba González",
+          "win": false,
+          "id": 1676480,
+          "poster": "/cseUesl72uE09y06vuiN47WCKCW.jpg"
+        },
+        {
+          "title": "Pobre Marciano",
+          "credit": "Producción: Álex Rey · Dirección: Álex Rey",
+          "win": false,
+          "id": 1516828,
+          "poster": "/wwPpz3ZLqR4bVE3VMutR2Ztkvep.jpg"
+        },
+        {
+          "title": "Porque hoy es sábado",
+          "credit": "Producción: Bruno Simões, Carlota Pou, Claire Beffa, Davide Freitas, Nuno Amorim, Sidonie Garnier, Vanessa Ventura · Dirección: Alice Eça Guimarães",
+          "win": false,
+          "id": 1516110,
+          "poster": "/B4aJ9cJIGZ7HUG9VeN7BJkEzqa.jpg"
+        }
+      ]
+    }
+  ]
+}

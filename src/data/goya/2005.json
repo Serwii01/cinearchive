@@ -1,0 +1,939 @@
+{
+  "year": 2005,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "La mala educación",
+          "credit": "El Deseo",
+          "win": false,
+          "id": 140,
+          "poster": "/vvo5MzVAxRtduA2wEHDp8YWWTpk.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Sogecine, Himenóptero, UGC Images, Eyescreen",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Roma",
+          "credit": "Tesela P.C. y Aristarain P.C.",
+          "win": false,
+          "id": 43432,
+          "poster": "/umwZzQUp20FSyLQk2BfZQixqMr1.jpg"
+        },
+        {
+          "title": "Tiovivo c. 1950",
+          "credit": "Enrique Cerezo P.C., Productora Cinematográfica Veintinueve, Nickel Odeón Dos",
+          "win": false,
+          "id": 75508,
+          "poster": "/k3niZs4c4GpnnVGGDX09fPuxhkR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El 7º día",
+          "credit": "Carlos Saura",
+          "win": false,
+          "id": 29008,
+          "poster": "/2iXtMgvD9TXipIO1z30ysaMXW1t.jpg"
+        },
+        {
+          "title": "La mala educación",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 140,
+          "poster": "/vvo5MzVAxRtduA2wEHDp8YWWTpk.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Alejandro Amenábar",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Roma",
+          "credit": "Adolfo Aristarain",
+          "win": false,
+          "id": 43432,
+          "poster": "/umwZzQUp20FSyLQk2BfZQixqMr1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Astronautas",
+          "credit": "Santi Amodeo",
+          "win": false,
+          "id": 71439,
+          "poster": "/s3sdjImE2MJRHFRoIIzctd8XtRw.jpg"
+        },
+        {
+          "title": "Frío sol de invierno",
+          "credit": "Pablo Malo",
+          "win": true,
+          "id": 189361,
+          "poster": "/gdBgV3hl8yTaiv23QZELwQ9wILT.jpg"
+        },
+        {
+          "title": "Fuera del cuerpo",
+          "credit": "Vicente Peñarrocha",
+          "win": false,
+          "id": 189343,
+          "poster": "/cVsX0eA6JJy7QWdNzPZR2SHRJAv.jpg"
+        },
+        {
+          "title": "Haz conmigo lo que quieras",
+          "credit": "Ramón De España",
+          "win": false,
+          "id": 88810,
+          "poster": "/r0qxIEJkqaa2mV9E2BqUxVM2JFR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Horas de luz",
+          "credit": "José Ángel Esteban, Manolo Matji, Carlos López",
+          "win": false,
+          "id": 85761,
+          "poster": "/yBZDLRwur09BY6X56qDWOAB8RU7.jpg"
+        },
+        {
+          "title": "Inconscientes",
+          "credit": "Joaquín Oristrell, Teresa de Pelegrín, Dominic Harari",
+          "win": false,
+          "id": 43271,
+          "poster": "/t0Qcw8R8iCNCU3MR5xjHTOOYJiA.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Alejandro Amenábar, Mateo Gil",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Roma",
+          "credit": "Adolfo Aristarain, Kathy Saavedra y Mario Camus",
+          "win": false,
+          "id": 43432,
+          "poster": "/umwZzQUp20FSyLQk2BfZQixqMr1.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Diarios de motocicleta",
+          "credit": "José Rivera",
+          "win": true,
+          "id": 1653,
+          "poster": "/cMns5XbELQgPRsyUaxFeDL6rGa4.jpg"
+        },
+        {
+          "title": "El año del diluvio",
+          "credit": "Jaime Chávarri y Eduardo Mendoza",
+          "win": false,
+          "id": 185855,
+          "poster": "/tM3JH51xSAR5XLMIED8xbWUugjw.jpg"
+        },
+        {
+          "title": "Las voces de la noche",
+          "credit": "Salvador García Ruíz",
+          "win": false,
+          "id": 115475,
+          "poster": "/cNZNjAHQMxAq3fEiPQUiRjdfvPI.jpg"
+        },
+        {
+          "title": "No te muevas",
+          "credit": "Sergio Castellitto, Margaret Mazzantini",
+          "win": false,
+          "id": 16729,
+          "poster": "/sk40XABMgqz53XWy6trgoF0qmNh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El maquinista",
+          "credit": "Roque Baños",
+          "win": false,
+          "id": 4553,
+          "poster": "/2z6jtS2dVTbM73USNEewBh7kwX3.jpg"
+        },
+        {
+          "title": "Héctor",
+          "credit": "Ángel Illarramendi",
+          "win": false,
+          "id": 189346,
+          "poster": "/x2HrzQPc7tXed5QVjcsJDOEOGBv.jpg"
+        },
+        {
+          "title": "Inconscientes",
+          "credit": "Sergio Moure",
+          "win": false,
+          "id": 43271,
+          "poster": "/t0Qcw8R8iCNCU3MR5xjHTOOYJiA.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Alejandro Amenábar",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Atún y chocolate",
+          "credit": "Javier Ruibal",
+          "win": false,
+          "id": 38089,
+          "poster": "/2ghTzUQGfdSNFSsR2yqqb1bLIk1.jpg"
+        },
+        {
+          "title": "El milagro de Candeal",
+          "credit": "Carlinhos Brown, Mateus",
+          "win": true,
+          "id": 71803,
+          "poster": "/ZTFGxDyw9CmgBTfG3si8XLsdYb.jpg"
+        },
+        {
+          "title": "Incautos",
+          "credit": "Bebe",
+          "win": false,
+          "id": 53750,
+          "poster": "/iBj8WwPitRNZuMAoCG4jTUl9rJp.jpg"
+        },
+        {
+          "title": "Isi & Disi",
+          "credit": "Joaquín Sabina",
+          "win": false,
+          "id": 48635,
+          "poster": "/bn8JLZHxuHdwpjWdpXl1yld8TBG.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Cosas que hacen que la vida valga la pena",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 97319,
+          "poster": "/gkqUZxIFVmOObRWUmOFpq6Dq0PB.jpg"
+        },
+        {
+          "title": "Crimen ferpecto",
+          "credit": "Guillermo Toledo",
+          "win": false,
+          "id": 9534,
+          "poster": "/1wOWudCNA550cLNk3JFoqhxLOGB.jpg"
+        },
+        {
+          "title": "El Lobo",
+          "credit": "Eduardo Noriega",
+          "win": false,
+          "id": 36610,
+          "poster": "/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Javier Bardem",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Cosas que hacen que la vida valga la pena",
+          "credit": "Ana Belén",
+          "win": false,
+          "id": 97319,
+          "poster": "/gkqUZxIFVmOObRWUmOFpq6Dq0PB.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Lola Dueñas",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "María querida",
+          "credit": "Pilar Bardem",
+          "win": false,
+          "id": 189360,
+          "poster": "/wU2imP7FULQ0hLHia29SfWbpK8a.jpg"
+        },
+        {
+          "title": "No te muevas",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 16729,
+          "poster": "/sk40XABMgqz53XWy6trgoF0qmNh.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Crimen ferpecto",
+          "credit": "Luis Varela",
+          "win": false,
+          "id": 9534,
+          "poster": "/1wOWudCNA550cLNk3JFoqhxLOGB.jpg"
+        },
+        {
+          "title": "El 7º día",
+          "credit": "Juan Diego",
+          "win": false,
+          "id": 29008,
+          "poster": "/2iXtMgvD9TXipIO1z30ysaMXW1t.jpg"
+        },
+        {
+          "title": "Héctor",
+          "credit": "Unax Ugalde",
+          "win": false,
+          "id": 189346,
+          "poster": "/x2HrzQPc7tXed5QVjcsJDOEOGBv.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Celso Bugallo",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El 7º día",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 29008,
+          "poster": "/2iXtMgvD9TXipIO1z30ysaMXW1t.jpg"
+        },
+        {
+          "title": "El Lobo",
+          "credit": "Silvia Abascal",
+          "win": false,
+          "id": 36610,
+          "poster": "/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg"
+        },
+        {
+          "title": "Inconscientes",
+          "credit": "Mercedes Sampietro",
+          "win": false,
+          "id": 43271,
+          "poster": "/t0Qcw8R8iCNCU3MR5xjHTOOYJiA.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Mabel Rivera",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Cachorro",
+          "credit": "José Luis García-Pérez",
+          "win": false,
+          "id": 47549,
+          "poster": "/uehVD9e1Cg0RAPrwBzBFtPbZ1zZ.jpg"
+        },
+        {
+          "title": "Héctor",
+          "credit": "Nilo Mur",
+          "win": false,
+          "id": 189346,
+          "poster": "/x2HrzQPc7tXed5QVjcsJDOEOGBv.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Tamar Novas",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Tiovivo c. 1950",
+          "credit": "Jorge Roelas",
+          "win": false,
+          "id": 75508,
+          "poster": "/k3niZs4c4GpnnVGGDX09fPuxhkR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Astronautas",
+          "credit": "Teresa Hurtado de Ory",
+          "win": false,
+          "id": 71439,
+          "poster": "/s3sdjImE2MJRHFRoIIzctd8XtRw.jpg"
+        },
+        {
+          "title": "Crimen ferpecto",
+          "credit": "Mónica Cervera",
+          "win": false,
+          "id": 9534,
+          "poster": "/1wOWudCNA550cLNk3JFoqhxLOGB.jpg"
+        },
+        {
+          "title": "Héctor",
+          "credit": "Nuria Gago",
+          "win": false,
+          "id": 189346,
+          "poster": "/x2HrzQPc7tXed5QVjcsJDOEOGBv.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Belén Rueda",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Crimen ferpecto",
+          "credit": "Juanma Pagazaurtundua",
+          "win": false,
+          "id": 9534,
+          "poster": "/1wOWudCNA550cLNk3JFoqhxLOGB.jpg"
+        },
+        {
+          "title": "El Lobo",
+          "credit": "Cristina Zumárraga, Miguel Torrente",
+          "win": false,
+          "id": 36610,
+          "poster": "/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg"
+        },
+        {
+          "title": "La mala educación",
+          "credit": "Esther García",
+          "win": false,
+          "id": 140,
+          "poster": "/vvo5MzVAxRtduA2wEHDp8YWWTpk.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Emiliano Otegui",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Mar adentro",
+          "credit": "Javier Aguirresarobe",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Roma",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 43432,
+          "poster": "/umwZzQUp20FSyLQk2BfZQixqMr1.jpg"
+        },
+        {
+          "title": "Romasanta, la caza de la bestia",
+          "credit": "Javier Salmones",
+          "win": false,
+          "id": 12653,
+          "poster": "/pAmHnv1ofZ8N5RrqHZrdhN3YBIR.jpg"
+        },
+        {
+          "title": "Tiovivo c. 1950",
+          "credit": "Raúl Pérez Cubero",
+          "win": false,
+          "id": 75508,
+          "poster": "/k3niZs4c4GpnnVGGDX09fPuxhkR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "El Lobo",
+          "credit": "Guillermo S. Maldonado",
+          "win": true,
+          "id": 36610,
+          "poster": "/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg"
+        },
+        {
+          "title": "Frío sol de invierno",
+          "credit": "Antonio Pérez Reina",
+          "win": false,
+          "id": 189361,
+          "poster": "/gdBgV3hl8yTaiv23QZELwQ9wILT.jpg"
+        },
+        {
+          "title": "Horas de luz",
+          "credit": "José María Biurrun",
+          "win": false,
+          "id": 85761,
+          "poster": "/yBZDLRwur09BY6X56qDWOAB8RU7.jpg"
+        },
+        {
+          "title": "Incautos",
+          "credit": "Iván Aledo",
+          "win": false,
+          "id": 53750,
+          "poster": "/iBj8WwPitRNZuMAoCG4jTUl9rJp.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El 7º día",
+          "credit": "Rafael Palmero",
+          "win": false,
+          "id": 29008,
+          "poster": "/2iXtMgvD9TXipIO1z30ysaMXW1t.jpg"
+        },
+        {
+          "title": "La mala educación",
+          "credit": "Antxón Gómez",
+          "win": false,
+          "id": 140,
+          "poster": "/vvo5MzVAxRtduA2wEHDp8YWWTpk.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Benjamín Fernández",
+          "win": false,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Tiovivo c. 1950",
+          "credit": "Gil Parrondo",
+          "win": true,
+          "id": 75508,
+          "poster": "/k3niZs4c4GpnnVGGDX09fPuxhkR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El puente de San Luis Rey",
+          "credit": "Yvonne Blake",
+          "win": true,
+          "id": 45881,
+          "poster": "/lOPGx5lBCcOQEBx1znPujjfFMdz.jpg"
+        },
+        {
+          "title": "Inconscientes",
+          "credit": "Sabine Daigeler",
+          "win": false,
+          "id": 43271,
+          "poster": "/t0Qcw8R8iCNCU3MR5xjHTOOYJiA.jpg"
+        },
+        {
+          "title": "La puta y la ballena",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 59979,
+          "poster": "/sYQ4j7zB3dYWjLd7tdQyG76GdO2.jpg"
+        },
+        {
+          "title": "Tiovivo c. 1950",
+          "credit": "Lourdes de Orduña",
+          "win": false,
+          "id": 75508,
+          "poster": "/k3niZs4c4GpnnVGGDX09fPuxhkR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Inconscientes",
+          "credit": "Karmele Soler, Paco Rodríguez",
+          "win": false,
+          "id": 43271,
+          "poster": "/t0Qcw8R8iCNCU3MR5xjHTOOYJiA.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Ana López Puigcerver, Jo Allen, Manolo García, Mara Collazo",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        },
+        {
+          "title": "Seres queridos",
+          "credit": "Patricia Rodríguez, Susana Sánchez",
+          "win": false,
+          "id": 5960,
+          "poster": "/zXv3dMaX65vYPbfQxPfQjv6o8te.jpg"
+        },
+        {
+          "title": "Tiovivo c. 1950",
+          "credit": "Alicia López, Paca Almenara",
+          "win": false,
+          "id": 75508,
+          "poster": "/k3niZs4c4GpnnVGGDX09fPuxhkR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Crimen ferpecto",
+          "credit": "Charla Schmukler, Jaime Fernández, Sergio Burmann",
+          "win": false,
+          "id": 9534,
+          "poster": "/1wOWudCNA550cLNk3JFoqhxLOGB.jpg"
+        },
+        {
+          "title": "Incautos",
+          "credit": "Jaime Fernández, Pierre Lorraine, Polo Aledo",
+          "win": false,
+          "id": 53750,
+          "poster": "/iBj8WwPitRNZuMAoCG4jTUl9rJp.jpg"
+        },
+        {
+          "title": "Isi & Disi",
+          "credit": "Antonio Rodríguez \"Mármol\", Nacho Royo Villanova, Patrick Ghislain",
+          "win": false,
+          "id": 48635,
+          "poster": "/bn8JLZHxuHdwpjWdpXl1yld8TBG.jpg"
+        },
+        {
+          "title": "Mar adentro",
+          "credit": "Alfonso Raposo, Juan Ferro, María Steinberg, Ricardo Steinberg",
+          "win": true,
+          "id": 1913,
+          "poster": "/6mGgn60Riv14B3zPjTNNZnFHp3c.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Crimen ferpecto",
+          "credit": "Félix Bergés, Juan Ramón Molina",
+          "win": false,
+          "id": 9534,
+          "poster": "/1wOWudCNA550cLNk3JFoqhxLOGB.jpg"
+        },
+        {
+          "title": "El Lobo",
+          "credit": "Jesús Pascual, Ramón Lorenzo, Reyes Abades",
+          "win": true,
+          "id": 36610,
+          "poster": "/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg"
+        },
+        {
+          "title": "Romasanta, la caza de la bestia",
+          "credit": "David Martí, José María Aragonés, Juan Ramón Molina, Montse Ribé",
+          "win": false,
+          "id": 12653,
+          "poster": "/pAmHnv1ofZ8N5RrqHZrdhN3YBIR.jpg"
+        },
+        {
+          "title": "Torapia",
+          "credit": "Aurelio Sánchez Herrera, Eduardo Acosta, Juan Ramón Molina",
+          "win": false,
+          "id": 97130,
+          "poster": "/bw4vxwXWrSkP0aFngtxEDlNlw7V.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Los Balunis en la aventura del fin del mundo",
+          "credit": "Baleuko",
+          "win": false,
+          "id": 636224,
+          "poster": "/t5FliY3FJXb1nKN1mw2zKwaZcVn.jpg"
+        },
+        {
+          "title": "P3K Pinocho 3000",
+          "credit": "Castelao Productions, S.A., Cine – Groupe Pinocho 3001 INC., Animakids Productions",
+          "win": true,
+          "id": 23056,
+          "poster": "/sHYfRj3Q8YFNgiWTFkqOH9Tf7m6.jpg"
+        },
+        {
+          "title": "Supertramps",
+          "credit": "Irusoin, Dibulitoon Studio",
+          "win": false,
+          "id": 588371,
+          "poster": "/tFFd1wQtsfOLCitjrMPaNcfffkT.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "De niños",
+          "credit": "Massa D´Or Producciones Cinematográficas",
+          "win": false,
+          "id": 363429,
+          "poster": "/wq63RNZaZ91PbwSgQ6fDGx7WpBW.jpg"
+        },
+        {
+          "title": "El milagro de Candeal",
+          "credit": "Fernando Trueba P.C., Iberautor Promociones Culturales, S.R.L., B.M.G. Music Spain",
+          "win": true,
+          "id": 71803,
+          "poster": "/ZTFGxDyw9CmgBTfG3si8XLsdYb.jpg"
+        },
+        {
+          "title": "¡Hay motivo!",
+          "credit": "Hay Motivo PC.",
+          "win": false,
+          "id": 317972,
+          "poster": "/9y2SCVmCxp36Z7c3kBEQ351iOgM.jpg"
+        },
+        {
+          "title": "Salvador Allende",
+          "credit": "Mediapro",
+          "win": false,
+          "id": 72553,
+          "poster": "/lWYAhfpsQMxiuSQ0FBIL9HkEj6J.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Conociendo a Julia",
+          "credit": "Istvan Szabó",
+          "win": false,
+          "id": 18701,
+          "poster": "/a8wxnTHb7x0DCSixxoCHoiq9W3o.jpg"
+        },
+        {
+          "title": "Contra la pared",
+          "credit": "Fatih Akin",
+          "win": true,
+          "id": 363,
+          "poster": "/wSpe6qFvtwR6usAnohmiRjKQjId.jpg"
+        },
+        {
+          "title": "El Señor Ibrahim y las Flores del Corán",
+          "credit": "François Dupeyron",
+          "win": false,
+          "id": 337,
+          "poster": "/tOE6mQFNfntItpgAIpa1QqNvasG.jpg"
+        },
+        {
+          "title": "La joven de la perla",
+          "credit": "Peter Webber",
+          "win": false,
+          "id": 3635,
+          "poster": "/milHDb4L8eyOZoPnrXpVmwglEd9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Amigo, no gima",
+          "credit": "Iñaki Peñafiel",
+          "win": false,
+          "id": 1229239,
+          "poster": "/76YpJ4LArTIrSsUtOThnDxrY9Ke.jpg"
+        },
+        {
+          "title": "Cara sucia",
+          "credit": "Santiago A. Zannou",
+          "win": false,
+          "id": 1229243,
+          "poster": "/7HIKfqGybYjHfFySukWpRM3K1G5.jpg"
+        },
+        {
+          "title": "Diez minutos",
+          "credit": "Alberto Ruiz Rojo",
+          "win": true,
+          "id": 373266,
+          "poster": "/jOsbnK1n3VenZZgrUWTmx0Qt1Ey.jpg"
+        },
+        {
+          "title": "La ruta natural",
+          "credit": "Álex Pastor",
+          "win": false,
+          "id": 267990,
+          "poster": "/dgnq1t83xq4dku4lsMT2axYmAMA.jpg"
+        },
+        {
+          "title": "Viernes",
+          "credit": "Xavi Puebla",
+          "win": false,
+          "id": 1229246,
+          "poster": "/9Esj0dhQO8YqBGk9TgEMB69JoR9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Aerosol",
+          "credit": "Miguel Ángel Rolland Jiménez",
+          "win": false,
+          "id": 1229254,
+          "poster": "/fXeZOMXIYwdsjzuMjLQdlLqj89w.jpg"
+        },
+        {
+          "title": "El mundo es tuyo",
+          "credit": "José María Borrell",
+          "win": false,
+          "id": 1651797,
+          "poster": "/s6ijgzb6jVM405LELyH3FahA6SL.jpg"
+        },
+        {
+          "title": "El último minutero",
+          "credit": "Elio Quiroga",
+          "win": false,
+          "id": 1229253,
+          "poster": "/ojnJ49j4nfkIXY15fF9eD39pjIi.jpg"
+        },
+        {
+          "title": "Extras",
+          "credit": "Ana Serret Ituarte",
+          "win": true,
+          "id": 1229251,
+          "poster": "/pM7OjwXfGq2mthBL54FjZA9qYIY.jpg"
+        },
+        {
+          "title": "Iván Z",
+          "credit": "Andrés Duque",
+          "win": false,
+          "id": 428097,
+          "poster": "/45yD2l29L3iRcNgd2LNL7gmrtBq.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "El enigma del Chico Croqueta",
+          "credit": "Pablo Llorens",
+          "win": true,
+          "id": 412325,
+          "poster": "/iE6i5xCf52MdXPuhJFCYHwh9u7B.jpg"
+        },
+        {
+          "title": "Minotauromaquia (Pablo en el laberinto)",
+          "credit": "Juan Pablo Etcheverry",
+          "win": false,
+          "id": 438226,
+          "poster": null
+        },
+        {
+          "title": "The trumouse show",
+          "credit": "Julio Robledo",
+          "win": false,
+          "id": 351055,
+          "poster": null
+        },
+        {
+          "title": "Vuela por mí",
+          "credit": "Carlos Navarro",
+          "win": false,
+          "id": 1229250,
+          "poster": null
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Luna de Avellaneda",
+          "credit": "Argentina, España",
+          "win": false,
+          "id": 57977,
+          "poster": "/vyGtvy3TCMzULGznJwXUJ4tGxUT.jpg"
+        },
+        {
+          "title": "Machuca",
+          "credit": "Chile, España",
+          "win": false,
+          "id": 12086,
+          "poster": "/oBDAEhTLWwflrqRZMsrOisqkVSb.jpg"
+        },
+        {
+          "title": "Whisky",
+          "credit": "Uruguay, España",
+          "win": true,
+          "id": 36971,
+          "poster": "/kWQSSkDmZicbVSK5Y4hw4PPdxEs.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "José Luis López Vázquez",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

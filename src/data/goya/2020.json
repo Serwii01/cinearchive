@@ -1,0 +1,946 @@
+{
+  "year": 2020,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "El Primer Deseo, A.I.E., El Deseo D.A. S.L.U.",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "Intemperie",
+          "credit": "Morena Films",
+          "win": false,
+          "id": 630018,
+          "poster": "/nHM2gJJpFbiBpRNBel7u6noAc6L.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "La Trinchera Film, A.I.E., Manny Films, Irusoin, La Claqueta P.C., Moriarti Produkzioak",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Lo que arde (O que arde)",
+          "credit": "4 A 4 Productions, Kowalski Films, S.L., Miramemira, S.L., Tarantula Luxembourg",
+          "win": false,
+          "id": 575561,
+          "poster": "/7h0m7DUSi1XE5XOkrBU4uMDngeB.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "TAD Telefónica Audiovisual Digital, S.L.U., Mientras dure la guerra, A.I.E., K&S Films, Himenóptero, S.L., Mod Producciones, S.L.",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Pedro Almodóvar",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Aitor Arregi, Jon Garaño, Jose Mari Goenaga",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Lo que arde (O que arde)",
+          "credit": "Oliver Laxe",
+          "win": false,
+          "id": 575561,
+          "poster": "/7h0m7DUSi1XE5XOkrBU4uMDngeB.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Alejandro Amenábar",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Buñuel en el laberinto de las tortugas",
+          "credit": "Salvador Simó",
+          "win": false,
+          "id": 510318,
+          "poster": "/w0a7RWdiEwEWd2T1axGXtUYAryv.jpg"
+        },
+        {
+          "title": "El hoyo (The Platform)",
+          "credit": "Galder Gaztelu-Urrutia",
+          "win": false,
+          "id": 619264,
+          "poster": "/qv30R1uDDKTLWDlNc3qi6MRdRf0.jpg"
+        },
+        {
+          "title": "La hija de un ladrón",
+          "credit": "Belén Funes",
+          "win": true,
+          "id": 620639,
+          "poster": "/wrbI8HBv3yD7DKMcbO3tHCktJmM.jpg"
+        },
+        {
+          "title": "Ventajas de viajar en tren",
+          "credit": "Aritz Moreno",
+          "win": false,
+          "id": 587986,
+          "poster": "/6C8uJnxoBZVYY7iueExVL423RLI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Pedro Almodóvar",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "El hoyo (The Platform)",
+          "credit": "David Desola, Pedro Rivero",
+          "win": false,
+          "id": 619264,
+          "poster": "/qv30R1uDDKTLWDlNc3qi6MRdRf0.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Jose Mari Goenaga, Luiso Berdejo",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Alejandro Amenábar, Alejandro Hernández",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Buñuel en el laberinto de las tortugas",
+          "credit": "Eligio Montero, Salvador Simó",
+          "win": false,
+          "id": 510318,
+          "poster": "/w0a7RWdiEwEWd2T1axGXtUYAryv.jpg"
+        },
+        {
+          "title": "Intemperie",
+          "credit": "Benito Zambrano, Daniel Remón, Pablo Remón",
+          "win": true,
+          "id": 630018,
+          "poster": "/nHM2gJJpFbiBpRNBel7u6noAc6L.jpg"
+        },
+        {
+          "title": "Madre",
+          "credit": "Isabel Peña, Rodrigo Sorogoyen",
+          "win": false,
+          "id": 594692,
+          "poster": "/eO5rhMM2SftbAUWDGclVuaBVL5W.jpg"
+        },
+        {
+          "title": "Ventajas de viajar en tren",
+          "credit": "Javier Gullón",
+          "win": false,
+          "id": 587986,
+          "poster": "/6C8uJnxoBZVYY7iueExVL423RLI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Buñuel en el laberinto de las tortugas",
+          "credit": "Arturo Cardelús",
+          "win": false,
+          "id": 510318,
+          "poster": "/w0a7RWdiEwEWd2T1axGXtUYAryv.jpg"
+        },
+        {
+          "title": "Dolor y gloria",
+          "credit": "Alberto Iglesias",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Pascal Gaigne",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Alejandro Amenábar",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Intemperie",
+          "credit": "Intemperie - Compositores: Javier Ruibal",
+          "win": true,
+          "id": 630018,
+          "poster": "/nHM2gJJpFbiBpRNBel7u6noAc6L.jpg"
+        },
+        {
+          "title": "Klaus",
+          "credit": "Invisible - Compositores: Caroline Pennell,Jussi Ilmari Karvinen (Jussifer),Justin Tranter",
+          "win": false,
+          "id": 508965,
+          "poster": "/aLniylyJlbXEdxvaGSuQkRACWUx.jpg"
+        },
+        {
+          "title": "La inocencia",
+          "credit": "Allí en la arena - Compositores: Toni M. Mir",
+          "win": false,
+          "id": 623634,
+          "poster": "/jaib9j2qgYGPrMQySo1G32jmIh9.jpg"
+        },
+        {
+          "title": "La noche de las dos lunas",
+          "credit": "Nana de las dos lunas - Compositores: Sergio de la Puente",
+          "win": false,
+          "id": 617914,
+          "poster": "/kBx5tgmbwEL54mXnfVCnW9OoFO.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Antonio Banderas",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Antonio de la Torre",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Karra Elejalde",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Quien a hierro mata",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 574376,
+          "poster": "/6DORnWkVXQHI7ZUefV6c4Ox2B1m.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La hija de un ladrón",
+          "credit": "Greta Fernández",
+          "win": false,
+          "id": 620639,
+          "poster": "/wrbI8HBv3yD7DKMcbO3tHCktJmM.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Belén Cuesta",
+          "win": true,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Madre",
+          "credit": "Marta Nieto",
+          "win": false,
+          "id": 594692,
+          "poster": "/eO5rhMM2SftbAUWDGclVuaBVL5W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Asier Etxeandia",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "Dolor y gloria",
+          "credit": "Leonardo Sbaraglia",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "Intemperie",
+          "credit": "Luis Callejo",
+          "win": false,
+          "id": 630018,
+          "poster": "/nHM2gJJpFbiBpRNBel7u6noAc6L.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Eduard Fernández",
+          "win": true,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Adiós",
+          "credit": "Mona Martínez",
+          "win": false,
+          "id": 619441,
+          "poster": "/tzr7XZNEq6zwgBVQzrrEHieOUI2.jpg"
+        },
+        {
+          "title": "Adiós",
+          "credit": "Natalia de Molina",
+          "win": false,
+          "id": 619441,
+          "poster": "/tzr7XZNEq6zwgBVQzrrEHieOUI2.jpg"
+        },
+        {
+          "title": "Dolor y gloria",
+          "credit": "Julieta Serrano",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Nathalie Poza",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Diecisiete",
+          "credit": "Nacho Sánchez",
+          "win": false,
+          "id": 623627,
+          "poster": "/lxtK0OemfcOH6DfusR5ZT4C7Afd.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Vicente Vergara",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Santi Prego",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Quien a hierro mata",
+          "credit": "Enric Auquer",
+          "win": true,
+          "id": 574376,
+          "poster": "/6DORnWkVXQHI7ZUefV6c4Ox2B1m.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Adiós",
+          "credit": "Pilar Gómez",
+          "win": false,
+          "id": 619441,
+          "poster": "/tzr7XZNEq6zwgBVQzrrEHieOUI2.jpg"
+        },
+        {
+          "title": "La inocencia",
+          "credit": "Carmen Arrufat",
+          "win": false,
+          "id": 623634,
+          "poster": "/jaib9j2qgYGPrMQySo1G32jmIh9.jpg"
+        },
+        {
+          "title": "Lo que arde (O que arde)",
+          "credit": "Benedicta Sánchez",
+          "win": true,
+          "id": 575561,
+          "poster": "/7h0m7DUSi1XE5XOkrBU4uMDngeB.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Ainhoa Santamaría",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Toni Novella",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "Intemperie",
+          "credit": "Manolo Limón",
+          "win": false,
+          "id": 630018,
+          "poster": "/nHM2gJJpFbiBpRNBel7u6noAc6L.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Ander Sistiaga",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Carla Pérez de Albéniz",
+          "win": true,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Javi Agirre Erauso",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Lo que arde (O que arde)",
+          "credit": "Mauro Herce",
+          "win": true,
+          "id": 575561,
+          "poster": "/7h0m7DUSi1XE5XOkrBU4uMDngeB.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Álex Catalán",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Teresa Font",
+          "win": true,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Laurent Dufreche, Raúl López",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Madre",
+          "credit": "Alberto del Campo",
+          "win": false,
+          "id": 594692,
+          "poster": "/eO5rhMM2SftbAUWDGclVuaBVL5W.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Carolina Martínez Urbina",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Antxón Gómez",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Pepe Domínguez",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Juan Pedro de Gaspar",
+          "win": true,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Ventajas de viajar en tren",
+          "credit": "Mikel Serrano",
+          "win": false,
+          "id": 587986,
+          "poster": "/6C8uJnxoBZVYY7iueExVL423RLI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Paola Torres",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Lourdes Fuentes, Saioa Lara",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Sonia Grande",
+          "win": true,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Paradise Hills",
+          "credit": "Alberto Valcárcel",
+          "win": false,
+          "id": 487083,
+          "poster": "/lLBfA9eWzJEix9SHUqMYfZAPOLu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Ana Lozano, Sergio Pérez Berbel, Montse Ribé",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Yolanda Piña, Félix Terrero, Nacho Díaz",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Ana López-Puigcerver, Belén López-Puigcerver, Nacho Díaz",
+          "win": true,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Ventajas de viajar en tren",
+          "credit": "Karmele Soler, Olga Cruz",
+          "win": false,
+          "id": 587986,
+          "poster": "/6C8uJnxoBZVYY7iueExVL423RLI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Dolor y gloria",
+          "credit": "Sergio Bürmann, Pelayo Gutiérrez, Marc Orts",
+          "win": false,
+          "id": 519010,
+          "poster": "/2kg9rw0qVT0YCtUFXopcJsnDHAK.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Iñaki Díez, Alazne Ameztoy, Xanti Salvador, Nacho Royo-Villanova",
+          "win": true,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Aitor Berenguer, Gabriel Gutiérrez",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Quien a hierro mata",
+          "credit": "David Machado, Gabriel Gutiérrez, Yasmina Praderas",
+          "win": false,
+          "id": 574376,
+          "poster": "/6DORnWkVXQHI7ZUefV6c4Ox2B1m.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El hoyo (The Platform)",
+          "credit": "Mario Campoy, Iñaki Madariaga",
+          "win": true,
+          "id": 619264,
+          "poster": "/qv30R1uDDKTLWDlNc3qi6MRdRf0.jpg"
+        },
+        {
+          "title": "La trinchera infinita",
+          "credit": "Jon Serrano, David Heras",
+          "win": false,
+          "id": 542928,
+          "poster": "/4l28g28lT2yv1eIX0XNqNP4osPw.jpg"
+        },
+        {
+          "title": "Mientras dure la guerra",
+          "credit": "Raúl Romanillos, Juanma Nogales",
+          "win": false,
+          "id": 542921,
+          "poster": "/AojRnYAdJEScffAOlFpOHs5iy0i.jpg"
+        },
+        {
+          "title": "Perdiendo el Este",
+          "credit": "Juan Ramón Molina, Félix Bergés",
+          "win": false,
+          "id": 542931,
+          "poster": "/yxXZmELs87vgwfLALNd4lfBQx8X.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Buñuel en el laberinto de las tortugas",
+          "credit": "Sygnatia, S.L., The Glow Animation Studio, Hampa Studio",
+          "win": true,
+          "id": 510318,
+          "poster": "/w0a7RWdiEwEWd2T1axGXtUYAryv.jpg"
+        },
+        {
+          "title": "Elcano y Magallanes la primera vuelta al mundo",
+          "credit": "Elkano Dibulitoon, A.I.E., Dibulitoon Studio",
+          "win": false,
+          "id": 587070,
+          "poster": "/4etn1Mbmkb4DZVKdOwwDAjYS4gR.jpg"
+        },
+        {
+          "title": "Klaus",
+          "credit": "Atresmedia Cine, S.L.U., Sergio Pablos Animation Studios, S.L.",
+          "win": false,
+          "id": 508965,
+          "poster": "/aLniylyJlbXEdxvaGSuQkRACWUx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Ara Malikian, una vida entre las cuerdas",
+          "credit": "Kokoro Films, S.L.",
+          "win": true,
+          "id": 640388,
+          "poster": "/8xFYmvc5NddCv6BU99rPssDOphN.jpg"
+        },
+        {
+          "title": "Auterretrato",
+          "credit": "Altube Filmeak, Urresti Producciones",
+          "win": false,
+          "id": 628259,
+          "poster": "/6XwOVzPA5rb0Q9Pp3YfUd2N5tlU.jpg"
+        },
+        {
+          "title": "El cuadro",
+          "credit": "Mare Films, S.L.",
+          "win": false,
+          "id": 646282,
+          "poster": "/zncz99ErPoEC74CbCXIGFjA4fQo.jpg"
+        },
+        {
+          "title": "Historias de nuestro cine",
+          "credit": "Enrique Cerezo P.C.",
+          "win": false,
+          "id": 635258,
+          "poster": "/As15agSHd6WmBCGd9EmRPb69S4W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Araña",
+          "credit": "Chile",
+          "win": false,
+          "id": 589540,
+          "poster": "/2HhUCxEj07NUP2VagllIbvW5sf2.jpg"
+        },
+        {
+          "title": "El despertar de las hormigas",
+          "credit": "Costa Rica/España",
+          "win": false,
+          "id": 574437,
+          "poster": "/pMjp6Qda3aMpqjAv9yHfW5IbBJH.jpg"
+        },
+        {
+          "title": "La odisea de los giles",
+          "credit": "Argentina/España",
+          "win": true,
+          "id": 596054,
+          "poster": "/t5oMn99BVp9IJruztEwpKgvqA2h.jpg"
+        },
+        {
+          "title": "Monos",
+          "credit": "Colombia",
+          "win": false,
+          "id": 417466,
+          "poster": "/bkt5H7qH4zwMzBxnQLFR0PByU81.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Border",
+          "credit": "Ali Abbasi",
+          "win": false,
+          "id": 517839,
+          "poster": "/lc6unrBltbkwtFLA32TDThyHHJS.jpg"
+        },
+        {
+          "title": "Los miserables",
+          "credit": "Ladj Ly",
+          "win": true,
+          "id": 586863,
+          "poster": "/x38m4xUo4byOuzrAQO0zMrpxEau.jpg"
+        },
+        {
+          "title": "Retrato de una mujer en llamas",
+          "credit": "Celine Sciamma",
+          "win": false,
+          "id": 531428,
+          "poster": "/iFEBLWA0nnkIuqN1hEKhRpKa7UI.jpg"
+        },
+        {
+          "title": "Yesterday",
+          "credit": "Danny Boyle",
+          "win": false,
+          "id": 515195,
+          "poster": "/b8VhTJxAitF5ynjosPuqEAQvdlg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "El nadador",
+          "credit": "Dirección: Pablo Barce · Producción: César Martínez",
+          "win": false,
+          "id": 518363,
+          "poster": "/roVLqaejMnJKVcBtnx9pGblqU0e.jpg"
+        },
+        {
+          "title": "Foreigner",
+          "credit": "Dirección: Carlos Violadé Guerrero · Producción: Carlos Violadé Guerrero, Julio Vergne",
+          "win": false,
+          "id": 652828,
+          "poster": "/cQZ0pV4w6GhLO9pOjq3MFwbtlxh.jpg"
+        },
+        {
+          "title": "Maras",
+          "credit": "Dirección: Salvador Calvo · Producción: Manuel Sánchez Muñoz",
+          "win": false,
+          "id": 629460,
+          "poster": "/bWVYTKeURSLRs8nhZtft05Ibxjv.jpg"
+        },
+        {
+          "title": "Suc de Síndria",
+          "credit": "Dirección: Irene Moray · Producción: Miriam Porté",
+          "win": true,
+          "id": 581618,
+          "poster": "/jkuVUHsWzm5tyWhKeSPga6D3Nb5.jpg"
+        },
+        {
+          "title": "Xiao Xian",
+          "credit": "Dirección: Jiajie Yu Yan · Producción: Jiajie Yu Yan, Mario Lerma",
+          "win": false,
+          "id": 627227,
+          "poster": "/pJcwErP54wYQE6ji6xrxxgfedLi.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "2001 Destellos en la oscuridad",
+          "credit": "Dirección: Pedro González Bermúdez · Producción: Guillermo Farré, José Skaf, Pedro González Bermúdez",
+          "win": false,
+          "id": 522307,
+          "poster": "/ysw9cXz4xcmbpRX3gVZEVZUdCq6.jpg"
+        },
+        {
+          "title": "El infierno",
+          "credit": "Dirección: Raúl de la Fuente · Producción: Amaia Remírez García",
+          "win": false,
+          "id": 662423,
+          "poster": "/lZTph6lIIlfF9iu2O07GirIbsGs.jpg"
+        },
+        {
+          "title": "El sueño europeo: Serbia",
+          "credit": "Dirección: Jaime Alekos · Producción: Jaime Alekos",
+          "win": false,
+          "id": 588796,
+          "poster": "/9nKqZZvqSRl9TzZ0Jz5IxqAjiWG.jpg"
+        },
+        {
+          "title": "Nuestra vida como niños refugiados en Europa",
+          "credit": "Dirección: Silvia Venegas Venegas · Producción: Juan Antonio Moreno Amador, Silvia Venegas Venegas",
+          "win": true,
+          "id": 667167,
+          "poster": "/sUPFCUb79JnhsgFRPSNdJrRAB8s.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "El árbol de las almas perdidas",
+          "credit": "Dirección: Laura Zamora Cabeza · Producción: Laura Zamora Cabeza",
+          "win": false,
+          "id": 662427,
+          "poster": "/qnBiYCc1ZyyyABazBZpFTTKjfiM.jpg"
+        },
+        {
+          "title": "Homomaquia",
+          "credit": "Dirección: David Fidalgo Omil · Producción: Chelo Loureiro, Mariano Baratech",
+          "win": false,
+          "id": 620043,
+          "poster": "/4zbeyo5pu6VKvYdkwOy5Y8kVrqH.jpg"
+        },
+        {
+          "title": "Madrid 2120",
+          "credit": "Dirección: José Luís Quirós, Paco Sáez · Producción: Nicolás Matji",
+          "win": true,
+          "id": 662435,
+          "poster": "/5rBt0yk5J2dhbweCxE39dMa3qzh.jpg"
+        },
+        {
+          "title": "Muedra",
+          "credit": "Dirección: César Díaz Meléndez · Producción: Pedro Collantes de Terán Bayonas",
+          "win": false,
+          "id": 610078,
+          "poster": "/9OLTbgP44G44MKa2CHFKuSFjKxg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Pepa Flores ‘Marisol’",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

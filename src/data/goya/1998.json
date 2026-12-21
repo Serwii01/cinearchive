@@ -1,0 +1,639 @@
+{
+  "year": 1998,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "La buena estrella",
+          "credit": "Enrique Cerezo PC, Pedro Costa PC.",
+          "win": true,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        },
+        {
+          "title": "Martín (Hache)",
+          "credit": "Tornasol Films, Adolfo Aristarain",
+          "win": false,
+          "id": 43429,
+          "poster": "/ismVb0btyFH9aNTJxo6CpbgBk7W.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Aiete Films, Ariane Films",
+          "win": false,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "La buena estrella",
+          "credit": "Ricardo Franco",
+          "win": true,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        },
+        {
+          "title": "Martín (Hache)",
+          "credit": "Adolfo Aristarain",
+          "win": false,
+          "id": 43429,
+          "poster": "/ismVb0btyFH9aNTJxo6CpbgBk7W.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Montxo Armendáriz",
+          "win": false,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Familia",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 107667,
+          "poster": "/4x1jiEfaKN0HCJAE3hDSKtL7fW.jpg"
+        },
+        {
+          "title": "La Moños",
+          "credit": "Mireia Ros",
+          "win": false,
+          "id": 172138,
+          "poster": "/9bX4MLpR52SiiTbA5g2LdqvspoK.jpg"
+        },
+        {
+          "title": "Memorias del ángel caído",
+          "credit": "David Alonso, Fernando Cámara",
+          "win": false,
+          "id": 166820,
+          "poster": "/9iciO2397ev18hvd22ZqeWk8aMH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Familia",
+          "credit": "Fernando León de Aranoa",
+          "win": false,
+          "id": 107667,
+          "poster": "/4x1jiEfaKN0HCJAE3hDSKtL7fW.jpg"
+        },
+        {
+          "title": "La buena estrella",
+          "credit": "Ricardo Franco, Ángeles González-Sinde",
+          "win": true,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Montxo Armendáriz",
+          "win": false,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Actrices",
+          "credit": "Ventura Pons, Josep Maria Benet i Jornet",
+          "win": false,
+          "id": 115744,
+          "poster": "/daAOroLHggL30pAZb78ekOb5Qy0.jpg"
+        },
+        {
+          "title": "Carreteras secundarias",
+          "credit": "Ignacio Martínez de Pisón",
+          "win": false,
+          "id": 103626,
+          "poster": "/dwpOso278gaYZLYIpCVcUqxJlzX.jpg"
+        },
+        {
+          "title": "La camarera del Titanic",
+          "credit": "Bigas Luna, Cuca Canals",
+          "win": true,
+          "id": 115872,
+          "poster": "/gmOaGZrdLascypx7LMlTb8QIFU5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "La buena estrella",
+          "credit": "Eva Gancedo",
+          "win": true,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        },
+        {
+          "title": "Perdita Durango",
+          "credit": "Simon Boswell",
+          "win": false,
+          "id": 9845,
+          "poster": "/vTLLvoyWhDc23UjFujHx7X27pKz.jpg"
+        },
+        {
+          "title": "Tic tac",
+          "credit": "José Manuel Pagán",
+          "win": false,
+          "id": 374988,
+          "poster": "/bHR96YbtnzwQgM3NjQRMSDRt4eI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Carne trémula",
+          "credit": "Javier Bardem",
+          "win": false,
+          "id": 267,
+          "poster": "/s9UC8maKsvK0GVznMoYgOOLsvI9.jpg"
+        },
+        {
+          "title": "La buena estrella",
+          "credit": "Antonio Resines",
+          "win": true,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        },
+        {
+          "title": "La buena estrella",
+          "credit": "Jordi Mollà",
+          "win": false,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "El color de las nubes",
+          "credit": "Julia Gutiérrez Caba",
+          "win": false,
+          "id": 186753,
+          "poster": "/1yyp4CJ8cOj6DkhrJfDyb4R7SN0.jpg"
+        },
+        {
+          "title": "La buena estrella",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 97295,
+          "poster": "/tX90wXNHJYvlHYjK67CnftdzkWJ.jpg"
+        },
+        {
+          "title": "Martín (Hache)",
+          "credit": "Cecilia Roth",
+          "win": true,
+          "id": 43429,
+          "poster": "/ismVb0btyFH9aNTJxo6CpbgBk7W.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Carne trémula",
+          "credit": "José Sancho",
+          "win": true,
+          "id": 267,
+          "poster": "/s9UC8maKsvK0GVznMoYgOOLsvI9.jpg"
+        },
+        {
+          "title": "El color de las nubes",
+          "credit": "Antonio Valero",
+          "win": false,
+          "id": 186753,
+          "poster": "/1yyp4CJ8cOj6DkhrJfDyb4R7SN0.jpg"
+        },
+        {
+          "title": "Las ratas",
+          "credit": "Juan Jesús Valverde",
+          "win": false,
+          "id": 186898,
+          "poster": "/9uD4kDy6y1PLfGRqp49Wwox4Cei.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Carne trémula",
+          "credit": "Ángela Molina",
+          "win": false,
+          "id": 267,
+          "poster": "/s9UC8maKsvK0GVznMoYgOOLsvI9.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Charo López",
+          "win": true,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Vicky Peña",
+          "win": false,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "Airbag",
+          "credit": "Manuel Manquiña",
+          "win": false,
+          "id": 21700,
+          "poster": "/pDKe4iKw2ZQ7IBrPEkSlm1w8C9c.jpg"
+        },
+        {
+          "title": "Carreteras secundarias",
+          "credit": "Fernando Ramallo",
+          "win": false,
+          "id": 103626,
+          "poster": "/dwpOso278gaYZLYIpCVcUqxJlzX.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Andoni Erburu",
+          "win": true,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Chevrolet",
+          "credit": "Isabel Ordaz",
+          "win": true,
+          "id": 410836,
+          "poster": "/np0m6dVZZKXDSk6mwu35rGJVza.jpg"
+        },
+        {
+          "title": "El color de las nubes",
+          "credit": "Blanca Portillo",
+          "win": false,
+          "id": 186753,
+          "poster": "/1yyp4CJ8cOj6DkhrJfDyb4R7SN0.jpg"
+        },
+        {
+          "title": "Retrato de mujer con hombre al fondo",
+          "credit": "Paulina Gálvez",
+          "win": false,
+          "id": 186757,
+          "poster": "/17o33RjHZCfO90KDe8al8TerFjY.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "La camarera del Titanic",
+          "credit": "Roberto Manni",
+          "win": false,
+          "id": 115872,
+          "poster": "/gmOaGZrdLascypx7LMlTb8QIFU5.jpg"
+        },
+        {
+          "title": "Perdita Durango",
+          "credit": "José Luis Escolar",
+          "win": true,
+          "id": 9845,
+          "poster": "/vTLLvoyWhDc23UjFujHx7X27pKz.jpg"
+        },
+        {
+          "title": "Territorio comanche",
+          "credit": "Yousaf Bokhari",
+          "win": false,
+          "id": 186755,
+          "poster": "/tQK9bx1EICIik2Up49ZCyUX4BM3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El color de las nubes",
+          "credit": "Jaume Peracaula",
+          "win": true,
+          "id": 186753,
+          "poster": "/1yyp4CJ8cOj6DkhrJfDyb4R7SN0.jpg"
+        },
+        {
+          "title": "En brazos de la mujer madura",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 253014,
+          "poster": "/8boSGv5KIcarqSDs6TOJVIHcw40.jpg"
+        },
+        {
+          "title": "La camarera del Titanic",
+          "credit": "Patrick Blossier",
+          "win": false,
+          "id": 115872,
+          "poster": "/gmOaGZrdLascypx7LMlTb8QIFU5.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Airbag",
+          "credit": "Pablo Blanco",
+          "win": true,
+          "id": 21700,
+          "poster": "/pDKe4iKw2ZQ7IBrPEkSlm1w8C9c.jpg"
+        },
+        {
+          "title": "El color de las nubes",
+          "credit": "José María Biurrun",
+          "win": false,
+          "id": 186753,
+          "poster": "/1yyp4CJ8cOj6DkhrJfDyb4R7SN0.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Rori Sáinz de Rozas",
+          "win": false,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El color de las nubes",
+          "credit": "Antonio Cortés",
+          "win": false,
+          "id": 186753,
+          "poster": "/1yyp4CJ8cOj6DkhrJfDyb4R7SN0.jpg"
+        },
+        {
+          "title": "En brazos de la mujer madura",
+          "credit": "Josep Rosell",
+          "win": false,
+          "id": 253014,
+          "poster": "/8boSGv5KIcarqSDs6TOJVIHcw40.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Félix Murcia",
+          "win": true,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "La camarera del Titanic",
+          "credit": "Franca Squarciapino",
+          "win": true,
+          "id": 115872,
+          "poster": "/gmOaGZrdLascypx7LMlTb8QIFU5.jpg"
+        },
+        {
+          "title": "Muerte en Granada",
+          "credit": "León Revuelta",
+          "win": false,
+          "id": 104106,
+          "poster": "/g7inpAWZfjuoUuN8Bbmsm0IoCs2.jpg"
+        },
+        {
+          "title": "Perdita Durango",
+          "credit": "María Estela Fernández, Glenn Ralston",
+          "win": false,
+          "id": 9845,
+          "poster": "/vTLLvoyWhDc23UjFujHx7X27pKz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "La herida luminosa",
+          "credit": "Cristóbal Criado, Alicia López Medina",
+          "win": false,
+          "id": 89869,
+          "poster": "/pFhGvVxcvzUEHsElEkP63VHjZUz.jpg"
+        },
+        {
+          "title": "Muerte en Granada",
+          "credit": "Francisca Guillot, Miguel Sesé",
+          "win": false,
+          "id": 104106,
+          "poster": "/g7inpAWZfjuoUuN8Bbmsm0IoCs2.jpg"
+        },
+        {
+          "title": "Perdita Durango",
+          "credit": "José Quetglás, Mercedes Guillot",
+          "win": true,
+          "id": 9845,
+          "poster": "/vTLLvoyWhDc23UjFujHx7X27pKz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El tiempo de la felicidad",
+          "credit": "Daniel Goldstein, Eduardo Fernández, Ricardo Steinberg",
+          "win": false,
+          "id": 111881,
+          "poster": "/351YXw5rU9zvlFH9NcOPgCln23J.jpg"
+        },
+        {
+          "title": "Martín (Hache)",
+          "credit": "Ángel Gallardo, Carlos Garrido, Daniel Goldstein, Ricardo Steinberg",
+          "win": false,
+          "id": 43429,
+          "poster": "/ismVb0btyFH9aNTJxo6CpbgBk7W.jpg"
+        },
+        {
+          "title": "Secretos del corazón",
+          "credit": "Alfonso Pino, Bela María da Costa, Gilles Ortion",
+          "win": true,
+          "id": 92603,
+          "poster": "/aixBU5CZpvIwpZpmt3utAgeyZ5j.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Airbag",
+          "credit": "Juan Ramón Molina",
+          "win": true,
+          "id": 21700,
+          "poster": "/pDKe4iKw2ZQ7IBrPEkSlm1w8C9c.jpg"
+        },
+        {
+          "title": "La camarera del Titanic",
+          "credit": "Roberto Ricci",
+          "win": false,
+          "id": 115872,
+          "poster": "/gmOaGZrdLascypx7LMlTb8QIFU5.jpg"
+        },
+        {
+          "title": "Territorio comanche",
+          "credit": "Reyes Abades, Emilio Ruiz del Río",
+          "win": false,
+          "id": 186755,
+          "poster": "/tQK9bx1EICIik2Up49ZCyUX4BM3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Megasónicos",
+          "credit": "Baleuko Kumunikazioa",
+          "win": true,
+          "id": 910484,
+          "poster": "/hjBGJ1V80yLFqdj8h9AdSqu8dmI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "El paciente inglés",
+          "credit": "Anthony Minghella",
+          "win": false,
+          "id": 409,
+          "poster": "/rFrE4iRB9Cdj2T3H1JeeV6DOuL8.jpg"
+        },
+        {
+          "title": "Full Monty",
+          "credit": "Peter Cataneo",
+          "win": true,
+          "id": 9427,
+          "poster": "/hZorGSNfwMUP8dU6C8HtIS0D9OO.jpg"
+        },
+        {
+          "title": "Tocando el viento",
+          "credit": "Mark Herman",
+          "win": false,
+          "id": 9450,
+          "poster": "/i4GC2EExjyNz4NWaTNu0p8P4XuS.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje",
+      "entries": [
+        {
+          "title": "Campeones",
+          "credit": "Antonio Conesa",
+          "win": false,
+          "id": 1227380,
+          "poster": "/nKWdDjCHlnYicn5RcEVmUbFOyMN.jpg"
+        },
+        {
+          "title": "Cazadores",
+          "credit": "Achero Mañas",
+          "win": true,
+          "id": 347353,
+          "poster": "/pQBz9Qv3YYONONR4LmOmBGNHrcT.jpg"
+        },
+        {
+          "title": "En medio de ninguna parte",
+          "credit": "Javier Rebollo",
+          "win": false,
+          "id": 336585,
+          "poster": "/bLrj0ZsrDNnAoaqIuPtRlNa5Fnn.jpg"
+        },
+        {
+          "title": "Hola, mamá",
+          "credit": "Pablo Fernández",
+          "win": false,
+          "id": 744639,
+          "poster": "/roTQ6c5EDCZ4d8x6SGyXpGY3CRU.jpg"
+        },
+        {
+          "title": "Pasaia",
+          "credit": "Mikel Aguirresarobe",
+          "win": false,
+          "id": 1227384,
+          "poster": "/zkMI5fHi5NYX7TucUzPbQHooltl.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Amor vertical",
+          "credit": "Cuba",
+          "win": false,
+          "id": 138870,
+          "poster": "/dCPrFcjMF6OkTWAsj6Zsoe6VSbP.jpg"
+        },
+        {
+          "title": "Cenizas del paraíso",
+          "credit": "Argentina",
+          "win": true,
+          "id": 90171,
+          "poster": "/d0r5mYcglrJ0GM4Gsb4liCZ3Fwr.jpg"
+        },
+        {
+          "title": "Última llamada",
+          "credit": "México",
+          "win": false,
+          "id": 379318,
+          "poster": "/7n8LAg3Gz6qfEVbVKp9Fgh7tRvo.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Rafael Azcona",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

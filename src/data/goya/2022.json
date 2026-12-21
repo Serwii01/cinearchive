@@ -1,0 +1,963 @@
+{
+  "year": 2022,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Fernando León de Aranoa, Jaume Roures, Javier Méndez",
+          "win": true,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Libertad, de Clara Roquet",
+          "credit": "María Zamora Morcillo, Sergi Moreno, Stefan Schmitz, Tono Folguera",
+          "win": false,
+          "id": 655181,
+          "poster": "/fHIvnHO8S1kCWpQ9UDO6U6UgZP7.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Agustín Almodóvar, Esther García",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Guillermo Sempere, Juan Moreno, Koldo Zuazua",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Adrià Monés, Ibon Cormenzana, Ignasi Estapé, Sandra Tapia, Sergi Moreno, Tono Folguera",
+          "win": false,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "La hija",
+          "credit": "Manuel Martín Cuenca",
+          "win": false,
+          "id": 661931,
+          "poster": "/86BwDaGCiPmvCsX86Z4qF3UDlL3.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Pedro Almodóvar",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Iciar Bollain",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Chavalas",
+          "credit": "Carol Rodríguez Colás",
+          "win": false,
+          "id": 793153,
+          "poster": "/x6AG1U0zK5R0rR2tr8Nhr2LYpV4.jpg"
+        },
+        {
+          "title": "Josefina",
+          "credit": "Javier Marco Rico",
+          "win": false,
+          "id": 816706,
+          "poster": "/2FkGbxnjon6LDUFLmkDELJ5ewyf.jpg"
+        },
+        {
+          "title": "La vida era eso",
+          "credit": "David Martín de los Santos",
+          "win": false,
+          "id": 753431,
+          "poster": "/2PK4ajsmuLCVCFnaine0Z08bH4y.jpg"
+        },
+        {
+          "title": "Libertad, de Clara Roquet",
+          "credit": "Clara Roquet",
+          "win": true,
+          "id": 655181,
+          "poster": "/fHIvnHO8S1kCWpQ9UDO6U6UgZP7.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Fernando León de Aranoa",
+          "win": true,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Libertad, de Clara Roquet",
+          "credit": "Clara Roquet",
+          "win": false,
+          "id": 655181,
+          "poster": "/fHIvnHO8S1kCWpQ9UDO6U6UgZP7.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Iciar Bollain, Isa Campo",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        },
+        {
+          "title": "Tres",
+          "credit": "Juanjo Giménez Peña, Pere Altimira",
+          "win": false,
+          "id": 856434,
+          "poster": "/pfQWLLL3NhVOcEjEsAJoNgWUpPn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Ama",
+          "credit": "Júlia de Paz Solvas, Núria Dunjó López",
+          "win": false,
+          "id": 836950,
+          "poster": "/qTo1hY8rBlFtTSYslsn4Osa4Wl3.jpg"
+        },
+        {
+          "title": "El vientre del mar",
+          "credit": "Agustí Villaronga",
+          "win": false,
+          "id": 814608,
+          "poster": "/7j5w4tBVrUy1Ydm3HP6LQ4SZ1xa.jpg"
+        },
+        {
+          "title": "Las leyes de la frontera",
+          "credit": "Daniel Monzón, Jorge Guerricaechevarría",
+          "win": true,
+          "id": 776821,
+          "poster": "/bMfjAg9ia8RIdlTvzit4R3ayajG.jpg"
+        },
+        {
+          "title": "Pan de limón con semillas de amapola",
+          "credit": "Benito Zambrano, Cristina Campos",
+          "win": false,
+          "id": 793157,
+          "poster": "/1QJQ7QZBou9r6iE5bIcom1VFiPL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Zeltia Montes",
+          "win": true,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "La abuela",
+          "credit": "Fatima Al Qadiri",
+          "win": false,
+          "id": 661791,
+          "poster": "/5jZeTJ03kOjOezATP0tY1FFQHGb.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Arnau Bataller",
+          "win": false,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "Álbum de posguerra",
+          "credit": "Burst Out - Compositores: Àngel Leiro,Jean-Paul Dupeyron,Xavier Capellas",
+          "win": false,
+          "id": 823659,
+          "poster": "/anD9rKa12ECWdHGOYigPoRVOtNb.jpg"
+        },
+        {
+          "title": "El Cover",
+          "credit": "Que me busquen por dentro - Compositores: Antonio Orozco,Jordi Colell Pinillos",
+          "win": false,
+          "id": 826733,
+          "poster": "/AbToqdta8kFDFdIJS4t9UapcJKk.jpg"
+        },
+        {
+          "title": "Las leyes de la frontera",
+          "credit": "Las leyes de la frontera - Compositores: Alejandro García Rodríguez,Antonio Molinero León,Daniel Escortell Blandino,José Manuel Cabrera Escot, Miguel García Cantera",
+          "win": false,
+          "id": 776821,
+          "poster": "/bMfjAg9ia8RIdlTvzit4R3ayajG.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Te espera el mar - Compositores: Maria José Llergo",
+          "win": true,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Javier Bardem",
+          "win": true,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "La hija",
+          "credit": "Javier Gutiérrez",
+          "win": false,
+          "id": 661931,
+          "poster": "/86BwDaGCiPmvCsX86Z4qF3UDlL3.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Luis Tosar",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Eduard Fernández",
+          "win": false,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Josefina",
+          "credit": "Emma Suárez",
+          "win": false,
+          "id": 816706,
+          "poster": "/2FkGbxnjon6LDUFLmkDELJ5ewyf.jpg"
+        },
+        {
+          "title": "La vida era eso",
+          "credit": "Petra Martínez",
+          "win": false,
+          "id": 753431,
+          "poster": "/2PK4ajsmuLCVCFnaine0Z08bH4y.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Penélope Cruz",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Blanca Portillo",
+          "win": true,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Celso Bugallo",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Fernando Albizu",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Manolo Solo",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Urko Olazabal",
+          "win": true,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Sonia Almarcha",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Libertad, de Clara Roquet",
+          "credit": "Nora Navas",
+          "win": true,
+          "id": 655181,
+          "poster": "/fHIvnHO8S1kCWpQ9UDO6U6UgZP7.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Aitana Sánchez-Gijón",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Milena Smit",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Óscar de la Fuente",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Tarik Rmili",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Las leyes de la frontera",
+          "credit": "Chechu Salgado",
+          "win": true,
+          "id": 776821,
+          "poster": "/bMfjAg9ia8RIdlTvzit4R3ayajG.jpg"
+        },
+        {
+          "title": "Lucas",
+          "credit": "Jorge Motos",
+          "win": false,
+          "id": 800099,
+          "poster": "/kHi7EN4nRBFV0xhQ3Rej57HjCpr.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Chavalas",
+          "credit": "Ángela Cervantes",
+          "win": false,
+          "id": 793153,
+          "poster": "/x6AG1U0zK5R0rR2tr8Nhr2LYpV4.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Almudena Amor",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Libertad, de Clara Roquet",
+          "credit": "Nicolle García",
+          "win": false,
+          "id": 655181,
+          "poster": "/fHIvnHO8S1kCWpQ9UDO6U6UgZP7.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "María Cerezuela",
+          "win": true,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "El amor en su lugar (Love gets a room)",
+          "credit": "Óscar Vigiola",
+          "win": false,
+          "id": 875419,
+          "poster": "/5CI0d7YB9b2oraTfFz7TtllFr5G.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Luis Gutiérrez",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Guadalupe Balaguer Trelles",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Albert Espel, Kostas Sfakianakis",
+          "win": true,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Pau Esteve Birba",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Libertad, de Clara Roquet",
+          "credit": "Gris Jordana",
+          "win": false,
+          "id": 655181,
+          "poster": "/fHIvnHO8S1kCWpQ9UDO6U6UgZP7.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "José Luis Alcaine",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Kiko de la Rica",
+          "win": true,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Bajocero",
+          "credit": "Antonio Frutos",
+          "win": false,
+          "id": 587996,
+          "poster": "/jSQm5N889mt4rudOYfYBUFapdYN.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Vanessa Marimbert",
+          "win": true,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Josefina",
+          "credit": "Miguel Doblado",
+          "win": false,
+          "id": 816706,
+          "poster": "/2FkGbxnjon6LDUFLmkDELJ5ewyf.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "César Macarrón",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Las leyes de la frontera",
+          "credit": "Balter Gallart",
+          "win": true,
+          "id": 776821,
+          "poster": "/bMfjAg9ia8RIdlTvzit4R3ayajG.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Antxón Gómez",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Mikel Serrano",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El amor en su lugar (Love gets a room)",
+          "credit": "Alberto Valcárcel",
+          "win": false,
+          "id": 875419,
+          "poster": "/5CI0d7YB9b2oraTfFz7TtllFr5G.jpg"
+        },
+        {
+          "title": "El buen patrón",
+          "credit": "Fernando García",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Las leyes de la frontera",
+          "credit": "Vinyet Escobar",
+          "win": true,
+          "id": 776821,
+          "poster": "/bMfjAg9ia8RIdlTvzit4R3ayajG.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Clara Bilbao",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Almudena Fonseca, Manolo García",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Las leyes de la frontera",
+          "credit": "Sarai Rodríguez, Benjamín Pérez, Nacho Díaz",
+          "win": true,
+          "id": 776821,
+          "poster": "/bMfjAg9ia8RIdlTvzit4R3ayajG.jpg"
+        },
+        {
+          "title": "Libertad, de Enrique Urbizu",
+          "credit": "Eli Adánez, Sergio Pérez Berbel, Nacho Díaz",
+          "win": false,
+          "id": 1083080,
+          "poster": "/ymulzM3qCVlcUPfRa4LHm4GWblR.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Karmele Soler, Sergio Pérez Berbel",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Iván Marín, Pelayo Gutiérrez, Valeria Arcieri",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "Madres paralelas",
+          "credit": "Sergio Bürmann, Laia Casanovas, Marc Orts",
+          "win": false,
+          "id": 766798,
+          "poster": "/cxp4W9QtHOOdi2VfgUmB9AtljvA.jpg"
+        },
+        {
+          "title": "Maixabel",
+          "credit": "Alazne Ameztoy, Juan Ferro, Candela Palencia",
+          "win": false,
+          "id": 814312,
+          "poster": "/7lOcGma9G2yak5qB6ITwg3j0PDm.jpg"
+        },
+        {
+          "title": "Tres",
+          "credit": "Daniel Fontrodona, Oriol Tarragó, Marc Bech, Marc Orts",
+          "win": true,
+          "id": 856434,
+          "poster": "/pfQWLLL3NhVOcEjEsAJoNgWUpPn.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "El buen patrón",
+          "credit": "Raúl Romanillos, Míriam Piquer",
+          "win": false,
+          "id": 820722,
+          "poster": "/kfUBHRYmbzkIw7lQZ3ZcptbW3VI.jpg"
+        },
+        {
+          "title": "La abuela",
+          "credit": "Raúl Romanillos, Ferran Piquer",
+          "win": false,
+          "id": 661791,
+          "poster": "/5jZeTJ03kOjOezATP0tY1FFQHGb.jpg"
+        },
+        {
+          "title": "Mediterráneo",
+          "credit": "Àlex Villagrasa",
+          "win": false,
+          "id": 824349,
+          "poster": "/nyEljHUdujmIsi8w87Dc4QSBiD.jpg"
+        },
+        {
+          "title": "Way Down",
+          "credit": "Pau Costa, Laura Pedro",
+          "win": true,
+          "id": 630004,
+          "poster": "/5lui7Y5v8Cc7loiYfXz3SM42myt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Gora automatikoa",
+          "credit": "Carlos Guerrero, David Galán Galindo, David Torres Vázquez, Esaú Dharma, Pablo Vara",
+          "win": false,
+          "id": 897183,
+          "poster": "/oRdSTi86xKN32n2C4MkdVUcGGb8.jpg"
+        },
+        {
+          "title": "Mironins",
+          "credit": "Álex Cervantes, Ángel Coronado, Anton Roebben, Eric Goossens, Iván Agenjo, Mikel Mas Bilbao, Oriol Roca",
+          "win": false,
+          "id": 865803,
+          "poster": "/qM7hQFnV8H96agPJrtHcVgmQ8Uo.jpg"
+        },
+        {
+          "title": "Salvar el árbol (Zutik!)",
+          "credit": "Carmelo Vivanco, Egoitz Rodríguez, Fernando Alonso, Jonatan Guzmán, Nelson Botter",
+          "win": false,
+          "id": 886896,
+          "poster": "/hdzUP6mV5VlSWVffA4Y18k4LK62.jpg"
+        },
+        {
+          "title": "Valentina",
+          "credit": "Brandán de Brano, Chelo Loureiro, Luís da Matta, Mariano Baratech, Noa García",
+          "win": true,
+          "id": 800817,
+          "poster": "/kZH4kjA7WXKvE7dL3Et1IgqYG4E.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "El Retorno: la vida después del ISIS",
+          "credit": "Alba Sotorra, Carles Torras, Vesna Cudic",
+          "win": false,
+          "id": 802365,
+          "poster": "/3JVPJnMh8PyIL7I0LmSmG4ehcQY.jpg"
+        },
+        {
+          "title": "Héroes. Silencio y Rock & Roll",
+          "credit": "José Pastor, Miguel Ángel Lamata, Raúl García Medrano, Vanessa Montfort",
+          "win": false,
+          "id": 812031,
+          "poster": "/zDUtJIr4lPeMnF7vXHyAqCXkR4s.jpg"
+        },
+        {
+          "title": "Quién lo impide",
+          "credit": "Javier Lafuente, Laura Renau, Lorena Tudela",
+          "win": true,
+          "id": 531921,
+          "poster": "/y5SVBbafu5izFpfxC65SGLlCfrt.jpg"
+        },
+        {
+          "title": "Un blues para Teherán",
+          "credit": "Alejandra Mora Pérez, Luis Miñarro",
+          "win": false,
+          "id": 776896,
+          "poster": "/lfdpfzTBBQjCzmfVSySq7zNLdje.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-iberoamericana",
+      "entries": [
+        {
+          "title": "Canción sin nombre",
+          "credit": "Perú",
+          "win": false,
+          "id": 582925,
+          "poster": "/cSA2Ry2WqXtVIuS6GG0MHKT2VPm.jpg"
+        },
+        {
+          "title": "La Cordillera de los Sueños",
+          "credit": "Chile",
+          "win": true,
+          "id": 582944,
+          "poster": "/u70b1bC4jVxBznd5nh509vz3rlv.jpg"
+        },
+        {
+          "title": "Las siamesas",
+          "credit": "Argentina",
+          "win": false,
+          "id": 662694,
+          "poster": "/fGFmUN18VNDd5TL7zrsVuLhE5wU.jpg"
+        },
+        {
+          "title": "Los lobos",
+          "credit": "México",
+          "win": false,
+          "id": 586351,
+          "poster": "/7XRbBZXuTHD01SkUqwM42KbLul4.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "Adiós, idiotas",
+          "credit": "Francia",
+          "win": false,
+          "id": 651881,
+          "poster": "/u8J99ZnoukphhdL51apNNAtZUQn.jpg"
+        },
+        {
+          "title": "El hombre perfecto",
+          "credit": "Alemania",
+          "win": false,
+          "id": 795813,
+          "poster": "/9H6q47GGdZjjBrOThVadxV3N1Js.jpg"
+        },
+        {
+          "title": "Otra ronda",
+          "credit": "Dinamarca",
+          "win": true,
+          "id": 580175,
+          "poster": "/fIsfoGihrmtOQZ7JtgxOc59V9ix.jpg"
+        },
+        {
+          "title": "Una joven prometedora",
+          "credit": "Reino Unido",
+          "win": false,
+          "id": 582014,
+          "poster": "/vpWalAz106L7ZjqzXcC1Sdq8bUf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "Farrucas",
+          "credit": "Dirección: Ian de la Rosa · Producción: Carlotta Schiavon, Inés Massa, Jana Díaz Juhl, Pau Brunet",
+          "win": false,
+          "id": 834905,
+          "poster": "/g4kTuH35cHSmvJ0CtDRGWk4Qxha.jpg"
+        },
+        {
+          "title": "Mindanao",
+          "credit": "Dirección: Borja Soler · Producción: Eduardo Villanueva, Lorena Lluch",
+          "win": false,
+          "id": 835025,
+          "poster": "/f5dkduJEl4wlaf9TEvtV4TgquhQ.jpg"
+        },
+        {
+          "title": "Tótem loba",
+          "credit": "Dirección: Verónica Echegui · Producción: Álex García, Arturo Valls, Carmela Martínez Oliart, Félix Tusell Sánchez",
+          "win": true,
+          "id": 773949,
+          "poster": "/sFhev9JPv1lXJJ9LCllb73TcgFv.jpg"
+        },
+        {
+          "title": "Votamos",
+          "credit": "Dirección: Santiago Requejo · Producción: Santiago Requejo",
+          "win": false,
+          "id": 863718,
+          "poster": "/3EQTKH8An1dNYTCV9VU8MiAOYQJ.jpg"
+        },
+        {
+          "title": "Yalla",
+          "credit": "Dirección: Carlo D'Ursi · Producción: Carlo D'Ursi",
+          "win": false,
+          "id": 768799,
+          "poster": "/uGLv5u2ckNXhhQfqmcqhDEKXYS3.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Dajla: cine y olvido",
+          "credit": "Dirección: Arturo Dueñas Herrero · Producción: Arturo Dueñas Herrero",
+          "win": false,
+          "id": 756546,
+          "poster": "/z0bdAQACRNJeCuxZCcbKvvljM7F.jpg"
+        },
+        {
+          "title": "Figurante",
+          "credit": "Dirección: Nacho Fernández · Producción: Cristóbal García",
+          "win": false,
+          "id": 906085,
+          "poster": "/6IJWFi7jfQF4ytbGB3B84lcjAqj.jpg"
+        },
+        {
+          "title": "Mama",
+          "credit": "Dirección: Pablo de la Chica · Producción: David Casas Riesco, David Torres Vázquez, Diego Urruchi, Eduardo Jiménez, Fernando J. Monge, Jordi Rubio, Kathleen McInnis, Miguel González, Néstor López , Soo-Jeong Kang",
+          "win": true,
+          "id": 833684,
+          "poster": "/2sjKVE9lUJkXBNW9P4xGxDSaMl6.jpg"
+        },
+        {
+          "title": "Ulisses",
+          "credit": "Dirección: Joan Bover · Producción: Joan Bover",
+          "win": false,
+          "id": 906089,
+          "poster": "/25Ef33HsbIDFqZfiwWqBOHiGiQg.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "Nacer",
+          "credit": "Dirección: Roberto Valle · Producción: Carlos Valle Casas, Iván Miñambres, Néstor López",
+          "win": false,
+          "id": 876094,
+          "poster": "/l6dDmS40DMaUlWZN5YhE7zicHRT.jpg"
+        },
+        {
+          "title": "Proceso de selección",
+          "credit": "Dirección: Carla Pereira · Producción: Paloma Mora",
+          "win": false,
+          "id": 803120,
+          "poster": "/qgKRJGM4M8ocbnd5SYsfTTmtnb7.jpg"
+        },
+        {
+          "title": "The Monkey",
+          "credit": "Dirección: Lorenzo Degl'Innocenti, Xosé Zapata · Producción: Diogo Carvalho, Nicolás Matji, Nuno Beato, Xosé Zapata",
+          "win": true,
+          "id": 838804,
+          "poster": "/lmuCqx8onaFY6h21mWT6jVKbRU3.jpg"
+        },
+        {
+          "title": "Umbrellas",
+          "credit": "Dirección: Álvaro Robles, José Prats · Producción: Ana María Ferri, Ramón Alòs Sánchez",
+          "win": false,
+          "id": 767383,
+          "poster": "/b7OcXsbrE6kHU35XAnWzwyUxGp6.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "José Sacristán",
+          "win": true
+        }
+      ]
+    },
+    {
+      "key": "internacional",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Cate Blanchett",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

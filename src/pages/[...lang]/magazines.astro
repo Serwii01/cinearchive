@@ -1,0 +1,87 @@
+---
+export const prerender = false;
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { normalizeLang, useTranslations, localizePath } from '../../i18n/ui';
+import IssueCard from '../../components/IssueCard.astro';
+import JournalCard from '../../components/JournalCard.astro';
+import { periodicals, journals } from '../../lib/periodicals';
+import { entrada } from '../../lib/novedades';
+
+const lang = normalizeLang(Astro.params.lang);
+const t = useTranslations(lang);
+// De la más antigua a la más nueva: el fondo del archivo es la prensa de
+// dominio público de los años diez a los cincuenta. Al revés, la primera
+// pantalla eran doce Jump Cut seguidos y parecía otra hemeroteca.
+const issues = periodicals.slice().sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+const decades = [...new Set(issues.map((i) => Math.floor(i.year / 10) * 10))].sort((a, b) => b - a);
+const issueCountries = [...new Set(issues.map((i) => i.country))].sort((a, b) => a.localeCompare(b, 'es'));
+const selectCls = 'border border-ink bg-white px-2 py-1 font-mono text-meta-data text-ink focus:bg-film-white focus:outline-none';
+const decada = (y: number) => String(Math.floor(y / 10) * 10);
+---
+
+<BaseLayout title={t('archive.title')} description={t('archive.intro')}>
+  <section class="frame py-8 md:py-12">
+    <a class="label" href={localizePath(lang, 'archive')}>← {t('nav.archive')}</a>
+    <h1 class="mt-3 text-display-mobile md:text-display-lg">{t('archive.title')}</h1>
+    <p class="mt-3 mb-6 max-w-2xl text-body-md text-charcoal">{t('archive.intro')}</p>
+    <form id="h-filtros" class="flex flex-wrap items-end gap-3" role="search">
+      <label class="flex flex-col gap-1"><span class="label">{t('archive.search')}</span>
+        <input name="q" type="search" autocomplete="off" placeholder={t('archive.searchIssues')} class={`${selectCls} w-64 max-w-full py-1.5`} /></label>
+      <label class="flex flex-col gap-1"><span class="label">{t('archive.filterType')}</span>
+        <select name="type" class={selectCls}>
+          <option value="">{t('archive.all')}</option><option value="magazine">{t('archive.type.magazine')}</option><option value="newspaper">{t('archive.type.newspaper')}</option>
+        </select></label>
+      <label class="flex flex-col gap-1"><span class="label">{t('archive.filterDecade')}</span>
+        <select name="decada" class={selectCls}>
+          <option value="">{t('archive.all')}</option>{decades.map((d) => <option value={d}>{d}s</option>)}
+        </select></label>
+      <label class="flex flex-col gap-1"><span class="label">{t('archive.filterLang')}</span>
+        <select name="lang" class={selectCls}>
+          <option value="">{t('archive.all')}</option><option value="es">Español</option><option value="en">English</option><option value="fr">Français</option>
+        </select></label>
+      <label class="flex flex-col gap-1"><span class="label">{t('cinema.filterCountry')}</span>
+        <select name="pais" class={selectCls}>
+          <option value="">{t('archive.all')}</option>{issueCountries.map((c) => <option value={c}>{c}</option>)}
+        </select></label>
+      <label class="flex flex-col gap-1"><span class="label">{t('archive.sort')}</span>
+        <select name="orden" class={selectCls}>
+          <option value="old">{t('archive.sort.old')}</option><option value="new">{t('archive.sort.new')}</option><option value="added">{t('archive.sort.added')}</option><option value="title">{t('archive.sort.title')}</option>
+        </select></label>
+      <button id="h-limpiar" type="reset" class="label hidden self-center underline hover:text-ink">{t('cinema.clearFilters')}</button>
+      <p class="ml-auto self-center font-mono text-meta-data text-muted" aria-live="polite">{t('cinema.showing')} <span id="h-n">{issues.length}</span> / {issues.length}</p>
+    </form>
+    <div id="issue-grid" class="mt-6 ruled ruled-slots border border-ink [--cols:2] sm:[--cols:3] lg:[--cols:4]">
+      {issues.map((item, i) => (
+        <div
+          data-idx={i}
+          data-search={`${item.title} ${item.issue ?? ''} ${item.publisher ?? ''} ${item.year}`}
+          data-type={item.type}
+          data-decada={decada(item.year)}
+          data-lang={item.lang}
+          data-pais={item.country}
+          data-year={item.year}
+          data-title={item.title}
+          data-alta={entrada(item)}
+          data-pos={periodicals.indexOf(item)}
+        ><IssueCard item={item} lang={lang} /></div>
+      ))}
+    </div>
+    <p id="issue-empty" class="mt-8 hidden font-mono text-body-md text-muted">{t('archive.empty')}</p>
+    <p class="mt-6 font-mono text-meta-data text-muted">{t('archive.credit')}</p>
+
+    <div class="mt-12 border-t border-ink pt-8">
+      <h2 class="text-headline-md text-ink">{t('archive.current')} <span class="label">· {journals.length}</span></h2>
+      <p class="mt-2 max-w-2xl text-body-md text-charcoal">{t('archive.currentIntro')}</p>
+      <div class="mt-6 ruled ruled-flow border border-ink sm:[--cols:2] lg:[--cols:3]">
+        {journals.map((j) => <JournalCard item={j} lang={lang} />)}
+      </div>
+      <p class="mt-4 font-mono text-meta-data text-muted">{t('archive.currentCredit')}</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { montarFiltros } from '../../lib/ui/filtros';
+  const id = (x: string) => document.getElementById(x);
+  montarFiltros({ form: id('h-filtros') as HTMLFormElement | null, lista: id('issue-grid'), prefijo: 'h-', contador: id('h-n'), vacio: id('issue-empty'), limpiar: id('h-limpiar') });
+</script>

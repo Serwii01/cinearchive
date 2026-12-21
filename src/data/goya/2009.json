@@ -1,0 +1,953 @@
+{
+  "year": 2009,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Mediaproducción, Películas Pendelton",
+          "win": true,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "Los crímenes de Oxford",
+          "credit": "Tornasol, Telecinco Cinema",
+          "win": false,
+          "id": 12245,
+          "poster": "/yH5K4Xuk7jqBammH1djFuk0xTvg.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Sociedad General de Cine, Producciones a Modiño, Estudios Organizativos y Proyectos Cinematográficos, Producciones Labarouta",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Boomerang T.V., Antena 3 films, Canana Films",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Javier Fesser",
+          "win": true,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "Los crímenes de Oxford",
+          "credit": "Álex de la Iglesia",
+          "win": false,
+          "id": 12245,
+          "poster": "/yH5K4Xuk7jqBammH1djFuk0xTvg.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "José Luis Cuerda",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "El patio de mi cárcel",
+          "credit": "Belén Macías",
+          "win": false,
+          "id": 34883,
+          "poster": "/ddjBBhWzOucqGhwqcpuiAxJ44GA.jpg"
+        },
+        {
+          "title": "El truco del manco",
+          "credit": "Santiago A. Zannou",
+          "win": true,
+          "id": 143344,
+          "poster": "/hW5nZk4Ohk9LWZUfvEP5nTI8rZG.jpg"
+        },
+        {
+          "title": "Los cronocrímenes",
+          "credit": "Nacho Vigalondo",
+          "win": false,
+          "id": 14139,
+          "poster": "/rxAMIH5VmzsdiGDbHwqTGWqooVn.jpg"
+        },
+        {
+          "title": "Un novio para Yasmina",
+          "credit": "Irene Cardona",
+          "win": false,
+          "id": 374924,
+          "poster": "/v8FaFs130cJg45NHgQzwxULgAN9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Javier Fesser",
+          "win": true,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "Cenizas del cielo",
+          "credit": "Ignacio del Moral, Dionisio Pérez Galindo, José Antonio Quirós",
+          "win": false,
+          "id": 75195,
+          "poster": "/whHHPFQXdwAnCLeHFTocFNOoMBG.jpg"
+        },
+        {
+          "title": "Retorno a Hansala",
+          "credit": "Chus Gutiérrez y Juan Carlos Rubio",
+          "win": false,
+          "id": 174861,
+          "poster": "/AomaFfCxApVECA2LEbMRcO18uAd.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Agustín Díaz Yanes",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Che, el Argentino",
+          "credit": "Peter Buchman",
+          "win": false,
+          "id": 8881,
+          "poster": "/hbchW8F1Cy0qv1w8uOkcZwZCfXr.jpg"
+        },
+        {
+          "title": "Los crímenes de Oxford",
+          "credit": "Álex de la Iglesia, Jorge Guerricaechevarría",
+          "win": false,
+          "id": 12245,
+          "poster": "/yH5K4Xuk7jqBammH1djFuk0xTvg.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "José Luis Cuerda, Rafael Azcona",
+          "win": true,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Una palabra tuya",
+          "credit": "Ángeles González-Sinde",
+          "win": false,
+          "id": 28259,
+          "poster": "/mLem5WhAeRdttp5LSdss4iUOAIP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Che, el Argentino",
+          "credit": "Alberto Iglesias",
+          "win": false,
+          "id": 8881,
+          "poster": "/hbchW8F1Cy0qv1w8uOkcZwZCfXr.jpg"
+        },
+        {
+          "title": "El juego del ahorcado",
+          "credit": "Bingen Mendizábal",
+          "win": false,
+          "id": 56742,
+          "poster": "/1Pr4KmnqwsG9LPc9iaeC9ubvWZE.jpg"
+        },
+        {
+          "title": "Los crímenes de Oxford",
+          "credit": "Roque Baños",
+          "win": true,
+          "id": 12245,
+          "poster": "/yH5K4Xuk7jqBammH1djFuk0xTvg.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Lucio Godoy",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cancion-original",
+      "entries": [
+        {
+          "title": "El patio de mi cárcel",
+          "credit": "Raul Sánchez Zafra, Juan Pablo Compaired",
+          "win": false,
+          "id": 34883,
+          "poster": "/ddjBBhWzOucqGhwqcpuiAxJ44GA.jpg"
+        },
+        {
+          "title": "El truco del manco",
+          "credit": "Woulfrank Zannou, Juan Manuel Montilla \"Langui\"",
+          "win": true,
+          "id": 143344,
+          "poster": "/hW5nZk4Ohk9LWZUfvEP5nTI8rZG.jpg"
+        },
+        {
+          "title": "Retorno a Hansala",
+          "credit": "Tao Gutiérrez",
+          "win": false,
+          "id": 174861,
+          "poster": "/AomaFfCxApVECA2LEbMRcO18uAd.jpg"
+        },
+        {
+          "title": "Una palabra tuya",
+          "credit": "Toni Zenet, Javier Laguna, José Taboada",
+          "win": false,
+          "id": 28259,
+          "poster": "/mLem5WhAeRdttp5LSdss4iUOAIP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Che, el Argentino",
+          "credit": "Benicio del Toro",
+          "win": true,
+          "id": 8881,
+          "poster": "/hbchW8F1Cy0qv1w8uOkcZwZCfXr.jpg"
+        },
+        {
+          "title": "Fuera de carta",
+          "credit": "Javier Cámara",
+          "win": false,
+          "id": 15953,
+          "poster": "/sU9OKAlbbmdKy4jUyevHB3zLzY7.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Raúl Arévalo",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Diego Luna",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Carme Elías",
+          "win": true,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "El patio de mi cárcel",
+          "credit": "Verónica Echegui",
+          "win": false,
+          "id": 34883,
+          "poster": "/ddjBBhWzOucqGhwqcpuiAxJ44GA.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Ariadna Gil",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Jordi Dauder",
+          "win": true,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "Fuera de carta",
+          "credit": "Fernando Tejero",
+          "win": false,
+          "id": 15953,
+          "poster": "/sU9OKAlbbmdKy4jUyevHB3zLzY7.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "José Ángel Egido",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "José María Yazpik",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "Cobardes",
+          "credit": "Elvira Mínguez",
+          "win": false,
+          "id": 40429,
+          "poster": "/d24lyFcduhUoaDNjxBah9dbJIwD.jpg"
+        },
+        {
+          "title": "La conjura de El Escorial",
+          "credit": "Rosana Pastor",
+          "win": false,
+          "id": 21180,
+          "poster": "/tVuWHqaLboafKxU5rSGnwdnyR6f.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "Tina Sainz",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        },
+        {
+          "title": "Vicky Cristina Barcelona",
+          "credit": "Penélope Cruz",
+          "win": true,
+          "id": 5038,
+          "poster": "/ekAIg0GSbbHTH7y1GPgWj0brLTW.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-revelacion",
+      "entries": [
+        {
+          "title": "El juego del ahorcado",
+          "credit": "Álvaro Cervantes",
+          "win": false,
+          "id": 56742,
+          "poster": "/1Pr4KmnqwsG9LPc9iaeC9ubvWZE.jpg"
+        },
+        {
+          "title": "El truco del manco",
+          "credit": "Juan Manuel Montilla \"Langui\"",
+          "win": true,
+          "id": 143344,
+          "poster": "/hW5nZk4Ohk9LWZUfvEP5nTI8rZG.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Martiño Rivas",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Una palabra tuya",
+          "credit": "Luis Bermejo",
+          "win": false,
+          "id": 28259,
+          "poster": "/mLem5WhAeRdttp5LSdss4iUOAIP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-revelacion",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Nerea Camacho",
+          "win": true,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "El patio de mi cárcel",
+          "credit": "Ana Wagener",
+          "win": false,
+          "id": 34883,
+          "poster": "/ddjBBhWzOucqGhwqcpuiAxJ44GA.jpg"
+        },
+        {
+          "title": "Retorno a Hansala",
+          "credit": "Farah Hamed",
+          "win": false,
+          "id": 174861,
+          "poster": "/AomaFfCxApVECA2LEbMRcO18uAd.jpg"
+        },
+        {
+          "title": "Una palabra tuya",
+          "credit": "Esperanza Pedreño",
+          "win": false,
+          "id": 28259,
+          "poster": "/mLem5WhAeRdttp5LSdss4iUOAIP.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Che, el Argentino",
+          "credit": "Cristina Zumárraga",
+          "win": false,
+          "id": 8881,
+          "poster": "/hbchW8F1Cy0qv1w8uOkcZwZCfXr.jpg"
+        },
+        {
+          "title": "Los crímenes de Oxford",
+          "credit": "Rosa Romero",
+          "win": true,
+          "id": 12245,
+          "poster": "/yH5K4Xuk7jqBammH1djFuk0xTvg.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Emiliano Otegui",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Mario Pedraza, Rafael Cuervo",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "La conjura de El Escorial",
+          "credit": "Carlos Suárez",
+          "win": false,
+          "id": 21180,
+          "poster": "/tVuWHqaLboafKxU5rSGnwdnyR6f.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Hans Burmann",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "Félix Monti",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Paco Femenía",
+          "win": true,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Los crímenes de Oxford",
+          "credit": "Alejandro Lázaro",
+          "win": true,
+          "id": 12245,
+          "poster": "/yH5K4Xuk7jqBammH1djFuk0xTvg.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Nacho Ruiz Capillas",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón: misión, salvar la Tierra",
+          "credit": "Iván Aledo",
+          "win": false,
+          "id": 80446,
+          "poster": "/zYQubTGO92TtOWQ9YHqWUfgtwdl.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Che, el Argentino",
+          "credit": "Antxón Gómez",
+          "win": true,
+          "id": 8881,
+          "poster": "/hbchW8F1Cy0qv1w8uOkcZwZCfXr.jpg"
+        },
+        {
+          "title": "La conjura de El Escorial",
+          "credit": "Luis Vallés \"Koldo\"",
+          "win": false,
+          "id": 21180,
+          "poster": "/tVuWHqaLboafKxU5rSGnwdnyR6f.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Balter Gallart",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "Gil Parrondo",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "El Greco",
+          "credit": "Lala Huete",
+          "win": true,
+          "id": 29272,
+          "poster": "/aBxPj6oB0XdjUo5HcAd60xZruH1.jpg"
+        },
+        {
+          "title": "La conjura de El Escorial",
+          "credit": "Javier Artiñano",
+          "win": false,
+          "id": 21180,
+          "poster": "/tVuWHqaLboafKxU5rSGnwdnyR6f.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Sonia Grande",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "Lourdes de Orduña",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "La conjura de El Escorial",
+          "credit": "José Quetglás, Nieves Sánchez",
+          "win": false,
+          "id": 21180,
+          "poster": "/tVuWHqaLboafKxU5rSGnwdnyR6f.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Fermín Galán, Sylvie Imbert",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón: misión, salvar la Tierra",
+          "credit": "Jose Quetglás, Mar Paradela, Nieves Sánchez",
+          "win": true,
+          "id": 80446,
+          "poster": "/zYQubTGO92TtOWQ9YHqWUfgtwdl.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "Alicia López, Josefa Morales, Romana González",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "3 días",
+          "credit": "Daniel de Zayas, Jorge Marín, Maite Rivera",
+          "win": true,
+          "id": 25922,
+          "poster": "/jh6hqq5XbAePBQPI6kgZrYXSu1a.jpg"
+        },
+        {
+          "title": "Los girasoles ciegos",
+          "credit": "Alfonso Raposo, María Sternberg, Ricardo Steinberg",
+          "win": false,
+          "id": 56810,
+          "poster": "/ga2602pzYW2e34JoDyNyhieNcbD.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "José Antonio Bermúdez, Miguel Rejas",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Christophe Vingtrinier, Patrice Grisolet ,Pierre Gamet",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Camino",
+          "credit": "Arturo Balseiro, Ferrán Piquer, Raúl Romanillos",
+          "win": false,
+          "id": 17893,
+          "poster": "/mXM9wTy3iBNwStgmGzJdfAeuRTf.jpg"
+        },
+        {
+          "title": "Mortadelo y Filemón: misión, salvar la Tierra",
+          "credit": "Alex Grau, Chema Remacha, Eduardo Díaz, Pau Costa, Raúl Romanillos, Jose Quetglás",
+          "win": true,
+          "id": 80446,
+          "poster": "/zYQubTGO92TtOWQ9YHqWUfgtwdl.jpg"
+        },
+        {
+          "title": "Sangre de mayo",
+          "credit": "Alberto Nombela, Juan Ramón Molina",
+          "win": false,
+          "id": 189365,
+          "poster": "/h1H9yoJYCg30Wdo1LK2utarrvoD.jpg"
+        },
+        {
+          "title": "Sólo quiero caminar",
+          "credit": "Alejandro Vázquez, Rafa Solórzano, Reyes Abades",
+          "win": false,
+          "id": 32695,
+          "poster": "/kedjZEYAaGVpabzaLrEEvTVoqRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-de-animacion",
+      "entries": [
+        {
+          "title": "Donkey Xote",
+          "credit": "Filmax Animation, Lumiq, Green Publicidad y Medios",
+          "win": false,
+          "id": 14704,
+          "poster": "/lqKoFcMzzMdHw5DZ9MP1DbM6LWD.jpg"
+        },
+        {
+          "title": "El lince perdido",
+          "credit": "Kandor Graphics, Green Moon, Perro Verde Films",
+          "win": true,
+          "id": 29192,
+          "poster": "/snjT34da8rAoppDIsu6GtRcme5A.jpg"
+        },
+        {
+          "title": "Espíritu del bosque",
+          "credit": "Dygra Film",
+          "win": false,
+          "id": 47644,
+          "poster": "/mdvilzMxpep95X8AfmRN7jJ2W0w.jpg"
+        },
+        {
+          "title": "Rh+, el vampiro de Sevilla",
+          "credit": "Milímetros Dibujos Animados",
+          "win": false,
+          "id": 588381,
+          "poster": "/6T3KmGJEkkloffvpXiCALalhjdI.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-documental",
+      "entries": [
+        {
+          "title": "Bucarest, la memoria perdida",
+          "credit": "Bausan Films",
+          "win": true,
+          "id": 133348,
+          "poster": "/4pEtR6UU9YmBFSgfqUZp3LZKdMe.jpg"
+        },
+        {
+          "title": "El pollo, el pez y el cangrejo real",
+          "credit": "Lopez-Li Films, Zebra Producciones",
+          "win": false,
+          "id": 143336,
+          "poster": "/sjFKdhXWfZUqZweIx4Mx17ml0n8.jpg"
+        },
+        {
+          "title": "El último truco. Emilio Ruiz del Río",
+          "credit": "Aiete-Ariane Films",
+          "win": false,
+          "id": 121496,
+          "poster": "/xdms0sf3aFKVcb3lFPvDPGkFyud.jpg"
+        },
+        {
+          "title": "Old Man Bebo",
+          "credit": "Babel Films, Fernando Trueba PC, Iberautor Promociones Culturales",
+          "win": false,
+          "id": 276398,
+          "poster": "/olMDjgFns6SPoBn4IEJ2KDy9Oht.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-europea",
+      "entries": [
+        {
+          "title": "4 meses, 3 semanas, 2 días",
+          "credit": "Cristian Mungiu",
+          "win": true,
+          "id": 2009,
+          "poster": "/taoajT5Cg8corabvH0EMXAPklNh.jpg"
+        },
+        {
+          "title": "Al otro lado",
+          "credit": "Fatih Akin",
+          "win": false,
+          "id": 2014,
+          "poster": "/zIU2NwVODQKDBNu8NB7Fw4qM8tY.jpg"
+        },
+        {
+          "title": "El caballero oscuro",
+          "credit": "Christopher Nolan",
+          "win": false,
+          "id": 155,
+          "poster": "/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg"
+        },
+        {
+          "title": "El niño con el pijama de rayas",
+          "credit": "Mark Herman",
+          "win": false,
+          "id": 14574,
+          "poster": "/dZeiD0WVM1IHzRAOSldsY0jh1CR.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-ficcion",
+      "entries": [
+        {
+          "title": "El encargado",
+          "credit": "Sergio Barrejón",
+          "win": false,
+          "id": 107156,
+          "poster": "/gTFvhWJTCKaawcD6HlD1vvlnwRT.jpg"
+        },
+        {
+          "title": "Final",
+          "credit": "Hugo Martín Cuervo",
+          "win": false,
+          "id": 1230573,
+          "poster": "/19Vksa7APYjzgktTocR4jXw590R.jpg"
+        },
+        {
+          "title": "Machu-Pichu",
+          "credit": "Hatem Khraiche Ruiz – Zorrilla",
+          "win": false,
+          "id": 1230566,
+          "poster": "/cPINgQTtaFR449IyM3wMuEPdUJc.jpg"
+        },
+        {
+          "title": "Miente",
+          "credit": "Isabel de Ocampo",
+          "win": true,
+          "id": 566599,
+          "poster": "/y8JcRRGbkIkiuaMYgP0vkPEYTpY.jpg"
+        },
+        {
+          "title": "Porque hay cosas que nunca se olvidan",
+          "credit": "Lucas M. Figueroa",
+          "win": false,
+          "id": 292763,
+          "poster": "/nDazOzmh40bUUOvlyau62jeFFjb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-documental",
+      "entries": [
+        {
+          "title": "Hárraga",
+          "credit": "Eva Patricia Fernández y Mario de la Torre",
+          "win": false,
+          "id": 280026,
+          "poster": "/vREL99MHCv3TwDlViMUKfqMbMtI.jpg"
+        },
+        {
+          "title": "Héroes. No hacen falta alas para volar",
+          "credit": "Ángel Loza",
+          "win": true,
+          "id": 1230593,
+          "poster": "/pgdeM6Qs5GvBCETlhmfegEovtNw.jpg"
+        },
+        {
+          "title": "La clase",
+          "credit": "Beatriz Sanchis",
+          "win": false,
+          "id": 1230597,
+          "poster": "/eTcCATgcwMHjsLBGhozm29ozUs1.jpg"
+        },
+        {
+          "title": "Soy Meera Malik",
+          "credit": "Marcos Borregón",
+          "win": false,
+          "id": 1230602,
+          "poster": "/fpwsge9GciufBULahJQiZghCDH9.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje-de-animacion",
+      "entries": [
+        {
+          "title": "El ataque de los kriters asesinos",
+          "credit": "Samuel Ortí Martí \"Sam”",
+          "win": false,
+          "id": 1227399,
+          "poster": null
+        },
+        {
+          "title": "Espagueti Western",
+          "credit": "Sami Natsheh",
+          "win": false,
+          "id": 577323,
+          "poster": "/yIRrHcCkOzg1OOW62S4L90Qz1zo.jpg"
+        },
+        {
+          "title": "La increíble historia del hombre sin sombra",
+          "credit": "José Esteban Alenda",
+          "win": true,
+          "id": 450401,
+          "poster": "/fBtENqAMABsLzZ9k6Q427hedPJS.jpg"
+        },
+        {
+          "title": "Malacara y el misterio del bastón de roble",
+          "credit": "Luis Tinoco",
+          "win": false,
+          "id": 1227382,
+          "poster": null
+        },
+        {
+          "title": "Rascal's Street",
+          "credit": "Marcos Valín, María Monescillo y David Priego",
+          "win": false,
+          "id": 270086,
+          "poster": "/jYXgJQSi7xzsx5yfPtez81mTeWU.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-hispanoamericana",
+      "entries": [
+        {
+          "title": "Acné",
+          "credit": "Uruguay, España, Argentina",
+          "win": false,
+          "id": 71917,
+          "poster": "/2dC2qNbNSoGDNenGTKco9TPxKAD.jpg"
+        },
+        {
+          "title": "La buena vida",
+          "credit": "Chile, España, Argentina",
+          "win": true,
+          "id": 196324,
+          "poster": "/7iRciud5XPJWqRFjqRSOFNA9aRm.jpg"
+        },
+        {
+          "title": "Lake Tahoe",
+          "credit": "México, Estados Unidos, Japón",
+          "win": false,
+          "id": 65726,
+          "poster": "/8ccpcUKQtOvjC4QpxjceEHcLZwX.jpg"
+        },
+        {
+          "title": "Perro come perro",
+          "credit": "Colombia",
+          "win": false,
+          "id": 33558,
+          "poster": "/fbh7D8kaSLezUdh3dpiLHHMDFDA.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Jesús Franco",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

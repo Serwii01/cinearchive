@@ -1,0 +1,549 @@
+{
+  "year": 1992,
+  "groups": [
+    {
+      "key": "mejor-pelicula",
+      "entries": [
+        {
+          "title": "Amantes",
+          "credit": "Pedro Costa, P.C.",
+          "win": true,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        },
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Ditirambo Films",
+          "win": false,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Siete Films, Ariane Films, Arion Productions , Infor Filmes",
+          "win": false,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion",
+      "entries": [
+        {
+          "title": "Amantes",
+          "credit": "Vicente Aranda",
+          "win": true,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        },
+        {
+          "title": "Beltenebros",
+          "credit": "Pilar Miró",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Imanol Uribe",
+          "win": false,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-novel",
+      "entries": [
+        {
+          "title": "Alas de mariposa",
+          "credit": "Juanma Bajo Ulloa",
+          "win": true,
+          "id": 88064,
+          "poster": "/fhOJX3idPDlZ3oQSBSLKO5NHeju.jpg"
+        },
+        {
+          "title": "Cómo ser mujer y no morir en el intento",
+          "credit": "Ana Belén",
+          "win": false,
+          "id": 158112,
+          "poster": "/e1cwOcr14KXdeYsd33JHGBCVoFy.jpg"
+        },
+        {
+          "title": "Salsa rosa",
+          "credit": "Manuel Gómez Pereira",
+          "win": false,
+          "id": 73498,
+          "poster": "/9PCANgdfEsSguJZGOJMJYKKK7Vz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-original",
+      "entries": [
+        {
+          "title": "Alas de mariposa",
+          "credit": "Eduardo Bajo Ulloa, Juanma Bajo Ulloa",
+          "win": true,
+          "id": 88064,
+          "poster": "/fhOJX3idPDlZ3oQSBSLKO5NHeju.jpg"
+        },
+        {
+          "title": "Amantes",
+          "credit": "Carlos Pérez Merinero, Álvaro del Amo, Vicente Aranda",
+          "win": false,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        },
+        {
+          "title": "Todo por la pasta",
+          "credit": "Luis Marías",
+          "win": false,
+          "id": 115516,
+          "poster": "/v1BWuarVCJuUbpt7DUmjBv1awVf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-guion-adaptado",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "Juan Antonio Porto, Mario Camus, Pilar Miró",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "Cómo ser mujer y no morir en el intento",
+          "credit": "Carmen Rico-Godoy",
+          "win": false,
+          "id": 158112,
+          "poster": "/e1cwOcr14KXdeYsd33JHGBCVoFy.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Juan Potau, Gonzalo Torrente Malvido",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-musica-original",
+      "entries": [
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Alejandro Massó",
+          "win": false,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "José Nieto",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        },
+        {
+          "title": "Todo por la pasta",
+          "credit": "Bernardo Bonezzi",
+          "win": false,
+          "id": 115516,
+          "poster": "/v1BWuarVCJuUbpt7DUmjBv1awVf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-protagonista",
+      "entries": [
+        {
+          "title": "Amantes",
+          "credit": "Jorge Sanz",
+          "win": false,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        },
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Fernando Guillén",
+          "win": true,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Gabino Diego",
+          "win": false,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-protagonista",
+      "entries": [
+        {
+          "title": "Alas de mariposa",
+          "credit": "Silvia Munt",
+          "win": true,
+          "id": 88064,
+          "poster": "/fhOJX3idPDlZ3oQSBSLKO5NHeju.jpg"
+        },
+        {
+          "title": "Amantes",
+          "credit": "Victoria Abril",
+          "win": false,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        },
+        {
+          "title": "Amantes",
+          "credit": "Maribel Verdú",
+          "win": false,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actor-de-reparto",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "José Luis Gómez",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Juan Diego",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Javier Gurruchaga",
+          "win": false,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-actriz-de-reparto",
+      "entries": [
+        {
+          "title": "El rey pasmado",
+          "credit": "María Barranco",
+          "win": false,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        },
+        {
+          "title": "Tacones lejanos",
+          "credit": "Cristina Marcos",
+          "win": false,
+          "id": 8222,
+          "poster": "/gRL9CvpBUXjOL5CEgKEKGsB9a0P.jpg"
+        },
+        {
+          "title": "Todo por la pasta",
+          "credit": "Kiti Mánver",
+          "win": true,
+          "id": 115516,
+          "poster": "/v1BWuarVCJuUbpt7DUmjBv1awVf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-produccion",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "José Luis García Arrojo",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Alejandro Vázquez",
+          "win": false,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Andrés Santana",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-de-fotografia",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "Javier Aguirresarobe",
+          "win": true,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Carlos Suárez",
+          "win": false,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Hans Burmann",
+          "win": false,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-montaje",
+      "entries": [
+        {
+          "title": "Amantes",
+          "credit": "Teresa Font",
+          "win": false,
+          "id": 41782,
+          "poster": "/udBbB8KGAC661nTkjxqPx1MKNSH.jpg"
+        },
+        {
+          "title": "Beltenebros",
+          "credit": "José Luis Matesanz",
+          "win": true,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "Tacones lejanos",
+          "credit": "José Salcedo",
+          "win": false,
+          "id": 8222,
+          "poster": "/gRL9CvpBUXjOL5CEgKEKGsB9a0P.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-direccion-artistica",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "Fernando Sáenz, Luis \"Koldo\" Vallés",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Wolfgang Burmann",
+          "win": false,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Félix Murcia",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-diseno-de-vestuario",
+      "entries": [
+        {
+          "title": "Don Juan en los infiernos",
+          "credit": "Yvonne Blake",
+          "win": false,
+          "id": 112917,
+          "poster": "/1w26D67V1XCg7Dmavm9TQXxAkBs.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Javier Artiñano",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        },
+        {
+          "title": "Tacones lejanos",
+          "credit": "José María de Cossío",
+          "win": false,
+          "id": 8222,
+          "poster": "/gRL9CvpBUXjOL5CEgKEKGsB9a0P.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-maquillaje-y-peluqueria",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "Juan Pedro Hernández",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Josefa Morales, Romana González",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        },
+        {
+          "title": "Tacones lejanos",
+          "credit": "Gregorio Ros, Jesús Moncusi",
+          "win": false,
+          "id": 8222,
+          "poster": "/gRL9CvpBUXjOL5CEgKEKGsB9a0P.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-sonido",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "Alberto Herena Carlos Faruolo Manuel Cora",
+          "win": false,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "El rey pasmado",
+          "credit": "Gilles Ortion, Ricard Casals",
+          "win": true,
+          "id": 89308,
+          "poster": "/9gQNC4FgrEBAGhfoMZTStEGriJu.jpg"
+        },
+        {
+          "title": "Tacones lejanos",
+          "credit": "Jean-Paul Mugel",
+          "win": false,
+          "id": 8222,
+          "poster": "/gRL9CvpBUXjOL5CEgKEKGsB9a0P.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejores-efectos-especiales",
+      "entries": [
+        {
+          "title": "Beltenebros",
+          "credit": "Reyes Abades",
+          "win": true,
+          "id": 93877,
+          "poster": "/qRjEZ8AuesjhOpLL6YRSpraxyTe.jpg"
+        },
+        {
+          "title": "Capitán Escalaborns",
+          "credit": "Carlo de Marchis",
+          "win": false,
+          "id": 581784,
+          "poster": "/A76p2KdfjFYAydksuTe8hEuLiyc.jpg"
+        },
+        {
+          "title": "Todo por la pasta",
+          "credit": "Kit West",
+          "win": false,
+          "id": 115516,
+          "poster": "/v1BWuarVCJuUbpt7DUmjBv1awVf.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-cortometraje",
+      "entries": [
+        {
+          "title": "Eduardo",
+          "credit": "Diana de Pietri",
+          "win": false,
+          "id": 1227181,
+          "poster": "/eSTMnlln49hEsKIMvor8R48a8zg.jpg"
+        },
+        {
+          "title": "La doncella virtuosa o el martirio de San Pedro",
+          "credit": "Vicente Pérez",
+          "win": false,
+          "id": 1227184,
+          "poster": "/xMWs6Ocb80i7QG2rC8HGMl8kO8o.jpg"
+        },
+        {
+          "title": "La viuda negra",
+          "credit": "Jesús R. Delgado",
+          "win": true,
+          "id": 632980,
+          "poster": "/vwd4JuowJR1L7NA4vlmtRQMSjkJ.jpg"
+        },
+        {
+          "title": "Ni contigo ni sin ti",
+          "credit": "Gerardo Herrero",
+          "win": false,
+          "id": 1227185,
+          "poster": "/97Dxa0uD8RT9o62ZVklJYJU3aEL.jpg"
+        }
+      ]
+    },
+    {
+      "key": "mejor-pelicula-extranjera-de-habla-hispana",
+      "entries": [
+        {
+          "title": "Hello Hemingway",
+          "credit": "Cuba",
+          "win": false,
+          "id": 245270,
+          "poster": "/hCzawXxIXZ0Toj48ltVHcLJWAFV.jpg"
+        },
+        {
+          "title": "Jericó",
+          "credit": "Venezuela",
+          "win": false,
+          "id": 91807,
+          "poster": "/iWcz2qDDChLNTO9zpHFIPSVeTNv.jpg"
+        },
+        {
+          "title": "La frontera",
+          "credit": "Chile, España",
+          "win": true,
+          "id": 114092,
+          "poster": "/7Wh2MhzjswMzliPq7lWkOG8JZ65.jpg"
+        },
+        {
+          "title": "Técnicas de duelo: una cuestión de honor",
+          "credit": "Colombia, Cuba",
+          "win": false,
+          "id": 341726,
+          "poster": "/iV1FCQ4EQAYelZIxXl1opDcbaRb.jpg"
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "entries": [
+        {
+          "title": "",
+          "credit": "Emiliano Piedra",
+          "win": true
+        }
+      ]
+    }
+  ]
+}

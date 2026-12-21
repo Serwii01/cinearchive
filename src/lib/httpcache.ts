@@ -22,7 +22,11 @@ const CACHE_EXACT = new Map<string, number>([
   ['', 600], // portada: la película del día ya se fija por día
   ['/films', 600],
   ['/discover', 600],
-  ['/archive', 600], // incluye biblioteca, glosario, cronología y palmarés
+  ['/archive', 600],
+  ['/library', 3600],
+  ['/magazines', 3600],
+  ['/timeline', 3600],
+  ['/awards', 3600],
   ['/cines', 1800], // el buscador de salas resuelve en cliente contra /api/cinemas
   ['/estrenos', 1800], // la cartelera cambia una vez por semana
   ['/articles', 600], // SSR para que los programados salgan en su fecha
@@ -33,6 +37,7 @@ const CACHE_EXACT = new Map<string, number>([
 
 /** Prefijos públicos SSR cacheables (fichas y dosieres: cambian muy poco). */
 const CACHE_PREFIX: [string, number][] = [
+  ['/awards/', 3600],
   ['/film/', 3600],
   ['/person/', 3600],
   ['/collections/', 3600],
