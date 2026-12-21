@@ -37,6 +37,9 @@ const groups = current ? (await groupsFor(festival,current.code)).map(g=>({...g,
   category ? await Promise.all(visible.map(async date=>({...((await groupsFor(festival,date.code)).find(g=>g.key===category)!),date}))) : [];
 const titles = await savedTitles(groups.length ? groups.flatMap(g=>g.entries.flatMap(e=>[e,...e.also??[]].map(m=>m.id??0))) :
   visible.flatMap(d=>d.highlights.map(w=>w.id??0)));
+const aliases: Record<number,string[]> = groups.length ? (await import('../../../data/prize-films.json')).default.aliases : {};
+const names = (e: { title: string; id?: number | null; es?: string }) =>
+  [e.title, e.es, ...(e.id ? aliases[e.id] ?? [] : []), ...Object.values(titles.get(e.id ?? 0) ?? {})];
 const display = (e:{title:string;id?:number;es?:string}) => (e.id && titles.get(e.id)?.[lang]) || (lang==='es' && e.es) || e.title;
 const film = (e:{title:string;id?:number|null;external?:string}) => e.external ?? localizePath(lang, e.id ? filmPathFor(e.id,lang,titles,e.title) : 'search?q='+encodeURIComponent(e.title));
 const title = name + (current ? ' ' + dateLabel(current) : category ? ' · ' + label(category) : '');
@@ -136,7 +139,7 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
             </span>
           </summary>
           <div class="grid gap-x-6 pb-3 md:grid-cols-2">
-            {[...won,...nominees].map(e => <div class="entry flex items-center gap-3 border-t border-outline-variant py-3" data-original={[e.title,e.es].join(" ")}>
+            {[...won,...nominees].map(e => <div class="entry flex items-center gap-3 border-t border-outline-variant py-3" data-original={[...new Set([e,...e.also??[]].flatMap(names).filter(Boolean))].join(' ')}>
               {e.poster && <img loading="lazy" width="56" height="84" class="w-14 shrink-0" alt="" src={posterUrl(e.poster,'w154')} />}
               <div class="min-w-0 break-words">
                 {e.win && <span class="label mb-1 inline-block bg-ochre px-2 py-1 text-ink">{t('prize.winner')}</span>}

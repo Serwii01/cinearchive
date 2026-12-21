@@ -1,5 +1,27 @@
 import { describe, it, expect, vi } from 'vitest';
-import { createMemo } from '../src/lib/memo';
+import { createMemo, refreshingValue } from '../src/lib/memo';
+
+it('comparte la renovación, conserva el último índice y se recupera de fallos', async () => {
+  vi.useFakeTimers();
+  try {
+    const load = vi.fn(async () => 'nuevo')
+      .mockRejectedValueOnce(new Error('frío'))
+      .mockResolvedValueOnce('inicial')
+      .mockRejectedValueOnce(new Error('temporal'));
+    const read = refreshingValue(load, 1000);
+    await expect(read()).rejects.toThrow('frío');
+    expect(await read()).toBe('inicial');
+    await vi.advanceTimersByTimeAsync(1001);
+    expect(await Promise.all([read(), read()])).toEqual(['inicial', 'inicial']);
+    await vi.advanceTimersByTimeAsync(500);
+    expect(await read()).toBe('inicial');
+    expect(load).toHaveBeenCalledTimes(3);
+    await vi.advanceTimersByTimeAsync(60000);
+    expect(await read()).toBe('inicial');
+    await vi.advanceTimersByTimeAsync(1);
+    expect(await read()).toBe('nuevo');
+  } finally { vi.useRealTimers() }
+});
 
 describe('createMemo', () => {
   it('calcula una vez y reutiliza mientras no caduca', async () => {

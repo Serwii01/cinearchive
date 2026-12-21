@@ -328,11 +328,14 @@ const selectCls =
 
   // En el móvil, filtros y atajos plegados de entrada, salvo que se llegue con
   // filtros puestos (desde un enlace compartido o al volver de una ficha).
-  if (window.matchMedia('(max-width: 767px)').matches) {
-    const conFiltros = campos.some((n) => n !== 'q' && params.get(n));
+  const ancho = window.matchMedia('(min-width: 768px)');
+  function adaptar() {
+    const conFiltros = campos.some((n) => n !== 'q' && n !== 'orden' && campo(n)?.value);
     const mas = document.getElementById('cinema-more') as HTMLDetailsElement | null;
     const grupos = document.getElementById('cinema-groups') as HTMLDetailsElement | null;
-    if (mas && !conFiltros) mas.open = false;
-    if (grupos) grupos.open = false;
+    if (mas) mas.open = ancho.matches || conFiltros;
+    if (grupos) grupos.open = ancho.matches;
   }
+  adaptar();
+  ancho.addEventListener('change', adaptar);
 </script>

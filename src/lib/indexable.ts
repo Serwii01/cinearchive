@@ -20,6 +20,7 @@ import movements from '../data/movements.json';
 import timeline from '../data/timeline.json';
 import catalog from '../data/films.json';
 import awards from '../data/awards.json';
+import winners from '../data/prize-winners.json';
 import figures from '../data/figures.json';
 import { articlesByFilm } from './articles';
 import type { Lang } from '../i18n/ui';
@@ -73,6 +74,10 @@ export function curatedPersonIds(): Set<number> {
 /** ¿Es una película para adultos? (marca de TMDB). */
 export const isAdult = (m: { adult?: boolean }): boolean => m.adult === true;
 
+// Las premiadas en cualquier categoría necesitan sinopsis. No las sumamos
+// a las curadas porque eso también abriría la indexación de todo su reparto.
+export const prizeWinners = new Set(winners);
+
 /** ¿Se ofrece la ficha de esta película a los buscadores? */
 export function filmIndexable(
   m: { id: number; adult?: boolean; vote_count?: number; overview?: string },
@@ -81,6 +86,7 @@ export function filmIndexable(
   if (isAdult(m)) return false;
   if (curatedFilmIds().has(m.id)) return true;
   if (!m.overview?.trim()) return false;
+  if (prizeWinners.has(m.id)) return true;
   // Reseñas y conversaciones del foro son texto que solo está aquí.
   if ((propio.resenas ?? 0) > 0 || (propio.hilos ?? 0) > 0) return true;
   return (m.vote_count ?? 0) >= MIN_VOTOS;

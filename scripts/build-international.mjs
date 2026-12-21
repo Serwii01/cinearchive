@@ -11,9 +11,24 @@ const read = file=>JSON.parse(readFileSync(new URL(file,data),'utf8'));
 const write = (file,s)=>writeFileSync(new URL(file,data),s);
 const norm = s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const awards = read('awards.json').awards;
+// Regenerar también después de build-goya.mjs. Los identificadores siguen
+// el orden de cada índice para evitar cargar todas las ediciones en el VPS.
+const goya = [], international = [], winners = new Map(), ids = new Set();
+function link(entry, year, rows) {
+  const films = [entry, ...entry.also ?? []].map(m=>m.id).filter(id=>Number.isInteger(id) && id>0);
+  rows.push(films.length>1 ? films : films[0] ?? 0);
+  for (const id of films) {
+    ids.add(id);
+    if (entry.win) winners.set(id,Math.max(year,winners.get(id)??0));
+  }
+}
 const spanish = new Map();
-for(const file of readdirSync(new URL('goya/',data))) {
-  for(const g of read('goya/'+file).groups) for(const e of g.entries) if(e.id) spanish.set(e.id,e.title);
+for(const file of readdirSync(new URL('goya/',data)).sort()) {
+  const {year,groups} = read('goya/'+file);
+  for(const g of groups) for(const e of g.entries) {
+    link(e,year,goya);
+    if(e.id) spanish.set(e.id,e.title);
+  }
 }
 const meta = {}, lines = [];
 const sections = ['main','cast','craft','music','shorts','special','science','selection'];
@@ -30,6 +45,7 @@ for(const [festival,top] of [['oscars','best-picture'],['cannes','palme-d-or']])
       if(!categories.has(key)) categories.set(key,{key,name,section,codes:[]});
       categories.get(key).codes.push(code);
       for(const e of entries) {
+        link(e,year,international);
         const w = winners.get(e.id);
         if(key===top && e.win) highlights.push({title:e.title,id:e.id??null,credit:w?.director??e.credit,titles:w?.titles??null});
         const title = [e.title,...(e.also??[]).map(m=>m.title)].join(' / ');
@@ -42,5 +58,11 @@ for(const [festival,top] of [['oscars','best-picture'],['cannes','palme-d-or']])
   const rank = c=>c.key===top?-1:sections.indexOf(c.section);
   meta[festival]={editions,categories:[...categories.values()].sort((a,b)=>rank(a)-rank(b))};
 }
+const aliases = {};
+for (const {id,original,titles} of read('games/pool.json').films) {
+  if (ids.has(id)) aliases[id] = [...new Set([original,...Object.values(titles)].filter(Boolean))];
+}
+write('prize-films.json', JSON.stringify({goya,international,aliases})+'\n');
+write('prize-winners.json', JSON.stringify([...winners].sort((a,b)=>b[1]-a[1]).map(([id])=>id))+'\n');
 write('festivals.json',JSON.stringify(meta)+'\n');
 write('palmares.txt',lines.join('\n'));

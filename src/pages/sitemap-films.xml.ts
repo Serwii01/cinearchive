@@ -12,12 +12,12 @@ export const prerender = false;
 // listan aquí. Se referencia desde robots.txt.
 //
 // Solo las fichas que se pueden indexar (lib/indexable.ts): las curadas, las
-// que tienen reseñas o conversaciones en el foro y las muy conocidas (MIN_VOTOS
+// premiadas con sinopsis, las que tienen reseñas o conversaciones en el foro y las muy conocidas (MIN_VOTOS
 // votos y sinopsis en TMDB), nunca las de adultos. Debe coincidir con
 // filmIndexable: un sitemap no ofrece páginas que luego piden no indexarse. Antes
 // entraban 2.500 cualesquiera de la caché, en el orden en que las visitó un
 // bot, y Google las rastreaba para no indexarlas. Van primero las curadas,
-// luego las que más gente tiene en sus listas y luego las más votadas.
+// después las premiadas recientes, las listas, otros premios y los votos.
 // Solo castellano e inglés: en gallego, euskera y catalán la ficha sin
 // sinopsis traducida lleva noindex, y un sitemap no debe ofrecer páginas que
 // luego piden no indexarse. Las traducidas las encuentra Google por el
@@ -45,7 +45,7 @@ export const GET: APIRoute = async ({ site }) => {
     xml.set(rows, { base: base.href, body });
     return xmlResponse(body);
   } catch {
-    return xmlResponse(urlset([]));
+    return new Response(null, { status: 503, headers: { 'Retry-After': '60', 'Cache-Control': 'no-store' } });
   }
 };
 

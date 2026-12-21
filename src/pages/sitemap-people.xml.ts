@@ -4,7 +4,7 @@ import { db } from '../db/client';
 import { localizePath } from '../i18n/ui';
 import { localizedEntries, urlset, xmlResponse, type SitemapUrl } from '../lib/sitemap';
 import { curatedFilmIds, curatedPersonIds, MIN_VOTOS, MAX_PUESTO } from '../lib/indexable';
-import { createMemo } from '../lib/memo';
+import { refreshingValue } from '../lib/memo';
 
 export const prerender = false;
 
@@ -23,14 +23,15 @@ const LANGS = ['es', 'en'] as const;
 // película de films_cache para filtrar y tardaba ~21 s en el VPS (8-12-2026),
 // con la CPU ocupada y Google esperando. Un fallo de BD no se guarda: la
 // siguiente petición lo reintenta.
-const memo = createMemo<string>(6 * 3600_000, 4);
+let cache: { base: string; read: () => Promise<string> } | undefined;
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://cinearchive.es');
   try {
-    return xmlResponse(await memo.get(base.href, () => generar(base)));
+    if (cache?.base !== base.href) cache = { base: base.href, read: refreshingValue(() => generar(base)) };
+    return xmlResponse(await cache.read());
   } catch {
-    return xmlResponse(urlset([])); // ante un fallo de BD, sitemap vacío (no rompemos el crawl)
+    return new Response(null, { status: 503, headers: { 'Retry-After': '60', 'Cache-Control': 'no-store' } });
   }
 };
 

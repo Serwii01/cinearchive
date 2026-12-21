@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { normalizeLang, localizePath, useTranslations } from '../../../i18n/ui';
 import { archives, prizeLabel } from '../../../lib/palmares';
-import { creditText, searchPrizes } from '../../../lib/goya';
+import { creditText, searchPrizes, savedPrizeAliases } from '../../../lib/goya';
 import { backdropUrl } from '../../../lib/tmdb';
 
 const lang = normalizeLang(Astro.params.lang);
@@ -14,7 +14,7 @@ const cards = [
   { path: 'cannes', key: 'cannes', image: '/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg' },
 ] as const;
 const q = (Astro.url.searchParams.get('q') ?? '').trim().slice(0,100);
-const matches = q ? await searchPrizes(q) : [];
+const matches = q ? await searchPrizes(q, await savedPrizeAliases().catch(() => undefined)) : [];
 const pages = Math.ceil(matches.length/20);
 const page = Math.max(1, Math.min(pages, parseInt(Astro.url.searchParams.get('page') ?? '') || 1));
 const pageLink = (n: number) => url() + '?q=' + encodeURIComponent(q) + '&page=' + n;

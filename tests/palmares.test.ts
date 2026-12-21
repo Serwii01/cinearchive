@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { archives, groupsFor, official, prizeLabel } from '../src/lib/palmares';
 import { prizePaths, searchPrizes } from '../src/lib/goya';
+import links from '../src/data/prize-films.json';
+import winners from '../src/data/prize-winners.json';
 import raw from '../src/data/palmares.txt?raw';
 
 describe('Palmarés internacional',()=>{
@@ -26,6 +28,31 @@ describe('Palmarés internacional',()=>{
       expect(count).toBe(f==='oscars'?12137:8457);
     },20000);
   }
+  it('sincroniza los enlaces y los premios con todas las ediciones', async () => {
+    const ids = new Set<number>();
+    for (const f of ['goya','oscars','cannes'] as const) {
+      const expected = [];
+      const dates = archives[f].editions.slice();
+      if (f === 'goya') dates.reverse();
+      for (const date of dates) for (const g of await groupsFor(f,date.code)) for (const e of g.entries) {
+        const films = [e,...e.also??[]].flatMap(x=>x.id ? [x.id] : []);
+        expected.push(films.length>1 ? films : films[0] ?? 0);
+        if (e.win) films.forEach(id=>ids.add(id));
+      }
+      const offset = f==='cannes' ? links.international.length-expected.length : 0;
+      expect(f==='goya' ? links.goya : links.international.slice(offset,offset+expected.length)).toEqual(expected);
+    }
+    expect(new Set(winners)).toEqual(ids);
+  },20000);
+  it('busca títulos en varios idiomas sin duplicar candidaturas', async () => {
+    for (const [title,original] of [['Pecadores','Sinners'],['Cadena perpetua','The Shawshank Redemption'],
+      ['Biziarteko Espetxea','The Shawshank Redemption'],['Tauró','Jaws']]) {
+      const hits = (await searchPrizes(title)).filter(x=>x.festival==='oscars' && x.title===original);
+      expect(hits.length).toBeGreaterThan(0);
+      expect(hits).toEqual((await searchPrizes(original)).filter(x=>x.festival==='oscars' && x.title===original));
+    }
+    expect(await searchPrizes('alias de prueba', new Map([[278,'alias-de-prueba']]))).toHaveLength(7);
+  });
   it('distingue las dos ceremonias de 1930 y los premios compartidos',async()=>{
     const dates = archives.oscars.editions.filter(e=>e.year===1930);
     expect(dates.map(d=>d.highlights[0].id)).toEqual([143,65203]);

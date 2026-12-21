@@ -16,6 +16,14 @@ describe('qué películas se ofrecen a los buscadores', () => {
     expect(filmIndexable({ id: curada, vote_count: 0, overview: '' })).toBe(true);
   });
 
+  it('admite premios de otras categorías con sinopsis, sin saltarse la exclusión de adultos', () => {
+    for (const id of [1053600, 838240, 1045862]) {
+      expect(filmIndexable({ id, overview: 'Sinopsis' })).toBe(true);
+      expect(filmIndexable({ id, overview: '  ' })).toBe(false);
+      expect(filmIndexable({ id, overview: 'Sinopsis', adult: true })).toBe(false);
+    }
+  });
+
   it('las demás, solo si son muy conocidas: votos y sinopsis', () => {
     expect(filmIndexable({ id: DESCONOCIDA, vote_count: MIN_VOTOS, overview: 'Algo pasa.' })).toBe(true);
     expect(filmIndexable({ id: DESCONOCIDA, vote_count: MIN_VOTOS - 1, overview: 'Algo pasa.' })).toBe(false);

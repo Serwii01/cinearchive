@@ -8,6 +8,28 @@
  * caché nunca debe convertirse en una fuga de memoria.
  */
 
+// Para índices públicos costosos. Solo se conserva una versión y, mientras
+// se renueva, los lectores siguen recibiendo el último resultado correcto.
+export function refreshingValue<T>(load: () => Promise<T>, ttl = 6 * 3600_000) {
+  let last: { value: T; expires: number } | undefined;
+  let pending: Promise<T> | undefined;
+  return async (): Promise<T> => {
+    if (last && Date.now() < last.expires) return last.value;
+    if (!pending) {
+      pending = Promise.resolve().then(load).then(value => {
+        last = { value, expires: Date.now() + ttl };
+        return value;
+      }).finally(() => { pending = undefined });
+      // En frío el fallo llega al solicitante. En caliente evitamos que los
+      // rastreadores saturen la base repitiendo el intento en cada petición.
+      if (last) void pending.catch(() => {
+        if (last) last.expires = Date.now() + 60_000;
+      });
+    }
+    return last ? last.value : pending;
+  };
+}
+
 interface Entry<T> {
   value: T;
   expires: number;

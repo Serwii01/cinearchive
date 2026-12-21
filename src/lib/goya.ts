@@ -1,6 +1,7 @@
 import { useTranslations, type Lang } from '../i18n/ui';
 import categories from '../data/goya-years.json';
 import festivals from '../data/festivals.json';
+import { refreshingValue } from './memo';
 import { slugify } from './slug';
 
 export type Category = keyof typeof categories;
@@ -35,28 +36,47 @@ export const source = (year: number, key: Category) => 'https://www.premiosgoya.
   (year - 1986) + '-edicion/nominaciones/por-categoria/'
 );
 
-export async function searchPrizes(query: string) {
+// Solo al buscar. Leemos la columna pequeña de títulos una vez por periodo,
+// sin traer fichas, carteles ni hacer peticiones a TMDB por cada candidatura.
+export const savedPrizeAliases = refreshingValue(async () => {
+  const { default: links } = await import('../data/prize-films.json');
+  const { db } = await import('../db/client');
+  const { sql } = await import('drizzle-orm');
+  const ids = new Set([...links.goya, ...links.international].flat());
+  const list = '{' + [...ids].join(',') + '}';
+  const { rows } = await db.execute<{ id: number; titles: Record<string,string> }>(sql`
+    select tmdb_id as id, titles from films_cache
+    where titles is not null and tmdb_id = any(${list}::int[])`);
+  return new Map(rows.map(r => [r.id, slugify([...new Set(Object.values(r.titles))].join(' '))]));
+});
+
+export async function searchPrizes(query: string, saved?: Map<number,string>) {
   const q = slugify(query);
   if (!q) return [];
   const { default: index } = await import('../data/goya-search.json');
-  const results = index.filter(x => slugify(x.year+' '+x.title+' '+x.credit).includes(q))
+  const { default: links } = await import('../data/prize-films.json');
+  const matched = new Set<number>();
+  for (const [id, names] of Object.entries(links.aliases)) {
+    if (names.some(name => slugify(name).includes(q))) matched.add(Number(id));
+  }
+  if (saved) for (const [id, names] of saved) if (names.includes(q)) matched.add(id);
+  const matches = (id: number | number[]) => Array.isArray(id) ? id.some(i => matched.has(i)) : matched.has(id);
+  const results = index.filter((x,i) => matches(links.goya[i]) || slugify(x.year+' '+x.title+' '+x.credit).includes(q))
     .map(x => ({ ...x, path: 'goya/' + x.year + '#' + x.key, festival: 'goya' as const }));
   const { default: raw } = await import('../data/palmares.txt?raw');
   const others = [];
   // Cada línea empieza por el texto normalizado. Solo se desglosan las coincidencias.
-  let start = 0;
-  while (start < raw.length) {
-    const pos = raw.indexOf(q,start);
-    if (pos < 0) break;
-    const line = raw.lastIndexOf('\n',pos)+1;
-    const end = raw.indexOf('\n',pos);
-    if (pos < raw.indexOf('\t',line)) {
+  let line = 0, row = 0;
+  while (line < raw.length) {
+    const end = raw.indexOf('\n',line);
+    const text = raw.slice(line,raw.indexOf('\t',line));
+    if (matches(links.international[row++]) || text.includes(q)) {
       const [,fest,code,y,key,title,credit,won] = raw.slice(line,end<0?undefined:end).split('\t');
       const festival = fest as 'oscars'|'cannes';
       others.push({festival,year:Number(y),key,title,credit,win:won.trimEnd()==='1',path:festival+'/'+code+'#'+key});
     }
     if (end < 0) break;
-    start = end+1;
+    line = end+1;
   }
   return [...results,...others].sort((a,b) => b.year-a.year);
 }
