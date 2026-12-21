@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 export const prerender = false;
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TallerCine from '../../components/TallerCine.astro';
@@ -144,7 +145,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
               <input type="hidden" name="action" value="open"/>
               <button type="submit" class="flex w-full flex-wrap items-center justify-between gap-2 px-4 py-3 text-left hover:bg-ink hover:text-white">
                 <span class="font-medium">0{i+1} / {t(`learn.${id}`)} →</span>
-                <span class="font-mono text-meta-data">{hechas.has(id) ? '✓ '+t('learn.done') : iniciadas.has(id) ? t('learn.active') : t('learn.pending')}</span>
+                <span class="font-mono text-meta-data">{hechas.has(id) ? <><Fragment set:html={iconSvg('check')} /> {t('learn.done')}</> : iniciadas.has(id) ? t('learn.active') : t('learn.pending')}</span>
               </button>
               <button type="submit" data-lab hidden formaction={progreso+(id==='camera'||id==='lighting'?'#plato':'#taller')}
                 class="min-h-11 w-full px-4 pb-2 text-left text-body-md underline hover:bg-surface-dim"
@@ -193,7 +194,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
     <LecturasCine lang={lang} />
     <aside class="mt-6 max-w-3xl">
       <h2 class="label">{t('learn.archive')}</h2>
-      <a class="mt-3 block text-body-lg" href={localizePath(lang,'film/soy-cuba-32015')}>{t('learn.cuba')} ↗</a>
+      <a class="mt-3 block text-body-lg" href={localizePath(lang,'film/soy-cuba-32015')}>{t('learn.cuba')} <Fragment set:html={iconSvg('external')} /></a>
       <a class="label mt-4 inline-block" href={localizePath(lang,'glossary')}>{t('glossary.title')} →</a>
       <a class="label mt-6 block" href="#campus">{t('learn.return')} ↑</a>
     </aside>
@@ -380,10 +381,10 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
       <section id="prueba" class="mt-5 scroll-mt-4 border-t-2 border-ink py-7">
         <h2 class="text-headline-lg">{t('learn.check')}</h2>
         <p class="mt-3 max-w-2xl">{t('learn.saved')}</p>
-        {superada && !resultado && <p class="my-4 font-medium">✓ {t('learn.already')}</p>}
+        {superada && !resultado && <p class="my-4 font-medium"><Fragment set:html={iconSvg('check')} /> {t('learn.already')}</p>}
         {resultado && <div id="resultado" role="status" class="mt-5 max-w-3xl border border-ink bg-surface p-4">
           <p class="font-medium">{t('learn.score')} · {resultado.total}/{preguntas.length}</p>
-          <p>{resultado.aprobado && superada ? '✓ '+t('learn.passed') : t('learn.revise')}</p>
+          <p>{resultado.aprobado && superada ? <><Fragment set:html={iconSvg('check')} /> {t('learn.passed')}</> : t('learn.revise')}</p>
           {superada && !resultado.aprobado && <p>{t('learn.already')}</p>}
           {resultado.aprobado && superada && !siguiente && <p class="mt-2 font-medium">{t('learn.finished')}</p>}
           {completo && <a class={principal+" mt-3"} href={campus+'#certificado'}>{t('learn.getCert')} →</a>}
@@ -407,7 +408,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
                   <span>{tema.opciones[j]}</span>
                 </label>)}
               {resultado && <div data-feedback class:list={['mt-3 border-l-4 pl-4', resultado.aciertos[i] ? 'border-outline-variant' : 'border-ochre']}>
-                <p class="font-medium">{resultado.aciertos[i] ? '✓ '+t('learn.correct') : t('learn.review')}</p>
+                <p class="font-medium">{resultado.aciertos[i] ? <><Fragment set:html={iconSvg('check')} /> {t('learn.correct')}</> : t('learn.review')}</p>
                 <p>{tema.explicacion}</p>
                 <div class="mt-2 flex flex-wrap gap-x-5">
                   <a class="py-2" href={'#tema-'+tema.temaId}>{t('learn.back')} · {curso[actual].temas[tema.temaId].titulo} ↑</a>

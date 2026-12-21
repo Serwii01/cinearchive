@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../../lib/ui/icons';
 import { posterSet } from '../../../lib/posters';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { publishedArticles, articleBySlug, articleCopy, renderParagraph, heading } from '../../../lib/articles';
@@ -151,7 +152,7 @@ const jsonLd = [
               <div class="film-grain aspect-video w-full"></div>
             )}
             <span class="absolute inset-0 flex items-center justify-center bg-ink/40 transition-colors group-hover:bg-ink/60">
-              <span class="btn btn-primary pointer-events-none">▶︎ {t('articles.playVideo')}</span>
+              <span class="btn btn-primary pointer-events-none"><Fragment set:html={iconSvg('play')} /> {t('articles.playVideo')}</span>
             </span>
           </button>
         </div>
@@ -177,7 +178,7 @@ const jsonLd = [
         <p class="mt-3 font-mono text-meta-data text-muted">
           {t('articles.photosBy').split('{name}')[0]}
           {article.photos.authorUrl ? (
-            <a href={article.photos.authorUrl} target="_blank" rel="noopener noreferrer" class="text-charcoal hover:text-ink">{article.photos.author} ↗︎</a>
+            <a href={article.photos.authorUrl} target="_blank" rel="noopener noreferrer" class="text-charcoal hover:text-ink">{article.photos.author} <Fragment set:html={iconSvg('external')} /></a>
           ) : (
             article.photos.author
           )}
@@ -218,9 +219,9 @@ const jsonLd = [
               <p class="h-[6.5rem] w-full overflow-y-auto text-center text-body-md sm:h-[3.25rem]" data-viewer-caption></p>
               <p class="photo-viewer-credit font-mono text-meta-data"><span data-viewer-count></span> · © {article.photos.author}</p>
               <div class="flex gap-2">
-              <button type="button" class="photo-viewer-btn font-mono text-meta-data" data-viewer-prev aria-label={t('articles.photoPrev')}>←&#xFE0E;</button>
+              <button type="button" class="photo-viewer-btn font-mono text-meta-data" data-viewer-prev aria-label={t('articles.photoPrev')}><Fragment set:html={iconSvg('left')} /></button>
               <button type="button" class="photo-viewer-btn font-mono text-meta-data" data-viewer-close>{t('articles.photoClose')}</button>
-              <button type="button" class="photo-viewer-btn font-mono text-meta-data" data-viewer-next aria-label={t('articles.photoNext')}>→&#xFE0E;</button>
+              <button type="button" class="photo-viewer-btn font-mono text-meta-data" data-viewer-next aria-label={t('articles.photoNext')}><Fragment set:html={iconSvg('right')} /></button>
               </div>
             </div>
           </div>
@@ -298,7 +299,7 @@ const jsonLd = [
         <ul class="mt-4 space-y-2">
           {article.sources.map((s) => (
             <li>
-              <a href={s.url} target="_blank" rel="noopener noreferrer" class="text-body-md text-charcoal hover:text-ink">{s.label} ↗︎</a>
+              <a href={s.url} target="_blank" rel="noopener noreferrer" class="text-body-md text-charcoal hover:text-ink">{s.label} <Fragment set:html={iconSvg('external')} /></a>
             </li>
           ))}
         </ul>

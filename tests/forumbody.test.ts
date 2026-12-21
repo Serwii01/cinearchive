@@ -44,7 +44,8 @@ describe('foro: formato de los mensajes', () => {
     const html = renderForumBody('Mirad esta:\n[[film:19]]\nY [[film:19]] otra vez', cites, labels);
     expect(html).toContain('<div class="forum-cite" data-kind="film">');
     expect(html).toContain('href="/film/metropolis-19" class="forum-cite-title">Metrópolis</a>');
-    expect(html).toContain('▶ Verla entera');
+    expect(html).toContain('class="forum-cite-watch"><svg aria-hidden="true"');
+    expect(html).toContain('</svg> Verla entera</a>');
     expect(html).toContain('Y <a href="/film/metropolis-19" class="forum-cite-inline">Metrópolis</a> otra vez');
   });
 

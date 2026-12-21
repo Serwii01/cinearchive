@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../lib/ui/icons';
 /**
  * «Tus visionados» en la ficha de una película: cuántas veces la has visto y
  * cuándo, con la opción de borrar uno. Debajo de los controles de siempre.
@@ -41,7 +42,7 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
       <li class="flex items-center justify-between gap-2 px-3" data-id={v.id} data-day={v.watchedOn}>
         <span class="font-mono text-meta-data text-ink">
           {fecha(v.watchedOn)}
-          {v.rewatch && <span class="ml-2 text-muted">↻ {t('diary.rewatch')}</span>}
+          {v.rewatch && <span class="ml-2 text-muted"><Fragment set:html={iconSvg('again')} /> {t('diary.rewatch')}</span>}
         </span>
         <button type="button" data-del class="tap px-2 font-mono text-meta-data text-muted hover:text-error" aria-label={t('diary.delete')}>×</button>
       </li>
@@ -53,12 +54,13 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
   <form data-again class="flex flex-wrap items-center gap-2 border-t border-ink px-3 py-2" hidden={viewings.length === 0}>
     <label class="sr-only" for={`vp-dia-${tmdbId}`}>{t('diary.rewatchDay')}</label>
     <input id={`vp-dia-${tmdbId}`} type="date" data-day-input class="border border-ink bg-white px-2 py-1 font-mono text-meta-data text-ink" />
-    <button type="submit" class="tap label ml-auto hover:text-ink">↻&#xFE0E; {t('diary.watchedAgain')}</button>
+    <button type="submit" class="tap label ml-auto hover:text-ink"><Fragment set:html={iconSvg('again')} /> {t('diary.watchedAgain')}</button>
   </form>
   <p data-msg role="status" class="px-3 pb-2 font-mono text-meta-data text-error empty:hidden"></p>
 </viewings-panel>
 
 <script>
+  import { iconSvg } from '../lib/ui/icons';
   import { fechaFmt } from '../lib/fechas';
   class ViewingsPanel extends HTMLElement {
     connectedCallback() {
@@ -139,7 +141,8 @@ const fecha = (iso: string) => formatDate(new Date(`${iso}T12:00:00Z`), lang);
             if (v.rewatch) {
               const r = document.createElement('span');
               r.className = 'ml-2 text-muted';
-              r.textContent = `↻ ${d.lRewatch}`;
+              r.textContent = ' ' + d.lRewatch;
+              r.insertAdjacentHTML('afterbegin', iconSvg('again'));
               span.append(r);
             }
             const del = document.createElement('button');

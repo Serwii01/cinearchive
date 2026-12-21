@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../lib/ui/icons';
 import { useTranslations, type Lang } from '../i18n/ui';
 import { LECCIONES } from '../lib/aprendizaje';
 import MarcaEscuela from './MarcaEscuela.astro';
@@ -22,7 +23,7 @@ const hoy = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'Europe
       <p class="curso">{t('learn.course')}</p>
     </div>
     <ul>
-      {LECCIONES.map(id => <li>{t(`learn.${id}`)}</li>)}
+      {LECCIONES.map(id => <li><Fragment set:html={iconSvg('check')} /> {t(`learn.${id}`)}</li>)}
     </ul>
     <div class="pie">
       <span>{t('learn.issued')} · {hoy}</span>
@@ -47,7 +48,6 @@ const hoy = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'Europe
   .nombre {font-size:clamp(2rem, 5vw, 4rem); line-height:1.1; margin:.24em 0 .4em}
   .curso {font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.15; margin-top:.4em}
   ul {display:flex; flex-wrap:wrap; gap:.4em 1em; justify-content:center; font-size:.9em; border-block:1px solid; padding:1em 0}
-  li::before {content:'✓ '; font-weight:bold}
   .pie, .nota {font-size:.77em; margin-top:1.2em}
   @page diploma {size:A4 landscape; margin:12mm}
   @media print {

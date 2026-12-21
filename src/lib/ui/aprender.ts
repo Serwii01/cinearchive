@@ -1,3 +1,4 @@
+import { iconSvg } from './icons';
 import { crearVisor, posicion } from './plato3d';
 
 type Punto = [number, number, number];
@@ -558,8 +559,13 @@ export function montarPlato() {
     elemento('tamano').textContent = reto === 'wide' ? texto('figureSize') + ' · ' + tamano + ' %' : '';
     const mensaje = referencia
       ? texto('referenceShot')
-      : (logrado ? '✓ ' + texto('solved') + '. ' : '') + texto(pista);
-    if (elemento('pista').textContent !== mensaje) elemento('pista').textContent = mensaje;
+      : (logrado ? texto('solved') + '. ' : '') + texto(pista);
+    const aviso = elemento('pista');
+    const correcto = !referencia && logrado;
+    if (aviso.textContent !== mensaje || !!aviso.querySelector('svg') !== correcto) {
+      aviso.textContent = mensaje;
+      if (correcto) aviso.insertAdjacentHTML('afterbegin', iconSvg('check'));
+    }
     elemento('paso-reto').hidden = !logrado || reto !== opciones[1].dataset.reto;
     elemento('referencia').textContent = texto(referencia ? 'seeMine' : 'seeStart');
     elemento('referencia').setAttribute('aria-pressed', String(!!referencia));
@@ -584,7 +590,10 @@ export function montarPlato() {
     focos.forEach((btn) =>
       btn.setAttribute('aria-pressed', String(Number(btn.dataset.light) === Math.abs(luz))),
     );
-    elemento('angulo').textContent = f + ' mm  ·  ↔ ' + formato.format((campo * 180) / Math.PI) + '°';
+    const angulo = elemento('angulo');
+    angulo.textContent = f + ' mm · ';
+    angulo.insertAdjacentHTML('beforeend', iconSvg('width'));
+    angulo.append(' ' + formato.format((campo * 180) / Math.PI) + '°');
     elemento('monitor').classList.toggle('tercios', guia.checked);
     if (render) {
       render(f, d, h, objetivo, giro, luz, intensidad);

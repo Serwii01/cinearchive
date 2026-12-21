@@ -232,7 +232,8 @@ const ld = target.isPrivate
   <script>
     import { fechaFmt } from '../../../../../lib/fechas';
     import { shareStoryImage } from '../../../../../lib/ui/share';
-    import { nextRating, starFill, starParts } from '../../../../../lib/stars';
+    import { ratingSvg } from '../../../../../lib/ui/icons';
+    import { nextRating, starFill, starParts, formatRating } from '../../../../../lib/stars';
     const shareBtn = document.getElementById('share-story') as HTMLButtonElement | null;
     if (shareBtn) shareStoryImage(shareBtn);
 
@@ -298,10 +299,9 @@ const ld = target.isPrivate
         }
         if (viewStars) {
           viewStars.classList.toggle('hidden', r === 0);
-          const p = starParts(r);
-          viewStars.innerHTML = r
-            ? p.full + (p.half ? '½' : '') + '<span class="text-outline-variant">' + p.empty + '</span>'
-            : '';
+          viewStars.setAttribute('role', 'img');
+          viewStars.setAttribute('aria-label', formatRating(r, document.documentElement.lang) + ' / 5');
+          viewStars.innerHTML = r ? ratingSvg(starParts(r)) : '';
         }
         if (viewNote) {
           viewNote.classList.toggle('hidden', !note);

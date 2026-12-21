@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../../lib/ui/icons';
 import { declinaNumeros } from '../../../lib/fechas';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Stars from '../../../components/Stars.astro';
@@ -337,7 +338,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
           <aside class="flex flex-wrap items-center justify-between gap-4 border border-t-0 border-ink p-4">
             <div>
               <strong class="label">{t('profile.match')}</strong>
-              {comparison.gap != null ? <p class="font-mono text-meta-data">{t('profile.gap').replace('{n}', String(comparison.rated))} · {comparison.gap.toLocaleString(lang, {maximumFractionDigits:2})} ★</p> : <span> —</span>}
+              {comparison.gap != null ? <p class="font-mono text-meta-data">{t('profile.gap').replace('{n}', String(comparison.rated))} · {comparison.gap.toLocaleString(lang, {maximumFractionDigits:2})} <Fragment set:html={iconSvg('star')} /></p> : <span> —</span>}
             </div>
             <a class="btn btn-primary" href={localizePath(lang, `u/${target.username}/shared`)}>{t('profile.shared')} · {comparison.shared} →</a>
           </aside>
@@ -354,7 +355,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
           <div class="mt-12">
             <h2 class="border-b border-ink pb-2 text-headline-lg text-ink">{t('profile.recent')} <span class="label">· {viewingsTotal}</span></h2>
             <div class="mt-4">
-              <PosterGrid items={recent.map((r) => ({ tmdbId: r.tmdbId, rating: r.rating, sub: `${r.watchedOn.slice(8, 10)}/${r.watchedOn.slice(5, 7)}${r.rewatch ? ' ↻' : ''}` }))} briefs={briefs} lang={lang} details />
+              <PosterGrid items={recent.map((r) => ({ tmdbId: r.tmdbId, rating: r.rating, sub: `${r.watchedOn.slice(8, 10)}/${r.watchedOn.slice(5, 7)}`, rewatch:r.rewatch }))} briefs={briefs} lang={lang} details />
             </div>
             {viewingsTotal > recent.length && (
               <a href={localizePath(lang, `u/${target.username}/viewings`)} class="tap label mt-2 hover:text-ink">{t('profile.seeDiary')} →</a>
@@ -468,7 +469,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
     <div class="w-full max-w-md border-2 border-ink bg-surface" role="dialog" aria-modal="true" aria-labelledby="conn-title">
       <header class="flex items-center justify-between border-b-2 border-ink px-4 py-3">
         <h2 id="conn-title" class="font-display text-headline-md text-ink">—</h2>
-        <button id="conn-close" type="button" aria-label={t('profile.close')} class="flex h-8 w-8 items-center justify-center border border-ink font-mono text-headline-md leading-none transition-colors hover:bg-ink hover:text-white">✕</button>
+        <button id="conn-close" type="button" aria-label={t('profile.close')} class="flex h-8 w-8 items-center justify-center border border-ink font-mono text-headline-md leading-none transition-colors hover:bg-ink hover:text-white"><Fragment set:html={iconSvg('close')} /></button>
       </header>
       <ul id="conn-list" class="max-h-[60vh] divide-y divide-outline overflow-y-auto"></ul>
     </div>
@@ -486,7 +487,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
       <div class="w-full max-w-md border-2 border-ink bg-surface" role="dialog" aria-modal="true" aria-labelledby="figuras-title">
         <header class="flex items-center justify-between border-b-2 border-ink px-4 py-3">
           <h2 id="figuras-title" class="font-display text-headline-md text-ink">{t('profile.figuresTitle')}</h2>
-          <button id="figuras-close" type="button" aria-label={t('profile.close')} class="flex h-8 w-8 items-center justify-center border border-ink font-mono text-headline-md leading-none transition-colors hover:bg-ink hover:text-white">✕</button>
+          <button id="figuras-close" type="button" aria-label={t('profile.close')} class="flex h-8 w-8 items-center justify-center border border-ink font-mono text-headline-md leading-none transition-colors hover:bg-ink hover:text-white"><Fragment set:html={iconSvg('close')} /></button>
         </header>
         <ul id="figuras-list" class="max-h-[60vh] divide-y divide-outline overflow-y-auto">
           {figuras.length === 0 ? (
@@ -527,7 +528,7 @@ const storyImg = `/api/og/profile/${encodeURIComponent(target.username)}.png?lan
   {/* Visor de la foto de perfil en grande */}
   {target.avatarType && (
     <div id="photo-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/80 p-4" data-close={t('profile.close')}>
-      <button id="photo-close" type="button" aria-label={t('profile.close')} class="absolute right-4 top-4 flex h-10 w-10 items-center justify-center border-2 border-white font-mono text-headline-md leading-none text-white transition-colors hover:bg-white hover:text-ink">✕</button>
+      <button id="photo-close" type="button" aria-label={t('profile.close')} class="absolute right-4 top-4 flex h-10 w-10 items-center justify-center border-2 border-white font-mono text-headline-md leading-none text-white transition-colors hover:bg-white hover:text-ink"><Fragment set:html={iconSvg('close')} /></button>
       <img src={`/api/avatar/${target.userId}`} alt={target.name} class="max-h-[85vh] max-w-full border-2 border-white object-contain" />
     </div>
   )}

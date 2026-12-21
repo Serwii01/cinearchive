@@ -3,6 +3,10 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 21-12-2026 · Iconos en codex/iconos-sin-emoji
+Sergio confirmó el despliegue de f72c69d (Archivo y palmarés). En la interfaz y el contenido de Cine Archive se usan iconos SVG, sin emojis. Para nuevos controles reutilizar src/lib/ui/icons.ts. tests/icons.test.ts revisa src y public, incluidos textos traducidos y entidades numéricas. No se filtran aportaciones de usuarios ni datos de terceros en tiempo de ejecución.
+Probados en Chrome local el menú, palmarés, fichas, portada y varias páginas privadas con cuenta de prueba. npm run comprobar en verde con 1.011 pruebas. Sergio autorizó integrar los cambios en main. Despliegue manual tras comprobar la CI.
+
 ### 20-12-2026 · Archivo y palmarés en codex/archivo-palmares-goya
 Integración en main dentro de 2.0.0. Archivo separa los fondos y la consulta. Hemeroteca en /magazines, Biblioteca en /library y Cronología en /timeline. Los antiguos fragmentos de /archive conservan los filtros y llevan a la nueva sección. Se mantienen las fichas de revista en /archive/<id>.
 
@@ -12,7 +16,7 @@ Palmarés en /awards con búsqueda, décadas y enlaces de las fichas a su premio
 
 Para actualizar, editar o añadir el JSON de la edición en src/data/international/{oscars,cannes} y ejecutar node scripts/build-international.mjs para regenerar festivals.json y palmares.txt. Las fuentes y criterios están en el script. El índice de búsqueda se carga bajo demanda. El script regenera índices a partir de las ediciones guardadas, la importación desde las fuentes fue puntual.
 
-Chrome local en cinco idiomas con pruebas de filtros, enlaces antiguos, vista por categoría y búsqueda. npm run comprobar en verde con 1.008 pruebas. Sergio ha autorizado el push a main. Despliegue manual pendiente tras comprobar la CI.
+Chrome local en cinco idiomas con pruebas de filtros, enlaces antiguos, vista por categoría y búsqueda. npm run comprobar en verde con 1.008 pruebas. CI en verde y despliegue confirmado por Sergio.
 
 Cine Archive 2.0.0 · La Fábrica, perfiles y listas. Navegación nueva en producción con la portada original. El Laboratorio incorpora las nueve mesas y el plató 3D de fabrica-lab con mejoras de navegación y grabación.
 Las 28 categorías de los Goya están en main (9fdecf5, CI verde al reintentar). Cuadrículas adaptables y altas semanales revisadas. Despliegue de 6e8a7da confirmado por Sergio y miniatura verificada en producción.

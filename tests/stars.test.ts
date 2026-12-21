@@ -12,14 +12,14 @@ describe('isValidRating', () => {
 
 describe('starParts', () => {
   it('3,5 son tres llenas, media y una apagada', () => {
-    expect(starParts(3.5)).toEqual({ full: '★★★', half: true, empty: '★' });
+    expect(starParts(3.5)).toEqual({ full: 3, half: true, empty: 1 });
   });
   it('las enteras no llevan media', () => {
-    expect(starParts(4)).toEqual({ full: '★★★★', half: false, empty: '★' });
-    expect(starParts(5)).toEqual({ full: '★★★★★', half: false, empty: '' });
+    expect(starParts(4)).toEqual({ full: 4, half: false, empty: 1 });
+    expect(starParts(5)).toEqual({ full: 5, half: false, empty: 0 });
   });
   it('½ sola', () => {
-    expect(starParts(0.5)).toEqual({ full: '', half: true, empty: '★★★★' });
+    expect(starParts(0.5)).toEqual({ full: 0, half: true, empty: 4 });
   });
 });
 

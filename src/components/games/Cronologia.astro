@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 /**
  * Cronología: ordenar cinco películas de la más antigua a la más reciente, en
  * tres intentos. Los años no llegan al navegador hasta acertar o agotar los
@@ -51,11 +52,11 @@ const ritmos = [
   <p class="mt-4 max-w-2xl text-body-md text-charcoal">{t('games.cronologiaDesc')} {t('games.chronoHelp')}{endless && ` ${t('games.endlessDesc')}`}</p>
 
   <div class="mt-6 max-w-2xl">
-    <p class="label flex items-center gap-2"><span aria-hidden="true">↑&#xFE0E;</span> {t('games.oldest')}</p>
+    <p class="label flex items-center gap-2"><span aria-hidden="true"><Fragment set:html={iconSvg('up')} /></span> {t('games.oldest')}</p>
     <ol data-cards class="mt-2 flex select-none flex-col gap-2" aria-label={t('games.cronologia')}>
       <li class="border border-ink bg-surface p-4 font-mono text-meta-data text-muted" data-status>{t('games.loading')}</li>
     </ol>
-    <p class="label mt-2 flex items-center gap-2"><span aria-hidden="true">↓&#xFE0E;</span> {t('games.newest')}</p>
+    <p class="label mt-2 flex items-center gap-2"><span aria-hidden="true"><Fragment set:html={iconSvg('down')} /></span> {t('games.newest')}</p>
 
     <div class="mt-5 flex flex-wrap items-center gap-3" data-controls hidden>
       <button type="button" data-check class="btn btn-primary">{t('games.check')}</button>
@@ -84,6 +85,7 @@ const ritmos = [
 </section>
 
 <script>
+  import { iconSvg } from '../../lib/ui/icons';
   import { CHRONO_ATTEMPTS } from '../../lib/games';
   import { apuntaPartida } from '../../lib/ui/partida';
 
@@ -129,10 +131,10 @@ const ritmos = [
       if (!endless) guarda(stateKey, state);
     };
 
-    function boton(texto: string, label: string, accion: () => void, deshabilitado: boolean) {
+    function boton(direction: 'up' | 'down', label: string, accion: () => void, deshabilitado: boolean) {
       const b = document.createElement('button');
       b.type = 'button';
-      b.textContent = texto;
+      b.innerHTML = iconSvg(direction);
       b.setAttribute('aria-label', label);
       b.disabled = deshabilitado;
       b.className = 'flex h-11 w-11 shrink-0 items-center justify-center border border-ink font-mono text-ink hover:bg-ink hover:text-white disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-ink';
@@ -195,9 +197,9 @@ const ritmos = [
             li.append(m);
           }
           if (!state.done) {
-            const up = boton('↑︎', T['games.moveUp'].replace('{title}', c.title), () => mueve(i, i - 1, 'up'), i === 0);
+            const up = boton('up', T['games.moveUp'].replace('{title}', c.title), () => mueve(i, i - 1, 'up'), i === 0);
             up.dataset.up = '';
-            const down = boton('↓︎', T['games.moveDown'].replace('{title}', c.title), () => mueve(i, i + 1, 'down'), i === state.order.length - 1);
+            const down = boton('down', T['games.moveDown'].replace('{title}', c.title), () => mueve(i, i + 1, 'down'), i === state.order.length - 1);
             down.dataset.down = '';
             li.append(up, down);
             arrastrable(asa, li);

@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../lib/ui/icons';
 import { getLangFromUrl, useTranslations, localizePath, type Lang } from '../i18n/ui';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import AuthNav from './AuthNav.astro';
@@ -129,7 +130,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
         aria-controls="mobile-menu"
         class="flex items-center border-l border-ink px-4 font-mono text-headline-md leading-none transition-colors hover:bg-ink hover:text-white xl:hidden"
       >
-        <span data-icon aria-hidden="true">☰︎</span>
+        <span data-icon aria-hidden="true"><Fragment set:html={iconSvg('menu')} /></span>
       </button>
     </div>
   </div>
@@ -174,6 +175,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
 </script>
 
 <script>
+  import { iconSvg } from '../lib/ui/icons';
   const panels = Array.from(document.querySelectorAll<HTMLDetailsElement>('[data-nav-group]'));
   function closeOthers(target: EventTarget | null) {
     for (const panel of panels) {
@@ -189,7 +191,7 @@ const isActive = (href: string) => current === href.replace(/\/$/, '');
   const abre = (isOpen: boolean) => {
     menu?.classList.toggle('hidden', !isOpen);
     btn?.setAttribute('aria-expanded', String(isOpen));
-    if (icon) icon.textContent = isOpen ? '✕︎' : '☰︎';
+    if (icon) icon.innerHTML = iconSvg(isOpen ? 'close' : 'menu');
   };
   btn?.addEventListener('click', () => abre(menu?.classList.contains('hidden') ?? false));
   // Con el menú abierto, Esc lo cierra y devuelve el foco al botón: sin esto,

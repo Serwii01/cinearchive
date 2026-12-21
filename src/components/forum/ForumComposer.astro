@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 /**
  * Caja para escribir en el foro: el texto, un buscador para citar lo del
  * archivo (películas de TMDB y de Cine abierto, hemeroteca, biblioteca,
@@ -75,7 +76,7 @@ const tipos = {
         <option value="">{t('forum.all')}</option>
         {Object.entries(tipos).map(([k, v]) => <option value={k}>{v}</option>)}
       </select>
-      <button type="button" data-cite-close class="forum-action" aria-label={t('forum.close')}>✕</button>
+      <button type="button" data-cite-close class="forum-action" aria-label={t('forum.close')}><Fragment set:html={iconSvg('close')} /></button>
     </div>
     <p data-cite-status role="status" class="mt-2 font-mono text-meta-data text-muted">{t('forum.citeHint')}</p>
     <ul data-cite-results class="mt-1 max-h-80 overflow-y-auto"></ul>
@@ -88,6 +89,7 @@ const tipos = {
 </div>
 
 <script>
+  import { iconSvg } from '../../lib/ui/icons';
   import '../../lib/ui/spoilers';
 
   type Hit = { kind: string; title: string; meta: string; image: string | null; token: string; watchHref?: string };
@@ -146,7 +148,12 @@ const tipos = {
       titulo.textContent = h.title;
       const meta = document.createElement('span');
       meta.className = 'block truncate font-mono text-meta-data text-muted';
-      meta.textContent = [h.meta, h.watchHref ? `▶ ${c.dataset.watch}` : ''].filter(Boolean).join(' · ');
+      meta.textContent = h.meta ?? '';
+      if (h.watchHref) {
+        if (h.meta) meta.append(' · ');
+        meta.insertAdjacentHTML('beforeend', iconSvg('play'));
+        meta.append(' ' + c.dataset.watch);
+      }
       txt.append(tipo, titulo, meta);
       b.append(txt);
       li.append(b);

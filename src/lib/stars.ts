@@ -13,12 +13,12 @@ export function isValidRating(r: unknown): r is number {
 
 /**
  * Las tres partes con que se pinta una nota: estrellas llenas, la media (si
- * la hay) y las vacías hasta cinco. 3,5 → «★★★» + «½» + «★» apagada.
+ * la hay) y las vacías hasta cinco. Para 3,5 son tres llenas, media y una apagada.
  */
-export function starParts(r: number): { full: string; half: boolean; empty: string } {
+export function starParts(r: number): { full: number; half: boolean; empty: number } {
   const full = Math.floor(r);
   const half = r - full >= 0.5;
-  return { full: '★'.repeat(full), half, empty: '★'.repeat(5 - full - (half ? 1 : 0)) };
+  return { full, half, empty: 5 - full - (half ? 1 : 0) };
 }
 
 /** «3,5» o «3.5» según el idioma; las enteras sin decimales. */

@@ -1,3 +1,4 @@
+import { iconSvg } from './ui/icons';
 /**
  * Formato de los mensajes del foro (puro: lo usan el servidor y los tests).
  *
@@ -170,7 +171,7 @@ function card(c: CiteCard | undefined, labels: CiteLabels): string {
   const img = c.image
     ? `<img src="${escapeHtml(c.image)}" alt="" loading="lazy" decoding="async" class="forum-cite-img">`
     : `<span class="forum-cite-img forum-cite-noimg" aria-hidden="true"></span>`;
-  const ver = c.watchHref ? `<a href="${escapeHtml(c.watchHref)}" class="forum-cite-watch">▶ ${escapeHtml(labels.watch)}</a>` : '';
+  const ver = c.watchHref ? `<a href="${escapeHtml(c.watchHref)}" class="forum-cite-watch">${iconSvg('play')} ${escapeHtml(labels.watch)}</a>` : '';
   return (
     `<div class="forum-cite" data-kind="${c.kind}">${img}<div class="forum-cite-text">` +
     `<span class="forum-cite-kind">${escapeHtml(labels[c.kind])}</span>` +

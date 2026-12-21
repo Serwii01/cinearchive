@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 /**
  * Una respuesta del foro y, debajo, las que cuelgan de ella (se llama a sí
  * mismo).
@@ -86,7 +87,7 @@ const nueva = !p.hidden && !suya && !!readBefore && p.createdAt > readBefore;
 
       {padre && node.depth > 0 && (
         <a href={`#r${p.parentId}`} class="forum-replyto" data-goto={`r${p.parentId}`}>
-          <span aria-hidden="true">↩</span> <span class="sr-only">{t('forum.inReplyTo')}</span>@{padre.username}{padre.excerpt && !yaLoCita && <span class="forum-replyto-text">: {padre.excerpt}</span>}
+          <Fragment set:html={iconSvg('reply')} /> <span class="sr-only">{t('forum.inReplyTo')}</span>@{padre.username}{padre.excerpt && !yaLoCita && <span class="forum-replyto-text">: {padre.excerpt}</span>}
         </a>
       )}
 

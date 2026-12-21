@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { savedTitles, canonicalFilmSlug } from '../../lib/filmlinks';
 import { normalizeLang, useTranslations, localizePath, type Lang } from '../../i18n/ui';
@@ -82,7 +83,7 @@ const heroData = JSON.stringify(
                   {t('home.viewFilm')}
                 </a>
                 <button id="rec-next" type="button" class="btn border border-ink bg-background text-ink no-underline transition-colors hover:bg-ink hover:text-background">
-                  {t('recs.another')} ↻
+                  {t('recs.another')} <Fragment set:html={iconSvg('again')} />
                 </button>
                 <span id="rec-year" class="font-mono text-meta-data text-muted">{hero?.year}</span>
               </div>

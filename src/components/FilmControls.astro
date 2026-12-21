@@ -53,6 +53,7 @@ const t = useTranslations(lang);
 </film-controls>
 
 <script>
+  import { iconSvg } from '../lib/ui/icons';
   import { nextRating, starFill, formatRating } from '../lib/stars';
 
   class FilmControls extends HTMLElement {
@@ -106,7 +107,7 @@ const t = useTranslations(lang);
               favorite ? 'bg-ochre text-on-accent' : 'hover:bg-ochre hover:text-on-accent'
             }">${L.fav}</button>
           </div>
-          ${status === 'seen' ? `<button type="button" data-again-btn aria-pressed="${again}" class="label w-full border-b border-ink px-2 py-3 hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">${again ? '✓' : '↻'} ${esc(d.lAgain!)}</button>` : ''}
+          ${status === 'seen' ? `<button type="button" data-again-btn aria-pressed="${again}" class="label w-full border-b border-ink px-2 py-3 hover:bg-ink hover:text-white aria-pressed:bg-ochre aria-pressed:text-on-accent">${iconSvg(again ? 'check' : 'again')} ${esc(d.lAgain!)}</button>` : ''}
           <div class="flex flex-wrap items-center gap-2 border-b border-ink px-3 py-2">
             <span class="label w-full">${L.rate}</span>
             <span role="group" aria-label="${esc(L.rate)}" class="flex border border-ink">${[1, 2, 3, 4, 5].map(star).join('')}</span>

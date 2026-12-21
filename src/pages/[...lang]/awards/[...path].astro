@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../../lib/ui/icons';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { normalizeLang, localizePath, useTranslations } from '../../../i18n/ui';
 import { creditText, prizePaths, decades, decade } from '../../../lib/goya';
@@ -94,7 +95,7 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
       {e.poster && <img width="92" height="138" class="w-20 sm:w-24" alt="" src={posterUrl(e.poster,'w185')} />}
       <div>
         <p class="label">{label(top,principal?.name)}</p>
-        <h2 class="mt-2 text-headline-lg"><a class="no-underline hover:underline" href={film(e)}>{display(e)} ↗</a></h2>
+        <h2 class="mt-2 text-headline-lg"><a class="no-underline hover:underline" href={film(e)}>{display(e)} <Fragment set:html={iconSvg('external')} /></a></h2>
         <p class="mt-2 text-body-md">{creditText(e.credit,lang)}</p>
       </div>
     </div>)}
@@ -132,15 +133,15 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
               {e.poster && <img loading="lazy" width="56" height="84" class="w-14 shrink-0" alt="" src={posterUrl(e.poster,'w154')} />}
               <div class="min-w-0 break-words">
                 {e.win && <span class="label mb-1 inline-block bg-ochre px-2 py-1 text-ink">{t('prize.winner')}</span>}
-                {e.title && <a class="block text-headline-md" href={film(e)}>{display(e)} {e.id || e.external ? '↗' : '⌕'}</a>}
-                {e.also?.map(m=><a class="block text-headline-md" href={film(m)}>{m.title} ↗</a>)}
+                {e.title && <a class="block text-headline-md" href={film(e)}>{display(e)} <Fragment set:html={iconSvg(e.id || e.external ? 'external' : 'search')} /></a>}
+                {e.also?.map(m=><a class="block text-headline-md" href={film(m)}>{m.title} <Fragment set:html={iconSvg('external')} /></a>)}
                 <p class="text-body-md text-charcoal">{creditText(e.credit,lang)}</p>
               </div>
             </div>)}
           </div>
           <div class="flex flex-wrap justify-between gap-3 pb-5">
             <a class="label" href={link(year ? festival+'/category/'+g.key+'?decade='+active+'#y'+g.date.code : festival+'/'+g.date.code+'#'+g.key)}>{year?t('prize.categories'):t('prize.editions')} →</a>
-            <a class="label" href={official(festival,g.date,g.key)}>{t('prize.official')} ↗</a>
+            <a class="label" href={official(festival,g.date,g.key)}>{t('prize.official')} <Fragment set:html={iconSvg('external')} /></a>
           </div>
         </details>;
       })}

@@ -26,6 +26,7 @@ const t = useTranslations(lang);
 </list-picker>
 
 <script>
+  import { iconSvg } from '../lib/ui/icons';
   interface ListItem { id: string; name: string; count: number; contains: boolean }
 
   class ListPicker extends HTMLElement {
@@ -102,7 +103,7 @@ const t = useTranslations(lang);
         btn.classList.toggle('hover:text-white', !dentro);
         btn.setAttribute('aria-pressed', dentro ? 'true' : 'false');
         const marca = btn.querySelector('[data-mark]');
-        if (marca) marca.textContent = dentro ? '✓' : '+';
+        if (marca) marca.innerHTML = iconSvg(dentro ? 'check' : 'plus');
       };
 
       /** El botón de guardar solo se enciende si hay algo que guardar. */
@@ -120,7 +121,7 @@ const t = useTranslations(lang);
           .map(
             (l) => `<button type="button" data-list="${l.id}" aria-pressed="${l.contains}" class="label flex w-full items-center justify-between border border-ink px-2 py-2 transition-colors ${
               l.contains ? 'bg-ochre text-on-accent' : 'hover:bg-ink hover:text-white'
-            }"><span class="truncate">${esc(l.name)}</span><span data-mark aria-hidden="true">${l.contains ? '✓' : '+'}</span></button>`,
+            }"><span class="truncate">${esc(l.name)}</span><span data-mark aria-hidden="true">${iconSvg(l.contains ? 'check' : 'plus')}</span></button>`,
           )
           .join('');
         body.innerHTML = `${

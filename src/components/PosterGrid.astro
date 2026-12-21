@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../lib/ui/icons';
 /**
  * Rejilla de carteles del perfil y sus páginas de «ver todo». Siempre de 4, 6
  * o 12 columnas (móvil, tableta, escritorio), y la última fila se completa con
@@ -15,6 +16,7 @@ interface Item {
   rating?: number | null;
   /** Línea pequeña bajo el cartel: la fecha del visionado, por ejemplo. */
   sub?: string;
+  rewatch?: boolean;
 }
 
 interface Props {
@@ -47,7 +49,7 @@ const huecos = fillers(items.length, { base: 4, sm: 6, lg: 12 });
           {details && (
             <>
               <p class="h-5 px-1 pt-1 font-mono text-meta-data leading-tight text-ink">{it.rating ? <Stars rating={it.rating} lang={lang} /> : '·'}</p>
-              <p class="h-5 px-1 font-mono text-meta-data leading-tight text-muted">{it.sub ?? ''}</p>
+              <p class="h-5 px-1 font-mono text-meta-data leading-tight text-muted">{it.sub ?? ''}{it.rewatch && <Fragment set:html={iconSvg('again')} />}</p>
             </>
           )}
         </a>

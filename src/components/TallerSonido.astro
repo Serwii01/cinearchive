@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../lib/ui/icons';
 import PlanosCine from './PlanosCine.astro';
 import { useTranslations, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
@@ -14,7 +15,7 @@ const t = useTranslations(Astro.props.lang);
       <svg viewBox="0 0 640 360" class="block w-full" aria-hidden="true"><use id="imagen-sonido" href="#plano-0"/></svg>
       <div class="my-2 flex flex-wrap justify-between gap-2 font-mono">
         <span id="plano-sonido" data-ana={t('learn.face')} data-fila={t('learn.queue')}>{t('learn.face')}</span>
-        <span id="aviso-sonido" class="invisible bg-ochre px-2 text-on-accent" data-tick={t("learn.tick")} data-siren={t("learn.siren")}>♪ {t('learn.siren')}</span>
+        <span id="aviso-sonido" class="invisible bg-ochre px-2 text-on-accent" data-tick={t("learn.tick")} data-siren={t("learn.siren")}><Fragment set:html={iconSvg('music')} /> <span data-sound-label>{t('learn.siren')}</span></span>
       </div>
       <progress class="block h-2 w-full accent-[#f1c74a]" id="avance-sonido" value="0" max="4" aria-label={t('learn.length')}></progress>
     </div>
@@ -45,7 +46,7 @@ const t = useTranslations(Astro.props.lang);
       </div>
       <p id="lectura-audio" role="status" class="border-l-4 border-ochre pl-3" data-j={t('learn.cutJ')} data-l={t('learn.cutL')} data-sync={t('learn.cutSync')}></p>
       <div class="flex flex-wrap gap-2">
-        <button type="button" id="escuchar" class="border border-ink bg-ochre text-on-accent p-3">▶ {t('learn.play')}</button>
+        <button type="button" id="escuchar" class="border border-ink bg-ochre text-on-accent p-3"><Fragment set:html={iconSvg('play')} /> {t('learn.play')}</button>
         <button type="button" id="parar-sonido" disabled class="border border-ink p-3 disabled:opacity-50">{t('learn.stop')}</button>
       </div>
       <label class="flex items-center gap-3 text-meta-data">{t('learn.volumeLab')}
@@ -68,6 +69,7 @@ const t = useTranslations(Astro.props.lang);
     const barra = panel.querySelector<HTMLProgressElement>('#avance-sonido')!;
     const plano = panel.querySelector<HTMLElement>('#plano-sonido')!;
     const aviso = panel.querySelector<HTMLElement>('#aviso-sonido')!;
+    const soundLabel = aviso.querySelector<HTMLElement>('[data-sound-label]')!;
     const enlace = panel.querySelector<HTMLInputElement>('#enlace')!;
     const volumen = panel.querySelector<HTMLInputElement>('#volumen')!;
     const lectura = panel.querySelector<HTMLElement>('#lectura-audio')!;
@@ -94,7 +96,7 @@ const t = useTranslations(Astro.props.lang);
       }
       reloj.style.left= Math.min(s,4)*25+'%';
       const rotulo = s < entrada ? aviso.dataset.tick : aviso.dataset.siren;
-      if (aviso.textContent!==rotulo) aviso.textContent=rotulo!;
+      if (soundLabel.textContent!==rotulo) soundLabel.textContent=rotulo!;
       aviso.classList.toggle('invisible', s >= entrada+1.6 || parar.disabled);
     }
     function ajustar(){

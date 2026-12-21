@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { normalizeLang, locales, useTranslations, localizePath, type UIKey } from '../../i18n/ui';
 import { db } from '../../db/client';
@@ -149,7 +150,7 @@ const denunciasForo = await pendingReportCount().catch(() => 0);
       {/* aria-live solo aquí: si se anunciara cada número, un lector de pantalla
           recitaría el panel entero cada diez segundos. */}
       <p class="font-mono text-meta-data text-muted" aria-live="polite">
-        <span class="text-ochre-dim">●</span> {t('admin.live')} ·
+        <span class="text-ochre-dim"><Fragment set:html={iconSvg('live')} /></span> {t('admin.live')} ·
         <span id="ultima-act">{t('admin.lastUpdate')}</span>
       </p>
     </header>
@@ -407,7 +408,7 @@ const denunciasForo = await pendingReportCount().catch(() => 0);
         <p class="font-display text-headline-md text-ink" data-news-subject>…</p>
         <p class="mt-1 font-mono text-meta-data text-muted" data-news-state>…</p>
         <div class="mt-4 flex flex-wrap items-center gap-3">
-          <a data-news-preview href="#" target="_blank" rel="noopener" class="label border border-ink px-3 py-2 no-underline transition-colors hover:bg-ink hover:text-background">{t('admin.newsPreview')} ↗&#xFE0E;</a>
+          <a data-news-preview href="#" target="_blank" rel="noopener" class="label border border-ink px-3 py-2 no-underline transition-colors hover:bg-ink hover:text-background">{t('admin.newsPreview')} <Fragment set:html={iconSvg('external')} /></a>
           <button type="button" data-news-edit class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-background">{t('admin.newsEdit')}</button>
           <button type="button" data-news-dup class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-background">{t('admin.newsDuplicate')}</button>
           <button type="button" data-news-test class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-background">{t('admin.newsTest')}</button>
@@ -458,7 +459,7 @@ const denunciasForo = await pendingReportCount().catch(() => 0);
         {t('admin.newsSent')} {formatNum(estrenos.enviados, nf)} · {t('admin.newsPending')} {formatNum(estrenos.pendientes, nf)}
       </p>
       <div class="mt-4 flex flex-wrap items-center gap-3">
-        <a href={`/api/admin/estrenos?preview=${lang}`} target="_blank" rel="noopener" class="label border border-ink px-3 py-2 no-underline transition-colors hover:bg-ink hover:text-background">{t('admin.newsPreview')} ↗&#xFE0E;</a>
+        <a href={`/api/admin/estrenos?preview=${lang}`} target="_blank" rel="noopener" class="label border border-ink px-3 py-2 no-underline transition-colors hover:bg-ink hover:text-background">{t('admin.newsPreview')} <Fragment set:html={iconSvg('external')} /></a>
         <button type="button" data-rel-test class="label border border-ink px-3 py-2 transition-colors hover:bg-ink hover:text-background">{t('admin.newsTest')}</button>
       </div>
       <p data-rel-out class="mt-2 min-h-[1.25rem] font-mono text-meta-data text-muted" aria-live="polite"></p>

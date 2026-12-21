@@ -140,6 +140,7 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
 </section>
 
 <script>
+  import { iconSvg } from '../../lib/ui/icons';
   import { attemptsBoxes, MAX_ATTEMPTS, SEEN_MAX, type TitleEntry } from '../../lib/games';
   import { guessBox } from '../../lib/ui/guessbox';
   import { apuntaPartida } from '../../lib/ui/partida';
@@ -218,7 +219,8 @@ const puestos = Array.from({ length: MAX_ATTEMPTS }, (_, i) => MAX_ATTEMPTS - i)
           s.textContent = g ? g.title : T['games.skipped'];
           if (g?.saga) {
             li.className = 'font-mono text-meta-data text-ink';
-            li.append('◆︎ ', s, ` · ${T['games.sagaMark']}`);
+            li.insertAdjacentHTML('beforeend', iconSvg('diamond'));
+            li.append(' ', s, ` · ${T['games.sagaMark']}`);
           } else li.append('■ ', s);
           return li;
         }),

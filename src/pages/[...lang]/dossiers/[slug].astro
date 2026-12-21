@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../../lib/ui/icons';
 import { posterSet } from '../../../lib/posters';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { dossiers, dossierBySlug, dossierCopy } from '../../../lib/dossiers';
@@ -177,7 +178,7 @@ const jsonLd = [
             dossier.sources.map((s) => (
               <li>
                 <a href={s.url} target="_blank" rel="noopener noreferrer" class="text-body-md text-charcoal hover:text-ink">
-                  {s.label} ↗︎
+                  {s.label} <Fragment set:html={iconSvg('external')} />
                 </a>
               </li>
             ))

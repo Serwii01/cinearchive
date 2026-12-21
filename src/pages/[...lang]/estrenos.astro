@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 import { fechaFmt, declinaNumeros } from '../../lib/fechas';
 /**
  * Cartelera: estrenos en los cines de España esta semana, el próximo viernes
@@ -95,7 +96,7 @@ const jsonLd = [
       <div class="mt-6 flex flex-wrap gap-2">
         <a href={localizePath(lang, 'cines')} class="btn btn-primary no-underline">{t('releases.findCinema')} →</a>
         {/* La máquina del tiempo está al final de una página larga: se llega desde aquí. */}
-        <a href="#el-dia" class="btn btn-secondary no-underline">{t('releases.dayTitle')} ↓&#xFE0E;</a>
+        <a href="#el-dia" class="btn btn-secondary no-underline">{t('releases.dayTitle')} <Fragment set:html={iconSvg('down')} /></a>
       </div>
       {sections.length > 1 && (
         // Rejilla y no fila flexible: al partirse en dos líneas, la fila

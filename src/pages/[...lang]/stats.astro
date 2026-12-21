@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { normalizeLang, useTranslations, localizePath, type Lang } from '../../i18n/ui';
 import { getUserStats } from '../../lib/stats';
@@ -34,7 +35,7 @@ const totals = stats
       { label: t('stats.seen'), value: String(stats.seen) },
       { label: t('stats.favorites'), value: String(stats.favorite) },
       { label: t('stats.hours'), value: String(stats.hoursWatched) },
-      { label: t('stats.avg'), value: stats.avgRating ? `★ ${stats.avgRating.toFixed(1)}` : '—' },
+      { label: t('stats.avg'), star: !!stats.avgRating, value: stats.avgRating ? stats.avgRating.toFixed(1) : '—' },
     ]
   : [];
 const isEmpty = !stats || stats.total === 0;
@@ -61,7 +62,7 @@ const isEmpty = !stats || stats.total === 0;
           {totals.map((c) => (
             <div class="bg-surface p-4">
               <span class="label">{c.label}</span>
-              <p class="mt-1 font-display text-display-mobile text-ink">{c.value}</p>
+              <p class="mt-1 font-display text-display-mobile text-ink">{c.star && <Fragment set:html={iconSvg('star')} />} {c.value}</p>
             </div>
           ))}
         </div>
@@ -168,7 +169,7 @@ const isEmpty = !stats || stats.total === 0;
                       {col.list.map((p) => (
                         <li class="flex items-center justify-between gap-3 py-2">
                           <a href={personUrl(p.id)} class="min-w-0 truncate text-body-lg text-ink no-underline hover:underline">{p.name}</a>
-                          <span class="shrink-0 font-mono text-meta-data text-charcoal">★ {p.avg!.toLocaleString(lang, { maximumFractionDigits: 1 })} <span class="text-muted">· {p.rated}</span></span>
+                          <span class="shrink-0 font-mono text-meta-data text-charcoal"><Fragment set:html={iconSvg('star')} /> {p.avg!.toLocaleString(lang, { maximumFractionDigits: 1 })} <span class="text-muted">· {p.rated}</span></span>
                         </li>
                       ))}
                     </ol>

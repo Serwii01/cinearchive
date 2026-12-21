@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 import { posterSet } from '../../lib/posters';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Stars from '../../components/Stars.astro';
@@ -111,7 +112,7 @@ const tabs = [
 
     {(again.length > 0 || active === 'again') && active !== 'lists' && (
       <a class="tap label mt-4 inline-flex items-center gap-2 underline decoration-ochre" href={active === 'again' ? base + '?tab=seen' : base + '?tab=again'}>
-        {active === 'again' ? '← ' + t('watchlist.seen') : '↻ ' + t('watchlist.again') + ' · ' + again.length}
+        {active === 'again' ? '← ' + t('watchlist.seen') : <><Fragment set:html={iconSvg('again')} /> {t('watchlist.again')} · {again.length}</>}
       </a>
     )}
     {active !== 'lists' && !current.length && (

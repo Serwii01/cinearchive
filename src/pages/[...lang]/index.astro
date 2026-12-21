@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../lib/ui/icons';
 export const prerender = false; // la película del día se obtiene en cada visita (cacheada por día)
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PlanosCine from '../../components/PlanosCine.astro';
@@ -207,7 +208,7 @@ const homeJsonLd = [
                 <div class="mt-2 flex flex-wrap items-center gap-4">
                   <a href={filmHref!} class="btn btn-primary no-underline">{t('home.viewFilm')}</a>
                   <span class="font-mono text-meta-data text-muted">
-                    {[film.year, film.voteAverage ? `★ ${film.voteAverage.toFixed(1)}` : null].filter(Boolean).join(' · ')}
+                    {film.year}{film.voteAverage ? <>{film.year ? ' · ' : ''}<Fragment set:html={iconSvg('star')} /> {film.voteAverage.toFixed(1)}</> : null}
                   </span>
                 </div>
               </div>

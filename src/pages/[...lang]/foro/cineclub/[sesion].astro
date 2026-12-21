@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../../../../lib/ui/icons';
 import { fechaFmt } from '../../../../lib/fechas';
 /**
  * La sala de una sesión del cineclub: la película a la vez para todos y el
@@ -92,7 +93,7 @@ const i18n = {
         </div>
         <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
           <p data-estado class="font-mono text-meta-data text-muted">{!video && t('forum.noSync')}</p>
-          {video && <button type="button" data-directo class="label hover:text-ink" hidden>{t('forum.backLive')} ↻&#xFE0E;</button>}
+          {video && <button type="button" data-directo class="label hover:text-ink" hidden>{t('forum.backLive')} <Fragment set:html={iconSvg('again')} /></button>}
         </div>
         <p class="mt-4 max-w-3xl text-body-md text-charcoal">{localizedField(sesion.film as never, 'blurb', lang)}</p>
         <p class="mt-2 font-mono text-meta-data text-muted">{t('forum.roomTimes').replace('{before}', String(BEFORE_MIN)).replace('{after}', String(AFTER_MIN))}</p>
@@ -124,6 +125,7 @@ const i18n = {
   </section>
 
   <script>
+  import { iconSvg } from '../../../../lib/ui/icons';
     import { fechaFmt } from '../../../../lib/fechas';
     import { driftSeconds, DERIVA_MAX, reloj, cuentaAtras } from '../../../../lib/cineclubsync';
 
@@ -164,7 +166,8 @@ const i18n = {
           if (relojEl) relojEl.textContent = cuentaAtras(falta, idioma);
           estado.textContent = T.startsIn.replace('{time}', cuentaAtras(falta, idioma));
         } else if (t < empieza + dura * 1000) {
-          estado.textContent = `● ${T.live} · ${mmss(enPelicula())} / ${mmss(dura)}`;
+          estado.textContent = ` ${T.live} · ${mmss(enPelicula())} / ${mmss(dura)}`;
+          estado.insertAdjacentHTML('afterbegin', iconSvg('live'));
           if (video && dentro) {
             if (cortina) cortina.hidden = true;
             // Empieza sola si ya se había entrado antes de la hora.

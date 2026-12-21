@@ -1,4 +1,5 @@
 ---
+import { iconSvg } from '../lib/ui/icons';
 import { useTranslations, type Lang } from '../i18n/ui';
 import type { offers } from '../lib/myplatforms';
 interface Props { data?: ReturnType<typeof offers>; lang: Lang; href: string }
@@ -14,5 +15,5 @@ const options = [...(data?.now ?? []), ...(data?.paid ?? [])];
     </span>
   ))}
   {!options.length && <span class="text-muted">{t(data?.other ? 'watchlist.other' : 'watchlist.unknown')}</span>}
-  <a class="underline decoration-ochre underline-offset-2" href={data?.link || href + '#watch-section'}>{t('film.whereToWatch')} ↗</a>
+  <a class="underline decoration-ochre underline-offset-2" href={data?.link || href + '#watch-section'}>{t('film.whereToWatch')} <Fragment set:html={iconSvg('external')} /></a>
 </div>
