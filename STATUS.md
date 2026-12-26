@@ -3,7 +3,8 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
-### 26-12-2026 · Festival de San Sebastián en palmares-san-sebastian
+### 26-12-2026 · Festival de San Sebastián integrado en main
+- Integrado en `main` como `f52c197`. CI [51879071116](https://github.com/Serwii01/cinearchive/actions/runs/51879071116) en verde, incluidas las imágenes de la aplicación y Caddy.
 - Revisado el Palmarés en producción. La página ofrecía Goya, Óscar y Cannes.
 - Incorporadas las 74 ediciones de San Sebastián (1953–2026) al explorador por edición, década y categoría y al buscador, con enlaces al archivo oficial.
 - Se conservan las denominaciones históricas, los empates y los premios extraoficiales de las ediciones no competitivas de 1980 a 1984. Cobertura centrada en los premios de la Sección Oficial.
@@ -61,6 +62,7 @@ Bloque independiente del índice A–Z, sobre 59e27cf. Las fichas enlazan a los 
 Verificadas las 320 relaciones de los artículos con filmIds en los cinco idiomas. Pasan las 997 pruebas y npm run comprobar. Incluido en codex/filmoteca-indice junto con el índice A–Z.
 
 ## Siguientes pasos
+- [ ] Desplegar `f52c197` en producción y comprobar la portada de Palmarés, la edición de San Sebastián 2026 y sus enlaces a fichas internas.
 - [ ] Probar /aprender?lab=studio en Safari y móvil físico con WebGL 2, arrastre y exportación.
 - [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 21-01-2027. Para el 28-01 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1). Ideas que quedaron fuera el 12-12: Go West, Salomé (1923), El estudiante de Praga (1913), The Big Parade, The Crowd, Neighbors, Greed; libros: Motion Picture Problems (Seabury, 1929), Modern Photoplay Writing (Dimick, 1922); revistas: Exhibitors Herald 1920-21, Motion Picture News 1927 y 1929, Photoplay 1922 y 1924.
 - [ ] Gemini CLI: instalarlo, registrar ProjectHub con `npm run instalar -- --clientes gemini` y probar una tarea pequeña siguiendo docs/trabajar-con-gemini.md.
