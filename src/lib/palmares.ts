@@ -7,7 +7,7 @@ export type Festival = 'goya' | keyof typeof festivals;
 type Film = { title:string; id?:number|null; external?:string };
 type Entry = Candidate & { es?:string; external?: string; also?:Film[] };
 type Group = { key:string; section:string; name:string; entries:Entry[] };
-type DateInfo = { year:number; code:string; number:number; highlights:(Film & {
+type DateInfo = { source?:string; year:number; code:string; number:number; highlights:(Film & {
   credit:string; titles?:Partial<Record<Lang,string>> | null
 })[] };
 type CategoryInfo = { key:string; section:string; name:string; codes:string[] };
@@ -27,8 +27,54 @@ export async function groupsFor(f:Festival, code:string):Promise<Group[]> {
   return (await files['../data/international/'+f+'/'+code+'.json']()).groups;
 }
 
+// Cada premio usa el concurso del jurado que lo concede. Los premios de
+// trayectoria y los que cruzan varias secciones mantienen su propio palmarés.
+function competitionSection(festival: Festival, group: Group): string | undefined {
+  const {key,section} = group;
+  if (section === 'selection') return;
+  if (festival === 'sansebastian') {
+    if (/perla-del-cantabrico|nuevos-realizadores|primera-obra|documental-de-creacion|critica-internacional/.test(key)) return;
+    if (section === 'shorts') return 'selection-en-competition-courts';
+    return 'selection-en-competition';
+  }
+  if (festival !== 'cannes') return;
+  if (key.includes('un-certain-regard')) return 'selection-un-certain-regard';
+  if (/^(palme-d-or-du-court-metrage|mention-speciale-court-metrage)$/.test(key)) return 'selection-en-competition-courts';
+  if (/^prix-de-la-cinef$|^(premier|deuxieme|troisieme)-prix-de-la-cinef$/.test(key)) return 'selection-la-cinef';
+  if (/^(palme-d-or|grand-prix(?:-du-jury|-special-du-jury)?|prix-du-jury|prix-special(?:-du-jury)?|mention-speciale|prix-de-la-mise-en-scene|prix-du-scenario|prix-d-interpretation-(?:feminine|masculine)|prix-du-meilleur-second-role.*|meilleur-role-de-composition-.*)$/.test(key)) {
+    return 'selection-en-competition';
+  }
+}
+
+function competitionTitles(entry: Entry): Set<string> {
+  const clean = (title: string) => title.normalize('NFD').replace(/\p{M}/gu,'')
+    .toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  return new Set([entry.title, entry.es ?? ''].flatMap(title => title.split(/\s+\/\s+/))
+    .flatMap(title => [title, title.replace(/\s*\([^)]*\)/g,''), ...Array.from(title.matchAll(/\(([^)]+)\)/g), match => match[1])])
+    .map(clean).filter(Boolean));
+}
+
+export function groupsWithCompetition(festival: Festival, groups: Group[]): Group[] {
+  return groups.map(group => {
+    const selectionKey = competitionSection(festival, group);
+    if (!selectionKey) return group;
+    const selection = groups.find(candidate => candidate.key === selectionKey);
+    if (!selection) return group;
+    const winners = group.entries.filter(entry => entry.win);
+    const winnerTitles = new Set(winners.flatMap(entry => [...competitionTitles(entry)]));
+    const winnerIds = new Set(winners.map(entry => entry.id).filter(Boolean));
+    const nominees = selection.entries.filter(entry => !winnerIds.has(entry.id)
+      && ![...competitionTitles(entry)].some(title => winnerTitles.has(title)));
+    return { ...group, entries: [...group.entries, ...nominees] };
+  });
+}
+
 export function official(f:Festival, date:DateInfo, key:string) {
   if(f==='goya') return source(date.year,key as Category);
+  if(f==='sansebastian' && key.startsWith('selection-')) {
+    return 'https://www.sansebastianfestival.com/'+date.year+'/secciones_y_peliculas/8/es';
+  }
+  if(date.source) return date.source;
   // La Academia numera las URL por ceremonia, incluso las dos celebradas en 1930.
   if(f==='oscars') return 'https://www.oscars.org/oscars/ceremonies/'+(1928+date.number);
   return 'https://www.festival-cannes.com/retrospective/'+date.year+'/'+(key.startsWith('selection-')?'selection':'palmares')+'/';

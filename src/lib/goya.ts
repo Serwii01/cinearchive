@@ -15,7 +15,7 @@ export const categoryYears = (key: Category) => categories[key].slice().reverse(
 export const decade = (year: number) => Math.floor(year / 10) * 10;
 export const decades = (dates: number[]) => [...new Set(dates.map(decade))].sort((a,b) => b-a);
 export const prizePaths = [
-  'goya', 'oscars', 'cannes',
+  'goya', ...Object.keys(festivals),
   ...Object.entries(festivals).flatMap(([f,data])=>[
     ...data.editions.map(e=>f+'/'+e.code),
     ...data.categories.map(g=>f+'/category/'+g.key),
@@ -72,7 +72,7 @@ export async function searchPrizes(query: string, saved?: Map<number,string>) {
     const text = raw.slice(line,raw.indexOf('\t',line));
     if (matches(links.international[row++]) || text.includes(q)) {
       const [,fest,code,y,key,title,credit,won] = raw.slice(line,end<0?undefined:end).split('\t');
-      const festival = fest as 'oscars'|'cannes';
+      const festival = fest as keyof typeof festivals;
       others.push({festival,year:Number(y),key,title,credit,win:won.trimEnd()==='1',path:festival+'/'+code+'#'+key});
     }
     if (end < 0) break;

@@ -12,6 +12,7 @@ const cards = [
   { path: 'goya', key: 'goya', image: '/jVwvhKpw6a7c7JmHhMykKAn7buQ.jpg' },
   { path: 'oscars', key: 'oscar', image: '/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg' },
   { path: 'cannes', key: 'cannes', image: '/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg' },
+  { path: 'sansebastian', key: 'sansebastian', image: '/epTYWHgVYkDCMJnEMthaASNk1Hl.jpg' },
 ] as const;
 const q = (Astro.url.searchParams.get('q') ?? '').trim().slice(0,100);
 const matches = q ? await searchPrizes(q, await savedPrizeAliases().catch(() => undefined)) : [];
@@ -43,15 +44,15 @@ const pageLink = (n: number) => url() + '?q=' + encodeURIComponent(q) + '&page='
         {page<pages && <a href={pageLink(page+1)}>{t('pager.next')} →</a>}
       </nav>}
     </section>}
-    <div class="ruled ruled-slots border border-ink [--cols:1] md:[--cols:3]">
+    <div class="grid grid-cols-1 gap-y-7 pl-px sm:grid-cols-2 md:grid-cols-3">
       {cards.map(card => {
         const dates = archives[card.path].editions;
-        return <a href={url(card.path)} class="group bg-surface no-underline hover:bg-film-white">
+        return <a href={url(card.path)} class="group -ml-px border border-ink bg-surface no-underline hover:bg-film-white">
           <img class="aspect-video w-full border-b border-ink object-cover grayscale-[35%] group-hover:grayscale-0" alt="" src={backdropUrl(card.image,'w780')} />
           <div class="p-5">
             <span class="label">{dates.at(-1)?.year} – {dates[0].year}</span>
             <h2 class="my-2 text-headline-md text-ink">{t(`prize.${card.path}`)} →</h2>
-            <p class="text-body-md text-charcoal">{t(card.path==='cannes'?'prize.cannesIntro':'prize.browse')}</p>
+            <p class="text-body-md text-charcoal">{t(card.path==='cannes'?'prize.cannesIntro':card.path==='sansebastian'?'prize.sansebastianIntro':'prize.browse')}</p>
           </div>
         </a>;
       })}

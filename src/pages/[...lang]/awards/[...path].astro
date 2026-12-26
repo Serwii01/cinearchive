@@ -3,7 +3,7 @@ import { externalPath, iconSvg } from '../../../lib/ui/icons';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { normalizeLang, localizePath, useTranslations } from '../../../i18n/ui';
 import { creditText, prizePaths, decades, decade } from '../../../lib/goya';
-import { archives, groupsFor, prizeLabel, official, type Festival } from '../../../lib/palmares';
+import { archives, groupsFor, groupsWithCompetition, prizeLabel, official, type Festival } from '../../../lib/palmares';
 import { savedTitles, filmPathFor } from '../../../lib/filmlinks';
 import { posterUrl } from '../../../lib/tmdb';
 
@@ -19,6 +19,7 @@ const festival = path.split('/')[0] as Festival;
 const [,segment,category] = path.split('/');
 const goya = festival==='goya';
 const cannes = festival==='cannes';
+const sanSebastian = festival==='sansebastian';
 const {editions, categories} = archives[festival];
 const current = editions.find(e=>e.code===segment);
 const year = current?.year;
@@ -33,15 +34,16 @@ const ranges = decades(dates.map(e=>e.year));
 const requested = Number(Astro.url.searchParams.get('decade'));
 const active = year ? decade(year) : ranges.includes(requested) ? requested : ranges[0];
 const visible = dates.filter(e=>decade(e.year)===active);
-const groups = current ? (await groupsFor(festival,current.code)).map(g=>({...g,date:current})) :
-  category ? await Promise.all(visible.map(async date=>({...((await groupsFor(festival,date.code)).find(g=>g.key===category)!),date}))) : [];
+const editionGroups = async (code:string) => groupsWithCompetition(festival, await groupsFor(festival,code));
+const groups = current ? (await editionGroups(current.code)).map(g=>({...g,date:current})) :
+  category ? await Promise.all(visible.map(async date=>({...((await editionGroups(date.code)).find(g=>g.key===category)!),date}))) : [];
 const titles = await savedTitles(groups.length ? groups.flatMap(g=>g.entries.flatMap(e=>[e,...e.also??[]].map(m=>m.id??0))) :
   visible.flatMap(d=>d.highlights.map(w=>w.id??0)));
 const aliases: Record<number,string[]> = groups.length ? (await import('../../../data/prize-films.json')).default.aliases : {};
 const names = (e: { title: string; id?: number | null; es?: string }) =>
   [e.title, e.es, ...(e.id ? aliases[e.id] ?? [] : []), ...Object.values(titles.get(e.id ?? 0) ?? {})];
 const display = (e:{title:string;id?:number;es?:string}) => (e.id && titles.get(e.id)?.[lang]) || (lang==='es' && e.es) || e.title;
-const film = (e:{title:string;id?:number|null;external?:string}) => e.external ?? localizePath(lang, e.id ? filmPathFor(e.id,lang,titles,e.title) : 'search?q='+encodeURIComponent(e.title));
+const film = (e:{title:string;id?:number|null;external?:string}) => (!sanSebastian && e.external) || localizePath(lang, e.id ? filmPathFor(e.id,lang,titles,e.title) : 'search?q='+encodeURIComponent(sanSebastian ? e.title.split(' / ')[0] : e.title));
 const title = name + (current ? ' ' + dateLabel(current) : category ? ' · ' + label(category) : '');
 const pending = goya && year === 2027;
 const activeClass = (on: boolean) => 'chip' + (on ? ' selected' : '');
@@ -54,7 +56,7 @@ const expand = t(cannes?'prize.expand':'prize.open');
 const arrow = '<svg aria-hidden="true" class="prize-arrow"><use href="#prize-link"/></svg>';
 const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
 ---
-<BaseLayout title={title} description={title+' · '+t(cannes?'prize.cannesIntro':'prize.browse')}>
+<BaseLayout title={title} description={title+' · '+t(cannes?'prize.cannesIntro':sanSebastian?'prize.sansebastianIntro':'prize.browse')}>
   <section class="frame py-8 md:py-12">
     {groups.length > 0 && <svg width="0" height="0" class="absolute" aria-hidden="true">
       <symbol id="prize-link" viewBox="0 0 24 24">
@@ -92,7 +94,7 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
         <div>{d.highlights.length ? d.highlights.map(w=><div class="grid gap-x-4 sm:grid-cols-[2fr_1fr]">
           <h2 class="text-headline-md"><a href={film({...w,title:w.titles?.[lang]??w.title})}>{w.titles?.[lang]??w.title}</a></h2>
           <span class="text-body-md">{w.credit}</span>
-        </div>) : <a href={link(festival+'/'+d.code)}>{t(d.year===1968?'prize.interrupted':'prize.winners')}</a>}</div>
+        </div>) : <a href={link(festival+'/'+d.code)}>{t(cannes && d.year===1968?'prize.interrupted':'prize.winners')}</a>}</div>
       </div>)}
     </div>}
     {current && <div class="mt-4 flex flex-wrap items-center justify-between gap-4 border-y border-ink py-3">
@@ -143,7 +145,7 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
               {e.poster && <img loading="lazy" width="56" height="84" class="w-14 shrink-0" alt="" src={posterUrl(e.poster,'w154')} />}
               <div class="min-w-0 break-words">
                 {e.win && <span class="label mb-1 inline-block bg-ochre px-2 py-1 text-ink">{t('prize.winner')}</span>}
-                {e.title && <a class="block text-headline-md" href={film(e)}>{display(e)} <Fragment set:html={e.id || e.external ? arrow : iconSvg('search')} /></a>}
+                {e.title && <a class="block text-headline-md" href={film(e)}>{display(e)} <Fragment set:html={e.id || (!sanSebastian && e.external) ? arrow : iconSvg('search')} /></a>}
                 {e.also?.map(m=><a class="block text-headline-md" href={film(m)}>{m.title} <Fragment set:html={arrow} /></a>)}
                 <p class="text-body-md text-charcoal">{creditText(e.credit,lang)}</p>
               </div>
@@ -164,7 +166,6 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
   .selected, .chip:hover { background:var(--c-ink); color:var(--c-background,white) }
   .tab { padding:.75rem 0; text-decoration:none; border-bottom:4px solid transparent }
   .tab:hover, .current { border-color:var(--c-ochre) }
-  .entry[hidden] { display:none }
   .result { scroll-margin-top: 6rem; overflow-wrap:anywhere }
   @media (max-width: 639px) {
     .chip { font-size:.75rem; padding:.55rem .45rem }
@@ -217,12 +218,9 @@ const filterLabel = t(cannes?'prize.filterAll':'prize.filter');
   function apply() {
     const q = slugify(field?.value ?? '');
     rows.forEach((r,i)=>{
-      const all = !q || slugify([r.dataset.year,r.dataset.label].join(' ')).includes(q);
-      let matched = false;
-      r.querySelectorAll<HTMLElement>('.entry').forEach(e=>{
-        e.hidden = !all && !slugify(e.dataset.original+' '+e.textContent).includes(q);
-        if (!e.hidden) matched=true;
-      });
+      const matched = !q || slugify([r.dataset.year,r.dataset.label].join(' ')).includes(q)
+        || Array.from(r.querySelectorAll<HTMLElement>('.entry'))
+          .some(e=>slugify(e.dataset.original+' '+e.textContent).includes(q));
       r.hidden = (!!filter && filter!==r.dataset.section) || !matched;
       r.open = q ? !r.hidden : initial[i];
     });

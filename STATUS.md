@@ -3,6 +3,16 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 26-12-2026 · Festival de San Sebastián en palmares-san-sebastian
+- Revisado el Palmarés en producción. La página ofrecía Goya, Óscar y Cannes.
+- Incorporadas las 74 ediciones de San Sebastián (1953–2026) al explorador por edición, década y categoría y al buscador, con enlaces al archivo oficial.
+- Se conservan las denominaciones históricas, los empates y los premios extraoficiales de las ediciones no competitivas de 1980 a 1984. Cobertura centrada en los premios de la Sección Oficial.
+- Contrastados con TMDB 470 de 552 registros para enlazar a fichas internas. Los demás abren el buscador de Cine Archive. La fuente oficial sigue accesible por edición.
+- La portada de Palmarés muestra tres tarjetas por fila en escritorio, juntas dentro de cada fila y con separación vertical entre filas. Los premios del jurado muestran junto a los galardonados la competición oficial correspondiente, incluidos los cortometrajes documentados. El filtro conserva todas las películas de cada categoría visible.
+
+### 24-12-2026 · Migración a CachyOS
+- Los cambios locales quedaron guardados en el respaldo `063e07d`. La revisión del Palmarés partió de esa copia.
+
 ### 22-12-2026 · Filmoteca, palmarés y móvil en codex/filmoteca-palmares-movil
 Sergio autorizó integrar en main. Despliegue manual tras la CI. El índice A–Z y los sitemaps de fichas y personas renuevan los resultados a demanda tras seis horas, conservando el anterior durante la consulta. Sin resultado previo, los sitemaps devuelven 503 si falla la base. El primer acceso tras reiniciar todavía espera a PostgreSQL. Falta medirlo en el VPS tras desplegar.
 Las ganadoras de cualquier categoría con sinopsis pueden indexarse. Siguen el límite de 2.500 fichas y las exclusiones de adultos. Tras actualizar los Goya, Óscar, Cannes o los títulos del banco de juegos, ejecutar node scripts/build-international.mjs para sincronizar también prize-winners.json y prize-films.json. El buscador cruza títulos por ID y aprovecha las traducciones guardadas. En Chrome local se comprobaron los cinco idiomas y los filtros de Cine abierto al girar el móvil. Consulta de selección probada con datos temporales en PostgreSQL. npm run comprobar en verde con 1.019 pruebas.

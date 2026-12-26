@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { archives, groupsFor, official, prizeLabel } from '../src/lib/palmares';
+import { archives, groupsFor, groupsWithCompetition, official, prizeLabel } from '../src/lib/palmares';
 import { prizePaths, searchPrizes } from '../src/lib/goya';
+import festivals from '../src/data/festivals.json';
 import links from '../src/data/prize-films.json';
 import winners from '../src/data/prize-winners.json';
 import raw from '../src/data/palmares.txt?raw';
@@ -30,7 +31,8 @@ describe('Palmarés internacional',()=>{
   }
   it('sincroniza los enlaces y los premios con todas las ediciones', async () => {
     const ids = new Set<number>();
-    for (const f of ['goya','oscars','cannes'] as const) {
+    let offset = 0;
+    for (const f of ['goya', ...Object.keys(festivals) as (keyof typeof festivals)[]] as const) {
       const expected = [];
       const dates = archives[f].editions.slice();
       if (f === 'goya') dates.reverse();
@@ -39,11 +41,31 @@ describe('Palmarés internacional',()=>{
         expected.push(films.length>1 ? films : films[0] ?? 0);
         if (e.win) films.forEach(id=>ids.add(id));
       }
-      const offset = f==='cannes' ? links.international.length-expected.length : 0;
       expect(f==='goya' ? links.goya : links.international.slice(offset,offset+expected.length)).toEqual(expected);
+      if (f !== 'goya') offset += expected.length;
     }
+    expect(offset).toBe(links.international.length);
     expect(new Set(winners)).toEqual(ids);
   },20000);
+  it('recorre las 74 ediciones de San Sebastián y conserva los premios compartidos', async () => {
+    const { editions } = archives.sansebastian;
+    expect(editions.map(e => e.year)).toEqual(Array.from({ length: 74 }, (_, i) => 2026 - i));
+    for (const date of editions) {
+      expect(prizePaths).toContain('sansebastian/' + date.code);
+      expect(official('sansebastian', date, '')).toContain('/' + date.year + '/');
+      const groups = await groupsFor('sansebastian', date.code);
+      expect(groups.length).toBeGreaterThan(0);
+      expect(groups.every(g => g.entries.length && g.entries.every(e => e.win === (g.section !== 'selection') && e.title))).toBe(true);
+    }
+    const shared = (await groupsFor('sansebastian', '1965')).find(g => g.key === 'concha-de-oro');
+    expect(shared?.entries.map(e => e.title)).toEqual(['Mirage', 'Zlatá reneta']);
+    const hits = await searchPrizes('Tender Loving Care');
+    expect(hits.filter(e => e.festival === 'sansebastian' && e.win)).toHaveLength(3);
+    const competition = (await groupsFor('sansebastian', '2026')).find(g => g.key === 'selection-en-competition');
+    const goldenShell = groupsWithCompetition('sansebastian', await groupsFor('sansebastian', '2026')).find(g => g.key === 'concha-de-oro');
+    expect(goldenShell?.entries).toHaveLength(competition?.entries.length ?? 0);
+    expect(goldenShell?.entries.filter(e => e.win).map(e => e.id)).toEqual([1370191]);
+  });
   it('busca títulos en varios idiomas sin duplicar candidaturas', async () => {
     for (const [title,original] of [['Pecadores','Sinners'],['Cadena perpetua','The Shawshank Redemption'],
       ['Biziarteko Espetxea','The Shawshank Redemption'],['Tauró','Jaws']]) {
