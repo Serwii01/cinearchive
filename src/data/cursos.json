@@ -1,0 +1,582 @@
+{
+  "es": {
+    "documentary": {
+      "project": "Cuenta cómo despierta un mercado antes de que llegue la primera clienta. Busca un gesto que se repita y un sonido que anuncie la apertura.",
+      "lessons": [
+        {
+          "title": "Una esquina, dos miradas",
+          "text": "Desde la acera, la persiana que sube abre una tienda. Desde dentro, la luz descubre las manos que llevan horas trabajando. La posición de cámara decide qué parte del trabajo queda fuera.",
+          "practice": "Dibuja los dos encuadres. Deja un borde de la persiana en ambos para que podamos reconocer el lugar.",
+          "question": "Quieres mostrar la preparación que el público no ve. ¿Dónde esperas?",
+          "options": [
+            "En la acera al abrir",
+            "Dentro, antes de abrir"
+          ],
+          "why": "Desde dentro puedes observar lo que sucede antes de que se levante la persiana. La calle da contexto, pero llega tarde para esa acción."
+        },
+        {
+          "title": "Entrevistar sin dictar",
+          "text": "«¿Te da pena que cierre?» ya propone una emoción. Una pregunta sobre una rutina devuelve a la persona el control del relato. Antes de grabar, acordad qué se podrá mostrar y dónde.",
+          "practice": "Pide que te enseñen la primera tarea del día. Espera al final del gesto antes de preguntar por qué se hace así.",
+          "question": "¿Qué pregunta puede llevarte a una escena concreta?",
+          "options": [
+            "¿Qué haces con la primera caja que llega?",
+            "¿Es un trabajo muy duro?"
+          ],
+          "why": "La primera invita a demostrar una acción. La segunda admite un sí o un no y anticipa el juicio de quien entrevista."
+        },
+        {
+          "title": "Unir dos espacios",
+          "text": "Graba un rato de ambiente sin hablar ni mover el equipo. Si el traqueteo del carro empieza sobre el pasillo vacío y continúa cuando vemos las ruedas, el oído une los dos planos.",
+          "practice": "Prueba el corte con el carro antes y después de verlo. Anota en qué segundo imaginas su llegada.",
+          "question": "¿Cómo anticipas la llegada sin mostrar antes el carro?",
+          "options": [
+            "Cortando antes al detalle de la rueda",
+            "Adelantando el sonido de las ruedas"
+          ],
+          "why": "El sonido anticipado crea una expectativa mientras la imagen todavía muestra el pasillo."
+        }
+      ]
+    },
+    "actors": {
+      "project": "Dos hermanas se disputan una llave. Dirige dos versiones del mismo intercambio sin cambiar las palabras. Decide en qué gesto cambia el poder.",
+      "lessons": [
+        {
+          "title": "Dar una acción",
+          "text": "«Estás nerviosa» describe un estado. «Esconde la llave antes de que mire» ofrece un objetivo, una dificultad y un límite de tiempo. Cada intérprete puede resolverlo de otra manera.",
+          "practice": "Ensaya una entrega y una ocultación. Mantén la cámara fija y observa dónde se detiene la mano.",
+          "question": "¿Qué indicación permite comprobar si se logró el objetivo?",
+          "options": [
+            "Impide que vea la llave",
+            "Siente más tensión"
+          ],
+          "why": "Podemos ver si la otra persona descubre la llave. La tensión puede aparecer al intentar evitarlo."
+        },
+        {
+          "title": "Dirigir la mirada",
+          "text": "Un giro de ojos antes de entregar la llave puede delatar una duda. Después de entregarla puede pedir aprobación. La marca del suelo fija el lugar, pero el momento de mirar crea la relación.",
+          "practice": "Coloca a dos figuras frente a frente. En una segunda marca, gira solo la cabeza de una hacia la puerta.",
+          "question": "Quieres aislar el efecto de la mirada. ¿Qué mantienes fijo?",
+          "options": [
+            "La mirada y cambias la distancia",
+            "La cámara y las posiciones"
+          ],
+          "why": "Al mantener encuadre y posiciones puedes atribuir la nueva lectura al giro de cabeza."
+        },
+        {
+          "title": "El gesto entre tomas",
+          "text": "Al cortar de un plano de dos a un detalle, el espectador sigue la trayectoria de la mano. Si cambia de dirección o de mano sin motivo, una entrega puede parecer una retirada.",
+          "practice": "Anota mano, altura y momento de contacto en cada toma. Corta primero durante el gesto y luego después.",
+          "question": "La llave pasa a la mano derecha en el general. ¿Qué detalle mantiene la continuidad?",
+          "options": [
+            "La misma mano antes de empezar otra vez",
+            "La misma mano completando el recorrido"
+          ],
+          "why": "El segundo plano debe continuar la fase del gesto. Repetir el inicio introduce un salto atrás."
+        }
+      ]
+    },
+    "archive": {
+      "project": "Construye una secuencia sobre un cambio de turno. Distingue lo que muestra la imagen, lo que cuenta una voz y lo que aún desconoces. Anota fuente, fecha y permiso de uso.",
+      "lessons": [
+        {
+          "title": "Reconstruir la procedencia",
+          "text": "Una copia titulada «Huelga, 1932» puede llevar un rótulo añadido décadas después. Separa la descripción visible de los datos del catálogo. Conserva el identificador de la copia y registra las dudas.",
+          "practice": "Elige una imagen con permiso de uso. Escribe dos líneas, una de observación y otra de atribución con su fuente.",
+          "question": "Solo ves personas ante una verja. ¿Qué puedes afirmar sin otra fuente?",
+          "options": [
+            "Que empieza una huelga",
+            "Que hay personas ante una verja"
+          ],
+          "why": "El motivo de la reunión necesita otra prueba. Un título heredado es una pista que conviene contrastar."
+        },
+        {
+          "title": "El corte fabrica causas",
+          "text": "Un plano de una máquina parada seguido de una multitud sugiere que las personas la detuvieron. Si las tomas proceden de años distintos, el montaje puede inventar un vínculo histórico.",
+          "practice": "Invierte los planos y marca el año de cada uno. Escribe qué relación sugiere cada orden y qué documentos la respaldan.",
+          "question": "¿Cómo comparas dos épocas sin fingir que son el mismo día?",
+          "options": [
+            "Igualando el grano y ocultando los cortes",
+            "Mostrando lugar y fecha de cada fragmento"
+          ],
+          "why": "Fechar los fragmentos permite comparar sin convertir una semejanza visual en continuidad temporal."
+        },
+        {
+          "title": "Una voz de otra época",
+          "text": "Una entrevista de hoy sobre imágenes mudas pertenece a dos tiempos. Identificar cuándo se recogió la voz permite escuchar el recuerdo sin confundirlo con sonido directo.",
+          "practice": "Redacta el crédito de la entrevista y otro para los efectos recreados. Prueba primero la imagen en silencio.",
+          "question": "¿Cómo presentarías unos pasos grabados hoy para una película muda?",
+          "options": [
+            "Como recreación sonora en los créditos",
+            "Como ambiente original de la fábrica"
+          ],
+          "why": "El crédito distingue una decisión expresiva actual de una huella sonora del rodaje."
+        }
+      ]
+    }
+  },
+  "en": {
+    "documentary": {
+      "project": "Show a market waking up before the first customer arrives. Find a repeated gesture and a sound that signals opening time.",
+      "lessons": [
+        {
+          "title": "Two sides of a street",
+          "text": "From outside, a rising shutter opens a shop. From inside, light reveals hands already at work. Camera position determines whose labour stays out of sight.",
+          "practice": "Sketch both views. Keep one edge of the shutter in both to establish the place.",
+          "question": "Where can you film the preparation customers miss?",
+          "options": [
+            "Outside at opening time",
+            "Inside before opening"
+          ],
+          "why": "The inside view shows the work before the shutter rises. The street gives context but misses the action."
+        },
+        {
+          "title": "Interview without leading",
+          "text": "“Are you sad it’s closing?” suggests a feeling. A question about routine gives the speaker control. Agree on what can be shown and where before recording.",
+          "practice": "Ask to see the first task of the day. Wait until the gesture ends before asking why.",
+          "question": "Which question could lead to a scene?",
+          "options": [
+            "What do you do with the first crate?",
+            "Is the job very hard?"
+          ],
+          "why": "The first invites a demonstration. The second suggests a judgement and invites a yes or no."
+        },
+        {
+          "title": "Connect two spaces",
+          "text": "Record room tone without speaking or moving. Start the rattle over an empty aisle and carry it into a shot of wheels. Sound connects the spaces.",
+          "practice": "Try the cart sound before and after the cut. Note when you expect its arrival.",
+          "question": "How can you anticipate the cart without showing it?",
+          "options": [
+            "Cut to the wheel earlier",
+            "Bring in the wheel sound earlier"
+          ],
+          "why": "Early sound creates expectation while the aisle is still empty."
+        }
+      ]
+    },
+    "actors": {
+      "project": "Two sisters want the same key. Direct the exchange twice without changing the words. Find the gesture that shifts power.",
+      "lessons": [
+        {
+          "title": "Give an action",
+          "text": "“You’re nervous” names a state. “Hide the key before she looks” gives a goal, an obstacle and a deadline. Each performer can solve it differently.",
+          "practice": "Rehearse giving and hiding the key. Keep the camera still and follow the hand.",
+          "question": "Which direction has an observable outcome?",
+          "options": [
+            "Keep her from seeing the key",
+            "Feel more tension"
+          ],
+          "why": "We can tell whether the key stays hidden. Tension can emerge from the attempt."
+        },
+        {
+          "title": "Direct the gaze",
+          "text": "A glance before handing over the key can suggest doubt. Afterwards it can seek approval. Floor marks fix positions but timing creates a relationship.",
+          "practice": "Place two figures opposite each other. At the second mark turn only one head towards the door.",
+          "question": "To isolate the effect of a glance, what stays fixed?",
+          "options": [
+            "The gaze while distance changes",
+            "The camera and positions"
+          ],
+          "why": "Keeping the frame and positions constant isolates the head turn."
+        },
+        {
+          "title": "Match a gesture",
+          "text": "When cutting from a two-shot to a detail, viewers track the hand. Changing direction abruptly may turn a gift into a withdrawal.",
+          "practice": "Note the hand, height and point of contact. Cut during the gesture and after it.",
+          "question": "The key reaches the right hand in the wide shot. Which detail matches?",
+          "options": [
+            "The same hand starting again",
+            "The same hand finishing the motion"
+          ],
+          "why": "Continue the phase of movement. Repeating the start jumps backwards."
+        }
+      ]
+    },
+    "archive": {
+      "project": "Build a shift change from three shots. Separate what is visible, what a voice recalls and what is unknown. Record sources, dates and permissions.",
+      "lessons": [
+        {
+          "title": "Trace the source",
+          "text": "A copy labelled “Strike, 1932” may have been titled decades later. Separate visible details from catalogue claims. Record the copy identifier and uncertainties.",
+          "practice": "Choose an image you may use. Write an observation and a separate attribution with its source.",
+          "question": "You only see people at a gate. What can you say?",
+          "options": [
+            "A strike is starting",
+            "People are standing at a gate"
+          ],
+          "why": "The reason requires further evidence. An inherited caption is a lead to check."
+        },
+        {
+          "title": "Cuts imply causes",
+          "text": "A stopped machine followed by a crowd suggests they stopped it. If the shots are years apart, editing can invent a historical link.",
+          "practice": "Reverse the shots and date them. Describe each implied relationship and its evidence.",
+          "question": "How can you compare periods without implying one day?",
+          "options": [
+            "Match grain and hide the cuts",
+            "Label each place and date"
+          ],
+          "why": "Dating the shots allows comparison without implying temporal continuity."
+        },
+        {
+          "title": "A later voice",
+          "text": "A present-day interview over silent footage combines two periods. Dating the voice separates recollection from location sound.",
+          "practice": "Credit the interview and recreated effects separately. Watch in silence first.",
+          "question": "How should new footsteps over silent footage be credited?",
+          "options": [
+            "Recreated sound",
+            "Original factory ambience"
+          ],
+          "why": "Credits distinguish a new expressive choice from evidence of the original shoot."
+        }
+      ]
+    }
+  },
+  "gl": {
+    "documentary": {
+      "project": "Conta como esperta un mercado antes da primeira clienta. Busca un xesto repetido e un son que anuncie a apertura.",
+      "lessons": [
+        {
+          "title": "Dous puntos de vista",
+          "text": "Dende a rúa, a persiana abre unha tenda. Dende dentro, a luz revela mans que levan horas traballando. A posición da cámara decide que traballo queda fóra.",
+          "practice": "Debuxa as dúas vistas. Conserva un bordo da persiana para recoñecer o lugar.",
+          "question": "Onde verás a preparación que o público perde?",
+          "options": [
+            "Na rúa ao abrir",
+            "Dentro antes de abrir"
+          ],
+          "why": "Dende dentro ves o traballo anterior á apertura. A rúa dá contexto pero chega tarde."
+        },
+        {
+          "title": "Entrevistar sen ditar",
+          "text": "«Dáche pena que peche?» suxire unha emoción. Preguntar pola rutina deixa falar á persoa. Acordade antes que se poderá mostrar e onde.",
+          "practice": "Pide ver a primeira tarefa do día. Agarda ao final do xesto para preguntar por que.",
+          "question": "Que pregunta leva a unha escena concreta?",
+          "options": [
+            "Que fas coa primeira caixa?",
+            "É moi duro o traballo?"
+          ],
+          "why": "A primeira convida a mostrar unha acción. A segunda suxire un xuízo e admite un si ou un non."
+        },
+        {
+          "title": "Unir espazos",
+          "text": "Grava ambiente sen falar nin moverte. Se o carro soa no corredor baleiro e segue no plano das rodas, o oído une as imaxes.",
+          "practice": "Proba o son antes e despois do corte. Anota cando imaxinas a chegada.",
+          "question": "Como anticipas o carro sen amosalo?",
+          "options": [
+            "Cortando antes á roda",
+            "Adiantando o son das rodas"
+          ],
+          "why": "O son crea unha expectativa mentres o corredor segue baleiro."
+        }
+      ]
+    },
+    "actors": {
+      "project": "Dúas irmás disputan unha chave. Dirixe dúas versións sen cambiar as palabras. Busca o xesto que cambia o poder.",
+      "lessons": [
+        {
+          "title": "Dar unha acción",
+          "text": "«Estás nerviosa» describe un estado. «Agocha a chave antes de que mire» dá un obxectivo, unha dificultade e un prazo. Cada intérprete pode resolvelo ao seu xeito.",
+          "practice": "Ensaia entregar e agochar a chave. Mantén a cámara fixa e observa a man.",
+          "question": "Que indicación ten un resultado visible?",
+          "options": [
+            "Impide que vexa a chave",
+            "Sente máis tensión"
+          ],
+          "why": "Podemos ver se descobre a chave. A tensión pode xurdir do intento."
+        },
+        {
+          "title": "Dirixir a mirada",
+          "text": "Unha ollada antes da entrega suxire dúbida. Despois pode pedir aprobación. A marca fixa o lugar, o momento de mirar crea a relación.",
+          "practice": "Pon dúas figuras fronte a fronte. Na segunda marca xira só unha cabeza cara á porta.",
+          "question": "Para illar o efecto da mirada, que mantés fixo?",
+          "options": [
+            "A mirada mentres cambias a distancia",
+            "A cámara e as posicións"
+          ],
+          "why": "Conservar encadre e posicións permite atribuír o cambio ao xiro."
+        },
+        {
+          "title": "O xesto entre tomas",
+          "text": "Ao pasar dun plano de dúas persoas a un detalle seguimos a man. Un cambio brusco de dirección pode converter unha entrega nunha retirada.",
+          "practice": "Anota man, altura e contacto. Corta durante o xesto e despois.",
+          "question": "A chave pasa á man dereita. Que detalle mantén a continuidade?",
+          "options": [
+            "A mesma man empezando de novo",
+            "A mesma man completando o percorrido"
+          ],
+          "why": "Cómpre continuar a fase do xesto. Repetir o inicio fai retroceder o tempo."
+        }
+      ]
+    },
+    "archive": {
+      "project": "Monta un cambio de quenda. Distingue o visible, o lembrado e o descoñecido. Anota fonte, data e permiso.",
+      "lessons": [
+        {
+          "title": "Rastrexar a orixe",
+          "text": "Unha copia titulada «Folga, 1932» pode levar un rótulo posterior. Separa o visible do catálogo e anota a referencia da copia e as dúbidas.",
+          "practice": "Escolle unha imaxe con permiso. Escribe unha observación e unha atribución coa fonte.",
+          "question": "Só ves xente ante unha cancela. Que podes afirmar?",
+          "options": [
+            "Comeza unha folga",
+            "Hai xente ante unha cancela"
+          ],
+          "why": "O motivo require outra proba. Un rótulo herdado é unha pista que contrastar."
+        },
+        {
+          "title": "O corte crea causas",
+          "text": "Unha máquina parada seguida dunha multitude suxire que a xente a detivo. Se son anos distintos, a montaxe pode inventar un vínculo histórico.",
+          "practice": "Inverte os planos e indica os anos. Describe cada relación e as probas.",
+          "question": "Como comparas épocas sen simular un mesmo día?",
+          "options": [
+            "Igualando o gran e ocultando os cortes",
+            "Indicando lugar e data de cada plano"
+          ],
+          "why": "As datas permiten comparar sen crear continuidade temporal."
+        },
+        {
+          "title": "Unha voz posterior",
+          "text": "Unha entrevista actual sobre cinema mudo une dous tempos. Datar a voz separa a lembranza do son directo.",
+          "practice": "Acredita por separado entrevista e efectos recreados. Mira primeiro en silencio.",
+          "question": "Como acreditas pasos gravados hoxe sobre cinema mudo?",
+          "options": [
+            "Como recreación sonora",
+            "Como ambiente orixinal da fábrica"
+          ],
+          "why": "O crédito distingue unha decisión actual dunha pegada sonora da rodaxe."
+        }
+      ]
+    }
+  },
+  "eu": {
+    "documentary": {
+      "project": "Erakutsi nola esnatzen den azoka lehen bezeroa heldu aurretik. Bilatu keinu errepikatu bat eta irekiera iragartzen duen hots bat.",
+      "lessons": [
+        {
+          "title": "Bi ikuspegi",
+          "text": "Kaletik, pertsianak denda irekitzen du. Barrutik, argiak dagoeneko lanean ari diren eskuak erakusten ditu. Kameraren kokapenak erabakitzen du zer lan geratzen den kanpoan.",
+          "practice": "Marraztu bi ikuspegiak. Utzi pertsianaren ertz bat bietan tokia ezagutzeko.",
+          "question": "Non ikusiko duzu bezeroek galtzen duten prestaketa?",
+          "options": [
+            "Kalean irekitzean",
+            "Barruan ireki aurretik"
+          ],
+          "why": "Barrutik aurreko lana ikusiko duzu. Kaleak testuingurua ematen du baina berandu dator."
+        },
+        {
+          "title": "Elkarrizketa irekia",
+          "text": "«Pena ematen dizu ixteak?» galderak emozioa iradokitzen du. Egunerokoari buruz galdetzeak hitza ematen dio pertsonari. Adostu zer erakutsi eta non grabatu aurretik.",
+          "practice": "Eskatu eguneko lehen lana erakusteko. Itxaron keinua amaitu arte zergatia galdetzeko.",
+          "question": "Zein galderak ekar dezake eszena zehatz bat?",
+          "options": [
+            "Zer egiten duzu lehen kutxarekin?",
+            "Oso gogorra da lana?"
+          ],
+          "why": "Lehenak ekintza erakustera gonbidatzen du. Bigarrenak iritzia iradokitzen du eta baietz edo ezetz erantzun daiteke."
+        },
+        {
+          "title": "Bi espazio lotu",
+          "text": "Grabatu giroa hitz egin edo mugitu gabe. Gurdiaren hotsa korridore hutsean hasi eta gurpilen planoan jarraituz gero, belarriak bi irudiak lotzen ditu.",
+          "practice": "Probatu hotsa ebakiaren aurretik eta ondoren. Idatzi noiz espero duzun gurdia.",
+          "question": "Nola iragarri gurdia erakutsi gabe?",
+          "options": [
+            "Gurpila lehenago erakutsiz",
+            "Gurpilen hotsa aurreratuz"
+          ],
+          "why": "Hotsak itxaropena sortzen du korridorea hutsik dagoenean."
+        }
+      ]
+    },
+    "actors": {
+      "project": "Bi ahizpak giltza bera nahi dute. Zuzendu bi bertsio hitzak aldatu gabe. Bilatu boterea aldatzen duen keinua.",
+      "lessons": [
+        {
+          "title": "Ekintza bat eman",
+          "text": "«Urduri zaude» egoera bat da. «Ezkutatu giltza begiratu aurretik» helburua, oztopoa eta epea dira. Antzezle bakoitzak bere modura egin dezake.",
+          "practice": "Entseatu giltza ematea eta ezkutatzea. Kamera geldirik utzi eta eskua behatu.",
+          "question": "Zein aginduk du emaitza ikusgaia?",
+          "options": [
+            "Ez utzi giltza ikusten",
+            "Sentitu tentsio handiagoa"
+          ],
+          "why": "Giltza aurkitu duen ikus dezakegu. Tentsioa saiakeratik sor daiteke."
+        },
+        {
+          "title": "Begirada zuzendu",
+          "text": "Giltza eman aurreko begiradak zalantza iradoki dezake. Ondoren onespena eska dezake. Markak tokia finkatzen du, uneak harremana sortzen du.",
+          "practice": "Jarri bi pertsona aurrez aurre. Bigarren markan buru bakarra biratu aterantz.",
+          "question": "Begiradaren eragina bereizteko, zer mantendu?",
+          "options": [
+            "Begirada, distantzia aldatuz",
+            "Kamera eta posizioak"
+          ],
+          "why": "Enkoadraketa eta posizioak mantenduz gero buruaren bira bereiz dezakegu."
+        },
+        {
+          "title": "Keinuaren jarraitutasuna",
+          "text": "Bi pertsonen planotik xehetasunera igarotzean eskuari jarraitzen diogu. Noranzkoa bat-batean aldatzeak ematea kentzea bihur dezake.",
+          "practice": "Idatzi eskua, altuera eta kontaktua. Ebaki keinuan eta ondoren.",
+          "question": "Giltza eskuin eskura doa. Zein xehetasunek mantentzen du jarraitutasuna?",
+          "options": [
+            "Esku bera berriro hastea",
+            "Esku berak bidea amaitzea"
+          ],
+          "why": "Keinuaren faseari jarraitu behar zaio. Hasiera errepikatzeak denboran atzera egiten du."
+        }
+      ]
+    },
+    "archive": {
+      "project": "Muntatu txanda aldaketa bat. Bereizi ikusten dena, oroitzapena eta ezezaguna. Idatzi iturria, data eta baimena.",
+      "lessons": [
+        {
+          "title": "Jatorria bilatu",
+          "text": "«Greba, 1932» izeneko kopiak geroagoko titulua izan dezake. Bereizi ikusitakoa eta katalogoa. Idatzi kopiaren erreferentzia eta zalantzak.",
+          "practice": "Aukeratu erabiltzeko baimena duen irudia. Idatzi behaketa eta iturria bereizita.",
+          "question": "Jendea ate baten aurrean besterik ez duzu ikusten. Zer dakizu?",
+          "options": [
+            "Greba hasi da",
+            "Jendea dago atearen aurrean"
+          ],
+          "why": "Arrazoiak beste froga bat behar du. Jasotako titulua egiaztatu behar da."
+        },
+        {
+          "title": "Ebakiak kausak sortzen ditu",
+          "text": "Makina geldi baten ondoren jendetza ikusteak haiek gelditu dutela iradokitzen du. Urteak ezberdinak badira, muntaketak lotura historikoa asma dezake.",
+          "practice": "Alderantzikatu planoak eta jarri urteak. Azaldu lotura bakoitza eta frogak.",
+          "question": "Nola alderatu garaiak egun bera direla iradoki gabe?",
+          "options": [
+            "Alea berdinduz eta ebakiak ezkutatuz",
+            "Plano bakoitzaren lekua eta data erakutsiz"
+          ],
+          "why": "Datek alderatzeko aukera ematen dute denboran jarraitutasunik sortu gabe."
+        },
+        {
+          "title": "Geroagoko ahotsa",
+          "text": "Gaurko elkarrizketak irudi mutuen gainean bi garai biltzen ditu. Ahotsaren datak oroitzapena zuzeneko soinutik bereizten du.",
+          "practice": "Aipatu elkarrizketa eta birsortutako efektuak bereizita. Begiratu lehenik isilik.",
+          "question": "Nola aurkeztu gaur grabatutako urratsak film mutu batean?",
+          "options": [
+            "Soinu birsorkuntza gisa",
+            "Fabrikako jatorrizko giro gisa"
+          ],
+          "why": "Kredituek gaurko erabakia filmaketaren aztarnatik bereizten dute."
+        }
+      ]
+    }
+  },
+  "ca": {
+    "documentary": {
+      "project": "Explica com es desperta un mercat abans de la primera clienta. Busca un gest repetit i un so que anunciï l’obertura.",
+      "lessons": [
+        {
+          "title": "Dos punts de vista",
+          "text": "Des del carrer, la persiana obre una botiga. Des de dins, la llum revela mans que fa hores que treballen. La càmera decideix quina feina queda fora.",
+          "practice": "Dibuixa les dues vistes. Conserva una vora de la persiana per reconèixer el lloc.",
+          "question": "On veuràs la preparació que el públic es perd?",
+          "options": [
+            "Al carrer quan obren",
+            "A dins abans d’obrir"
+          ],
+          "why": "Des de dins veus la feina prèvia. El carrer dona context però arriba tard."
+        },
+        {
+          "title": "Entrevistar sense dictar",
+          "text": "«Et sap greu que tanqui?» suggereix una emoció. Preguntar per la rutina dona veu a la persona. Acordeu abans què es podrà mostrar i on.",
+          "practice": "Demana veure la primera tasca del dia. Espera al final del gest per preguntar per què.",
+          "question": "Quina pregunta pot portar a una escena concreta?",
+          "options": [
+            "Què fas amb la primera caixa?",
+            "És molt dura la feina?"
+          ],
+          "why": "La primera convida a ensenyar una acció. La segona suggereix un judici i admet un sí o un no."
+        },
+        {
+          "title": "Unir espais",
+          "text": "Grava ambient sense parlar ni moure’t. Si el carro sona al passadís buit i continua al pla de les rodes, l’oïda uneix les imatges.",
+          "practice": "Prova el so abans i després del tall. Anota quan imagines l’arribada.",
+          "question": "Com anticipes el carro sense mostrar-lo?",
+          "options": [
+            "Tallant abans a la roda",
+            "Avançant el so de les rodes"
+          ],
+          "why": "El so crea una expectativa mentre el passadís encara és buit."
+        }
+      ]
+    },
+    "actors": {
+      "project": "Dues germanes es disputen una clau. Dirigeix dues versions sense canviar les paraules. Busca el gest que canvia el poder.",
+      "lessons": [
+        {
+          "title": "Donar una acció",
+          "text": "«Estàs nerviosa» descriu un estat. «Amaga la clau abans que miri» dona un objectiu, un obstacle i un termini. Cada intèrpret pot resoldre-ho a la seva manera.",
+          "practice": "Assaja donar i amagar la clau. Mantén la càmera fixa i observa la mà.",
+          "question": "Quina indicació té un resultat visible?",
+          "options": [
+            "Evita que vegi la clau",
+            "Sent més tensió"
+          ],
+          "why": "Podem veure si descobreix la clau. La tensió pot sorgir de l’intent."
+        },
+        {
+          "title": "Dirigir la mirada",
+          "text": "Una mirada abans del lliurament pot suggerir dubte. Després pot demanar aprovació. La marca fixa el lloc, el moment de mirar crea la relació.",
+          "practice": "Posa dues figures cara a cara. A la segona marca gira només un cap cap a la porta.",
+          "question": "Per aïllar l’efecte de la mirada, què mantens fix?",
+          "options": [
+            "La mirada mentre canvies la distància",
+            "La càmera i les posicions"
+          ],
+          "why": "Conservar enquadrament i posicions permet atribuir el canvi al gir."
+        },
+        {
+          "title": "El gest entre preses",
+          "text": "Quan passem d’un pla de dues persones a un detall seguim la mà. Un canvi brusc de direcció pot convertir una entrega en una retirada.",
+          "practice": "Anota mà, altura i contacte. Talla durant el gest i després.",
+          "question": "La clau passa a la mà dreta. Quin detall manté la continuïtat?",
+          "options": [
+            "La mateixa mà tornant a començar",
+            "La mateixa mà completant el recorregut"
+          ],
+          "why": "Cal continuar la fase del gest. Repetir l’inici fa retrocedir el temps."
+        }
+      ]
+    },
+    "archive": {
+      "project": "Munta un canvi de torn. Distingeix què es veu, què es recorda i què es desconeix. Anota font, data i permís.",
+      "lessons": [
+        {
+          "title": "Rastrejar l’origen",
+          "text": "Una còpia titulada «Vaga, 1932» pot tenir un rètol posterior. Separa el que veus del catàleg i anota la referència de la còpia i els dubtes.",
+          "practice": "Tria una imatge amb permís. Escriu una observació i una atribució amb la font.",
+          "question": "Només veus gent davant d’una reixa. Què pots afirmar?",
+          "options": [
+            "Comença una vaga",
+            "Hi ha gent davant d’una reixa"
+          ],
+          "why": "El motiu requereix una altra prova. Un títol heretat és una pista per contrastar."
+        },
+        {
+          "title": "El tall crea causes",
+          "text": "Una màquina aturada seguida d’una multitud suggereix que la gent la va aturar. Si són anys diferents, el muntatge pot inventar un vincle històric.",
+          "practice": "Inverteix els plans i indica els anys. Descriu cada relació i les proves.",
+          "question": "Com compares èpoques sense simular un mateix dia?",
+          "options": [
+            "Igualant el gra i amagant els talls",
+            "Indicant lloc i data de cada pla"
+          ],
+          "why": "Les dates permeten comparar sense crear continuïtat temporal."
+        },
+        {
+          "title": "Una veu posterior",
+          "text": "Una entrevista actual sobre cinema mut uneix dos temps. Datar la veu separa el record del so directe.",
+          "practice": "Acredita per separat entrevista i efectes recreats. Mira primer en silenci.",
+          "question": "Com acredites passos gravats avui sobre cinema mut?",
+          "options": [
+            "Com a recreació sonora",
+            "Com a ambient original de la fàbrica"
+          ],
+          "why": "El crèdit distingeix una decisió actual d’una empremta sonora del rodatge."
+        }
+      ]
+    }
+  }
+}

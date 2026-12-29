@@ -1,12 +1,16 @@
 ---
 import { iconSvg } from '../lib/ui/icons';
 import { createHash } from 'node:crypto';
-import { useTranslations, type Lang } from '../i18n/ui';
+import { cursoDe } from '../lib/cursos';
+import { localizePath, useTranslations, type Lang } from '../i18n/ui';
 import { piezas, limites } from '../lib/ui/plato3d';
 interface Props { lang: Lang }
 const {lang}=Astro.props;
 const t=useTranslations(lang);
 const clave=createHash('sha256').update('plato-v1/'+Astro.locals.user!.id).digest('hex').slice(0,24);
+const origen=cursoDe(Astro.url.searchParams.get('curso') ?? undefined);
+const proyecto=localizePath(lang,origen?'la-fabrica/'+origen.slug:'aprender')+'#proyecto';
+const mesa=createHash('sha256').update('mesa/'+Astro.locals.user!.id+'/'+(origen?.id ?? 'fundamentos')).digest('hex').slice(0,24);
 const gestos=[['mirada',t('actor.look')],['barbilla',t('actor.chin')]] as const;
 const ajustes=[
   ['x','X',' m'],['z','Z',' m'],['giro',t('studio.turn'),'°'],['escala',t('studio.size'),'%'],
@@ -27,6 +31,14 @@ const ajustes=[
     <button id="redo">↷ {t('studio.redo')}</button>
     <button id="reiniciar">{t('learn.reset')}</button>
     <button id="png" class="bg-ochre text-on-accent">{t('studio.png')} ↓</button>
+  </div>
+  <div class="mb-5 flex flex-wrap items-center gap-3 border-y border-ink py-3">
+    <select id="plano-destino" class="min-h-11 border border-ink bg-background px-2" aria-label={t('school.shot')}>
+      {[0,1,2].map(n=><option value={n}>{t('school.shot')} 0{n+1}</option>)}
+    </select>
+    <button id="enviar-plano" data-mesa={mesa} data-ok={t('school.sent')} data-error={t('studio.fail')} data-confirm={t('school.swap')}>{t('school.send')}</button>
+    <span role="status" id="envio-plano"></span>
+    <a class="label" href={proyecto}>{origen?t(`lab.${origen.id}`):t('school.final')} →</a>
   </div>
   <div class="grid items-start gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
     <div class="visor">

@@ -1,0 +1,260 @@
+---
+import { createHash } from 'node:crypto';
+import { type Lang, useTranslations, localizePath } from '../i18n/ui';
+import PlanosCurso from './PlanosCurso.astro';
+interface Props { lang: Lang; curso: string; symbols?: boolean }
+const { lang, curso, symbols=true }=Astro.props;
+const t=useTranslations(lang);
+const key=createHash('sha256').update('mesa/'+(Astro.locals.user?.id ?? 'guest')+'/'+curso).digest('hex').slice(0,24);
+const lab=localizePath(lang,'aprender')+'?lab=studio'+(curso==='fundamentos'?'':'&curso='+Astro.params.curso);
+---
+{symbols && <PlanosCurso curso={curso}/>}
+<section class="my-6 border border-ink" data-mesa={key} data-origin={curso} data-invalid={t('school.invalid')} data-fail={t('learn.volatile')}
+  data-confirm={t('school.replace')} data-ready={t('school.ready')} data-task={t('school.task')} data-silent={t('learn.silent')}>
+  <header class="flex flex-wrap items-center justify-between gap-3 bg-ink px-4 py-3 text-background">
+    <h3 class="font-display text-headline-md text-background">{t('school.desk')}</h3>
+    <output class="font-mono" data-total>12 s / 12 s</output>
+  </header>
+  <div class="p-3 sm:p-5">
+    <p class="mb-4 max-w-3xl">{t('school.help')}</p>
+    <div class="monitor grid items-center gap-5 lg:grid-cols-[1.4fr_1fr]">
+      <div class="min-w-0 bg-[#152728] p-2 text-[#fff1cd]">
+        <div class="relative aspect-video">
+          <svg class="h-full w-full" viewBox="0 0 640 360" aria-hidden="true"><use href="#plano-1"/></svg>
+          <img hidden class="absolute inset-0 h-full w-full bg-black object-contain" alt={t('learn.finder')}/>
+          <span data-cue hidden class="label absolute bottom-2 left-2 bg-ochre px-2 py-1 text-on-accent">{t('school.steps')}</span>
+        </div>
+        <div class="flex justify-between px-1 pt-2 font-mono text-meta-data"><span data-current></span><output data-time></output></div>
+        <input data-seek class="h-10 w-full accent-ochre" type="range" min="0" max="12" value="0" step="0.05" aria-label={t('learn.playhead')}/>
+      </div>
+      <div>
+        <div class="label mb-2">{t('learn.compareCuts')}</div>
+        <div class="flex">
+          {['A','B'].map(v=><button type="button" class="flex-1" data-version={v}>{v} · <span></span></button>)}
+        </div>
+        <div class="my-3 flex flex-wrap gap-2">
+          <button type="button" class="bg-ochre text-on-accent" data-play data-start={t('learn.play')} data-pause={t('learn.pause')}>{t('learn.play')}</button>
+          <button type="button" data-rewind>{t('learn.rewind')}</button>
+          <label class="flex items-center gap-2 px-2"><input type="checkbox" data-audio checked />{t('school.steps')}</label>
+        </div>
+        <p data-hint class="border-l-4 border-ochre pl-3"></p>
+        <p class="mt-4 text-sm">{t('school.frame')} <a href={lab}>{t('studio.studio')} →</a></p>
+      </div>
+    </div>
+    <div class="mt-5 grid border-l border-t border-ink md:grid-cols-3">
+      {[0,1,2].map(i=><article data-card class="min-w-0 border-b border-r border-ink p-3">
+        <div class="label mb-2 flex justify-between">{t('school.shot')} 0{i+1}<span data-code></span></div>
+        <button type="button" data-view class="relative block aspect-video w-full !border-0 !p-0" aria-label={t('learn.view')+' '+(i+1)}>
+          <svg class="h-full w-full" aria-hidden="true" viewBox="0 0 640 360"><use href={'#plano-'+[1,0,2][i]}/></svg>
+          <img hidden alt="" class="absolute inset-0 h-full w-full bg-[#152728] object-contain" />
+        </button>
+        <div class="tools my-2 flex flex-wrap items-center gap-2">
+          <button type="button" data-move="-1" disabled={i===0} aria-label={t('learn.earlier')}>←</button>
+          <button type="button" data-move="1" disabled={i===2} aria-label={t('learn.later')}>→</button>
+          <select class="h-11 border border-ink bg-background px-2" aria-label={t('learn.length')+' '+(i+1)}>{[2,3,4,5,6,7,8].map(n=><option value={n}>{n} s</option>)}</select>
+        </div>
+        <label class="tools block cursor-pointer py-2 underline focus-within:ring">{t('school.import')}<input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp"/></label>
+        <textarea class="w-full border border-outline-variant bg-background p-2" rows="4" maxlength="500" aria-label={t('learn.action')+' '+(i+1)} placeholder={t('school.action')}></textarea>
+        <p class="paper whitespace-pre-wrap break-words"></p>
+      </article>)}
+    </div>
+    <label class="mt-5 block">{t('learn.noteLab')}
+      <textarea data-review class="mt-2 block w-full border border-outline-variant bg-background p-3" rows="3" maxlength="1500"></textarea>
+    </label>
+    <p class="paper whitespace-pre-wrap break-words" data-copy></p>
+    <p data-status class="my-2 text-sm text-error" role="status"></p>
+    <div class="tools mt-4 flex flex-wrap items-center gap-3">
+      <button type="button" class="bg-ink text-background" data-download>{t('school.download')} ↓</button>
+      <label class="cursor-pointer border border-ink p-3 focus-within:ring">{t('school.open')}<input data-open class="sr-only" type="file" accept=".json,application/json"/></label>
+      <button type="button" data-print>{t('learn.printLab')}</button>
+      <button type="button" data-reset>{t('learn.reset')}</button>
+    </div>
+    <p class="tools mt-3 text-sm text-muted">{t('school.local')}</p>
+  </div>
+</section>
+<style>
+  button {min-height:44px;min-width:44px;border:1px solid var(--c-ink);padding:.55rem .8rem}
+  button:disabled {opacity:.3}
+  button:enabled:hover {text-decoration:underline}
+  button[aria-pressed=true] {background:var(--c-ink);color:var(--c-background);box-shadow:inset 0 -4px var(--c-ochre)}
+  [data-card][aria-current=true] {box-shadow:inset 0 4px var(--c-ochre)}
+  .paper {display:none}
+  @media print {
+    :global(body.print-project *:not(:has([data-mesa])):not([data-mesa]):not([data-mesa] *):not(:has(#plano-0)):not(svg:has(#plano-0) *)) {display:none!important}
+    .tools,.monitor,textarea {display:none!important}
+    .paper {display:block}
+    article {break-inside:avoid}
+    [data-card] button[data-view] {max-width:230px}
+  }
+</style>
+<script>
+  import { inicio, leerProyecto, tiempos, type Plano } from '../lib/montaje';
+  const root=document.querySelector<HTMLElement>('[data-mesa]');
+  if(root) montar(root);
+
+  function montar(root:HTMLElement){
+    const find=<T extends HTMLElement=HTMLElement>(s:string)=>root.querySelector<T>(s)!;
+    const cards=[...root.querySelectorAll<HTMLElement>('[data-card]')];
+    const versions=[...root.querySelectorAll<HTMLButtonElement>('[data-version]')];
+    const key='cine:mesa:'+root.dataset.mesa;
+    const review=find<HTMLTextAreaElement>('[data-review]');
+    const play=find<HTMLButtonElement>('[data-play]');
+    const seek=find<HTMLInputElement>('[data-seek]');
+    const status=find('[data-status]');
+    const audio=find<HTMLInputElement>('[data-audio]');
+    let project=inicio();
+    try {
+      const draft=localStorage.getItem(key);
+      if(draft) project=leerProyecto(draft);
+    } catch { status.textContent=root.dataset.fail!; }
+    let time=0, frame=0, before=0, lastBeat=-1;
+    let ctx:AudioContext|undefined;
+    function save(){
+      try { localStorage.setItem(key,JSON.stringify(project)); status.textContent=''; }
+      catch { status.textContent=root.dataset.fail!; }
+      find('[data-hint]').textContent=tiempos(project).listo?root.dataset.ready!:root.dataset.task!;
+    }
+    function picture(node:HTMLElement,s:Plano){
+      node.querySelector('use')!.setAttribute('href','#plano-'+s.id);
+      const img=node.querySelector('img')!;
+      img.hidden=!s.image;
+      if(s.image && img.getAttribute('src')!==s.image) img.src=s.image;
+      if(!s.image) img.removeAttribute('src');
+    }
+    // Ruido filtrado y amortiguado para simular pisadas, sin cargar audio externo.
+    function step(){
+      if(!ctx || !audio.checked) return;
+      const buffer=ctx.createBuffer(1,Math.floor(ctx.sampleRate*.16),ctx.sampleRate);
+      const samples=buffer.getChannelData(0);
+      for(let i=0;i<samples.length;i++) samples[i]=(Math.random()*2-1)*Math.exp(-6*i/samples.length);
+      const source=ctx.createBufferSource(), low=ctx.createBiquadFilter();
+      source.buffer=buffer; low.frequency.value=450;
+      source.connect(low).connect(ctx.destination); source.start();
+    }
+    function draw(){
+      const t=tiempos(project);
+      const i=time<t.inicio[1]?0:time<t.inicio[2]?1:2;
+      const monitor=find('.monitor');
+      if(monitor.dataset.pos!==String(i)){
+        picture(monitor,project.shots[i]);
+        monitor.dataset.pos=String(i);
+        cards.forEach((card,j)=>card.setAttribute('aria-current',String(i===j)));
+        find('[data-current]').textContent=project.version+' / 0'+(i+1);
+      }
+      seek.value=String(time);
+      find('[data-time]').textContent=time.toFixed(1)+' / '+t.total+' s';
+      const beat=Math.floor((time-t.pasos)/.42);
+      find('[data-cue]').hidden=beat<0 || time>=t.total;
+      if(frame && beat>=0 && beat!==lastBeat && time<t.total) step();
+      lastBeat=beat;
+    }
+    function pause(){
+      cancelAnimationFrame(frame);frame=0;
+      play.textContent=play.dataset.start!;
+    }
+    function tick(now:number){
+      const end=tiempos(project).total;
+      time=Math.min(end,time+(now-before)/1000);
+      before=now;draw();
+      if(time>=end) pause();else frame=requestAnimationFrame(tick);
+    }
+    function render(){
+      pause();time=0;lastBeat=-1;
+      delete find('.monitor').dataset.pos;
+      const t=tiempos(project);
+      seek.max=String(t.total);
+      find('[data-total]').textContent=t.total+' s / 12 s';
+      find('[data-hint]').textContent=t.listo?root.dataset.ready!:root.dataset.task!;
+      review.value=project.review;
+      versions.forEach((v,i)=>{
+        v.setAttribute('aria-pressed',String(project.version===v.dataset.version));
+        v.querySelector('span')!.textContent=(t.inicio[2]+(i?1:-1))+' s';
+      });
+      cards.forEach((card,i)=>{
+        const s=project.shots[i];
+        picture(card,s);
+        card.querySelector('select')!.value=String(s.seconds);
+        card.querySelector('textarea')!.value=s.note;
+        card.querySelector('[data-code]')!.textContent=t.inicio[i]+'–'+(t.inicio[i]+s.seconds)+' s';
+      });
+      draw();
+    }
+    function update(){render();save();}
+    play.onclick=()=>{
+      if(frame) return pause();
+      if(audio.checked) try {ctx??=new AudioContext();void ctx.resume();} catch {status.textContent=root.dataset.silent!;}
+      if(time>=tiempos(project).total)time=0;
+      play.textContent=play.dataset.pause!;
+      before=performance.now();frame=requestAnimationFrame(tick);
+    };
+    find('[data-rewind]').onclick=()=>{pause();time=0;draw();};
+    seek.oninput=()=>{pause();time=Number(seek.value);draw();};
+    versions.forEach(v=>v.onclick=()=>{project.version=v.dataset.version==='B'?'B':'A';update();});
+    cards.forEach((card,i)=>{
+      const note=card.querySelector('textarea')!, seconds=card.querySelector('select')!;
+      note.oninput=()=>{project.shots[i].note=note.value;save();};
+      seconds.onchange=()=>{project.shots[i].seconds=Number(seconds.value);update();};
+      card.querySelector<HTMLButtonElement>('[data-view]')!.onclick=()=>{pause();time=tiempos(project).inicio[i];draw();find('.monitor').scrollIntoView({block:'nearest'});};
+      card.querySelectorAll<HTMLButtonElement>('[data-move]').forEach(b=>b.onclick=()=>{
+        const j=i+Number(b.dataset.move);
+        [project.shots[i],project.shots[j]]=[project.shots[j],project.shots[i]];
+        update();cards[j].querySelector('button')!.focus();
+      });
+      const file=card.querySelector('input')!;
+      file.onchange=async()=>{
+        const f=file.files?.[0];file.value='';
+        if(!f)return;
+        const target=project.shots[i];
+        try{
+          if(!['image/png','image/jpeg','image/webp'].includes(f.type)||f.size>16e6)throw new Error();
+          const image=await createImageBitmap(f);
+          const canvas=document.createElement('canvas'), scale=Math.min(1,800/image.width,600/image.height);
+          canvas.width=Math.max(1,Math.round(image.width*scale));canvas.height=Math.max(1,Math.round(image.height*scale));
+          canvas.getContext('2d')!.drawImage(image,0,0,canvas.width,canvas.height);
+          image.close();
+          const data=canvas.toDataURL('image/jpeg',.8);
+          if(data.length>550000)throw new Error();
+          target.image=data;update();
+        }catch{status.textContent=root.dataset.invalid!;}
+      };
+    });
+    review.oninput=()=>{project.review=review.value;save();};
+    find('[data-download]').onclick=()=>{
+      const link=document.createElement('a');
+      link.href=URL.createObjectURL(new Blob([JSON.stringify({...project,curso:root.dataset.origin})],{type:'application/json'}));
+      link.download='cinearchive-'+root.dataset.origin+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+    };
+    const open=find<HTMLInputElement>('[data-open]');
+    open.onchange=async()=>{
+      const file=open.files?.[0];open.value='';
+      if(!file)return;
+      try{
+        if(file.size>2e6)throw new Error();
+        const text=await file.text();
+        if(JSON.parse(text).curso!==root.dataset.origin)throw new Error();
+        const loaded=leerProyecto(text);
+        if(confirm(root.dataset.confirm)){project=loaded;update();}
+      }catch{status.textContent=root.dataset.invalid!;}
+    };
+    find('[data-reset]').onclick=()=>{if(confirm(root.dataset.confirm)){project=inicio();update();}};
+    find('[data-print]').onclick=()=>{
+      pause();
+      cards.forEach((card,i)=>card.querySelector('.paper')!.textContent=project.shots[i].note);
+      find('[data-copy]').textContent=project.version+' · '+tiempos(project).pasos+' s · '+project.review;
+      document.body.classList.add('print-project');
+      window.print();
+    };
+    window.addEventListener('afterprint',()=>document.body.classList.remove('print-project'));
+    // Al volver del plató, la caché de navegación puede conservar la página anterior.
+    function restore(){
+      try {
+        const draft=localStorage.getItem(key);
+        if(draft && draft!==JSON.stringify(project)){project=leerProyecto(draft);render();}
+      } catch { status.textContent=root.dataset.fail!; }
+    }
+    window.addEventListener('pageshow',e=>{if(e.persisted)restore();});
+    window.addEventListener('storage',e=>{if(e.key===key)restore();});
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
+    render();
+  }
+</script>

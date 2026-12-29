@@ -9,6 +9,8 @@ import MontajeIdeas from '../../components/MontajeIdeas.astro';
 import PlanosCine from '../../components/PlanosCine.astro';
 import MarcaEscuela from '../../components/MarcaEscuela.astro';
 import ProgramaFabrica from '../../components/ProgramaFabrica.astro';
+import MesaProyecto from '../../components/MesaProyecto.astro';
+import { cursoDe } from '../../lib/cursos';
 import PlatoLibre from '../../components/PlatoLibre.astro';
 import MesaColor from '../../components/MesaColor.astro';
 import TiempoEscena from '../../components/TiempoEscena.astro';
@@ -47,6 +49,10 @@ const controles = [
   ['fill', 0, 100, 1, 35, '%'],
 ] as const;
 const campus = localizePath(lang,'aprender');
+const origen = cursoDe(Astro.url.searchParams.get('curso') ?? undefined);
+const fase = Number(Astro.url.searchParams.get('paso'));
+const pasoCurso = [0,1,2].includes(fase) ? fase : 0;
+const extra = origen ? '&curso='+origen.slug+'&paso='+pasoCurso : '';
 const actual = lab ? (lab === 'color' || lab === 'studio' ? undefined : lab) : LECCIONES.find(id => id === Astro.url.searchParams.get('leccion'));
 const curso = fundamentos[lang];
 const completo = hechas.size === LECCIONES.length;
@@ -77,18 +83,22 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
     {lab && <>
       <header class="mb-4 border-b border-ink pb-2 sm:mb-6 sm:pb-5">
         <div class="flex flex-wrap items-center justify-between gap-4">
-          <a class="label" href={campus+'#programa-fabrica'}>← {t('learn.return')}</a>
+          <a class="label" href={origen ? localizePath(lang,'la-fabrica/'+origen.slug)+'#paso-'+pasoCurso : campus+'#programa-fabrica'}>← {origen?t(`lab.${origen.id}`):t('learn.return')}</a>
           <MarcaEscuela lang={lang}/>
         </div>
         <h1 class="mt-4 text-display-mobile md:text-display-lg">{t('lab.title')}</h1>
         <p class="my-3 max-w-3xl sm:my-4">{t('lab.intro')}</p>
         <nav id="mesas-lab" class="flex snap-x gap-2 overflow-x-auto pb-2 sm:grid sm:grid-cols-3 sm:overflow-visible sm:pb-0" aria-label={t('lab.title')}>
-          {mesas.map((id,i)=><a href={campus+'?lab='+id} aria-current={lab===id?'page':undefined}
+          {mesas.map((id,i)=><a href={campus+'?lab='+id+extra} aria-current={lab===id?'page':undefined}
             class="flex min-h-11 min-w-0 shrink-0 snap-center items-center gap-2 border border-ink px-3 py-2 no-underline [overflow-wrap:anywhere] hover:underline max-sm:max-w-[82%] aria-[current=page]:bg-ochre aria-[current=page]:text-on-accent">
             <span class="shrink-0 font-mono text-meta-data">0{i+1}</span>{id==='studio'?t('studio.studio'):id==='color'?t('lab.color'):t(`learn.${id}`)}
           </a>)}
         </nav>
       </header>
+      <div class="mb-5 flex flex-wrap gap-5">
+        {actual && <a href={campus+'?leccion='+actual+'#leccion'}>{t('learn.readLesson')} →</a>}
+        <a href={origen ? localizePath(lang,'la-fabrica/'+origen.slug)+'#proyecto' : campus+'#proyecto'}>{t('school.final')} →</a>
+      </div>
       {lab==='studio' && <PlatoLibre lang={lang}/>}
       {lab==='color' && <MesaColor lang={lang}/>}
       {actual && <div class="mb-5 max-w-3xl">
@@ -101,6 +111,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
       </div>}
     </>}
     {!actual && !lab && <>
+    <PlanosCine />
     <header id="campus" class="border-b border-ink pb-6">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
@@ -112,7 +123,11 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
       <h1 class="mt-4 text-display-mobile md:text-display-lg">{t('learn.title')}</h1>
       {Astro.url.searchParams.get('error') === 'save' && <p role="alert" class="my-4 text-error">{t('learn.error')}</p>}
       <p class="mt-3 max-w-2xl text-body-lg">{t('learn.premise')}</p>
-      <a class="mt-3 inline-block py-2 font-medium" href={campus+'?lab=studio'}>{t('lab.enter')} →</a>
+      <nav class="mt-3 flex flex-wrap gap-5 py-2 font-medium">
+        <a href={campus+'?lab=studio'}>{t('lab.enter')} →</a>
+        <a href="#proyecto">{t('school.final')} ↓</a>
+        <a href="#programa">{t('school.courses')} ↓</a>
+      </nav>
       <div class="mt-5 grid border border-ink bg-surface md:grid-cols-2">
         <div class="p-5 md:p-7">
           <div class="label">{t('learn.campus')} / {t('learn.courseNumber')}</div>
@@ -132,7 +147,6 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
           {siguiente && <button class={principal+" mt-5"} type="submit" form={'open-'+siguiente}>
             {iniciadas.size || hechas.size ? t('learn.continue') : t('learn.start')} → {t(`learn.${siguiente}`)}
           </button>}
-          <PlanosCine />
           <div class="mt-6 hidden grid-cols-3 gap-1 bg-[#151a1b] p-2 md:grid" aria-hidden="true">
             {[0,1,2].map(n=><svg viewBox="0 0 640 360" class="w-full"><use href={'#plano-'+n}/></svg>)}
           </div>
@@ -157,7 +171,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
       </div>
     </header>
     {completo && <CertificadoCurso lang={lang} nombre={Astro.locals.user.name} />}
-    <ProgramaFabrica lang={lang} />
+
     <section id="la-fabrica" aria-labelledby="sobre-la-fabrica" class="mt-6 scroll-mt-5">
       <a href={localizePath(lang,'la-fabrica')} class="group grid items-center gap-3 border border-ink bg-surface p-5 no-underline md:p-6 lg:grid-cols-[minmax(16rem,1fr)_minmax(0,2fr)_auto] lg:gap-8">
         <h2 id="sobre-la-fabrica" class="text-headline-lg group-hover:underline">{t('factory.title')}</h2>
@@ -186,11 +200,13 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
           <p class="mt-2">{t(`learn.${fase}`)}</p>
         </li>)}
       </ol>
+      <MesaProyecto lang={lang} curso="fundamentos" symbols={false}/>
       <details class="max-w-3xl">
         <summary class="cursor-pointer py-2 font-medium underline">{t('learn.solution')}</summary>
         <p class="border-l-4 border-ochre pl-4">{t('learn.projectExample')}</p>
       </details>
     </section>
+    <ProgramaFabrica lang={lang} />
     <LecturasCine lang={lang} />
     <aside class="mt-6 max-w-3xl">
       <h2 class="label">{t('learn.archive')}</h2>
@@ -420,6 +436,7 @@ const principal = 'inline-block border border-ink bg-ochre px-4 py-3 text-left f
         </form>
         <div id="continuar" class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-ink pt-5">
           <a href={campus}>← {t('learn.return')}</a>
+          {completo && <a class={principal} href={campus+'#proyecto'}>{t('school.final')} →</a>}
           {superada && proxima && <form method="post" action={progreso}>
             <input type="hidden" name="lang" value={lang}/>
             <input type="hidden" name="lesson" value={proxima}/>

@@ -3,6 +3,11 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 29-12-2026 · La Fábrica en fabrica-proyecto
+- /la-fabrica reúne Fundamentos y tres cursos breves abiertos en cinco idiomas. Documental de barrio, Dirección de intérpretes y Cine de archivo y memoria obrera incluyen tres prácticas evaluadas cada uno. Los aprobados se guardan en learning_progress con claves independientes del certificado de Fundamentos.
+- Mesa de tres planos en los cuatro proyectos. Permite importar imágenes, anotar, reordenar, ajustar tiempos, comparar dos entradas de sonido, guardar el borrador local por usuario y curso, descargar y volver a abrir JSON e imprimir. El plató puede enviar un fotograma al plano elegido.
+- npm run comprobar en verde con 1.031 pruebas, incluida la persistencia de los aprobados en PostgreSQL temporal. Probados en navegador sin sesión el catálogo, la corrección, el montaje, la recuperación del borrador y la descarga. Pendientes la transferencia desde WebGL con sesión y la impresión en dispositivo real. Pendiente de despliegue.
+
 ### 29-12-2026 · Juegos en progreso-juegos
 - La migración 0042 conserva la partida diaria más reciente por cuenta y modalidad, con control de revisiones. Si hay sesión, el resultado y el estado final se guardan juntos. Sin sesión se avisa y solo se conserva el progreso en el navegador.
 - Clasificación a siete días con seguimientos aceptados. Fotograma actual y clásico puntúan por separado desde este cambio. Hasta 100 puntos por reto, Año duplica la puntuación y Nota suma 10 por acierto de la mejor racha diaria hasta 100. Ilimitado sigue como práctica.

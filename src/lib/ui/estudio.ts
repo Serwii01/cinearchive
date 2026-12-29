@@ -1,3 +1,4 @@
+import { inicio, leerProyecto } from '../montaje';
 import { crearVisor, inicioPlato, limitar, limites, MAX_PIEZAS, type Decorado, type Pieza } from './plato3d';
 import {
   FPS,
@@ -75,6 +76,7 @@ export function montar(root: HTMLElement) {
     canvas.hidden = !visor;
     el('sin-gl').hidden = !!visor;
     el<HTMLButtonElement>('png').disabled = !visor;
+    el<HTMLButtonElement>('enviar-plano').disabled = !visor;
     return visor?.(c.lens, 1, c.height, 0, 0, c.direction, c.fill, 0, escena, punto);
   }
   let raf = 0;
@@ -382,6 +384,31 @@ export function montar(root: HTMLElement) {
       confirmar();
     };
   };
+  const enviar = el<HTMLButtonElement>('enviar-plano');
+  enviar.onclick = () => {
+    const mensaje = el('envio-plano');
+    try {
+      if (!visor || grabador) return;
+      const key = 'cine:mesa:' + enviar.dataset.mesa;
+      const raw = localStorage.getItem(key);
+      const project = raw ? leerProyecto(raw) : inicio();
+      const position = Number(el<HTMLSelectElement>('plano-destino').value);
+      const shot = project.shots[position];
+      if (shot.image && !confirm(enviar.dataset.confirm)) return;
+      pintar();
+      const mini = document.createElement('canvas');
+      mini.width = 800;
+      mini.height = 450;
+      mini.getContext('2d')!.drawImage(canvas, 0, 0, 800, 450);
+      shot.image = mini.toDataURL('image/jpeg', 0.8);
+      const text = JSON.stringify(project);
+      leerProyecto(text);
+      localStorage.setItem(key, text);
+      mensaje.textContent = enviar.dataset.ok + ' · 0' + (position + 1);
+    } catch {
+      mensaje.textContent = enviar.dataset.error!;
+    }
+  };
   el('png').onclick = () => {
     pintar();
     canvas.toBlob((blob) => {
@@ -442,6 +469,7 @@ export function montar(root: HTMLElement) {
     el('transporte').hidden = toma.length < 2;
     rodar.textContent = reloj ? rodar.dataset.pause! : rodar.dataset.play!;
     rodar.disabled = cursor.disabled = !!grabador;
+    enviar.disabled = !visor || !!grabador;
     marcas.inert = !!grabador || !!original;
     video.hidden = !formato || !visor;
     video.textContent = grabador ? video.dataset.cancel! : video.dataset.save! + ' ↓';

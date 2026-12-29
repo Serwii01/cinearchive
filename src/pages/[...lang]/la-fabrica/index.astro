@@ -1,10 +1,10 @@
 ---
 export const prerender = true;
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import MarcaEscuela from '../../components/MarcaEscuela.astro';
-import ProgramaFabrica from '../../components/ProgramaFabrica.astro';
-import PlanosCine from '../../components/PlanosCine.astro';
-import { useTranslations, localizePath, normalizeLang, langStaticPaths } from '../../i18n/ui';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import MarcaEscuela from '../../../components/MarcaEscuela.astro';
+import ProgramaFabrica from '../../../components/ProgramaFabrica.astro';
+import PlanosCine from '../../../components/PlanosCine.astro';
+import { useTranslations, localizePath, normalizeLang, langStaticPaths } from '../../../i18n/ui';
 
 export const getStaticPaths = langStaticPaths;
 const lang = normalizeLang(Astro.params.lang);
@@ -29,7 +29,12 @@ const curso = localizePath(lang, 'aprender');
         </div>
         <p class="max-w-2xl font-display text-headline-md">{t('factory.lead')}</p>
       </div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a class="label border border-ink bg-ink px-5 py-4 text-background no-underline" href="#programa">{t('school.browse')} ↓</a>
+        <a class="label border border-ink px-5 py-4 text-ink no-underline" href="#montaje">{t('school.try')} ↓</a>
+      </div>
     </header>
+    <ProgramaFabrica lang={lang} />
     <div class="grid items-start gap-8 py-8 lg:grid-cols-2 lg:gap-12">
       <div class="max-w-2xl space-y-8">
         <section>
@@ -63,6 +68,7 @@ const curso = localizePath(lang, 'aprender');
             )}
           </div>
         </fieldset>
+        <button id="probar-montaje" type="button" class="label mt-4 border border-ink bg-ochre px-4 py-3 text-on-accent" data-stop={t('learn.stop')}>{t('learn.play')} · 4 s</button>
         <details class="mt-3">
           <summary class="cursor-pointer py-3 font-medium underline">{t('learn.verifyBook')}</summary>
           <p class="border-l-4 border-ochre pl-4 text-body-lg">{t('factory.reading')}</p>
@@ -77,7 +83,7 @@ const curso = localizePath(lang, 'aprender');
       </div>
       <a class="label inline-block border border-ink bg-ochre px-5 py-4 text-on-accent no-underline hover:bg-ink hover:text-white" href={curso}>{t('learn.openCourse')} →</a>
     </section>
-    <ProgramaFabrica lang={lang} />
+
   </article>
 </BaseLayout>
 
@@ -92,3 +98,30 @@ const curso = localizePath(lang, 'aprender');
   }
   #reloj:checked ~ div .queue, #fila:checked ~ div .clock { display: none; }
 </style>
+
+<style>
+  fieldset:has([data-playing]) .opciones {pointer-events:none}
+  .opciones + [data-playing] {grid-template-columns:1fr}
+  [data-playing="1"] .face, [data-playing="2"] .clock, [data-playing="2"] .queue {display:none}
+</style>
+<script>
+  const play = document.querySelector<HTMLButtonElement>('#probar-montaje')!;
+  const strip = document.querySelector<HTMLElement>('.opciones + div')!;
+  const label = play.textContent;
+  let timer: number;
+  function stop(){
+    clearTimeout(timer);
+    delete strip.dataset.playing;
+    play.textContent=label;
+  }
+  play.onclick=()=>{
+    if(strip.dataset.playing) return stop();
+    play.textContent=play.dataset.stop!;
+    strip.dataset.playing='1';
+    timer=window.setTimeout(()=>{
+      strip.dataset.playing='2';
+      timer=window.setTimeout(stop,2000);
+    },2000);
+  };
+  document.querySelectorAll('input[name=primero]').forEach(r=>r.addEventListener('change',stop));
+</script>

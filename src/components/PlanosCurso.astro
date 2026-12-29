@@ -1,0 +1,73 @@
+---
+import PlanosCine from './PlanosCine.astro';
+interface Props { curso:string }
+const {curso}=Astro.props;
+---
+{curso==='archive' ? <PlanosCine/> : <svg width="0" height="0" class="absolute" aria-hidden="true">
+  <defs>
+    {curso==='documentary' ? <>
+      <g id="caja">
+        <path fill="#142e32" d="M0 5H156V97H0Z"/>
+        {Array.from({length:6},(_,i)=><circle cx={16+i*24} cy={i%2?-4:7} r="17" fill={i%2?'#ce5534':'#ef9e2f'}/>)}
+        {[12,42,72].map(y=><rect y={y} width="156" height="23" fill="#c98148"/>)}
+        {[4,138].map(x=><rect x={x} y="7" width="14" height="90" fill="#e7ac64"/>)}
+      </g>
+      <symbol id="plano-1" viewBox="0 0 640 360">
+        <rect width="640" height="360" fill="#153335"/>
+        <path fill="#f3b544" d="M57 35H583V319H57Z"/>
+        <circle cx="428" cy="127" r="66" fill="#fff1c8"/>
+        <path fill="#d45837" d="M57 249V179H146V126H230V202H280V163H331V245H434V194H530V140H583V319H57Z"/>
+        <path fill="#355755" d="M57 269H583V319H57Z"/>
+        {[0,1,2,3,4].map(y=><rect x="57" y={y*26} width="526" height="24" fill="#60847a"/>)}
+        <path fill="#142e32" d="M282 116h76v26h-76z"/>
+        <path fill="#efb44b" d="M57 319H583L640 360H0Z"/>
+      </symbol>
+      <symbol id="plano-0" viewBox="0 0 640 360">
+        <rect width="640" height="360" fill="#9bbeb0"/>
+        <path fill="#234549" d="M184 0H454L498 360H130Z"/>
+        <path fill="#e1ae6e" d="M0 259H640V360H0Z"/>
+        <use href="#caja" transform="translate(149 93) scale(2.2)"/>
+        <path fill="#d68c5f" d="M0 20L131 96L191 126L182 146L149 140L159 208L118 200L92 151L0 122ZM640 20L509 96L449 126L458 146L491 140L481 208L522 200L548 151L640 122Z"/>
+        <path fill="#b4492d" d="M0 0H63L123 78L68 168L0 139ZM640 0H577L517 78L572 168L640 139Z"/>
+      </symbol>
+      <symbol id="plano-2" viewBox="0 0 640 360">
+        <rect width="640" height="360" fill="#edc47a"/>
+        <path fill="#30615e" d="M0 0H640V207H0Z"/>
+        {Array.from({length:10},(_,i)=><path transform={'translate('+i*64+' 0)'} fill={i%2?'#cf5736':'#fff0c8'} d="M0 0H64V61Q32 92 0 61Z"/>)}
+        <path fill="#ba7644" d="M0 360L640 218V289Z"/>
+        <use href="#caja" x="143" y="126"/><use href="#caja" x="305" y="126"/>
+        <path stroke="#16292a" stroke-width="15" fill="none" d="M115 235H472L528 115H589"/>
+        {[172,428].map(x=><g><circle cx={x} cy="278" r="44" fill="#16292a"/><circle cx={x} cy="278" r="23" fill="#83a99b"/></g>)}
+      </symbol>
+    </> : <>
+      <g id="perfil">
+        <path fill="currentColor" d="M0 360V50Q130 -4 179 56L211 133L247 184L211 192L196 242L132 251L149 290L229 360Z"/>
+        <path fill="#fcdeb0" d="M151 132L193 125L180 141Z"/>
+        <circle cx="180" cy="133" r="6" fill="#16292a"/>
+      </g>
+      <g id="llave" stroke="#f6c446" stroke-width="14" fill="none">
+        <circle r="26"/><path d="M26 0H154M115 0V30M145 0V24"/>
+      </g>
+      <symbol id="plano-1" viewBox="0 0 640 360">
+        <rect width="640" height="360" fill="#f3ce91"/>
+        <path fill="#cb8053" d="M283 0H362V360H283Z"/>
+        <use href="#perfil" color="#843a2b"/><use href="#perfil" transform="translate(640 0) scale(-1 1)" color="#1c4245"/>
+        <path stroke="#192e32" stroke-width="3" stroke-dasharray="6 9" d="M201 132H439"/>
+      </symbol>
+      <symbol id="plano-0" viewBox="0 0 640 360">
+        <rect width="640" height="360" fill="#173133"/>
+        <path fill="#d05e39" d="M0 14L179 75L113 284L0 260Z"/>
+        <path fill="#ca8460" d="M166 99L253 120L340 97L421 147L407 167L338 148L370 213L331 269L221 285L126 245Z"/>
+        <use href="#llave" transform="translate(275 190) rotate(-8)"/>
+        <path fill="#f1ba89" d="M268 111L311 142L326 200L301 217L278 165L224 156Z"/>
+      </symbol>
+      <symbol id="plano-2" viewBox="0 0 640 360">
+        <rect width="640" height="360" fill="#8bb1a5"/>
+        <path fill="#19383a" d="M0 230L640 181V360H0Z"/>
+        <path fill="#efb684" d="M640 31L458 135L359 124L276 158L287 179L379 165L391 221L478 235L640 176Z"/>
+        <path fill="#bf5333" d="M640 0L502 92L565 235L640 220Z"/>
+        <use href="#llave" transform="translate(194 267) rotate(-10)"/>
+      </symbol>
+    </>}
+  </defs>
+</svg>}

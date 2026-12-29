@@ -1,22 +1,29 @@
 ---
 import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+import { cursos } from '../lib/cursos';
+import material from '../data/cursos.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
 <section class="my-8" aria-labelledby="programa" id="programa-fabrica">
-  <a href={localizePath(lang,'aprender')+'?lab=studio'} class="flex flex-wrap items-center justify-between gap-4 bg-[#172728] p-5 text-[#fff5dd] no-underline md:p-7">
-    <div>
-      <span class="label text-[#f1c74a]">LAB / 01—09</span>
-      <h2 class="mt-2 text-headline-lg text-[#fff5dd]">{t('lab.title')}</h2>
-      <p class="mt-2 max-w-2xl">{t('lab.intro')}</p>
-    </div>
-    <span class="bg-ochre px-4 py-3 font-medium text-on-accent">{t('lab.enter')} →</span>
-  </a>
-  <h2 class="mb-3 mt-7 text-headline-md" id="programa">{t('lab.soon')}</h2>
-  <div class="grid gap-4 md:grid-cols-3">
-    {(['documentary','actors','archive'] as const).map((id,i)=>
-      <article class="min-w-0 border border-ink bg-surface">
+  <h2 class="mb-3 mt-7 text-headline-md" id="programa">{t('school.courses')}</h2>
+  <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+    <a class="flex flex-col border border-ink bg-surface no-underline hover:bg-film-white" href={localizePath(lang,'aprender')}>
+      <svg class="w-full" aria-hidden="true" viewBox="0 0 360 156">
+        <path fill="#16292a" d="M0 0H360V156H0Z"/><circle fill="#edb83d" cx="180" cy="78" r="63"/>
+        <circle fill="#16292a" cx="180" cy="78" r="43"/><circle fill="#fff1cd" cx="195" cy="64" r="13"/>
+        <path d="M20 50V20H55M305 20H340V50M20 106V136H55M305 136H340V106" fill="none" stroke="#fff1cd" stroke-width="4"/>
+      </svg>
+      <div class="p-4">
+        <span class="label">01 · 07 {t('school.lessons')}</span>
+        <h3 class="mt-2 text-headline-md">{t('learn.course')}</h3>
+        <p class="mt-3">{t('learn.premise')}</p>
+      </div>
+      <span class="label mt-auto p-4">{t('learn.openCourse')} →</span>
+    </a>
+    {cursos.map(({id,slug},i)=>
+      <a href={localizePath(lang,'la-fabrica/'+slug)} class="flex min-w-0 flex-col border border-ink bg-surface no-underline hover:bg-film-white">
         <svg class="block w-full" aria-hidden="true" viewBox="0 0 360 156" fill="#16292a">
           <rect width="360" height="156" fill={['#edb83d','#da6244','#89b2a7'][i]}/>
           {i===0 && <>
@@ -41,10 +48,20 @@ const t = useTranslations(lang);
             </g>
           </>}
         </svg>
-        <div class="flex items-start gap-3 p-4">
-          <span class="font-mono">0{i+2}</span>
-          <h3 class="font-display text-headline-md">{t(`lab.${id}`)}</h3>
+        <div class="p-4">
+          <span class="label">0{i+2} · 03 {t('school.lessons')}</span>
+          <h3 class="mt-2 text-headline-md">{t(`lab.${id}`)}</h3>
+          <p class="mt-3">{material[lang][id].project}</p>
         </div>
-      </article>)}
+        <span class="label mt-auto p-4">{t('learn.openCourse')} →</span>
+      </a>)}
   </div>
+  <a href={localizePath(lang,'aprender')+'?lab=studio'} class="mt-6 flex flex-wrap items-center justify-between gap-4 bg-[#172728] p-5 text-[#fff5dd] no-underline md:p-7">
+    <div>
+      <span class="label text-[#f1c74a]">LAB / 01—09</span>
+      <h2 class="mt-2 text-headline-lg text-[#fff5dd]">{t('lab.title')}</h2>
+      <p class="mt-2 max-w-2xl">{t('lab.intro')}</p>
+    </div>
+    <span class="bg-ochre px-4 py-3 font-medium text-on-accent">{t('lab.enter')} →</span>
+  </a>
 </section>
