@@ -1,4 +1,5 @@
 ---
+import GameAccount from '../../../components/games/GameAccount.astro';
 export const prerender = true;
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { useTranslations, localizePath, langStaticPaths, normalizeLang } from '../../../i18n/ui';
@@ -47,7 +48,8 @@ const juegos = [
 ];
 
 // «Con tu cuenta» (lib/ui/mispartidas.ts): oculto hasta saber que hay sesión.
-const textosCuenta = Object.fromEntries((["games.average","games.best","games.fotograma","games.reparto","games.cronologia","games.anyo","games.nota","games.winPct","games.tries","games.you","games.badge.debut","games.badgeDesc.debut","games.badge.semana","games.badgeDesc.semana","games.badge.primera","games.badgeDesc.primera","games.badge.ojo","games.badgeDesc.ojo","games.badge.reparto","games.badgeDesc.reparto","games.badge.cronista","games.badgeDesc.cronista","games.badge.anyo","games.badgeDesc.anyo","games.badge.nota","games.badgeDesc.nota"] as const).map((k) => [k, t(k)]));
+const textosCuenta = Object.fromEntries((["games.pointsN","games.average","games.best","games.fotograma","games.reparto","games.cronologia","games.anyo","games.nota","games.winPct","games.tries","games.you","games.badge.debut","games.badgeDesc.debut","games.badge.semana","games.badgeDesc.semana","games.badge.primera","games.badgeDesc.primera","games.badge.ojo","games.badgeDesc.ojo","games.badge.reparto","games.badgeDesc.reparto","games.badge.cronista","games.badgeDesc.cronista","games.badge.anyo","games.badgeDesc.anyo","games.badge.nota","games.badgeDesc.nota"] as const).map((k) => [k, t(k)]));
+Object.assign(textosCuenta, { 'games.clasicos': t('games.fotograma') + ' · ' + t('games.modeClasicos') });
 ---
 
 <BaseLayout title={t('games.title')} description={t('games.intro')}>
@@ -57,6 +59,7 @@ const textosCuenta = Object.fromEntries((["games.average","games.best","games.fo
       <h1 class="mt-3 text-display-mobile md:text-display-lg">{t('games.title')}</h1>
       <p class="mt-5 max-w-2xl text-body-lg text-charcoal">{t('games.intro')} {t('games.endlessDesc')}</p>
     </header>
+    <GameAccount lang={lang} />
 
     {/* Cada tarjeta reparte sus filas (rótulo, título, texto, «Jugar», modos) con
         las de la cuadrícula (subgrid): así «Jugar» y las barras de modos caen a la
@@ -88,13 +91,14 @@ const textosCuenta = Object.fromEntries((["games.average","games.best","games.fo
     </ul>
     <p class="mt-6 max-w-3xl font-mono text-meta-data text-muted">{t('games.credit')}</p>
 
-    <section class="mt-12 border border-ink" data-mis-partidas data-lang={lang} data-perfil={localizePath(lang, 'u/__')} data-t={JSON.stringify(textosCuenta)} hidden>
+    <section class="mt-12 border border-ink" id="ranking" data-mis-partidas data-lang={lang} data-perfil={localizePath(lang, 'u/__')} data-t={JSON.stringify(textosCuenta)} hidden>
       <header class="border-b border-ink bg-ink px-5 py-3">
         <h2 class="label text-background">{t('games.account')}</h2>
       </header>
       <div class="grid gap-8 p-5 lg:grid-cols-2">
         <div>
           <p class="max-w-xl text-body-md text-charcoal">{t('games.accountIntro')}</p>
+          <p data-empty hidden class="mt-4 text-muted">{t('games.noResultsYet')}</p>
           <table class="mt-4 w-full font-mono text-meta-data">
             <thead>
               <tr class="text-muted">
@@ -122,6 +126,8 @@ const textosCuenta = Object.fromEntries((["games.average","games.best","games.fo
   </section>
   <script>
     import { misPartidas } from '../../../lib/ui/mispartidas';
-    misPartidas(document.querySelector<HTMLElement>('[data-mis-partidas]'));
+    const refresh = () => misPartidas(document.querySelector<HTMLElement>('[data-mis-partidas]'));
+    void refresh();
+    window.addEventListener('pageshow', event => { if (event.persisted) void refresh(); });
   </script>
 </BaseLayout>

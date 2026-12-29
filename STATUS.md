@@ -3,6 +3,11 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 29-12-2026 · Juegos en progreso-juegos
+- La migración 0042 conserva la partida diaria más reciente por cuenta y modalidad, con control de revisiones. Si hay sesión, el resultado y el estado final se guardan juntos. Sin sesión se avisa y solo se conserva el progreso en el navegador.
+- Clasificación a siete días con seguimientos aceptados. Fotograma actual y clásico puntúan por separado desde este cambio. Hasta 100 puntos por reto, Año duplica la puntuación y Nota suma 10 por acierto de la mejor racha diaria hasta 100. Ilimitado sigue como práctica.
+- Probado en PostgreSQL temporal con tres usuarios ficticios y en el navegador sin sesión. Pendiente de despliegue.
+
 ### 29-12-2026 · Archivo de carteles en archivo-carteles
 - La portada de la ficha abre todos los carteles de TMDB con filtro por idioma, incluidos los que no tienen idioma identificado. Consulta al abrir, caché de seis horas, miniaturas y visor del original con resolución, zoom y navegación.
 - npm run comprobar en verde con 1.022 pruebas. Probado en navegador local con PostgreSQL temporal y El padrino (274 carteles, 19 en español). Pendiente probar gestos en móvil físico. Pendiente de despliegue.
@@ -93,7 +98,7 @@ Verificadas las 320 relaciones de los artículos con filmIds en los cinco idioma
 - [ ] Valorar crear una asociación cultural y pedir ISSN para optar a la subvención de revistas de cultura 2027 y a Claude for Nonprofits.
 - [ ] Si crece el tráfico: que Caddy sirva directamente lo prerenderizado y /_astro (sin pasar por Node), o Cloudflare delante.
 - [ ] Tras desplegar 44d6c9e y 8ce9483: probar en producción /games (Fotograma actuales y clásicos, Cronología y la nota, diario e ilimitado), el foco con tabulador en la portada, /search?q=kubrick sin saltos y que cerrar sesión siga funcionando.
-- [ ] Juegos, siguiente fase: estadísticas en la cuenta con insignias y clasificación entre la gente que sigues (Reparto ya está hecho).
+- [x] Juegos con estadísticas, insignias y clasificación entre la gente que sigues.
 - [ ] Valorar un generador para las crónicas con fotos: de zip + nombres por foto a fotos en tres tamaños y galería escrita en articles.ts.
 - [ ] Comprobar en producción con sesión real que la cabecera no salta y que llegan las notas de OMDb (el 8 nov la cuota estaba agotada).
 - [ ] Probar el correo por seguidor nuevo en producción (casilla en Preferencias y que otra cuenta te siga): en local no hay Resend.

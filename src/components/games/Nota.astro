@@ -1,4 +1,5 @@
 ---
+import GameAccount from './GameAccount.astro';
 /**
  * ¿Cuál tiene mejor nota?: dos películas, se elige la de mejor nota media en
  * TMDB. Si se acierta, la ganadora se queda (ya con su nota a la vista) y llega
@@ -19,6 +20,7 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
 
 <section class="frame py-6 md:py-8" data-nota data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
+  <GameAccount lang={lang} />
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{t('games.endless')}</span>
@@ -59,7 +61,7 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
 </section>
 
 <script>
-  import { apuntaPartida } from '../../lib/ui/partida';
+  import { partida, aviso } from '../../lib/ui/partida';
   type Card = { id: number; title: string; year: number; poster: string; director: string | null };
 
   const root = document.querySelector<HTMLElement>('[data-nota]');
@@ -69,6 +71,7 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
     const $ = <E extends Element = HTMLElement>(s: string) => root.querySelector<E>(s)!;
     const lados = { a: $<HTMLButtonElement>('[data-side="a"]'), b: $<HTMLButtonElement>('[data-side="b"]') };
     const msg = $('[data-msg]');
+    const { inicio, lee, guarda, usuario } = partida('nota', lang);
     const BEST = 'cine:games:nota:best';
     let par: { a: Card; b: Card };
     /** Nota ya conocida (la de la campeona, tras acertar). */
@@ -79,13 +82,7 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
     let vale = '';
     let ocupado = false;
 
-    const best = () => {
-      try {
-        return Number(localStorage.getItem(BEST) ?? 0);
-      } catch {
-        return 0;
-      }
-    };
+    const best = () => lee<number>(BEST, 0);
     const pintaMarcador = () => {
       $('[data-score]').textContent = String(racha);
       $('[data-best]').textContent = String(Math.max(best(), racha));
@@ -140,10 +137,11 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
         const r = await fetch('/api/games/nota', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ a: par.a.id, b: par.b.id, pick, lang, used: usadas.slice(-400), token: vale }),
+          body: JSON.stringify({ a: par.a.id, b: par.b.id, pick, lang, used: usadas.slice(-400), token: vale, userId: usuario() }),
         });
         if (!r.ok) throw new Error();
-        const d = (await r.json()) as { correct: boolean; ratings: Record<string, number>; streak: number; next: Card | null; token?: string };
+        const d = (await r.json()) as { saved?: boolean; correct: boolean; ratings: Record<string, number>; streak: number; next: Card | null; token?: string };
+        if (usuario()) aviso(d.saved ? 'saved' : 'failed');
         for (const [id, n] of Object.entries(d.ratings)) conocidas.set(Number(id), n);
         // Se enseñan las dos notas y se marca la elegida.
         for (const k of ['a', 'b'] as const) {
@@ -158,11 +156,7 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
           vale = d.token ?? '';
           // La marca se guarda en cada acierto: si solo se guardaba al fallar,
           // quien cerraba la página a mitad de una buena racha la perdía.
-          try {
-            if (racha > best()) localStorage.setItem(BEST, String(racha));
-          } catch {
-            /* sin almacenamiento */
-          }
+          if (racha > best()) guarda(BEST, racha);
           msg.textContent = T['games.correct'];
           pintaMarcador();
           await new Promise((res) => setTimeout(res, 1100));
@@ -175,12 +169,8 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
         } else {
           msg.textContent = T['games.incorrect'];
           // Fin de la partida: la mejor racha del día se guarda en la cuenta.
-          apuntaPartida('nota', undefined, racha > 0, racha);
-          try {
-            if (racha > best()) localStorage.setItem(BEST, String(racha));
-          } catch {
-            /* sin almacenamiento */
-          }
+          racha = d.streak;
+          if (racha > best()) guarda(BEST, racha);
           pintaMarcador();
           $('[data-over]').hidden = false;
           // «Otra partida» listo para Intro (los botones de los carteles quedan desactivados).
@@ -224,6 +214,6 @@ const i18n = Object.fromEntries(keys.map((k) => [k, t(k)]));
         /* cancelado */
       }
     });
-    void nueva();
+    void inicio().then(nueva);
   }
 </script>

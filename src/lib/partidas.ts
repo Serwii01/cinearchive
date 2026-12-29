@@ -3,10 +3,8 @@
  * clasificación de la semana con la gente que sigues (/games).
  *
  * Solo cuentan los retos diarios (el mismo para todos, así se pueden comparar)
- * y la mejor racha del día en Nota. El navegador manda el resultado al acabar;
- * el servidor no rehace la partida, solo comprueba que el día es hoy o ayer y
- * que la cifra es posible. Hacer trampa es fácil, pero solo se engaña a los
- * amigos que uno sigue: no hay clasificación pública.
+ * y la mejor racha del día en Nota. Fotograma tiene dos retos independientes.
+ * Las partidas en curso no suman puntos.
  *
  * Lo de cálculo es puro (sin BD) para poder probarlo; lo de la BD, al final.
  * SOLO SERVIDOR.
@@ -16,12 +14,12 @@ import { db } from '../db/client';
 import { follows, gameResults, profile } from '../db/schema';
 import { ANYO_MAX_POINTS, ANYO_SIZE, CHRONO_ATTEMPTS, MAX_ATTEMPTS } from './games';
 
-export const JUEGOS = ['fotograma', 'reparto', 'cronologia', 'anyo', 'nota'] as const;
+export const JUEGOS = ['fotograma', 'clasicos', 'reparto', 'cronologia', 'anyo', 'nota'] as const;
 export type Juego = (typeof JUEGOS)[number];
 
-/** Los de acertar en intentos: los que entran en rachas y clasificación. */
-export const DE_INTENTOS = ['fotograma', 'reparto', 'cronologia'] as const;
-const INTENTOS: Record<(typeof DE_INTENTOS)[number], number> = { fotograma: MAX_ATTEMPTS, reparto: MAX_ATTEMPTS, cronologia: CHRONO_ATTEMPTS };
+/** Los de acertar en intentos: los que tienen rachas de días. */
+export const DE_INTENTOS = ['fotograma', 'clasicos', 'reparto', 'cronologia'] as const;
+const INTENTOS: Record<(typeof DE_INTENTOS)[number], number> = { fotograma: MAX_ATTEMPTS, clasicos: MAX_ATTEMPTS, reparto: MAX_ATTEMPTS, cronologia: CHRONO_ATTEMPTS };
 const esDeIntentos = (g: string): g is (typeof DE_INTENTOS)[number] => g in INTENTOS;
 
 /** Más que esto en Nota es una racha que nadie ha hecho: se rechaza. */
@@ -101,8 +99,8 @@ export function insignias(partidas: Partida[]): Insignia[] {
   const tiene: Record<Insignia, boolean> = {
     debut: partidas.length > 0,
     semana: rachas(dias, Number.MAX_SAFE_INTEGER).mejor >= 7,
-    primera: partidas.some((p) => (p.game === 'fotograma' || p.game === 'reparto') && p.solved && p.score === 1),
-    ojo: aciertos('fotograma') >= 10,
+    primera: partidas.some((p) => (p.game === 'fotograma' || p.game === 'clasicos' || p.game === 'reparto') && p.solved && p.score === 1),
+    ojo: aciertos('fotograma') + aciertos('clasicos') >= 10,
     reparto: aciertos('reparto') >= 10,
     cronista: aciertos('cronologia') >= 10,
     anyo: partidas.some((p) => p.game === 'anyo' && p.score === ANYO_SIZE * ANYO_MAX_POINTS),
@@ -116,16 +114,20 @@ export const SEMANA = 7;
 
 export interface FilaClasificacion {
   username: string;
+  puntos: number;
   aciertos: number;
   intentos: number;
   yo: boolean;
 }
 
-/**
- * Clasificación de la semana: retos acertados de Fotograma, Reparto y
- * Cronología en los últimos siete días; a igualdad, menos intentos. Año y Nota
- * no entran: puntúan de otra manera y mezclarlos sería injusto.
- */
+/** Cada modalidad aporta como máximo 100 puntos diarios. */
+export function puntosSemanales(game: string, solved: boolean, score: number): number {
+  if (game === 'anyo') return Math.round(100 * score / (ANYO_SIZE * ANYO_MAX_POINTS));
+  if (game === 'nota') return Math.min(100, 10 * score);
+  if (!esDeIntentos(game) || !solved) return 0;
+  return 100 - 10 * (score - 1);
+}
+
 export function clasificacion(
   filas: { userId: string; username: string; game: string; day: number; solved: boolean; score: number }[],
   yo: string,
@@ -133,19 +135,22 @@ export function clasificacion(
 ): FilaClasificacion[] {
   const por = new Map<string, FilaClasificacion>();
   for (const f of filas) {
-    if (!esDeIntentos(f.game) || f.day <= hoy - SEMANA || f.day > hoy) continue;
-    const c = por.get(f.userId) ?? { username: f.username, aciertos: 0, intentos: 0, yo: f.userId === yo };
-    if (f.solved) c.aciertos++;
-    c.intentos += f.score;
+    if (!JUEGOS.includes(f.game as Juego) || f.day <= hoy - SEMANA || f.day > hoy) continue;
+    const c = por.get(f.userId) ?? { username: f.username, puntos: 0, aciertos: 0, intentos: 0, yo: f.userId === yo };
+    c.puntos += puntosSemanales(f.game, f.solved, f.score);
+    if (esDeIntentos(f.game)) {
+      if (f.solved) c.aciertos++;
+      c.intentos += f.score;
+    }
     por.set(f.userId, c);
   }
-  return [...por.values()].sort((a, b) => b.aciertos - a.aciertos || a.intentos - b.intentos || a.username.localeCompare(b.username));
+  return [...por.values()].sort((a, b) => b.puntos - a.puntos || b.aciertos - a.aciertos || a.intentos - b.intentos || a.username.localeCompare(b.username));
 }
 
 // ------------------------------------------------------------------ BD
 
-export async function apuntaPartida(userId: string, p: Partida): Promise<void> {
-  await db
+export async function apuntaPartida(userId: string, p: Partida, executor: Pick<typeof db, 'insert'> = db): Promise<void> {
+  await executor
     .insert(gameResults)
     .values({ userId, ...p })
     // Nota se juega muchas veces al día: se queda la mejor racha. En los demás
@@ -178,6 +183,6 @@ export async function resumenJuegos(userId: string, hoy: number): Promise<Resume
     .select({ userId: gameResults.userId, username: profile.username, game: gameResults.game, day: gameResults.day, solved: gameResults.solved, score: gameResults.score })
     .from(gameResults)
     .innerJoin(profile, eq(profile.userId, gameResults.userId))
-    .where(and(inArray(gameResults.userId, ids), gte(gameResults.day, hoy - SEMANA + 1), inArray(gameResults.game, [...DE_INTENTOS])));
+    .where(and(inArray(gameResults.userId, ids), gte(gameResults.day, hoy - SEMANA + 1), inArray(gameResults.game, [...JUEGOS])));
   return { cifras: cifras(mias, hoy), insignias: insignias(mias), clasificacion: clasificacion(semana, userId, hoy) };
 }

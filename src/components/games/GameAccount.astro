@@ -1,0 +1,19 @@
+---
+import { type Lang, localizePath, useTranslations } from '../../i18n/ui';
+interface Props { lang: Lang; endless?: boolean }
+const { lang, endless } = Astro.props;
+const t = useTranslations(lang);
+const next = encodeURIComponent(Astro.url.pathname);
+---
+<aside class="mt-4 border-y border-ink py-3 text-sm" aria-live="polite" data-game-account hidden>
+  <div class="flex flex-wrap items-center justify-between gap-2 border-l-4 border-ochre pl-3">
+    <span data-message></span>
+    <a class="label text-ink" data-enter href={localizePath(lang,'login') + '?next=' + next}>{t('nav.login')} →</a>
+    <a class="label text-ink" data-standings href={localizePath(lang,'games') + '#ranking'} hidden>{t('games.ranking')} ↓</a>
+  </div>
+  <template data-guest>{t('games.guest')}</template>
+  <template data-member>{endless ? t('games.practice') : t('games.member')}</template>
+  <template data-conflict>{t('games.conflict')}</template>
+  <template data-failed>{t('games.saveError')}</template>
+  <template data-saved>{t('games.saved')}</template>
+</aside>

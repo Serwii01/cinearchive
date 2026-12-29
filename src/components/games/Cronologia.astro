@@ -1,4 +1,5 @@
 ---
+import GameAccount from './GameAccount.astro';
 import { iconSvg } from '../../lib/ui/icons';
 /**
  * Cronología: ordenar cinco películas de la más antigua a la más reciente, en
@@ -32,6 +33,7 @@ const ritmos = [
 
 <section class="frame py-6 md:py-8" data-crono data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
+  <GameAccount lang={lang} endless={endless} />
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{endless ? t('games.endlessTab') : t('games.daily')}{!endless && <> · <span data-num>—</span></>}</span>
@@ -87,30 +89,16 @@ const ritmos = [
 <script>
   import { iconSvg } from '../../lib/ui/icons';
   import { CHRONO_ATTEMPTS } from '../../lib/games';
-  import { apuntaPartida } from '../../lib/ui/partida';
+  import { partida } from '../../lib/ui/partida';
 
   type Card = { key: number; title: string; poster: string; director: string | null };
   type State = { order: number[]; attempts: boolean[][]; solved: boolean; done: boolean; years?: number[] };
-
-  const lee = <T,>(k: string, def: T): T => {
-    try {
-      return (JSON.parse(localStorage.getItem(k) ?? 'null') as T) ?? def;
-    } catch {
-      return def;
-    }
-  };
-  const guarda = (k: string, v: unknown) => {
-    try {
-      localStorage.setItem(k, JSON.stringify(v));
-    } catch {
-      /* sin almacenamiento: se juega igual */
-    }
-  };
 
   const root = document.querySelector<HTMLElement>('[data-crono]');
   if (root) {
     const lang = root.dataset.lang!;
     const endless = root.dataset.endless === '1';
+    const { inicio, lee, guarda } = partida('cronologia', lang, endless);
     const T = JSON.parse(root.dataset.i18n!) as Record<string, string>;
     const $ = <E extends Element = HTMLElement>(s: string) => root.querySelector<E>(s)!;
     const ol = $<HTMLOListElement>('[data-cards]');
@@ -318,7 +306,6 @@ const ritmos = [
           state.years = d.years;
           // Al terminar se enseña el orden correcto, con los años.
           if (d.years) state.order = [...state.order].sort((a, b) => d.years![a] - d.years![b]);
-          if (!endless && 'day' in ref) apuntaPartida('cronologia', ref.day, d.solved, state.attempts.length);
           if (endless) {
             const rr = lee(RACHA, { streak: 0, best: 0 });
             rr.streak = d.solved ? rr.streak + 1 : 0;
@@ -380,6 +367,6 @@ const ritmos = [
       await carga();
       ol.querySelector<HTMLButtonElement>('button:not(:disabled)')?.focus();
     });
-    void carga();
+    void inicio().then(carga);
   }
 </script>

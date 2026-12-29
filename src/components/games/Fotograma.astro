@@ -1,4 +1,5 @@
 ---
+import GameAccount from './GameAccount.astro';
 /**
  * Fotograma: adivinar la película por un detalle de la imagen. La página es
  * estática; el reto llega de /api/games/fotograma y la solución solo al
@@ -6,7 +7,7 @@
  *
  * Dos ritmos: el reto del día (igual para todos; el progreso se recuerda hasta
  * el día siguiente) y el ilimitado (uno al azar tras otro, con su propia
- * racha). Estadísticas y progreso, solo en el navegador.
+ * racha). Con sesión, los retos diarios se sincronizan con la cuenta.
  */
 import { useTranslations, localizePath, type Lang } from '../../i18n/ui';
 import { MAX_ATTEMPTS } from '../../lib/games';
@@ -40,6 +41,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
 
 <section class="frame py-6 md:py-8" data-fotograma data-mode={mode} data-endless={endless ? '1' : undefined} data-lang={lang} data-i18n={JSON.stringify(i18n)}>
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
+  <GameAccount lang={lang} endless={endless} />
 
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
@@ -152,7 +154,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
   import { iconSvg } from '../../lib/ui/icons';
   import { attemptsBoxes, MAX_ATTEMPTS, ZOOM_LEVELS, SEEN_MAX, type TitleEntry } from '../../lib/games';
   import { guessBox } from '../../lib/ui/guessbox';
-  import { apuntaPartida } from '../../lib/ui/partida';
+  import { partida } from '../../lib/ui/partida';
   import { encuadra } from '../../lib/ui/encuadre';
 
   type Hint = { k: string; v: string };
@@ -160,23 +162,9 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
   type Answer = { title: string; year: number; poster: string | null; href: string; watchFree: boolean };
   /** saga: era otra de la misma saga (se marca distinto en la lista). */
   type Guess = { id: string | number; title: string; saga?: boolean } | null;
-  type State = { guesses: Guess[]; solved: boolean; done: boolean; answer?: Answer };
+  type State = { guesses: Guess[]; solved: boolean; done: boolean; answer?: Answer; winner?: string | number };
   type Stats = { played: number; wins: number; streak: number; best: number; last: number };
 
-  const lee = <T,>(k: string, def: T): T => {
-    try {
-      return (JSON.parse(localStorage.getItem(k) ?? 'null') as T) ?? def;
-    } catch {
-      return def;
-    }
-  };
-  const guarda = (k: string, v: unknown) => {
-    try {
-      localStorage.setItem(k, JSON.stringify(v));
-    } catch {
-      /* modo privado: se juega igual, sin recordar */
-    }
-  };
   const vacio = (): State => ({ guesses: [], solved: false, done: false });
   const STATS0: Stats = { played: 0, wins: 0, streak: 0, best: 0, last: 0 };
 
@@ -184,6 +172,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
     const mode = root.dataset.mode!;
     const endless = root.dataset.endless === '1';
     const lang = root.dataset.lang!;
+    const { inicio, lee, guarda } = partida(mode === 'clasicos' ? 'clasicos' : 'fotograma', lang, endless);
     const T = JSON.parse(root.dataset.i18n!) as Record<string, string>;
     const $ = <E extends Element = HTMLElement>(s: string) => root.querySelector<E>(s)!;
     const img = $<HTMLImageElement>('[data-img]');
@@ -277,8 +266,6 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
       } else s.streak = 0;
       if (!endless) s.last = puzzle.day!;
       guarda(statsKey, s);
-      // Intentos gastados: el acierto cuenta como uno.
-      if (!endless) apuntaPartida('fotograma', puzzle.day, state.solved, Math.min(MAX_ATTEMPTS, fallos() + (state.solved ? 1 : 0)));
     }
 
     async function post(body: object) {
@@ -298,7 +285,7 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
         if (g) {
           const r = await post({ guess: g.id });
           if (r.correct) {
-            state = { ...state, solved: true, done: true, answer: r.answer };
+            state = { ...state, solved: true, done: true, winner: g.id, answer: r.answer };
           } else {
             state.guesses.push({ id: g.id, title: g.title, ...(r.saga ? { saga: true } : {}) });
             msg.textContent = T[r.saga ? 'games.sameSaga' : 'games.wrongGuess'].replace('{title}', g.title);
@@ -402,6 +389,6 @@ const tab = (activo: boolean, i: number) => ['label px-4 py-2 no-underline', i >
       await carga();
       q.focus({ preventScroll: true });
     });
-    void carga();
+    void inicio().then(carga);
   }
 </script>

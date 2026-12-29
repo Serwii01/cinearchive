@@ -1,4 +1,5 @@
 ---
+import GameAccount from './GameAccount.astro';
 /**
  * ¿En qué año?: cinco películas y hay que decir el año de estreno de cada una.
  * Diez puntos si se clava, uno menos por cada año de diferencia (máximo 50).
@@ -40,6 +41,7 @@ const ritmos = [
   data-max-year={ANYO_MAX}
 >
   <a href={localizePath(lang, 'games')} class="label no-underline hover:text-ink">← {t('games.allGames')}</a>
+  <GameAccount lang={lang} endless={endless} />
   <header class="mt-6 flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-5">
     <div>
       <span class="label">{endless ? t('games.endlessTab') : t('games.daily')}{!endless && <> · <span data-num>—</span></>}</span>
@@ -92,31 +94,18 @@ const ritmos = [
 </section>
 
 <script>
-  import { apuntaPartida } from '../../lib/ui/partida';
+  import { partida } from '../../lib/ui/partida';
   type Card = { key: number; title: string; poster: string; director: string | null };
   type Respuesta = { guess: number; year: number; points: number };
   type State = { answers: (Respuesta | null)[] };
   type Stats = { played: number; total: number; best: number; last: number };
 
-  const lee = <T,>(k: string, def: T): T => {
-    try {
-      return (JSON.parse(localStorage.getItem(k) ?? 'null') as T) ?? def;
-    } catch {
-      return def;
-    }
-  };
-  const guarda = (k: string, v: unknown) => {
-    try {
-      localStorage.setItem(k, JSON.stringify(v));
-    } catch {
-      /* modo privado */
-    }
-  };
   const STATS0: Stats = { played: 0, total: 0, best: 0, last: 0 };
 
   for (const root of document.querySelectorAll<HTMLElement>('[data-anyo]')) {
     const endless = root.dataset.endless === '1';
     const lang = root.dataset.lang!;
+    const { inicio, lee, guarda } = partida('anyo', lang, endless);
     const T = JSON.parse(root.dataset.i18n!) as Record<string, string>;
     const SIZE = Number(root.dataset.size);
     const MAX = Number(root.dataset.max);
@@ -224,7 +213,6 @@ const ritmos = [
       s.best = Math.max(s.best, total());
       if (!endless) s.last = set!.day!;
       guarda(statsKey, s);
-      if (!endless) apuntaPartida('anyo', set!.day, true, total());
     }
 
     async function responde(i: number, guess: number) {
@@ -293,6 +281,6 @@ const ritmos = [
       }
     }
     root.querySelector('[data-next]')?.addEventListener('click', () => void carga());
-    void carga();
+    void inicio().then(carga);
   }
 </script>

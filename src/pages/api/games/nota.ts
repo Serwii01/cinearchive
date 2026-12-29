@@ -1,7 +1,8 @@
 import type { APIRoute } from 'astro';
 import { z } from 'zod';
 import { normalizeLang } from '../../../i18n/ui';
-import { pickChallenger } from '../../../lib/games';
+import { apuntaPartida } from '../../../lib/partidas';
+import { todayNumber, pickChallenger } from '../../../lib/games';
 import { RATED, poolFilm, ratingCard, notaToken, notaVerify } from '../../../lib/gamepool';
 import { rateLimit, clientIp } from '../../../lib/ratelimit';
 
@@ -18,6 +19,7 @@ export const GET: APIRoute = ({ url }) => {
 };
 
 const schema = z.object({
+  userId: z.string().optional(),
   a: z.number().int().positive(),
   b: z.number().int().positive(),
   pick: z.number().int().positive(),
@@ -36,7 +38,7 @@ const schema = z.object({
  * POST — comprueba la elección y, si acierta, trae el siguiente rival para la
  * ganadora con un vale nuevo (racha + 1). Devuelve las dos notas para enseñarlas.
  */
-export const POST: APIRoute = async ({ request }) => {
+export const POST: APIRoute = async ({ request, locals }) => {
   if (!rateLimit(`games:nota:${clientIp(request)}`, 90, 60_000)) return Response.json({ error: 'rate_limited' }, { status: 429 });
   const parsed = schema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return Response.json({ error: 'invalid' }, { status: 400 });
@@ -51,9 +53,18 @@ export const POST: APIRoute = async ({ request }) => {
   const mejor = fa.rating >= fb.rating ? fa : fb;
   const correct = pick === mejor.id;
   const next = correct ? pickChallenger(RATED, mejor, new Set([...(used ?? []), a, b]), Math.random, streak + 1) : null;
+  // Guardar también al acertar para no perder la marca al cerrar la pestaña.
+  let saved = false;
+  if (locals.user && parsed.data.userId === locals.user.id && token) {
+    const score = correct ? streak + 1 : streak;
+    try {
+      await apuntaPartida(locals.user.id, { game: 'nota', day: todayNumber(), score, solved: score > 0 });
+      saved = true;
+    } catch { /* El aviso de sincronización no interrumpe el juego. */ }
+  }
   return Response.json(
     {
-      correct,
+      saved, correct,
       ratings: { [a]: fa.rating, [b]: fb.rating },
       streak: correct ? streak + 1 : streak,
       next: next ? ratingCard(next, lang) : null,

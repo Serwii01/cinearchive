@@ -1,17 +1,18 @@
+import { aviso } from './partida';
 /**
  * «Con tu cuenta» en /games (lib/partidas.ts): cifras de cada juego, insignias
  * y la clasificación de la semana con la gente que sigues. La página es
- * estática; esto pide /api/me/games y, sin sesión (401), no enseña nada.
+ * estática; esto pide /api/me/games y, sin sesión (401), muestra el aviso de invitado.
  * Todo con textContent: los nombres de usuario no se pintan como HTML.
  */
 type Cifras = { jugadas: number; aciertos: number; racha: number; mejorRacha: number; media: number | null; mejor: number | null };
 type Datos = {
   cifras: Record<string, Cifras>;
   insignias: string[];
-  clasificacion: { username: string; aciertos: number; intentos: number; yo: boolean }[];
+  clasificacion: { username: string; puntos: number; aciertos: number; intentos: number; yo: boolean }[];
 };
 
-const JUEGOS = ['fotograma', 'reparto', 'cronologia', 'anyo', 'nota'];
+const JUEGOS = ['fotograma', 'clasicos', 'reparto', 'cronologia', 'anyo', 'nota'];
 const INSIGNIAS = ['debut', 'semana', 'primera', 'ojo', 'reparto', 'cronista', 'anyo', 'nota'];
 
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, clase = '', texto = ''): HTMLElementTagNameMap[K] => {
@@ -26,11 +27,13 @@ export async function misPartidas(root: HTMLElement | null): Promise<void> {
   let d: Datos;
   try {
     const r = await fetch('/api/me/games');
-    if (!r.ok) return;
+    if (r.status === 401) return aviso('guest');
+    if (!r.ok) return aviso('failed');
     d = (await r.json()) as Datos;
   } catch {
-    return;
+    return aviso('failed');
   }
+  aviso('member');
   const T = JSON.parse(root.dataset.t!) as Record<string, string>;
   const coma = (n: number) => String(n).replace('.', root.dataset.lang === 'en' ? '.' : ',');
 
@@ -49,7 +52,8 @@ export async function misPartidas(root: HTMLElement | null): Promise<void> {
     tr.append(el('th', 'py-2 pr-3 text-left font-normal text-ink', T[`games.${g}`]), ...celdas.map((v) => el('td', 'py-2 pr-3 text-right', String(v))));
     return tr;
   });
-  if (!filas.length) return; // con cuenta pero sin partidas: nada que enseñar aún
+  root.querySelector('table')!.hidden = !filas.length;
+  root.querySelector<HTMLElement>('[data-empty]')!.hidden = !!filas.length;
   cuerpo.replaceChildren(...filas);
 
   // Insignias: todas, las ganadas en tinta y las demás atenuadas.
@@ -69,16 +73,17 @@ export async function misPartidas(root: HTMLElement | null): Promise<void> {
   const perfil = root.dataset.perfil!;
   ol.replaceChildren(
     ...d.clasificacion.map((f, n) => {
-      const li = el('li', `grid grid-cols-[2rem_1fr_auto_auto] gap-3 border-t border-ink/30 py-2 ${f.yo ? 'font-bold' : ''}`);
+      const li = el('li', `grid grid-cols-[2rem_minmax(0,1fr)_auto] gap-3 border-t border-ink/30 py-2 ${f.yo ? 'font-bold' : ''}`);
       const a = el('a', '', `@${f.username}`);
       a.href = perfil.replace('__', encodeURIComponent(f.username));
-      const quien = el('span');
+      const quien = el('span', 'break-words');
       quien.append(a);
       if (f.yo) quien.append(` (${T['games.you']})`);
-      li.append(el('span', 'text-muted', String(n + 1)), quien, el('span', 'text-right', `${f.aciertos} ${T['games.winPct'].toLowerCase()}`), el('span', 'text-right text-muted', `${f.intentos} ${T['games.tries'].toLowerCase()}`));
+      li.append(el('span', 'text-muted', String(n + 1)), quien, el('span', 'text-right', T['games.pointsN'].replace('{n}', String(f.puntos))));
       return li;
     }),
   );
   root.querySelector<HTMLElement>('[data-solo]')!.hidden = d.clasificacion.some((f) => !f.yo);
   root.hidden = false;
+  if (location.hash === '#ranking') root.scrollIntoView();
 }

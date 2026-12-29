@@ -55,14 +55,20 @@ describe('insignias', () => {
 
 describe('clasificacion', () => {
   const f = (userId: string, game: string, day: number, solved: boolean, score: number) => ({ userId, username: userId, game, day, solved, score });
-  it('aciertos de la semana; a igualdad, menos intentos; Año y Nota fuera', () => {
+  it('suma los retos de la semana y descarta los anteriores', () => {
     const c = clasificacion(
       [f('ana', 'fotograma', 100, true, 3), f('ana', 'reparto', 99, true, 2), f('yo', 'fotograma', 100, true, 1), f('yo', 'reparto', 98, true, 1), f('luis', 'fotograma', 100, true, 1), f('luis', 'anyo', 100, true, 50), f('luis', 'reparto', 90, true, 1)],
       'yo',
       HOY,
     );
-    expect(c.map((x) => x.username)).toEqual(['yo', 'ana', 'luis']);
+    expect(c.map((x) => x.username)).toEqual(['yo', 'luis', 'ana']);
     expect(c[0]).toMatchObject({ aciertos: 2, intentos: 2, yo: true });
-    expect(c[2]).toMatchObject({ aciertos: 1, intentos: 1 });
+    expect(c[1]).toMatchObject({ puntos: 200, aciertos: 1, intentos: 1 });
   });
+});
+
+it('separa los dos fotogramas, limita Nota y no premia retos fallidos', () => {
+  const resultados = [p('fotograma', HOY, true, 2), p('clasicos', HOY, true, 1),
+    p('anyo', HOY, true, 35), p('nota', HOY, true, 17), p('cronologia', HOY, false, 3)];
+  expect(clasificacion(resultados.map(r => ({ ...r, userId: '1', username: 'ana' })), '1', HOY)[0].puntos).toBe(360);
 });

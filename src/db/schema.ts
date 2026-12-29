@@ -895,3 +895,13 @@ export const learningProgress = pgTable(
   },
   (t) => ({ pk: primaryKey({ columns: [t.userId, t.lesson] }) }),
 );
+
+// Último reto por modalidad. La siguiente jornada reemplaza el estado anterior.
+export const gameProgress = pgTable('game_progress', {
+  userId: text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  game: text('game').notNull(),
+  day: integer('day').notNull(),
+  revision: integer('revision').notNull(),
+  state: jsonb('state').notNull(),
+  done: boolean('done').notNull(),
+}, (t) => ({ pk: primaryKey({ columns: [t.userId, t.game] }) }));
