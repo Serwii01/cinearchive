@@ -978,3 +978,25 @@ export async function getProviderOptions(
     // Si TMDB falla, el filtro simplemente no ofrece plataformas: la página sigue.
     .catch(() => []);
 }
+
+export interface FilmPoster {
+  file_path: string;
+  iso_639_1: string | null;
+  width: number;
+  height: number;
+}
+
+const posterTTL = 6 * 3600_000;
+const posterMemo = createMemo<FilmPoster[]>(posterTTL, 100);
+registerCache({ id: 'film-posters', label: 'Carteles', ttlMs: posterTTL, maxKeys: 100,
+  size: () => posterMemo.size, clear: () => posterMemo.clear() });
+
+export function getFilmPosters(id: number) {
+  return posterMemo.get(String(id), async () => {
+    // Omitir language para conservar todos los idiomas y los carteles sin etiqueta.
+    const { posters } = await tmdbFetch<{ posters: FilmPoster[] }>(`/movie/${id}/images`);
+    return posters.map(({ file_path, iso_639_1, width, height }) => ({
+      file_path, iso_639_1: iso_639_1 || null, width, height,
+    }));
+  });
+}

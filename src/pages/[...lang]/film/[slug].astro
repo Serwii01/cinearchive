@@ -2,6 +2,7 @@
 import { iconSvg } from '../../../lib/ui/icons';
 import { posterSet } from '../../../lib/posters';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PosterGallery from '../../../components/PosterGallery.astro';
 import FilmControls from '../../../components/FilmControls.astro';
 import ListPicker from '../../../components/ListPicker.astro';
 import ViewingsPanel from '../../../components/ViewingsPanel.astro';
@@ -354,6 +355,7 @@ const crumbsJsonLd = breadcrumbLd([
   alternatePaths={alternatePaths}
   alternateLangs={['es', 'en']}
 >
+  {poster && <PosterGallery id={tmdb.id} title={tmdb.title} year={year} lang={lang} />}
   <article class="frame py-8 md:py-12">
     <a href={back.href} data-back class="label no-underline hover:text-ink">← {back.label}</a>
 
@@ -381,17 +383,23 @@ const crumbsJsonLd = breadcrumbLd([
       <div class="w-full max-md:order-2 md:col-start-1 md:row-start-1">
         <div class="hidden w-full border border-ink bg-charcoal md:block">
           {poster ? (
-            <img
-              src={poster}
-              srcset={poster2x ?? undefined}
-              sizes="30vw"
-              alt={tmdb.title}
-              width="500"
-              height="750"
-              fetchpriority="high"
-              decoding="async"
-              class="w-full"
-            />
+            <button type="button" data-posters aria-haspopup="dialog" aria-label={t('posters.title')} class="relative block cursor-zoom-in w-full">
+              <img
+                src={poster}
+                srcset={poster2x ?? undefined}
+                sizes="30vw"
+                alt={tmdb.title}
+                width="500"
+                height="750"
+                fetchpriority="high"
+                decoding="async"
+                class="w-full"
+              />
+              <span class="absolute bottom-0 right-0 flex items-center gap-2 bg-ink px-2 py-2 font-mono text-label-caps uppercase text-background hover:bg-ochre hover:text-on-accent" aria-hidden="true">
+                <span class="hidden md:inline">{t('posters.title')}</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg>
+              </span>
+            </button>
           ) : (
             <div class="film-grain aspect-[2/3] w-full"></div>
           )}
@@ -429,17 +437,23 @@ const crumbsJsonLd = breadcrumbLd([
        <div class="max-md:order-1">
         <div class="flex items-start gap-4 md:block">
           {poster && (
-            <img
-              src={posterUrl(tmdb.poster_path, 'w185')}
-              srcset={posterSet(posterUrl(tmdb.poster_path, 'w185'))}
-              sizes="6.5rem"
-              alt=""
-              width="185"
-              height="278"
-              fetchpriority="high"
-              decoding="async"
-              class="w-[6.5rem] shrink-0 border border-ink bg-charcoal md:hidden"
-            />
+            <button type="button" data-posters aria-haspopup="dialog" aria-label={t('posters.title')} class="relative block cursor-zoom-in w-[6.5rem] shrink-0 md:hidden">
+              <img
+                src={posterUrl(tmdb.poster_path, 'w185')}
+                srcset={posterSet(posterUrl(tmdb.poster_path, 'w185'))}
+                sizes="6.5rem"
+                alt=""
+                width="185"
+                height="278"
+                fetchpriority="high"
+                decoding="async"
+                class="w-full border border-ink bg-charcoal"
+              />
+              <span class="absolute bottom-0 right-0 flex items-center gap-2 bg-ink px-2 py-2 font-mono text-label-caps uppercase text-background hover:bg-ochre hover:text-on-accent" aria-hidden="true">
+                <span class="hidden md:inline">{t('posters.title')}</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg>
+              </span>
+            </button>
           )}
           <div class="min-w-0">
             <span class="label">{tmdb.original_title}{year && ` · ${year}`}</span>

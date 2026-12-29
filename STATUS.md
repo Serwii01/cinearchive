@@ -3,6 +3,10 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### 29-12-2026 · Archivo de carteles en archivo-carteles
+- La portada de la ficha abre todos los carteles de TMDB con filtro por idioma, incluidos los que no tienen idioma identificado. Consulta al abrir, caché de seis horas, miniaturas y visor del original con resolución, zoom y navegación.
+- npm run comprobar en verde con 1.022 pruebas. Probado en navegador local con PostgreSQL temporal y El padrino (274 carteles, 19 en español). Pendiente probar gestos en móvil físico. Pendiente de despliegue.
+
 ### 26-12-2026 · Festival de San Sebastián integrado en main
 - Integrado en `main` como `f52c197`. CI [51879071116](https://github.com/Serwii01/cinearchive/actions/runs/51879071116) en verde, incluidas las imágenes de la aplicación y Caddy.
 - Revisado el Palmarés en producción. La página ofrecía Goya, Óscar y Cannes.
@@ -62,7 +66,7 @@ Bloque independiente del índice A–Z, sobre 59e27cf. Las fichas enlazan a los 
 Verificadas las 320 relaciones de los artículos con filmIds en los cinco idiomas. Pasan las 997 pruebas y npm run comprobar. Incluido en codex/filmoteca-indice junto con el índice A–Z.
 
 ## Siguientes pasos
-- [ ] Desplegar `f52c197` en producción y comprobar la portada de Palmarés, la edición de San Sebastián 2026 y sus enlaces a fichas internas.
+- [x] Desplegar `f52c197` en producción y comprobar la portada de Palmarés, la edición de San Sebastián 2026 y sus enlaces a fichas internas.
 - [ ] Probar /aprender?lab=studio en Safari y móvil físico con WebGL 2, arrastre y exportación.
 - [ ] Altas de los jueves: lo programado (2 películas, 2 libros, 2 revistas) llega hasta el 21-01-2027. Para el 28-01 y siguientes, añadir piezas con `"alta"` (docs/mantenimiento.md, apartado 1). Ideas que quedaron fuera el 12-12: Go West, Salomé (1923), El estudiante de Praga (1913), The Big Parade, The Crowd, Neighbors, Greed; libros: Motion Picture Problems (Seabury, 1929), Modern Photoplay Writing (Dimick, 1922); revistas: Exhibitors Herald 1920-21, Motion Picture News 1927 y 1929, Photoplay 1922 y 1924.
 - [ ] Gemini CLI: instalarlo, registrar ProjectHub con `npm run instalar -- --clientes gemini` y probar una tarea pequeña siguiendo docs/trabajar-con-gemini.md.

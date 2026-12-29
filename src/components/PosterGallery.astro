@@ -1,0 +1,228 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { id: number; title: string; year: string; lang: Lang }
+const { id, title, year, lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<dialog id="poster-gallery" aria-labelledby="poster-heading" data-id={id} lang={lang}
+  data-unknown={t('posters.unknown')} data-all={t('posters.all')} data-loading={t('film.loading')}
+  data-empty={t('posters.empty')} data-error={t('posters.error')}>
+  <div class="frame shell">
+    <header class="flex items-center justify-between gap-4 border-b border-ink py-3 md:py-5">
+      <div class="min-w-0">
+        <h2 id="poster-heading" class="label flex items-center gap-2">
+          <span class="inline-block h-3 w-3 shrink-0 bg-ochre"></span>{t('posters.title')} · TMDB
+        </h2>
+        <p class="mt-1 font-display text-headline-lg md:text-display-mobile">
+          {title} <span class="font-mono text-meta-data tracking-normal text-muted">{year}</span>
+        </p>
+      </div>
+      <button data-close aria-label={t('profile.close')} class="label flex shrink-0 items-center gap-3 hover:text-ink">
+        <span class="hidden sm:inline">{t('profile.close')}</span>
+        <svg width="26" height="26" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M4 20 20 4"/></svg>
+      </button>
+    </header>
+    <p role="status" class="font-display text-headline-md"></p>
+    <button data-retry class="label mr-auto border border-ink px-5" hidden>{t('offline.retry')}</button>
+    <section data-list hidden>
+      <div data-index></div>
+      <select class="label w-full border border-ink bg-background px-3 text-ink lg:hidden" aria-label={t('posters.all')}></select>
+      <div data-scroll>
+        <div data-grid class="ruled ruled-slots"></div>
+      </div>
+    </section>
+    <section data-view hidden>
+      <div class="flex items-center justify-between gap-2">
+        <button class="label text-ink" data-back-gallery>← {t('posters.back')}</button>
+        <button class="label text-ink" data-zoom aria-pressed="false">{t('posters.zoom')} <span aria-hidden="true"></span></button>
+      </div>
+      <div data-stage><img alt={title} /></div>
+      <footer class="flex items-center justify-between gap-2 py-2">
+        <button data-prev aria-label={t('pager.prev')}>←</button>
+        <p aria-live="polite" class="label text-center"></p>
+        <button data-next aria-label={t('pager.next')}>→</button>
+      </footer>
+    </section>
+  </div>
+</dialog>
+<style>
+  :global(html:has(#poster-gallery[open])) { overflow:hidden }
+  dialog { margin:0; width:100%; height:100dvh; max-width:none; max-height:none; background:var(--c-background); color:var(--c-ink); padding:0; border:0 }
+  .shell { display:flex; flex-direction:column; height:100% }
+  header { max-height:30%; overflow:auto; flex:none }
+  button,select { min-height:44px; min-width:44px }
+  [role=status]:not(:empty) { margin:2rem 0 }
+  [data-list]:not([hidden]) { display:flex; flex-direction:column; flex:1; min-height:0; gap:1rem; padding:1rem 0 0 }
+  [data-index] { display:none }
+  [data-scroll] { overflow:auto; padding-bottom:2rem; flex:1; min-height:0 }
+  [data-grid] { --cols:2 }
+  [data-grid] :global(button) { padding:clamp(8px,1vw,16px); cursor:zoom-in; text-align:left; display:flex; flex-direction:column; gap:.7rem; min-width:0 }
+  [data-grid] :global(button:hover), [data-grid] :global(button:focus-visible) { background:var(--c-film-white); box-shadow:inset 0 -4px var(--c-ochre) }
+  [data-grid] :global(img) { width:100%; aspect-ratio:2/3; object-fit:contain; background:var(--c-film-white) }
+  [data-grid] :global(small) { display:flex; justify-content:space-between; gap:.3rem; width:100%; flex-wrap:wrap; font-size:11px; letter-spacing:.05em }
+  [data-grid] :global(b) { color:var(--c-ink); font-weight:500; overflow-wrap:anywhere }
+  @media(min-width:600px) { [data-grid] { --cols:3 } }
+  @media(min-width:800px) { [data-grid] { --cols:4 } }
+  @media(min-width:1024px) {
+    [data-list]:not([hidden]) { flex-direction:row; gap:2rem; padding-top:1.75rem; flex:1 }
+    [data-index] { display:block; width:14rem; overflow:auto; scrollbar-width:thin; padding-bottom:2rem }
+    [data-index] :global(button) { display:flex; align-items:center; justify-content:space-between; gap:.5rem; width:100%; text-align:left; padding:.7rem; border-bottom:1px solid var(--c-outline-variant); font-size:14px }
+    [data-index] :global(button::first-letter) { text-transform:uppercase }
+    [data-index] :global(button:hover) { background:var(--c-film-white) }
+    [data-index] :global(button[aria-pressed=true]) { background:var(--c-ink); color:var(--c-background); box-shadow:inset 4px 0 var(--c-ochre) }
+  }
+  @media(min-width:1320px) { [data-grid] { --cols:5 } }
+  [data-view]:not([hidden]) { display:flex; flex-direction:column; min-height:0; flex:1 }
+  [data-stage] { flex:1; min-height:0; overflow:auto; background:#111 }
+  [data-stage] img { width:100%; height:100%; object-fit:contain; cursor:zoom-in }
+  [data-stage].zoom img { width:auto; min-width:150%; max-width:none; height:auto; cursor:zoom-out }
+  [data-zoom] span::after { content:'＋' }
+  [data-zoom][aria-pressed=true] span::after { content:'−' }
+  footer button { font-size:1.5rem; border:1px solid }
+  footer button:hover { background:var(--c-ink); color:var(--c-background) }
+  button:disabled { opacity:.4 }
+</style>
+<script>
+  import type { FilmPoster } from '../lib/tmdb';
+
+  const dialog = document.querySelector<HTMLDialogElement>('#poster-gallery');
+  if (dialog) setup(dialog);
+
+  function setup(d: HTMLDialogElement) {
+    const labels = d.dataset;
+    const names = new Intl.DisplayNames([d.lang], { type: 'language' });
+    const name = (code: string) => code ? names.of(code) || code : labels.unknown!;
+    const code = (item: FilmPoster) => item.iso_639_1 || '';
+    const button = (key: string) => d.querySelector<HTMLButtonElement>('[data-' + key + ']')!;
+    const list = d.querySelector<HTMLElement>('[data-list]')!;
+    const rail = d.querySelector<HTMLElement>('[data-index]')!;
+    const scroller = d.querySelector<HTMLElement>('[data-scroll]')!;
+    const grid = d.querySelector<HTMLElement>('[data-grid]')!;
+    const status = d.querySelector<HTMLElement>('[role=status]')!;
+    const filter = d.querySelector('select')!;
+    const view = d.querySelector<HTMLElement>('[data-view]')!;
+    const stage = d.querySelector<HTMLElement>('[data-stage]')!;
+    const image = stage.querySelector('img')!;
+    const caption = view.querySelector('p')!;
+    const base = 'https://image.tmdb.org/t/p/';
+    let posters: FilmPoster[] | undefined;
+    let visible: FilmPoster[] = [];
+    let pending = false;
+    let index = 0;
+    let scroll = 0;
+
+    function render() {
+      visible = posters!.filter(p => filter.value === '*' || code(p) === filter.value);
+      for (const entry of rail.querySelectorAll('button')) {
+        entry.setAttribute('aria-pressed', String(entry.value === filter.value));
+      }
+      grid.replaceChildren();
+      visible.forEach((p, i) => {
+        const card = document.createElement('button');
+        const thumb = new Image();
+        thumb.loading = 'lazy';
+        thumb.alt = '';
+        thumb.src = base + 'w342' + p.file_path;
+        const meta = document.createElement('small');
+        meta.className = 'label';
+        const language = document.createElement('b');
+        language.textContent = name(code(p));
+        meta.append(language, String(i + 1).padStart(3, '0'));
+        card.append(thumb, meta);
+        card.onclick = () => {
+          scroll = scroller.scrollTop;
+          show(i);
+          button('back-gallery').focus();
+        };
+        grid.append(card);
+      });
+      scroller.scrollTop = 0;
+    }
+
+    async function load() {
+      if (pending || posters) return;
+      pending = true;
+      status.textContent = labels.loading!;
+      button('retry').hidden = true;
+      try {
+        const res = await fetch('/api/films/' + labels.id + '/posters');
+        if (!res.ok) throw new Error();
+        const items: FilmPoster[] = await res.json();
+        const counts = new Map<string, number>();
+        for (const p of items) counts.set(code(p), (counts.get(code(p)) || 0) + 1);
+        filter.replaceChildren(new Option(labels.all + ' (' + items.length + ')', '*'));
+        const sorted = [...counts.keys()].sort((a,b) => name(a).localeCompare(name(b), d.lang));
+        for (const key of sorted) filter.add(new Option(name(key) + ' (' + counts.get(key) + ')', key));
+        posters = items;
+        status.textContent = items.length ? '' : labels.empty!;
+        rail.replaceChildren();
+        for (const option of filter.options) {
+          const entry = document.createElement('button');
+          entry.value = option.value;
+          const count = document.createElement('span');
+          count.className = 'font-mono text-xs';
+          count.textContent = String(option.value === '*' ? items.length : counts.get(option.value));
+          const text = option.value === '*' ? labels.all! : name(option.value);
+          entry.append(text.charAt(0).toLocaleUpperCase(d.lang) + text.slice(1), count);
+          entry.onclick = () => { filter.value = option.value; render(); };
+          rail.append(entry);
+        }
+        list.hidden = !items.length;
+        render();
+      } catch {
+        posters = undefined;
+        status.textContent = labels.error!;
+        button('retry').hidden = false;
+      } finally { pending = false; }
+    }
+
+    function zoom(on: boolean) {
+      stage.classList.toggle('zoom', on);
+      button('zoom').setAttribute('aria-pressed', String(on));
+      stage.scrollTo(0, 0);
+    }
+    function show(i: number) {
+      index = (i + visible.length) % visible.length;
+      const p = visible[index];
+      list.hidden = true;
+      view.hidden = false;
+      zoom(false);
+      image.src = base + 'original' + p.file_path;
+      caption.textContent = [name(code(p)), p.width + ' × ' + p.height, (index + 1) + ' / ' + visible.length].join(' · ');
+      button('prev').disabled = button('next').disabled = visible.length < 2;
+    }
+    function back() {
+      view.hidden = true;
+      list.hidden = false;
+      image.removeAttribute('src');
+      scroller.scrollTop = scroll;
+      if (d.open) grid.querySelectorAll('button')[index]?.focus();
+    }
+    document.querySelectorAll<HTMLButtonElement>('[data-posters]').forEach(trigger => {
+      trigger.onclick = () => { d.showModal(); void load(); };
+    });
+    filter.onchange = render;
+    button('retry').onclick = load;
+    button('close').onclick = () => d.close();
+    button('back-gallery').onclick = back;
+    button('prev').onclick = () => show(index - 1);
+    button('next').onclick = () => show(index + 1);
+    button('zoom').onclick = image.onclick = () => zoom(!stage.classList.contains('zoom'));
+    d.onclose = () => { if (!view.hidden) back(); };
+    d.oncancel = e => { if (!view.hidden) { e.preventDefault(); back(); } };
+    d.onkeydown = e => {
+      if (view.hidden || stage.classList.contains('zoom')) return;
+      if (e.key === 'ArrowLeft') show(index - 1);
+      if (e.key === 'ArrowRight') show(index + 1);
+    };
+    let start: Touch | undefined;
+    stage.ontouchstart = e => { start = e.touches.length === 1 ? e.touches[0] : undefined; };
+    stage.ontouchend = e => {
+      if (!start || stage.classList.contains('zoom')) return;
+      const dx = e.changedTouches[0].clientX - start.clientX;
+      const dy = e.changedTouches[0].clientY - start.clientY;
+      if (Math.abs(dx) > Math.max(50, Math.abs(dy))) show(index + (dx < 0 ? 1 : -1));
+      start = undefined;
+    };
+  }
+</script>
