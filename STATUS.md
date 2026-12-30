@@ -3,6 +3,14 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+- Historial v2.0.0 ampliado en los cinco idiomas con las novedades desde la última actualización. Fecha actualizada al 30-12-2026.
+### PWA y carteles en pwa-carteles-movil
+- Revisión responsive de la ficha, el visor, el diálogo de compartir y el filtro de Filmoteca. En pantallas estrechas el botón conserva el nombre accesible y muestra solo el icono.
+- Banda sonora conserva un único marco exterior y separadores interiores de un píxel.
+- Área segura en la app instalada y en el visor. Galería con controles laterales en horizontal y ampliación centrada. Comprobada con El padrino a 390×844, 844×390 y 320×568.
+- Compartir usa el menú del sistema o permite copiar y abrir WhatsApp o X. Las fichas priorizan el cartel en Open Graph y Twitter. El service worker respeta otras cachés y las solicitudes parciales.
+- Pendiente de confirmar en iPhone físico y de validar las vistas previas externas tras publicar.
+
 ### 29-12-2026 · La Fábrica en fabrica-proyecto
 - /la-fabrica reúne Fundamentos y tres cursos breves abiertos en cinco idiomas. Documental de barrio, Dirección de intérpretes y Cine de archivo y memoria obrera incluyen tres prácticas evaluadas cada uno. Los aprobados se guardan en learning_progress con claves independientes del certificado de Fundamentos.
 - Mesa de tres planos en los cuatro proyectos. Permite importar imágenes, anotar, reordenar, ajustar tiempos, comparar dos entradas de sonido, guardar el borrador local por usuario y curso, descargar y volver a abrir JSON e imprimir. El plató puede enviar un fotograma al plano elegido.

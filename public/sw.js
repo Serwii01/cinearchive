@@ -63,7 +63,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((claves) => Promise.all(claves.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((claves) => Promise.all(claves.filter((k) => k.startsWith('cine-archive-') && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -73,7 +73,7 @@ self.addEventListener('fetch', (event) => {
 
   // Solo lecturas y solo de este dominio. Las peticiones a TMDB o a Internet
   // Archive se dejan pasar sin tocarlas.
-  if (request.method !== 'GET') return;
+  if (request.method !== 'GET' || request.headers.has('range')) return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
@@ -89,7 +89,7 @@ self.addEventListener('fetch', (event) => {
   // Recursos inmutables: caché primero y, si no está, red (y se guarda).
   if (INMUTABLE.test(url.pathname)) {
     event.respondWith(
-      caches.match(request).then(
+      caches.match(request).catch(() => undefined).then(
         (guardado) =>
           guardado ??
           fetch(request).then((respuesta) => {
@@ -97,7 +97,7 @@ self.addEventListener('fetch', (event) => {
             // error cacheado sería peor que no tener nada.
             if (respuesta.ok && respuesta.status === 200) {
               const copia = respuesta.clone();
-              caches.open(CACHE).then((cache) => cache.put(request, copia));
+              caches.open(CACHE).then((cache) => cache.put(request, copia)).catch(() => {});
             }
             return respuesta;
           }),

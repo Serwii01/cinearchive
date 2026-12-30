@@ -47,9 +47,13 @@ const t = useTranslations(lang);
 </dialog>
 <style>
   :global(html:has(#poster-gallery[open])) { overflow:hidden }
-  dialog { margin:0; width:100%; height:100dvh; max-width:none; max-height:none; background:var(--c-background); color:var(--c-ink); padding:0; border:0 }
+  dialog { position:fixed; inset:0; margin:0; overflow:hidden; overscroll-behavior:none; width:100%; height:100dvh; max-width:none; max-height:none; background:var(--c-background); color:var(--c-ink); padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); border:0 }
   .shell { display:flex; flex-direction:column; height:100% }
-  header { max-height:30%; overflow:auto; flex:none }
+  header { flex:none }
+  header p { white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+  [data-close] { justify-content:center }
+  [data-scroll], [data-stage] { overscroll-behavior:contain }
+  [data-view] p { overflow-wrap:anywhere }
   button,select { min-height:44px; min-width:44px }
   [role=status]:not(:empty) { margin:2rem 0 }
   [data-list]:not([hidden]) { display:flex; flex-direction:column; flex:1; min-height:0; gap:1rem; padding:1rem 0 0 }
@@ -73,14 +77,35 @@ const t = useTranslations(lang);
   }
   @media(min-width:1320px) { [data-grid] { --cols:5 } }
   [data-view]:not([hidden]) { display:flex; flex-direction:column; min-height:0; flex:1 }
-  [data-stage] { flex:1; min-height:0; overflow:auto; background:#111 }
+  [data-stage] { flex:1; min-height:0; overflow:auto; background:var(--c-background) }
   [data-stage] img { width:100%; height:100%; object-fit:contain; cursor:zoom-in }
-  [data-stage].zoom img { width:auto; min-width:150%; max-width:none; height:auto; cursor:zoom-out }
+  [data-stage].zoom img { width:200%; max-width:none; height:200%; cursor:zoom-out }
   [data-zoom] span::after { content:'＋' }
   [data-zoom][aria-pressed=true] span::after { content:'−' }
   footer button { font-size:1.5rem; border:1px solid }
   footer button:hover { background:var(--c-ink); color:var(--c-background) }
   button:disabled { opacity:.4 }
+  @media(max-width:1023px) {
+    select.label { font-size:16px; letter-spacing:.03em; text-transform:none; flex:none }
+    [data-list]:not([hidden]) { gap:.6rem; padding-top:.6rem }
+    header, footer { padding-block:.35rem }
+    header p { font-size:1.35rem; line-height:1.15 }
+    dialog:has([data-view]:not([hidden])) header p { display:none }
+  }
+  @media(max-height:500px) and (orientation:landscape) {
+    [data-grid] { --cols:4 }
+    [data-list]:not([hidden]) { gap:.35rem; padding-top:.35rem }
+    [data-grid] :global(button) { padding:5px; gap:.3rem }
+    [data-grid] :global(img) { max-height:calc(100dvh - 9rem - env(safe-area-inset-bottom) - env(safe-area-inset-top)) }
+    [data-scroll] { padding-bottom:.5rem }
+    @media(min-width:700px) { [data-grid] { --cols:5 } }
+    header, footer { padding-block:0 }
+    header p { display:none }
+    [data-view]:not([hidden]) { display:grid; grid-template-columns: minmax(0,1fr) minmax(9rem,25%); grid-template-rows:auto 1fr; column-gap:.75rem }
+    [data-view] > div:first-child, footer { flex-wrap:wrap; align-content:center }
+    [data-stage] { grid-area:1/1/3/2 }
+    footer p { order:-1; width:100% }
+  }
 </style>
 <script>
   import type { FilmPoster } from '../lib/tmdb';
@@ -179,7 +204,8 @@ const t = useTranslations(lang);
     function zoom(on: boolean) {
       stage.classList.toggle('zoom', on);
       button('zoom').setAttribute('aria-pressed', String(on));
-      stage.scrollTo(0, 0);
+      stage.scrollTo(on ? (stage.scrollWidth - stage.clientWidth) / 2 : 0,
+        on ? (stage.scrollHeight - stage.clientHeight) / 2 : 0);
     }
     function show(i: number) {
       index = (i + visible.length) % visible.length;
@@ -196,7 +222,11 @@ const t = useTranslations(lang);
       list.hidden = false;
       image.removeAttribute('src');
       scroller.scrollTop = scroll;
-      if (d.open) grid.querySelectorAll('button')[index]?.focus();
+      if (d.open) {
+        const card = grid.querySelectorAll('button')[index];
+        card?.focus({ preventScroll: true });
+        card?.scrollIntoView({ block: 'nearest' });
+      }
     }
     document.querySelectorAll<HTMLButtonElement>('[data-posters]').forEach(trigger => {
       trigger.onclick = () => { d.showModal(); void load(); };

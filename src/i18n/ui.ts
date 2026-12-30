@@ -13,6 +13,8 @@ export const defaultLang: Lang = 'es';
 /** Diccionario de strings de interfaz (no de contenido). */
 export const ui = {
   es: {
+    'film.share': 'Compartir',
+    'film.copyUrl': 'Copiar enlace',
     'school.send': 'Enviar al montaje',
     'school.swap': '¿Sustituir la imagen de este plano?',
     'school.sent': 'Fotograma añadido al proyecto.',
@@ -2054,6 +2056,8 @@ export const ui = {
     'theme.toggle': 'Cambiar tema (claro/oscuro)',
   },
   en: {
+    'film.share': 'Share',
+    'film.copyUrl': 'Copy link',
     'school.send': 'Send to edit',
     'school.swap': 'Replace the image in this shot?',
     'school.sent': 'Frame added to the project.',
@@ -4095,6 +4099,8 @@ export const ui = {
     'theme.toggle': 'Toggle theme (light/dark)',
   },
   gl: {
+    'film.share': 'Compartir',
+    'film.copyUrl': 'Copiar ligazón',
     'school.send': 'Enviar á montaxe',
     'school.swap': 'Substituír a imaxe deste plano?',
     'school.sent': 'Fotograma engadido ao proxecto.',
@@ -6136,6 +6142,8 @@ export const ui = {
     'theme.toggle': 'Cambiar tema (claro/escuro)',
   },
   eu: {
+    'film.share': 'Partekatu',
+    'film.copyUrl': 'Kopiatu esteka',
     'school.send': 'Muntaketara bidali',
     'school.swap': 'Plano honetako irudia ordeztu?',
     'school.sent': 'Fotograma proiektura gehitu da.',
@@ -8177,6 +8185,8 @@ export const ui = {
     'theme.toggle': 'Aldatu gaia (argia/iluna)',
   },
   ca: {
+    'film.share': 'Comparteix',
+    'film.copyUrl': 'Copia l’enllaç',
     'school.send': 'Envia al muntatge',
     'school.swap': 'Vols substituir la imatge d’aquest pla?',
     'school.sent': 'Fotograma afegit al projecte.',

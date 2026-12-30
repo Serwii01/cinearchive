@@ -1,7 +1,7 @@
 [
   {
     "version": "2.0.0",
-    "date": "2026-12-13",
+    "date": "2026-12-30",
     "title": {
       "es": "Nace La Fábrica, la escuela popular de cine de Cine Archive",
       "en": "Introducing La Fábrica, Cine Archive’s community film school",
@@ -11,6 +11,14 @@
     },
     "changes": {
       "es": [
+        "La Fábrica estrena tres cursos con prácticas evaluadas sobre documental de barrio, dirección de intérpretes y cine de archivo y memoria obrera. En cada proyecto puedes montar tres planos, comparar entradas de sonido, guardar el borrador y exportarlo.",
+        "Toca la portada para explorar todos los carteles de TMDB por idioma. En el móvil puedes ampliarlos desde el centro y recorrerlos en vertical u horizontal.",
+        "Comparte la ficha desde el móvil o copia el enlace para enviarlo por WhatsApp o X. La vista previa da prioridad al cartel. Banda sonora estrena separadores más finos.",
+        "Con tu cuenta se guardan los resultados y puedes continuar los retos diarios en otro dispositivo. Todos los juegos cuentan en la clasificación semanal con amigos. Si juegas sin cuenta, un aviso te recuerda que el progreso no se guardará.",
+        "Explora los Goya, los Óscar, Cannes y las 74 ediciones de San Sebastián por edición y categoría. El buscador del palmarés también reconoce títulos traducidos.",
+        "El Archivo separa sus fondos y la Filmoteca permite recorrer las películas por título. Las fichas distinguen películas y series, enlazan los artículos que las citan y destacan el año y el reparto en buscadores.",
+        "El diario conserva el último visionado. Puedes quitar filtros en Pendientes y girar el móvil sin perder los filtros de Cine abierto.",
+        "La app instalada reserva espacio para la barra de estado del iPhone y gestiona mejor la caché. Los iconos son uniformes, las imágenes del Archivo y Cine abierto pesan menos y las fichas y filmografías consumen menos memoria.",
         "Consulta las 140 candidaturas de las 28 categorías de los Goya 2027.",
         "Practica en las nueve mesas del Laboratorio de cine de La Fábrica. En el plató 3D puedes dirigir a los intérpretes, mover la cámara y exportar la toma en navegadores compatibles.",
         "Conoce La Fábrica, la escuela popular de cine de Cine Archive, y prueba un ejercicio de montaje sin crear una cuenta.",
@@ -28,6 +36,14 @@
         "Marca «Quiero volver a verla» sin perder la valoración ni el historial. En Mis listas encontrarás «Para volver a ver»."
       ],
       "en": [
+        "La Fábrica adds three courses with graded exercises on neighbourhood documentaries, directing actors, and archival cinema and working-class memory. In each project you can edit three shots, compare sound cues, save a draft and export it.",
+        "Tap a cover to browse all TMDB posters by language. On mobile you can zoom in from the centre and browse in portrait or landscape.",
+        "Share a film from your phone or copy its link for WhatsApp or X. Link previews favour the poster. Soundtrack details now have finer dividers.",
+        "Sign in to save results and resume daily challenges on another device. Every game counts towards the weekly leaderboard with friends. Guests see a reminder that progress will not be saved.",
+        "Browse the Goyas, Oscars, Cannes and all 74 editions of San Sebastián by edition and category. The awards search also recognises translated titles.",
+        "Archive collections now have separate sections. Browse films by title in the film library. Pages distinguish films from series, link to articles that mention them and highlight year and cast for search engines.",
+        "The diary keeps your latest viewing. Clear filters in your watchlist and rotate your phone without losing your Open Cinema filters.",
+        "The installed app leaves room for the iPhone status bar and improves caching. Icons are consistent across devices, Archive and Open Cinema images are lighter, and film pages and filmographies use less memory.",
         "Browse all 140 nominations across the 28 categories of the 2027 Goya Awards.",
         "Explore nine workstations in La Fábrica’s film lab. On the 3D set you can direct actors, move the camera and export your shot in supported browsers.",
         "Discover La Fábrica, Cine Archive’s community film school, and try an editing exercise without an account.",
@@ -45,6 +61,14 @@
         "Choose “Watch again” to keep a separate list without losing ratings or viewing history."
       ],
       "gl": [
+        "La Fábrica estrea tres cursos con prácticas avaliadas sobre documental de barrio, dirección de intérpretes e cine de arquivo e memoria obreira. En cada proxecto podes montar tres planos, comparar entradas de son, gardar o borrador e exportalo.",
+        "Toca a portada para explorar todos os carteis de TMDB por idioma. No móbil podes amplialos desde o centro e percorrelos en vertical ou horizontal.",
+        "Comparte a ficha desde o móbil ou copia a ligazón para enviala por WhatsApp ou X. A vista previa dá prioridade ao cartel. A banda sonora ten separadores máis finos.",
+        "Coa túa conta gárdanse os resultados e podes continuar os retos diarios noutro dispositivo. Todos os xogos contan na clasificación semanal con amigos. Se xogas sen conta, un aviso lembra que non se gardará o progreso.",
+        "Explora os Goya, os Óscar, Cannes e as 74 edicións de San Sebastián por edición e categoría. O buscador do palmarés tamén recoñece títulos traducidos.",
+        "O Arquivo separa os seus fondos e a Filmoteca permite percorrer as películas por título. As fichas distinguen películas e series, enlazan os artigos que as citan e destacan o ano e o elenco nos buscadores.",
+        "O diario conserva o último visionado. Podes quitar filtros en Pendentes e xirar o móbil sen perder os filtros de Cine aberto.",
+        "A aplicación instalada reserva espazo para a barra de estado do iPhone e xestiona mellor a caché. As iconas son uniformes, as imaxes do Arquivo e Cine aberto pesan menos e as fichas e filmografías consomen menos memoria.",
         "Consulta as 140 candidaturas das 28 categorías dos Goya 2027.",
         "Practica nas nove mesas do Laboratorio de cine da Fábrica. No plató 3D podes dirixir os intérpretes, mover a cámara e exportar a toma en navegadores compatibles.",
         "Coñece La Fábrica, a escola popular de cine de Cine Archive, e proba un exercicio de montaxe sen crear unha conta.",
@@ -62,6 +86,14 @@
         "Marca «Quero volver vela» sen perder a valoración nin o historial. Atoparás «Para volver ver» nas túas listas."
       ],
       "eu": [
+        "La Fábricak hiru ikastaro berri ditu, ariketa ebaluatuekin, auzoko dokumentalei, aktoreen zuzendaritzari eta artxiboko zinemari eta langile memoriari buruz. Proiektu bakoitzean hiru plano muntatu, soinua noiz sartu alderatu, zirriborroa gorde eta esporta dezakezu.",
+        "Sakatu azala TMDBko kartel guztiak hizkuntzaren arabera ikusteko. Mugikorrean erditik handitu eta bertikalean zein horizontalean ikus ditzakezu.",
+        "Partekatu fitxa mugikorretik edo kopiatu esteka WhatsApp edo X bidez bidaltzeko. Aurrebistak kartelari ematen dio lehentasuna. Soinu bandaren bereizleak finagoak dira.",
+        "Hasi saioa emaitzak gordetzeko eta eguneroko erronkei beste gailu batean jarraitzeko. Joko guztiek balio dute lagunen arteko asteko sailkapenerako. Konturik gabe jokatuz gero, aurrerapenak ez direla gordeko jakinaraziko dizugu.",
+        "Arakatu Goya sariak, Oscarrak, Cannes eta Donostiako Zinemaldiaren 74 edizioak, edizioaren eta kategoriaren arabera. Sarien bilatzaileak itzulitako izenburuak ere ezagutzen ditu.",
+        "Artxiboko bildumak bereizita daude eta Filmotekan filmak izenburuaren arabera araka ditzakezu. Fitxek filmak eta telesailak bereizten dituzte, aipatzen dituzten artikuluetara daramate eta urtea eta aktoreak nabarmentzen dituzte bilatzaileetan.",
+        "Egunkariak azken ikustaldia gordetzen du. Ikusteko dituzun filmen iragazkiak kendu eta mugikorra biratu dezakezu Zinema irekiko iragazkiak galdu gabe.",
+        "Instalatutako aplikazioak lekua uzten dio iPhonearen egoera barrari eta hobeto kudeatzen du cachea. Ikonoak bateratu dira, Artxiboko eta Zinema irekiko irudiak arinagoak dira eta fitxek eta filmografiek memoria gutxiago erabiltzen dute.",
         "Kontsultatu 2027ko Goya sarietako 28 kategorietako 140 izendapenak.",
         "Praktikatu La Fábricako zinema-laborategiko bederatzi mahaietan. 3D platoan aktoreak zuzendu, kamera mugitu eta hartualdia esporta dezakezu arakatzaile bateragarrietan.",
         "Ezagutu La Fábrica, Cine Archiveren herri zinema eskola, eta probatu muntaketa ariketa bat konturik sortu gabe.",
@@ -79,6 +111,14 @@
         "Aukeratu «Berriro ikusi nahi dut» balorazioa eta historia gordetzeko. «Berriro ikusteko» atala zure zerrendetan dago."
       ],
       "ca": [
+        "La Fábrica estrena tres cursos amb pràctiques avaluades sobre documental de barri, direcció d’intèrprets i cinema d’arxiu i memòria obrera. A cada projecte pots muntar tres plans, comparar entrades de so, desar l’esborrany i exportar-lo.",
+        "Toca la portada per explorar tots els cartells de TMDB per idioma. Al mòbil pots ampliar-los des del centre i recórrer-los en vertical o horitzontal.",
+        "Comparteix la fitxa des del mòbil o copia l’enllaç per enviar-lo per WhatsApp o X. La previsualització prioritza el cartell. La banda sonora té separadors més fins.",
+        "Amb el compte es desen els resultats i pots continuar els reptes diaris en un altre dispositiu. Tots els jocs compten en la classificació setmanal amb amics. Si jugues sense compte, un avís et recorda que el progrés no es desarà.",
+        "Explora els Goya, els Oscar, Canes i les 74 edicions de Sant Sebastià per edició i categoria. El cercador del palmarès també reconeix títols traduïts.",
+        "L’Arxiu separa els fons i la Filmoteca permet recórrer les pel·lícules per títol. Les fitxes distingeixen pel·lícules i sèries, enllacen els articles que les citen i destaquen l’any i el repartiment als cercadors.",
+        "El diari conserva l’últim visionament. Pots treure filtres a Pendents i girar el mòbil sense perdre els filtres de Cinema obert.",
+        "L’aplicació instal·lada reserva espai per a la barra d’estat de l’iPhone i gestiona millor la memòria cau. Les icones són uniformes, les imatges de l’Arxiu i Cinema obert pesen menys i les fitxes i filmografies consumeixen menys memòria.",
         "Consulta les 140 candidatures de les 28 categories dels Goya 2027.",
         "Practica a les nou taules del Laboratori de cinema de La Fábrica. Al plató 3D pots dirigir els intèrprets, moure la càmera i exportar la presa en navegadors compatibles.",
         "Coneix La Fábrica, l’escola popular de cinema de Cine Archive, i prova un exercici de muntatge sense crear cap compte.",

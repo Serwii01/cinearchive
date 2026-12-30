@@ -382,7 +382,22 @@
    pie de página no quede debajo: sin contar el borde, la barra se comía la
    última línea del pie, que en esta retícula se nota.
    env(safe-area-inset-*) solo vale algo con viewport-fit=cover (BaseLayout). */
+@media (display-mode: standalone) {
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body { padding-top: env(safe-area-inset-top, 0px); }
+  /* El contenido que se desplaza queda tapado bajo la barra de estado. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--c-background);
+    pointer-events: none;
+    z-index: 1000;
+  }
+}
 .tabbar {
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
   padding-bottom: env(safe-area-inset-bottom);
 }
 @media (max-width: 767px) {
@@ -867,4 +882,9 @@ span.forum-vote {
   .plegable[open] > .plegable-sum::after {
     transform: rotate(90deg);
   }
+}
+
+/* Evita que el navegador amplíe el catálogo al enfocar el filtro en iOS. */
+@media (max-width: 1023px), (pointer: coarse) {
+  #film-filter { font-size: 16px; min-height: 44px; }
 }
