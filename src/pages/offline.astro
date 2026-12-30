@@ -1,5 +1,6 @@
 ---
 export const prerender = true;
+import OfflineLists from '../components/OfflineLists.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { useTranslations, localizePath, defaultLang, languages, type Lang } from '../i18n/ui';
 
@@ -40,6 +41,7 @@ const textos = (Object.keys(languages) as Lang[]).map((lang) => {
             </a>
           </div>
 
+          <div class="w-full max-w-xl"><OfflineLists lang={lang} /></div>
           <p class="mt-10 font-mono text-meta-data text-muted">{tl('offline.note')}</p>
         </section>
       </div>

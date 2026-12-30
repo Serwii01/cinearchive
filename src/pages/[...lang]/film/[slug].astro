@@ -1,6 +1,7 @@
 ---
 import { iconSvg } from '../../../lib/ui/icons';
 import { posterSet } from '../../../lib/posters';
+import FilmArchive from '../../../components/FilmArchive.astro';
 import FilmShare from '../../../components/FilmShare.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PosterGallery from '../../../components/PosterGallery.astro';
@@ -50,8 +51,8 @@ import { genreName } from '../../../data/genres';
 import { formatUsd, parseUsd } from '../../../lib/format';
 import { WATCH_REGIONS, countryName } from '../../../data/countries';
 import { db } from '../../../db/client';
-import { userFilms } from '../../../db/schema';
-import { and, eq } from 'drizzle-orm';
+import { userFilms, filmsCache } from '../../../db/schema';
+import { and, eq, inArray, sql } from 'drizzle-orm';
 import '../../../styles/map.css';
 import { busquedas, quiereBandaSonora, titulosDeBusqueda } from '../../../lib/soundtrack';
 import { fillers } from '../../../lib/grid';
@@ -245,6 +246,22 @@ for (const s of [...(tmdb.recommendations?.results ?? []), ...(tmdb.similar?.res
 }
 // Los enlaces a la saga y a las similares, con la URL definitiva de cada ficha
 // (el título de TMDB no siempre es el del slug, y cada diferencia era un 301).
+// Solo créditos ya guardados. Evita pedir una ficha por cada recomendación.
+const knownCredits = similar.length ? await db.select({
+  id: filmsCache.tmdbId,
+  people: sql<{id:number}[]>`${filmsCache.tmdb}->'credits'->'cast'`,
+  crew: sql<{id:number; job:string}[]>`${filmsCache.tmdb}->'credits'->'crew'`,
+}).from(filmsCache).where(inArray(filmsCache.tmdbId, similar.map(s => s.id))).catch(() => []) : [];
+function common(s: TmdbSearchResult) {
+  const match = knownCredits.find(c => c.id === s.id);
+  const shared = [
+    saga?.parts.some(p => p.id === s.id) ? saga.name : null,
+    dirPerson && match?.crew?.some(p => p.job === 'Director' && p.id === dirPerson.id) ? dirPerson.name : null,
+    ...cast.filter(a => match?.people?.some(p => p.id === a.id)).map(a => a.name),
+    ...tmdb.genres.filter(g => s.genre_ids?.includes(g.id)).map(g => genreName(g.id,lang)),
+  ];
+  return shared.filter(Boolean).slice(0,2).join(' · ');
+}
 const titulosEnlaces = await savedTitles([...similar.map((s) => s.id), ...(saga?.parts ?? []).map((p) => p.id)]);
 const enlace = (id: number, titulo: string) => localizePath(lang, filmPathFor(id, lang, titulosEnlaces, titulo));
 
@@ -613,6 +630,8 @@ const crumbsJsonLd = breadcrumbLd([
           </section>
         )}
 
+        <FilmArchive id={tmdbId} lang={lang} title={tmdb.title} />
+
         {/* Localizaciones (Wikidata). Si faltan o caducaron, las pide el
             navegador al llegar aquí (ver components/FilmLocations.astro). */}
         <FilmLocations locations={locations} lang={lang} tmdbId={tmdbId} busqueda={tmdb.imdb_id ?? tmdb.title} pendiente={locationsPending} />
@@ -967,7 +986,9 @@ const crumbsJsonLd = breadcrumbLd([
       <section class="mt-14">
         <h2 class="border-b border-ink pb-3 text-headline-lg text-ink">{t('film.similar')}</h2>
         <div class="no-scrollbar mt-6 grid ruled grid-cols-2 border border-ink max-sm:flex max-sm:snap-x max-sm:snap-mandatory max-sm:overflow-x-auto sm:grid-cols-3 lg:grid-cols-6">
-          {similar.map((s) => (
+          {similar.map((s) => {
+            const shared = common(s);
+            return (
             <a href={enlace(s.id, s.title)} class="group flex flex-col bg-surface no-underline hover:bg-film-white max-sm:w-[8.5rem] max-sm:shrink-0 max-sm:snap-start">
               <div class="aspect-[2/3] w-full border-b border-ink bg-charcoal">
                 <img
@@ -983,9 +1004,10 @@ const crumbsJsonLd = breadcrumbLd([
               <div class="flex flex-1 flex-col p-2">
                 <p class="font-display text-body-lg leading-tight text-ink">{s.title}</p>
                 <p class="font-mono text-meta-data text-muted">{s.release_date ? s.release_date.slice(0, 4) : ''}</p>
+                {shared && <p class="mt-2 border-t border-outline-variant pt-2 text-sm text-charcoal"><span class="label block">{t('pwa.common')}</span>{shared}</p>}
               </div>
             </a>
-          ))}
+          ); })}
         </div>
       </section>
     )}

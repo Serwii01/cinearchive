@@ -1,0 +1,140 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { id: number; lang: Lang; title: string }
+const { id, lang, title } = Astro.props;
+const t = useTranslations(lang);
+const types = [t('edition.premiere'), t('edition.limited'), t('edition.cinema'), t('edition.digital'), t('edition.physical'), t('edition.tv')];
+---
+<section id="film-archive" class="mt-10 border-y border-ink" lang={lang} data-url={`/api/films/${id}/archive`}
+  data-id={id} data-calendar={t('pwa.calendar')} data-types={JSON.stringify(types)} data-title={title} data-loading={t('film.loading')} data-error={t('edition.error')} data-empty={t('edition.empty')}>
+  {(['dates','images'] as const).map(kind => (
+    <details data-kind={kind} class="group border-ink first:border-b">
+      <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 py-3 hover:text-ochre-dim">
+        <h2 class="min-w-0 break-words text-headline-lg">{kind === 'dates' ? t('edition.dates') : t('edition.images')}</h2>
+        <span class="label shrink-0">TMDB <span class="inline-block text-lg group-open:rotate-45" aria-hidden="true">+</span></span>
+      </summary>
+      <div class="pb-4">
+        <p role="status" class="font-mono text-meta-data"></p>
+        <button data-retry hidden class="label min-h-11 underline">{t('offline.retry')}</button>
+        {kind === 'dates' && <select hidden class="mb-3 min-h-11 w-full border border-ink bg-background px-2 text-base" aria-label={t('edition.all')}><option value="">{t('edition.all')}</option></select>}
+        <ol class={kind === 'images' ? 'grid grid-cols-2 gap-2 sm:grid-cols-3' : ''}></ol>
+        <button data-more hidden class="label mt-3 min-h-11 w-full border border-ink hover:bg-surface-dim">{t('edition.more')}</button>
+      </div>
+    </details>
+  ))}
+</section>
+<style>
+  summary::-webkit-details-marker { display:none }
+  summary h2 { overflow-wrap:anywhere }
+</style>
+<script>
+  import type { getFilmArchive } from '../lib/tmdb';
+  const root = document.querySelector<HTMLElement>('#film-archive')!;
+  const labels = root.dataset;
+  const types: string[] = JSON.parse(labels.types!);
+  const names = new Intl.DisplayNames(root.lang, { type:'region' });
+  const fmt = new Intl.DateTimeFormat(root.lang, {dateStyle:'medium', timeZone:'UTC'});
+  type Data = Awaited<ReturnType<typeof getFilmArchive>>;
+  let pending: Promise<Data> | undefined;
+  async function load(): Promise<Data> {
+    const res = await fetch(labels.url!);
+    if (!res.ok) throw new Error();
+    return res.json();
+  }
+  for (const section of root.querySelectorAll('details')) {
+    const status = section.querySelector('p')!;
+    const list = section.querySelector('ol')!;
+    const filter = section.querySelector('select');
+    const retry = section.querySelector<HTMLButtonElement>('[data-retry]')!;
+    const more = section.querySelector<HTMLButtonElement>('[data-more]')!;
+    let started = false;
+    async function openSection() {
+      if (!section.open || started) return;
+      started = true;
+      status.textContent = labels.loading!;
+      retry.hidden = true;
+      try {
+        const {dates, images} = await (pending ??= load());
+        if (filter) {
+          const regions = [...new Set(dates.map(d => d.region))];
+          const country = (r:string) => names.of(r) || r;
+          regions.sort((a,b) => country(a).localeCompare(country(b),root.lang));
+          for (const code of regions) filter.add(new Option(country(code),code));
+          filter.hidden = regions.length < 2;
+        }
+        let count = 0;
+        function render(reset = false) {
+          if (reset) { list.replaceChildren(); count = 0; }
+          const rows = filter?.value ? dates.filter(d => d.region === filter.value) : dates;
+          const total = filter ? rows.length : images.length;
+          const end = Math.min(total, count + 12);
+          for (; count < end; count++) {
+            const item = document.createElement('li');
+            if (filter) {
+              const {date,region,type} = rows[count];
+              item.className = 'flex flex-wrap items-baseline gap-x-4 gap-y-1 border-t border-outline-variant py-3';
+              const time = document.createElement('time');
+              time.dateTime = date;
+              time.className = 'font-mono text-meta-data text-muted';
+              time.textContent = fmt.format(new Date(date));
+              const place = document.createElement('strong');
+              place.textContent = names.of(region) || region;
+              const format = document.createElement('span');
+              format.className = 'ml-auto font-mono text-meta-data';
+              format.textContent = types[type-1];
+              item.append(time,place,format);
+              if (date > new Date().toLocaleDateString('sv-SE')) {
+                const reminder = document.createElement('button');
+                reminder.className = 'w-full min-h-11 text-left text-sm underline decoration-ochre underline-offset-4';
+                reminder.textContent = labels.calendar!;
+                reminder.onclick = () => {
+                  const title = [labels.title, place.textContent, format.textContent].join(' · ')
+                    .replace(/\\/g, '\\\\').replace(/[\r\n]+/g,' ').replace(/[,;]/g,'\\$&');
+                  const stamp = new Date().toISOString().replace(/[-:]/g,'').slice(0,15) + 'Z';
+                  const body = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Cine Archive//Film//ES',
+                    'BEGIN:VEVENT', 'UID:' + [labels.id,region,type,date].join('-') + '@cinearchive.es',
+                    'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + date.replaceAll('-',''),
+                    'SUMMARY:' + title, 'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY',
+                    'DESCRIPTION:' + title,'END:VALARM','END:VEVENT','END:VCALENDAR',''].join('\r\n');
+                  const url = URL.createObjectURL(new Blob([body], {type:'text/calendar;charset=utf-8'}));
+                  const link = document.createElement('a');
+                  link.href = url;
+                  link.download = 'cinearchive-' + labels.id + '-' + region + '.ics';
+                  link.click();
+                  setTimeout(() => URL.revokeObjectURL(url), 60000);
+                };
+                item.append(reminder);
+              }
+            } else {
+              const link = document.createElement('a');
+              link.href = 'https://image.tmdb.org/t/p/original' + images[count];
+              link.target = '_blank';
+              link.rel = 'noopener noreferrer';
+              const img = new Image();
+              img.loading = 'lazy';
+              img.className = 'aspect-video w-full object-contain bg-surface-dim';
+              img.alt = labels.title + ' · ' + (count + 1);
+              img.src = 'https://image.tmdb.org/t/p/w780' + images[count];
+              link.append(img);
+              item.append(link);
+            }
+            list.append(item);
+          }
+          status.textContent = total ? count + ' / ' + total : labels.empty!;
+          more.hidden = count >= total;
+        }
+        more.onclick = () => render();
+        if (filter) filter.onchange = () => render(true);
+        render();
+      } catch {
+        pending = undefined;
+        started = false;
+        status.textContent = labels.error!;
+        retry.hidden = false;
+      }
+    }
+    retry.onclick = openSection;
+    section.ontoggle = openSection;
+    void openSection();
+  }
+</script>

@@ -1000,3 +1000,34 @@ export function getFilmPosters(id: number) {
     }));
   });
 }
+
+interface FilmArchive {
+  dates: { region: string; date: string; type: number }[];
+  images: string[];
+}
+const archiveMemo = createMemo<FilmArchive>(posterTTL, 100);
+registerCache({ id: 'film-archive', label: 'Estrenos e imágenes', ttlMs: posterTTL, maxKeys: 100,
+  size: () => archiveMemo.size, clear: () => archiveMemo.clear() });
+
+export function getFilmArchive(id: number) {
+  return archiveMemo.get(String(id), async () => {
+    const data = await tmdbFetch<{
+      release_dates: { results: { iso_3166_1: string; release_dates: { release_date: string; type: number }[] }[] };
+      images: { backdrops: { file_path: string }[] };
+    }>(`/movie/${id}`, { append_to_response: 'release_dates,images' });
+    // TMDB puede repetir una fecha para distintas certificaciones del mismo país.
+    const unique = new Map<string, FilmArchive['dates'][number]>();
+    for (const { iso_3166_1: region, release_dates } of data.release_dates.results) {
+      if (!/^[A-Z]{2}$/.test(region)) continue;
+      for (const { release_date, type } of release_dates) {
+        const date = release_date?.slice(0, 10);
+        if (!date || !Number.isFinite(Date.parse(date)) || ![1,2,3,4,5,6].includes(type)) continue;
+        unique.set(`${date}-${region}-${type}`, { date, region, type });
+      }
+    }
+    return {
+      dates: [...unique.values()].sort((a,b) => a.date.localeCompare(b.date)),
+      images: data.images.backdrops.map(b => b.file_path).filter(path => /^\/[\w-]+\.jpg$/i.test(path)),
+    };
+  });
+}

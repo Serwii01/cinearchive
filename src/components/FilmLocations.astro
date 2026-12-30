@@ -48,6 +48,11 @@ const lugaresMapa = [
 ]
   .filter((l) => l.lat != null && l.lon != null)
   .map((l) => ({ n: l.name, lat: l.lat, lon: l.lon, k: l.kind, rodaje: l.rodaje }));
+const mapUrl = (l: { lat?: number | null; lon?: number | null; kind: string }) => {
+  if (l.lat == null || l.lon == null) return undefined;
+  const zoom = l.kind === 'exacto' ? 16 : l.kind === 'ciudad' ? 11 : 6;
+  return `https://www.openstreetmap.org/#map=${zoom}/${l.lat}/${l.lon}`;
+};
 const conMapa = lugaresMapa.length > 0;
 ---
 
@@ -100,7 +105,7 @@ const conMapa = lugaresMapa.length > 0;
                 ]}
                 title={l.kind === 'exacto' ? t('film.locExact') : t('film.locApprox')}
               >
-                {l.name}
+                {mapUrl(l) ? <a href={mapUrl(l)} target="_blank" rel="noopener noreferrer" aria-label={t('pwa.map') + ' · ' + l.name} class="underline decoration-ochre underline-offset-4 hover:text-ochre-dim">{l.name}</a> : l.name}
               </span>
             ))}
           </div>
@@ -116,7 +121,7 @@ const conMapa = lugaresMapa.length > 0;
                 class="border border-outline-variant px-2 py-1 font-mono text-meta-data text-charcoal"
                 title={l.kind === 'exacto' ? t('film.locExact') : t('film.locApprox')}
               >
-                {l.name}
+                {mapUrl(l) ? <a href={mapUrl(l)} target="_blank" rel="noopener noreferrer" aria-label={t('pwa.map') + ' · ' + l.name} class="underline decoration-ochre underline-offset-4 hover:text-ochre-dim">{l.name}</a> : l.name}
               </span>
             ))}
           </div>

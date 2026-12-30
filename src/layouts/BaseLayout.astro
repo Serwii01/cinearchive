@@ -193,6 +193,12 @@ const umamiSrc = umamiId && umamiHost ? `https://${umamiHost}/script.js` : '';
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[1000] focus:border focus:border-ink focus:bg-ochre focus:px-4 focus:py-3 focus:font-mono focus:text-label-caps focus:uppercase focus:text-ink"
       >{t('a11y.skipToContent')}</a
     >
+    <div id="cine-start" aria-hidden="true">
+      <div class="border-y border-ink px-8 py-5 text-center">
+        <span class="font-display text-4xl">Cine Archive</span>
+        <span class="mx-auto mt-3 block size-3 bg-ochre"></span>
+      </div>
+    </div>
     <Ticker />
     <Header />
     <main id="contenido" tabindex="-1" class="flex-1 focus:outline-none">
@@ -201,6 +207,25 @@ const umamiSrc = umamiId && umamiHost ? `https://${umamiHost}/script.js` : '';
     <Footer />
     <TabBar />
     <ProfileNudge />
+    <aside id="app-update" hidden aria-live="polite" class="fixed inset-x-4 z-[1001] mx-auto max-w-md border border-ink bg-background px-3 text-ink shadow-lg">
+      <div class="flex flex-wrap items-center gap-x-3">
+        <p class="min-w-32 flex-1 py-2 text-sm">{t('edition.update')}</p>
+        <button data-refresh class="label min-h-11 underline decoration-ochre underline-offset-4">{t('edition.reload')}</button>
+        <button data-dismiss aria-label={t('profile.close')} class="size-11 text-xl">×</button>
+      </div>
+    </aside>
+    <style>
+      #cine-start { display:none }
+      @media (display-mode:standalone) and (prefers-reduced-motion:no-preference) {
+        body[data-launch] #cine-start {
+          display:grid; position:fixed; inset:0; z-index:999; place-items:center;
+          background:var(--c-background); pointer-events:none; animation:launch-fade .55s both;
+        }
+        @keyframes launch-fade { 0%,55% { opacity:1 } 100% { opacity:0; visibility:hidden } }
+      }
+      #app-update { bottom:calc(4.5rem + env(safe-area-inset-bottom)) }
+      @media(min-width:768px) { #app-update { bottom:calc(1rem + env(safe-area-inset-bottom)) } }
+    </style>
     <script>
       // Aviso de visita (ver src/lib/visits.ts): solo cuenta quien ejecuta
       // JavaScript, para que los rastreadores no inflen el total. Va en JSON y
@@ -218,6 +243,35 @@ const umamiSrc = umamiId && umamiHost ? `https://${umamiHost}/script.js` : '';
       // dev` estorba, porque serviría versiones viejas de los recursos mientras
       // se edita. Así se puede probar de verdad con `npm run preview`.
       if ('serviceWorker' in navigator && import.meta.env.PROD) {
+        if (matchMedia('(display-mode: standalone)').matches) {
+          try {
+            if (!sessionStorage.getItem('cine-start')) {
+              sessionStorage.setItem('cine-start','1');
+              document.body.dataset.launch = '';
+            }
+          } catch { /* Almacenamiento restringido: entrar directamente. */ }
+        }
+        const sw = navigator.serviceWorker;
+        const notice = document.querySelector<HTMLElement>('#app-update')!;
+        // La primera instalación también toma el control, pero no es una actualización.
+        let previous = sw.controller;
+        sw.addEventListener('controllerchange', () => {
+          if (previous && sw.controller && previous !== sw.controller) notice.hidden = false;
+          previous = sw.controller;
+        });
+        notice.querySelector<HTMLButtonElement>('[data-dismiss]')!.onclick = () => { notice.hidden = true; };
+        notice.querySelector<HTMLButtonElement>('[data-refresh]')!.onclick = () => {
+          history.replaceState({ ...history.state, cineUpdateY: scrollY }, '');
+          location.reload();
+        };
+        // Solo intervenimos tras una recarga solicitada. Atrás y adelante siguen a cargo del navegador.
+        if (typeof history.state?.cineUpdateY === 'number') {
+          const { cineUpdateY, ...rest } = history.state;
+          history.replaceState(rest, '');
+          const restore = () => window.scrollTo(0, cineUpdateY);
+          if (document.readyState === 'complete') restore();
+          else addEventListener('load', restore, { once: true });
+        }
         const registrar = () =>
           navigator.serviceWorker.register('/sw.js').catch(() => {
             /* sin service worker la web funciona igual; solo no se instala */

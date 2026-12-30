@@ -3,6 +3,11 @@
 > Lo mantiene el agente de IA (Claude Code, Gemini CLI u otro) al terminar cada tarea. Es la memoria de trabajo: dónde se quedó y qué viene después.
 
 ## Estado actual
+### Fichas y PWA en fichas-pwa
+- Estrenos internacionales filtrables e imágenes de TMDB bajo demanda, con caché de seis horas. Aviso al cambiar el service worker y recuperación de la posición al actualizar desde el aviso.
+- Pendiente de validar el cambio entre dos versiones instaladas en iPhone. El arranque muestra la marca al iniciar sesión de navegador en modo instalado, con respeto a movimiento reducido.
+- Las fichas enlazan lugares a OpenStreetMap, indican coincidencias en las similares y ofrecen un archivo de calendario con alarma un día antes de cada estreno futuro. No se envían notificaciones push.
+- Copias manuales de listas propias cifradas en el navegador, accesibles desde /offline con clave local. Probados guardado, lectura, clave incorrecta, bloqueo y borrado con datos ficticios. Falta probar en iPhone sin red.
 - Historial v2.0.0 ampliado en los cinco idiomas con las novedades desde la última actualización. Fecha actualizada al 30-12-2026.
 ### PWA y carteles en pwa-carteles-movil
 - Revisión responsive de la ficha, el visor, el diálogo de compartir y el filtro de Filmoteca. En pantallas estrechas el botón conserva el nombre accesible y muestra solo el icono.

@@ -1,0 +1,127 @@
+---
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; copy?: { id: string; name: string; titles: string[] } }
+const { lang, copy } = Astro.props;
+const t = useTranslations(lang);
+---
+<details data-vault data-copy={copy ? JSON.stringify(copy) : undefined} data-saved={t('pwa.saved')}
+  data-empty={t('pwa.empty')} data-error={t('pwa.error')} class="my-4 w-full border-y border-ink text-left">
+  <summary class="cursor-pointer py-3 font-mono text-meta-data">{t('pwa.lists')}</summary>
+  <div class="pb-4">
+    <p class="mb-3 max-w-xl text-sm">{t('pwa.note')}</p>
+    <label class="block text-sm">{t('pwa.key')}
+      <input type="password" minlength="12" required autocomplete="off" class="my-2 block h-11 w-full max-w-md border border-ink bg-background px-2 text-base" />
+    </label>
+    <div class="flex flex-wrap gap-2">
+      {copy && <button type="button" class="btn btn-primary" data-save>{t('pwa.save')}</button>}
+      <button type="button" class="min-h-11 border border-ink px-3 text-sm" data-open>{t('pwa.open')}</button>
+      <button type="button" hidden class="min-h-11 underline" data-lock>{t('pwa.lock')}</button>
+    </div>
+    <p role="status" class="mt-2 text-sm"></p>
+    <div data-results></div>
+    <button type="button" hidden class="min-h-11 text-sm underline" data-delete>{t('pwa.delete')}</button>
+  </div>
+</details>
+<script>
+  interface Snapshot { id:string; name:string; titles:string[]; saved:number }
+  const encoder = new TextEncoder();
+  const encode = (data: Uint8Array) => {
+    let binary = '';
+    for (let i=0; i<data.length; i+=8192) binary += String.fromCharCode(...data.subarray(i,i+8192));
+    return btoa(binary);
+  };
+  const decode = (text:string) => Uint8Array.from(atob(text), c => c.charCodeAt(0));
+  // Una clave por lector. Ni el identificador de cuenta ni los títulos quedan en claro.
+  async function derive(password:string) {
+    const saltKey = 'cine-offline-salt-v1';
+    let salt = localStorage.getItem(saltKey);
+    if (!salt) {
+      salt = encode(crypto.getRandomValues(new Uint8Array(16)));
+      localStorage.setItem(saltKey, salt);
+    }
+    const base = await crypto.subtle.importKey('raw', encoder.encode(password), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name:'PBKDF2', hash:'SHA-256', salt:decode(salt), iterations:600000 },base,512);
+    const key = await crypto.subtle.importKey('raw',bits.slice(0,32),'AES-GCM',false,['encrypt','decrypt']);
+    return {key, slot:'cine-offline-v1-' + encode(new Uint8Array(bits.slice(32)))};
+  }
+  for (const box of document.querySelectorAll<HTMLDetailsElement>('[data-vault]')) {
+    const field = box.querySelector('input')!;
+    const status = box.querySelector('p[role=status]')!;
+    const results = box.querySelector<HTMLElement>('[data-results]')!;
+    const button = (action:string) => box.querySelector<HTMLButtonElement>('[data-'+action+']')!;
+    let unlocked = '';
+    let revision = 0;
+    function lock() {
+      revision++;
+      unlocked = '';
+      field.value = '';
+      results.replaceChildren();
+      status.textContent = '';
+      button('lock').hidden = button('delete').hidden = true;
+    }
+    async function run(save:boolean) {
+      if (!field.reportValidity() || field.value.length < 12) return;
+      const password = field.value;
+      lock();
+      const seq = revision;
+      try {
+        const {key,slot} = await derive(password);
+        if (seq !== revision) return;
+        const raw = localStorage.getItem(slot);
+        let entries:Snapshot[] = [];
+        if (raw) {
+          const [iv,body] = raw.split('.');
+          const plain = await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(iv)},key,decode(body));
+          entries = JSON.parse(new TextDecoder().decode(plain));
+        }
+        if (seq !== revision) return;
+        if (save) {
+          const copy:Snapshot = JSON.parse(box.dataset.copy!);
+          copy.saved = Date.now();
+          entries = [copy,...entries.filter(e => e.id !== copy.id)];
+          const iv = crypto.getRandomValues(new Uint8Array(12));
+          const cipher = await crypto.subtle.encrypt({name:'AES-GCM',iv},key,encoder.encode(JSON.stringify(entries)));
+          if (seq !== revision) return;
+          if (raw !== localStorage.getItem(slot)) throw new Error();
+          localStorage.setItem(slot,encode(iv)+'.'+encode(new Uint8Array(cipher)));
+          status.textContent = box.dataset.saved!;
+          return;
+        }
+        if (!entries.length) { status.textContent = box.dataset.empty!; return; }
+        for (const entry of entries) {
+          const section = document.createElement('details');
+          const heading = document.createElement('summary');
+          heading.className = 'cursor-pointer border-t border-outline-variant py-3 font-display text-xl';
+          heading.textContent = entry.name + ' · ' + entry.titles.length + ' · ' + new Date(entry.saved).toLocaleDateString(document.documentElement.lang);
+          const list = document.createElement('ol');
+          list.className = 'list-decimal pl-6';
+          for (const title of entry.titles) {
+            const row = document.createElement('li');
+            row.className = 'py-1 break-words';
+            row.textContent = title;
+            list.append(row);
+          }
+          section.append(heading,list);
+          results.append(section);
+        }
+        unlocked = slot;
+        button('lock').hidden = button('delete').hidden = false;
+      } catch {
+        if (seq === revision) status.textContent = box.dataset.error!;
+      }
+    }
+    if (box.dataset.copy) button('save').onclick = () => run(true);
+    button('open').onclick = () => run(false);
+    button('lock').onclick = lock;
+    button('delete').onclick = () => {
+      if (unlocked && confirm(button('delete').textContent! + '?')) {
+        localStorage.removeItem(unlocked);
+        lock();
+        status.textContent = box.dataset.empty!;
+      }
+    };
+    box.ontoggle = () => { if (!box.open) lock(); };
+    window.addEventListener('pagehide',lock);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) lock(); });
+  }
+</script>

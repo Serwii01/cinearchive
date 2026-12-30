@@ -1,5 +1,6 @@
 ---
 import { posterSet } from '../../../lib/posters';
+import OfflineLists from '../../../components/OfflineLists.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { normalizeLang, useTranslations, localizePath, type Lang } from '../../../i18n/ui';
 import { filmSlug } from '../../../lib/slug';
@@ -143,6 +144,8 @@ const listDesc = `${list.name} · ${films.length} ${t('lists.count')}${owner ? `
       )}
     </header>
 
+    {isOwner && films.length > 0 && <OfflineLists lang={lang} copy={{id: 'list/' + id, name:list.name,
+      titles:films.map(f => [f.title,f.year].filter(Boolean).join(' · '))}} />}
     {films.length === 0 ? (
       <p class="mt-10 font-mono text-body-md text-muted">{t('lists.emptyFilms')}</p>
     ) : (
